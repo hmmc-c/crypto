@@ -1,0 +1,1229 @@
+Crime, Law and Social Change (2025) 83:35
+https://doi.org/10.1007/s10611-025-10218-5
+
+®
+
+Check for
+updates
+
+Gamblers going to war: preventing investment in
+fraudulent initial coin offerings
+
+Annie Lecompte'®
+
+Accepted: 9 June 2025
+© The Author(s), under exclusive licence to Springer Nature B.V. 2025
+
+Abstract
+
+Initial coin offering (ICO) investment vehicles have been gaining popularity since
+their introduction, in 2013, with a market capitalization now reaching $250 billion
+worldwide. However, not a week goes by without hearing about new ICO fraud in
+the news. This type of investment is very risky and leads potentially savvy investors
+to use strategies to protect themselves. This study, using prospect theory and Sun
+Tzu’s seminal work 7he Art of War, investigates how risk aware ICO investors are
+in their investment decision making to protect themselves. Because they know they
+can lose a great deal, as in gambling, their knowledge of the ICO ecosystem makes
+them quick to protect themselves from these risks. They take calculated risks, but
+make serious preparations before investing. The findings indeed demonstrate that
+the decision making process of risk-aware ICO investors follows a pattern similar
+to that of Sun Tzu’s description of planning for war. The process can also be inter-
+preted through the lens of prospect theory. However, unlike pure gamblers, these
+savvy investors seek investment rather than speculation. This study contributes to
+the emergent literature on ICOs by highlighting the behavior of informed investors
+engaging in highly nsky investment ventures. It also illustrates the downsides for
+investors of the lack of regulation. In conclusion, as for soldiers preparing to face
+the enemy, information gathering plays a key role in the decision making process
+of ICO investors.
+
+Keywords Initial coin offerings - Fraud - War - Investment risks
+
+><] Annie Lecompte
+Lecompte.annie@uqam.ca
+
+! Universite du Quebec a Montreal, Montreal, Canada
+
+Published online: 21 June 2025 GY Springer
+35 Page 2 of 22 A. Lecompte
+
+Introduction
+
+Initial coin offerings (ICOs) undoubtedly have the wind in their sails: since the first
+ICO was launched in 2013, the number of ICOs has continued to rise. It went from
+a mere $100 million invested in 2016 (Bitni, n.d.) to $65 billion in 2021, reach-
+ing a market capitalization of $250 billion worldwide (Karpenko et al., 2021). ICOs
+have thus strongly contributed to making 2021 a record year for cryptocurrency (The
+Block Research, 2022). ICOs offer quick access to capital, at lower cost, allowing
+new technology startups to grow faster than they would in a more traditional financial
+environment. However, the increasing popularity of ICOs comes with a high risk.
+Researchers of the issue have estimated that the rate of fraudulent ICOs ranges from
+10% (Tiwari et al., 2020) to 26% |! (Hornuf et al., 2022). Although some instances
+of fraud strike the imagination more than others, as in the case of OneCoin, where
+nearly $4 billion in investment disappeared (Bartlett, 2019), the fact remains that, for
+every fraudulent ICO launched, investors are losing money.
+
+An ICO is “an open call, through the Internet, for the provision of cryptocurrencies
+in exchange for tokens generated through smart contracts and relying on the block-
+chain technology, allowing the pledger to enjoy an exclusive night or reward or finan-
+cial claim” (Adhami et al., 2018, p. 527). The fact that these tokens—or coins—can
+achieve different outcomes, from financial rights”, such as voting or property rights,
+to consumptive rights, such as access to a product of service, makes laws to protect
+investors, among others, all the more difficult to adopt and enforce (Ofir & Sadeh,
+2020). This complexity in adequately regulating the field means that the proliferation
+of ICOs has not been curbed—dquite the contrary (Zetzsche et al., 2019).
+
+While ICOs are oftentimes compared to IPOs, because of their similar goals (i.e.,
+raising funds from investors; see Ofir & Sadeh, 2020), they are nevertheless intrin-
+sically different. ICOs do not necessarily grant ownership to the investor who put
+money into the project, and they are mostly unregulated, unlike IPOs (Ofir & Sadeh,
+2020). ICOs are both a faster and cheaper way to raise capital (Joo et al., 2019), with
+millions of dollars having been raised in mere seconds in some cases. Moreover,
+ICOs offer a way to raise money without diluting ownership, one of the major criti-
+cisms of IPOs (Pritchard, 2012; Karnes et al., 2017; Ofir & Sadeh, 2020). One of the
+main differences between ICOs and IPOs is the direct communication that is pos-
+sible in ICOs between potential investors and project teams. This allows investors to
+gather information from project teams directly to then make an informed investment
+decision. This aspect is particularly important, given the unregulated nature of ICOs,
+which has left investors with little or no recourse if a problem arises.
+
+The unregulated nature of ICOs and its reporting imply that investors must rely on
+very little information to both make informed investment decisions about ICOs and
+try to avoid fraudulent ones. Not all ICO investors are aware of the risks involved
+in investing in such highly risky products but for informed investors, because of
+
+'The number of suspected cases (188) was added to the number of confirmed cases (175) to obtain the
+fraud case rate identified by Homuf et al. (2022).
+
+7Tn order to be consistent with the literature, we use the term “rights”. However, in the case of unregulated
+ICOs, there can be no question of rights.
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 3o0f22 35
+
+their professional activities, might demonstrate interesting risk managing behavior.
+We therefore seek to answer the following research question: How do risk-aware
+investors construct their approach to investing in ICOs to make money and protect
+themselves from potential fraud?
+
+Building on prospect theory and on Sun Tzu’ seminal work The Art of War, we
+analyze the processes ICO investors go through to make their decision to invest in
+such a risky product and to try to protect themselves from these risks. Moreover, we
+try to understand why, despite their knowledge of the ICO environment, these inves-
+tors are interested in this type of nsky investment, which is similar to gambling to
+some extent, and how they engage in the decision making and protection process to
+ultimately take the risk, however calculated, to invest in tt.
+
+This paper contributes to the emerging literature on ICOs. While most papers on
+ICOs study the characteristics of ICOs related to their success, very few look at their
+impact on investors. Moreover, most of the data from previous literature was gathered
+from secondary sources. In this study, we directly interviewed investors informed in
+ICOs, to gather a unique set of data offering a prime point of view on the topic. We
+argue that this information allows for a better understanding of why these investors
+are interested in ICOs. In addition, it identifies the process by which key actors with a
+high level of knowledge of the ICO environment and the related risks are able to pro-
+tect themselves from potentially fraudulent ICOs by using the information at hand.
+The findings are of primary importance for regulators, who must develop and imple-
+ment regulations aimed at protecting investors, among others. The results should also
+help financial regulators better adapt the regulations by taking into account not only
+the investors and their motivations for investing in this type of product, but also the
+types and sources of information consulted by investors in ICOs. This is particularly
+important given the discourse of the majority of the people we met, who are open to
+possible regulation of the sector.
+
+Background information
+ICOs
+
+Coins or tokens, “an extremely long code made up of a combination of digital sig-
+natures” (Geiregat, 2018, p. 1145) on a blockchain to induce secure, anonymous,
+and immutable transactions, can be bought through ICOs, as a “form of fundrais-
+ing for blockchain-based start-ups in which digital coins ... are issued to investors
+in exchange for funds to help finance business” (Gan et al., 2021, p. 914). Unlike
+crowdfunding, which “facilitates solicitation of investments or donations by provid-
+ing a platform to ... connect fundraisers to a vast number of potential supporters”
+(Tiwari et al., 2020, p. 417), ICOs are not limited to any country or region, being
+advertised everywhere and in various languages. This makes ICOs an attractive fund-
+ing tool. They are very easy to launch, and some even claim that they are as easy to
+launch as sending an email (Momtaz, 2020a). ICOs’ unquestionable popularity and
+frequent success stories demonstrate their usefulness—and even requirement—for
+companies, especially startups; these companies can “avoid rigid and long money
+
+g) Springer
+35 Page 4 of 22 A. Lecompte
+
+raising protocols imposed by classical channels like banks or venture capitalists ...
+by selling tokens” (Cerchiello and Toma, 2019, p. 13).
+
+An ICO offering usually begins with the publication of a whitepaper, a sort of vol-
+untary prospectus, that describes the project and its main features and offers informa-
+tion about the coin sale (1.e., sale period, sale cap, etc.). However, [COs are generally
+not regulated, nor are whitepapers, whose form and content obviously do not follow
+any standards (Joo et al., 2019). This allows for the team behind the project to write
+whatever they want and to omit any information they choose not to share. Indeed,
+scholars have concluded that a great deal of information disclosure is now achieved
+by using templates (Hornuf et al., 2022) and adjusted to fit the market environment
+and conditions (Florysiak & Schandlbauer, 2019), making fraud detection more dif-
+ficult than ever.
+
+The lack of regulation or compliance requirements surrounding [COs makes them
+attractive to some (Amsden & Schweizer, 2018; Boulianne & Fortin, 2020), a situ-
+ation that has a direct impact on investors. Investors are left with very little reliable
+information to assess whether an ICO is a sound investment they should get into, and
+at risk for potential fraud, considering that ICO whitepapers have been proven to be a
+crucial piece of information (Zhang et al., 2019). In addition, ICO issuers make these
+whitepapers, whose form and content are currently unregulated, available to inves-
+tors only on a voluntary basis. Researchers thus conclude that, while information
+disclosure is key to the success of an ICO (Bourveau et al., 2022), this nonstandard-
+ized information is not effective in predicting fraud in an ICO at the time of its issu-
+ance (Hornuf et al., 2022). Despite the efforts of regulatory bodies, the fact remains
+that ICO investors are not being offered the same level of protection as 1n traditional
+finance (Fahlenbrach & Frattaroli, 2021).
+
+Literature review
+Theoretical approach
+
+This section presents prospect theory, which supports the idea that informed inves-
+tors’ decision to invest in ICOs does not follow rational thinking, thus explaining why
+they consider investing in ICOs despite their high risk.
+
+Prospect theory
+
+Prospect theory, proposed in 1979 by Kahneman and Tversky, states that investors
+are quicker to minimize outcomes that are merely probable than those that can be
+obtained with certainty. This effect, called the certainty effect, “contributes to risk
+aversion in choices involving sure gains and to risk seeking in choices involving
+sure losses” (Wen, 2010, p. 117). Prospect theory is the result of a critique of utility
+theory, which Kahneman and Tversky (1979) have demonstrated to not be applica-
+ble under certain circumstances because the “preferences [observed] systematically
+violate the axioms (1.e., completeness, transitivity, independence and continuity) of
+expected utility theory” (p. 263). This behavioral model predicts how investors make
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page5of22 35
+
+their investment decisions when confronted with alternatives that involve risk and
+uncertainty. In this context, investment decisions might be carried out based on an
+unconsciously biased (1.e., non-rational) judgment. The theory has been described as
+the most promising of all non-expected utility theories. It has the power to explain a
+many great unexpected or irrational investment behaviors (Barberis & Thaler, 2003)
+and is still, to this day, “the best available description of how people evaluate risk in
+experimental settings” (Barberis, 2013, p. 173) and is increasingly applied outside of
+the laboratory nowadays (Barberis, 2013).
+
+Pope and Schweitzer (2011) demonstrate, relying on prospect theory, how this
+theoretical underpinning plays a role in explaining the behavior of highly exper-
+enced professionals, golf players in their case. The authors describe professional golf
+playing as “a market with high stakes and experienced agents” (Pope & Schweitzer,
+2011, p. 130). They empirically demonstrate that, when players are under par (with
+fewer strokes than par, a winning position), they perform worse than when they are
+in a par position (with a number of strokes equal to par), where loss aversion is less
+acute (Pope & Schweitzer, 2011). This conclusion is in line with prospect theory,
+where loss aversion is lower 1n a riskier position.
+
+Barberis (2012) also rely on prospect theory to explain why gamblers in a casino
+continue to do so for longer than they initially intended, particularly when they are
+losing. The author builds on prospect theory to explain casino gambling behaviors,
+where some people continue to bet money when they have already lost a great deal.
+Berberis explains this as follows: by leaving the game when in a losing position, the
+player is aware of the loss, since it is established (i.¢e., the money is already lost).
+However, if the player continues to bet, there is still the possibility of “making up for
+it,” that is, winning again and erasing the loss, which is still in the theoretical stage.
+This behavior is consistent with the premise of prospect theory, where a person in
+a loss position will be less risk averse than a person in a gain position, and a paral-
+lel can be made with ICO investments. This investment tool, known not only for
+its sometimes significant value gains but especially for its high high rate of failure
+and fraud, is comparable to a game of chance, especially compared to IPOs, where
+fraud is 8 times lower than in ICOs’. It is very difficult to predict a successful ICO
+investment, just as itis very difficult, if not impossible, to predict a win at the casino.
+However, in both cases and even when aware of the high risk of gaining or losing
+significant amounts of money, some people risk it anyway.
+
+The Art of war
+
+The Art of War is an ancient Chinese military treatise written by Sun Tzu, a military
+strategist, dating to around the fifth century BC. The book is composed of 13 chapters
+that address various subjects related to warfare. Of these 13 chapters, the first 11 are
+devoted to the pre-war period, and the last two to the war itself.
+
+> Wang et al. (2010), studying fraudulent IPOs, reported finding 110 cases of fraudulent IPOs between
+1995 and 2005 out of a total of 3,297 ICOs completed, which represents an occurrence of 3.33%. This is 8
+times lower than the fraud rate in ICOs reported by Hornuf et al. (2022), which is around 26%.
+
+g) Springer
+35 Page 6 of 22 A. Lecompte
+
+In his work, Sun Tzu (n.d., p. 3) recalls that “All warfare is based on deception.”
+The same can be said about fraud and, in particular, fraudulent ICOs, which Diirr
+et al. (2020) associate with deception. In line with this war metaphor, in looking to
+prevent investment in fraudulent ICOs, the empirical data point toward the fact that
+the process that investors use to navigate in the ICO world can be associated with
+the preparation for going to war, that 1s, the pre-war period. Scholars have compared
+the business marketplace to a battlefield (Tung, 1994; Lo et al., 1998; Lee et Ko,
+2000; Wu et al., 2004), stating that the terminology used in the business world is very
+similar to that of the military world (Lo et al., 1998). Thus, it is possible to draw very
+interesting parallels between the military strategy thought out by Sun Tzu and the
+investment strategy implemented by certain investors, particularly in risky contexts
+such as ICOs. Indeed, ICOs are linked to high rates of fraud, with Hornuf et al. (2022)
+estimating that nearly 26% of ICO projects launched are fraudulent.
+
+The four stages of the pre-war period can therefore be translated, in investment
+terminology, as (1) making the decision to invest, (11) thinking about strategies, (111)
+ways to enact the strategies, and (iv) ensuring that the information needed for suc-
+cessful investment has been gathered.
+
+Although The Art of War was first written as a war treatise, scholars from different
+domains have adopted its approach as a theoretical framework to explain or theorize
+on various behaviors and outcomes, including successful management (Michaelson
+& Michaelson, 2010), successful small business ventures (Sheetz-Runkle, 2014), and
+successful executives (Krause, 2005).
+
+Scholars have relied on 7he Art of War to study business strategies. In a paper on
+corporate business strategic planning, Lee and Ko (2000) develop a methodology for
+implementing business management strategies based on Sun Tzu’s work, using each
+of the 13 steps to define the implementation of such a strategy. Other scholars have
+delved into Sun Tzu’s Art of War to make a comparison with strategic quality man-
+agement in an Asian context, showing the approach’s high degree of relevance (Lo
+et al., 1998). Others have demonstrated that a strategy’s success rate is proportional
+to the degree of alignment of the analysis of the situation and the development of a
+strategy with the principles underlying the work of Sun Tzu (Wu et al., 2004). Hence,
+most of the literature linking business and The Art of War has aimed at the develop-
+ment and implementation of business strategies to achieve success. The Art of War’s
+strategy development is, however, very similar to the process employed by sophis-
+ticated investors when investing in ICOs, but few studies have addressed The Art of
+War from the perspective of the decision making process, that is, the pre-war period.
+
+Sun Tzu’s work thus emphasizes a process of warfare, and the analysis of the
+data collected for this study demonstrates that ICO investors also engage in a simi-
+lar dynamic when deciding to invest or not. In accordance with previous literature,
+this process 1s at the junction of business and military strategies. Moreover, prospect
+theory helps explain why sophisticated investors, with their extensive knowledge of
+ICOs and their underlying risks, engage anyway in these potentially highly reward-
+ing but risky investment ventures. However, while prospect theory sheds light on the
+psychological mechanisms underlying this willingness to invest despite risks, The
+Art of War complements it by illuminating the strategic dimension of this behav-
+ior. Specifically, Sun Tzu’s focus on preparation, deception awareness, and informed
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 7of 22 35
+
+engagement aligns with the calculated, information-driven approach adopted by risk-
+aware investors. Taken together, these frameworks offer a dual lens: prospect theory
+explains the motivation to engage, and 7he Art of War reveals the deliberate and
+structured way in which that engagement unfolds.
+
+Literature review
+
+The literature on ICOs is only emerging, because this investment vehicle is fairly
+new, with the first ICO, MasterCoin, having been launched in 2013 (Shin, 2017).
+Most papers have focused on the characteristics that makes ICOs successful (Adham1
+et al., 2018; Howell et al., 2020; Roosenboom et al., 2020; Guzman et al., 2021;
+Lyandres et al., 2022), with other studies looking at post-ICO performance (Fisch &
+Momtaz, 2020; Lyandres et al., 2022) and the governance mechanisms that fueled
+such success (Amsden & Schweizer, 2018; An et al., 2019; Giudici & Adhami, 2019;
+Momtaz, 2019, 2020b). The success of ICOs has also been studied from the perspec-
+tive of the voluntary disclosure of information. Researchers have demonstrated that
+such provision of information benefits ICO projects by facilitating their operation
+and funding (Bourveau et al., 2022), but it also has the negative consequence of
+allowing for greater fraud (Hornuf et al., 2022).
+
+The literature on traditional investment oftentimes alludes to gambling and specu-
+lation. Gambling and speculation and the problems they can cause are related to
+investment decisions to some extent. According to Arthur et al. (2016), speculation
+is midway between gambling and investing, with gamblers, speculators, and inves-
+tors sharing similar cognitive, motivational, and personality attributes. The authors
+also conclude that speculation is highly linked to gambling behaviors. Additionally,
+gambling underperformance—as 1n gambling losses—has been associated with low-
+income investors in a study on socioeconomic factors explaining which socioeco-
+nomic factors are determinants of such losses (Kumar, 2009). Gambling behaviors
+have also been linked with low levels of finance literacy and overconfidence (Mosen-
+hauer et al., 2021).
+
+Given the highly speculative nature of some cryptocurrencies, it is not surprising
+that researchers have also looked at behaviors related to gambling and/or speculation.
+Delfabbro et al. (2021) scrutinize the behaviors of investors, stating that highly vola-
+tile investments coupled with limited information is oftentimes related to gambling.
+The authors also investigate gambling problems among cryptocurrency investors and
+find that they tend to show greater gambling behaviors and have more gambling
+problems.
+
+From a financial point of view, investment, as opposed to speculation and gam-
+bling, is more likely to be associated with long-term savings (Dorn et al., 2015). This
+finding is in line with that of Auer and Tercero-Lucas (2022, p. 1), who conclude that
+“owners of crypto increasingly tend to hold their investment for longer periods.” It
+is also emphasized by Bonaparte (2022, p. 2), who concludes that “households with
+a longer self-reported time horizon for savings and investment exhibit an increased
+propensity to hold cryptocurrency.” Despite being highly volatile and risky, ICOs,
+including cryptocurrency projects, are able to provide acceptable and sometimes high
+retumms on investment (Korpinen, 2018).
+
+g) Springer
+35 Page 8 of 22 A. Lecompte
+
+This literature allows us to demonstrate that ICOs can be serious investment proj-
+ects that nevertheless require future investors to commit to their own protection,
+given the prevalence of fraud in the field. The field’s lack of regulation, particularly
+related to the information disclosed to investors through whitepapers, and the lack of
+recourse for investors 1n the event of fraud have required investors to conduct their
+own due diligence to protect their investment.
+
+On the investors’ side, studies have looked at the characteristics of issuers (How-
+ell et al., 2020) and investors engaged in successful ICOs (Fahlenbrach & Frattar-
+oli, 2021), while others have investigated investors’ behaviors in the form of their
+investment patterns and role in successful ICOs (Boreiko & Risteski, 2021). Auer
+and Tercero-Lucas (2022) demonstrate that, contrary to general belief, distrust in
+fiat currency is not a motivation for most investors investing in cryptocurrencies.
+According to the authors, crypto investors—and, by extension, fintech investors—are
+educated, young, and mostly digital natives, in other words, mainly sophisticated,
+well-informed investors. This finding is in line with the study of De Bondt (2005),
+who indicates that self-confidence and sophistication are key determinants to the per-
+ceived attractiveness of new investment strategies and new asset classes, such as
+ICOs.
+
+The rather scarce ICO literature on risk management focuses exclusively on ICOs
+as an investment vehicle. For example, scholars look at risk management in the ini-
+tial choice to opt for an ICO, instead of using it as another financing vehicle (Miglo,
+2020), and during the ICO financing phase (Doszhan et al., 2020). However, the
+literature is silent on ICO investors’ risk management.
+
+On the other hand, the literature on traditional finance investors’ is abundant, with
+scholars investigating how investors assess investment risk (Lipe, 1998; Koonce et
+al., 2005; Bracking, 2012) and tackle it (Lipe, 1998; Angerer, 2004; Coleman, 2015;
+Ullah et al., 2019). However, due to the major differences that exist between invest-
+ing in ICOs and in traditional finance, such as IPOs, the way investors assess and
+manage their risks could be significantly distinct.
+
+Methods
+Data collection
+
+In this study, informed investors in ICO projects have been interviewed to understand
+the process they use to decide to invest or not. Those interviewed had extensive
+knowledge in the field of ICOs, because they were pursuing a career in that field,
+whether as a blockchain expert/specialist, crypto investor, or crypto consultant, for
+example, and they worked as either a blockchain consultant, compliance expert, or
+professional investor, to name only a few categories. Being experts in fields related to
+ICOs, they were informed not only of the opportunities that these financial products
+represent, but also of the risks involved in investing in them, especially due to the
+high prevalence of fraud.
+
+A qualitative approach was chosen for the study, because the research question
+seeks to understand the process of risk-aware investors wishing to invest in an ICO
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page9of 22 35
+
+project. As a reminder, the research question is: How do risk-aware investors con-
+struct their approach to investing in ICOs to make money and protect themselves
+from potential fraud? The perspective of the interviewees is key to understanding
+this process, and the qualitative approach is therefore perfectly suited to this type of
+study, which is intended to be exploratory.
+
+Table 1 presents the demographic characteristics of those interviewed for the
+global research project and indicates which persons are also ICO investors. Among
+the 53 interviewees, 25 were also investors in ICO projects; these 25 investors consti-
+tute our sample. Their selection was carried out through purposive and snowball sam-
+pling techniques commonly used 1n explanatory research design (Sandhu, 2016). The
+interviews were conducted using an interview guide with open-ended questions to
+help conduct the interviews. They took place between September 2020 and Decem-
+ber 2021 and ranged in length from 25 to 109 min, with an average length of 52 min.
+All the interviews, except for two, during which notes were taken, were recorded and
+then transcribed by research assistants to increase the reliability of the collected data.
+The interviewees, about one-third of whom were women, were primarily from Can-
+ada, with four from the United States. They work in a variety of roles, from consult-
+ing firms to exchange platforms to professional investors. Participants were recruited
+using purposive sampling, targeting individuals with substantial professional experi-
+ence related to ICOs, such as blockchain consultants, crypto investors, and compli-
+ance experts. To expand the sample and ensure diversity of experience, snowball
+
+Table 1 List of interviewees
+
+Participant Gender Position Organization type Country
+1 M Compliance expert Consulting firm Canada
+2 M Compliance expert Consulting firm USA
+3 F Compliance expert Consulting firm Canada
+4 M Compliance expert Consulting firm Canada
+5 M Consultant Consulting firm Canada
+6 F Consultant Consulting firm Canada
+7 M Consultant Consulting firm Canada
+8 M Computer science expert University Canada
+9 F Forensic accountant Consulting firm USA
+10 M Consultant Consulting firm USA
+11 M Blockchain expert Consulting firm Canada
+12 M Blockchain auditor Consulting firm Canada
+13 M Blockchain auditor Consulting firm Canada
+14 F Consultant Consulting firm Canada
+15 M Blockchain expert Consulting firm Canada
+16 F Crypto specialist DeFi Canada
+17 M VP finance Blockchain consulting firm Canada
+18 F Crypto investor Investment Canada
+19 M Manager Exchange Canada
+
+20 M Manager Exchange Canada
+21 M Manager Exchange Canada
+22 M Crypto investor Investment Canada
+23 F Consultant Payment solution USA
+
+24 M Consultant Consulting firm Canada
+25 M Crypto investor Investment Canada
+
+g) Springer
+35 Page 10 of 22 A. Lecompte
+
+sampling was also used, wherein participants referred additional individuals who met
+the inclusion criteria. This combined strategy ensured that the sample consisted of
+informed investors with rich insights into the ICO ecosystem, particularly concerning
+the risks and behaviors associated with investment decisions.
+
+Data analysis
+
+The data analysis followed an iterative process to allow key themes to emerge organi-
+cally. NVivo software was used to conduct the coding. The process began with open
+coding to identify broad themes related to investment decisions and risk manage-
+ment, followed by axial coding to refine and group codes into overarching catego-
+ries. To ensure consistency and reliability, a subset of the interview transcripts was
+independently coded by two researchers. Discrepancies were discussed and resolved
+through consensus, and a shared coding framework was developed to guide the full
+analysis. This process enhanced the trustworthiness of the thematic analysis. Notably,
+as coding progressed, it became evident that participants frequently used language
+and metaphors aligned with strategic preparation, suggesting the relevance of Sun
+Tzu’s Art of War. Prospect theory was also identified as a complementary lens to
+explain participants’ willingness to engage in high-risk ICO investments.
+
+Analysis
+
+We investigate the decision making investment process undertaken during the analy-
+sis of an ICO project through in-depth interviews with informed ICO investors, to
+explore how they analyzed ICO projects before deciding to invest—or not—consid-
+ering the lack of regulation surrounding ICOs and the high risk of this kind of invest-
+ment and of fraud in this area.
+
+Pre-investment period
+
+The data analysis shows that informed investors who decide to engage in ICO proj-
+ects do so following a twofold logic: prospect theory helps understand their psy-
+chological readiness to accept risk—especially potential losses—while Sun Tzu’s
+strategic guidance in The Art of War helps interpret their methodical approach to
+investment as a form of preparation akin to going to war. These investors may be
+psychologically inclined to take calculated risks (prospect theory), but they do so
+by engaging in strategic analysis and information gathering (Sun Tzu), which mini-
+mizes exposure and increases their chance of success. In other words, their choice to
+enter the high-risk ICO environment is a decision that can be seen through the lens
+of prospect theory; even though they are aware of the risks and potential negative
+outcomes, ICO investors still decide to invest. We argue that ICO investors consider
+investing in ICOs as if they were preparing to go to war: weighing the pros and cons,
+thinking about strategies and putting them into action, and making sure they obtain
+all the useful information possible before investing. It is therefore relevant to use two
+theoretical approaches to explain ICO investors’ behavior: those of prospect theory
+and The Art of War.
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page llof22 35
+
+Consideration of investing in an ICO
+
+Consideration of investing in an ICO 1s quite different from the consideration of other
+investment vehicles. ICOs, being little or not regulated, put investors in a position
+where they must actively seek protection for themselves. Moreover, informed inves-
+tors in ICOs know that these projects are at high risk of gain or loss, which makes
+them all the more cautious.
+
+In the interviews, some investors shared that their interest in ICOs was initially
+purely for entertainment but they became caught up with the topic and decided to
+invest more time into learning more about the projects (Interviewees 2, 15, 16, 17,
+20, and 22). As expressed by one of the interviewees,
+
+So, I felt myself constantly questioning more and more and falling deeper into
+the rabbit hole. And I started attending conferences, just watching a lot more
+videos. And I started looking for more of these answers as | started falling into
+the technology. (Interviewee 17)
+
+The meetings, which were organized by a rather underground community of enthu-
+siasts of cryptocurrencies and ICOs, also sparked a flame in some of the interview-
+ees. Some reported that going to these meetings and interacting with people already
+engaged in that sphere contributed to their knowledge and to their interest in ICOs
+in terms of investment (Interviewees 2, 3, 13, and 14). This community, which was
+built after the publication of Nakamoto’s whitepaper (2008), is recognized for its
+detachment from the banking system and its search for decentralized solutions that
+avoid the scrutiny of regulatory authorities. This way of thinking is shared by one of
+the interviewees, who stated,
+
+During that same time period ... 1t was 2009, 2010, I started losing trust in the
+financial system a little bit, in how they handled the government bailouts, the
+bank bailouts, and how the U.S. government took control of Freddie and Fan-
+nie, the big banks. I really questioned at that point how much of a real market, a
+true market did we have at this point. So, again, I started developing questions.
+Really, how I transitioned to Bitcoin was, it’s kind of interesting. (Interviewee
+24)
+
+Because of the decentralized and mostly unregulated nature of ICOs, many inter-
+viewees admitted that to consider investing in ICOs, even when taking precautions
+and obtaining information from credible sources, is somewhat of a leap of faith.
+One investor referred to it as having a “strong belief system” (Interviewee 23), with
+another one adding that “at any point you really are at the mercy of your intuition”
+(Interviewee 24). This led some of the interviewees to assert themselves as believ-
+ers, with one interviewee noting that he “trust[s] the cryptography in cryptocur-
+rency” (Interviewee 24), and another one indicating that “truthfully, I mean, I’m a
+big believer in Bitcoin specifically, and blockchains more broadly” (Interviewee 6).
+Many interviewees mentioned that the consideration to invest in ICOs is not an
+easy one. However, the interest in this investment vehicle and thrill that goes along
+
+g) Springer
+35 Page 12 of 22 A. Lecompte
+
+with it are sometimes stronger than everything else. Although knowing full well
+that they could spend a lot of time reading and studying the subject, these investors
+decided to engage with ICO anyway, as this interviewee explained:
+
+And then by the time Monday rolls around, I sort of emerged and X called me
+and he said, “Are you ready?” And I said, “No, definitely not ready. But I’m
+absolutely willing to try it and I have set up a wallet and I’Il send you the public
+key and I feel like I could be reading for three more months and not be ready.”
+(Interviewee 3).
+
+Thinking about strategies
+
+Once investors seriously considered investing in ICOs, aware of the high prevalence
+of fraudulent ICOs and the associated risk of losing everything, they engaged in a
+process of strategy building.
+
+Some of the interviewees introduced the notion of risk when thinking about ways
+to invest in ICOs. Indeed, risk rating was an important step for many of them, to
+decide if a specific investment was within their risk tolerance or outside of it (inter-
+viewees 3, 7, and 18). One of them recalled that nsk is associated with opportunity
+and acknowledged that ICO projects are riskier than other investment vehicles, but
+he nevertheless considered 1t within his own risk tolerance scope (Interviewee 18).
+Along this line of thought, an investor shared the following on how he sees invest-
+ment in ICOs:
+
+The mentality you have to have—it’s a bit like when you go to the casino one
+evening and then say to yourself, “Look, my budget is X tonight, if I lose it
+doesn’t matter,” to understand that, from the outset, most of the time you will
+lose money that you will put into this.” (Interviewee 22).
+
+Many of the interviewees incorporated investments in ICOs within their investment
+portfolio, keeping in mind that this was part of their investment strategy (Interview-
+ees 8, 18, and 21). One interviewee indicated that “the general investment strategy
+is you try and diversify your investments” (Interviewee 8), with another mentioning
+his investment in what he sees as safe cryptocurrencies: “Part of my portfolio is very
+safe cryptos, which is what I call them, even though safe and crypto are kind of an
+oxymoron in that sense” (Interviewee 21). Another added that, when investing in
+ICOs and, more specifically, in cryptocurrencies, it is all the more important to keep
+abreast of what is happening in these areas: “You’ve got to constantly be up to date
+with where the market is going” (Interviewee 21).
+
+A common strategy shared by the interviewees was to ask themselves how a fraud-
+ster would act and react, to recognize the red flags of potentially fraudulent ICOs. As
+one interviewee mentioned, “What I like to do ... is really put myself in the shoes
+of the fraudster, and say, “Okay, if I was the one trying to steal from this company,
+where can I do it? Where’s the room here?’” (Interviewee 19. Another interviewee
+explained that his way of developing strategies to avoid investing in fraudulent ICOs
+was a mental framework with several criteria that almost never failed (Interviewee
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 13 of 22. 35
+
+22). However, this interviewee, along with others, recognized that failures are part of
+the adventure and an important step in the learning process when investing in ICOs
+and that more rigorous research and selection of ICO projects help in being more
+successful with this kind of investment (Interviewees 16 and 22).
+
+Ways to enact strategies
+
+The strategies thought out by the investors interviewed were enacted in different
+ways. Some interviewees mentioned performing data analytics to gather insightful
+information before investing (Interviewees 8 and 9). As one interviewee reported,
+“You slice and dice the data in different ways and you run analytics on them” (Inter-
+viewee 9). Information could also be gathered from different sources, such as white-
+papers or social media. One investor mentioned, “I do a lot of research. I am very
+active on Twitter. I try to integrate myself into the community” (Interviewee 16), all
+to obtain useful information before investing. By actively engaging in information
+gathering, rather than passively (i.e., reading whitepapers and surfing the Web to
+look for videos and information on ICO projects), some interviewees reported that
+they felt they were gaining more confidence in the projects they chose to invest in the
+end. Thus, an investor mentioned that one should not hesitate to ask “questions about
+how do we make sure that these funds are safeguarded and not stolen” (Interviewee
+1). Others did not hesitate to invest small amounts to obtain a feel for the projects
+(Interviewees 20 and 21). As reported by one of them,
+
+My due diligence process is kind of—1t is not simplistic, but it is somewhat sim-
+plistic. I try to use the cryptocurrency I want to buy. I buy a tiny bit of it, I sign up. I
+use their platform. I use it. I send it to a friend. I see if it works. If all of that works and
+I actually get what they claim on their website, and nothing less, then I’m somewhat
+comfortable with it. (Interviewee 21).
+
+Many investors mentioned using a due diligence process before investing in ICO
+projects (Interviewees 4, 5, 21, 24, and 25), with one investor stating that her way of
+feeling secure was, rather, to invest in ICO projects already tested by acquaintances
+(Interviewee 18).
+
+Ensuring the information required for successful investment was gathered
+
+The highly decentralized and largely unregulated nature of ICO projects means that
+sophisticated investors will seek to ensure that they have gathered enough informa-
+tion before investing in such a project. They do so to feel comfortable moving for-
+ward while avoiding investing in a project that will ultimately not be profitable or
+worst, prove to be fraudulent.
+
+One investor reported the fact that blockchains—on which ICO projects are
+based—being, for the most part, public means that an investor with the required
+knowledge can read the contract underlying the ICO (Interviewee 22). Moreover, it
+was clear for this interviewee that this transparency was not only at the level of the
+blockchain, but in the entire ecosystem of ICOs, through the facilitation of access
+to the creators of ICO projects and the entire community around these projects. He
+emphasized his point by stating, “It’s interesting how easy it is when you’re moti-
+
+g) Springer
+35 Page 14 of 22 A. Lecompte
+
+vated to find the right information and then meet the right people, how accessible
+people are” (Interviewee 22).
+
+For an interviewee, a successful investor must have gathered all the information
+needed to make an informed decision and must have conducted careful due diligence
+beforehand (Interviewee 6).
+
+It is important to note that the amount of information available today about new
+ICO projects is far greater than what was previously available, making it easier to
+gather useful and reliable information these days. As this interviewee reported,
+
+Back then, even though it’s only been four or five years, there were much fewer
+resources available and far fewer people talking about it. So, it really was a
+self-study thing, and it’s, like, if you don’t really dive in deep, now there’s a lot
+of ways that you can find concise information; back then, there wasn’t, so you
+were really digging into forums and posts and Discord chats and all of these
+places where you really had to dig to find information. (Interviewee 17).
+
+However, interviewees made it clear that oftentimes reliable and useful information
+just cannot be gathered, no matter the amount of time and perseverance dedicated to
+it. One interviewee mentioned, “Lack of information is always an issue. Sometimes,
+you can do whatever due diligence you can, but there’s just not enough information
+out there” (Interviewee 10). This matter was emphasized by another interviewee,
+who indicated that
+
+Oftentimes, there’s not even the information available for the investors to come
+to a good decision, even if they wanted to or knew how to. That’s one half of
+it. The other half of it is ... this is where I think it’s particularly dangerous.
+(Interviewee 9).
+
+This means that informed investors, while implementing various strategies to protect
+themselves from investing in potentially fraudulent projects, are still aware of the
+risks associated with this type of investment. As mentioned by one investor,
+
+You have to understand that, when you make your decision with all the informa-
+tion you have ... you make a good decision. And if you lose, it’s okay, because
+you made the right decision with the information you had. (Interviewee 22).
+
+This aspect was emphasized by the same investor when he indicated that “a block-
+chain, no matter how many audits, you can’t trust it.... the only test 1s the test of time”
+(Interviewee 22). This means that, no matter the time and effort put into researching
+an ICO project, at the end of the day, a decision to invest or not must be made and
+only time will tell if it was the right decision.
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 150f 22 35
+
+Discussion and conclusion
+
+This study investigates the decision making process of the ICO investors inter-
+viewed, considering the high level of risk involved. By integrating prospect theory
+with The Art of War, amore complete understanding emerges of both the psychologi-
+cal drivers and strategic behaviors of these investors Prospect theory accounts for
+their willingness to invest despite the high risk of losses—emphasizing how potential
+gains may be weighted more heavily than equivalent losses. The Art of War, in turn,
+offers a framework for interpreting their behaviors as strategic, emphasizing cau-
+tion, information gathering, and calculated action. Together, these perspectives reveal
+that investment decisions in ICOs are not impulsive but instead follow a deliberate
+and informed process. The results show that these investors, well aware of the risks
+involved, are not interested in ICOs for speculation purposes, but, rather, to make
+a sound investment. Moreover, the findings show that the mechanism behind their
+decisions mirrors that of soldiers preparing for war and that information about ICO
+projects is key for their decision making process, especially in the highly unregulated
+and hostile environment of ICOs, for which the majority of interviewees are open to
+regulation. Our paper also highlights the harmful consequences this lack of regula-
+tion imposes on investors. We call on regulators to be aware of the severe information
+asymmetry facing ICO investors and to develop the necessary regulations.
+
+We investigate savvy ICO investors’ behavior using prospect theory. These inves-
+tors still decide to invest in ICOs, even though they possess advanced knowledge of
+the high risk involved, and potential of fraud. Consistent with prospect theory, savvy
+ICO investors do not value gains and losses the same way, giving more weight to
+estimated gains than to estimated losses. Similar to gamblers, they know that they
+can lose a great deal, but the chances of becoming rich, even if small, incite them to
+invest anyway. Savvy ICO investors do take a risk when they invest in an ICO, but it
+is a calculated risk. While there is an element of gambling in their decision to invest,
+they are nonetheless seriously preparing for these risks. However, while this theory
+informs us on what drives savvy investors to take an interest in ICOs, it does not
+allow us to understand what process they go through to protect themselves from the
+risks they know they are facing.
+
+This study demonstrates that the decision making process of risk-aware investors
+in ICOs is very similar to the process of preparing for war as described by Sun Tzu
+(see Fig. 1). The process, which every informed investor we interviewed engaged 1n,
+consists in four steps. These four steps follow the pre-war period strategy described
+in Sun Tzu’s Art of War.
+
+The investors we interviewed followed a mgorous process before investing in
+ICOs. These savvy investors in the fintech environment adopted risk management
+behaviors in line with previous literature on the subject. Contrary to what the litera-
+ture on gambling and speculation concludes (Kumar, 2009; Mosenhauer et al., 2021),
+given their high level of finance literacy and despite the high level of risk, some edu-
+cated investors invest in ICOs with a long-term investment horizon rather than with a
+purely speculative short-term goal (Auer & Tercero-Lucas, 2022; Bonaparte, 2022).
+
+The lack of regulation regarding ICO projects makes it possible for anyone to
+become an investee and launch an ICO, which has certain similarities with a war. In
+
+g) Springer
+35 Page 16 of 22 A. Lecompte
+
+Investing in highly
+risky investments by
+knowing the risks
+(Prospect theory)
+ICO investment procbss decision-making
+Ensuring the
+oa: : Thinkine about Way t t information needed
+ronsi coe im 5 tate on id cea ie Nos, ri for successful mit Investing
+man 8 8 investment has been
+gathered
+The
+Art
+Step 1 Step 2 Step 3 Step 4 of
+War
+Deciding to Making sure the army
+engage in this way Thinking about Way to enact has everything
+after weighting all , strategies strategies | >| needed forevery [> Going to war
+the options situation to ensure
+victory
+Preparation for war
+Pre-war period War period
+
+Fig. 1 Comparison between ICO investment decision making processes and preparation to war
+
+the case of wars, the armies are governed by the laws of war “and tactics used by mil-
+itaries during times of war.” (Posner, 2003, p. 297). However, as other international
+laws, they are not enforced by a central authority, and it has been demonstrated that
+states frequently violate such laws (Posner, 2003). A parallel can be drawn between
+war and ICOs at the level of laws, because, although there are currently attempts at
+regulating them in some countries, there is no uniformity in the various countries
+allowing ICOs, let alone common and broad enforcement. Moreover, Dinniss (2012,
+p. 1) has established a link between cyberspace and the laws of war by demonstrat-
+ing “the power and possibility of computer network attacks if utilized in an armed
+conflict (but) also ... the vulnerability of the states,” with Goldsmith (2013) stating
+that cyberspace is witnessing crimes that could be registered as war crimes, partly
+because of the lawfulness of cyber warfare (Gervais, 2012).
+
+Harmful consequences of the lack of regulation for investors
+
+Uncovering the investment decision making process of ICO investors highlights the
+strategies they need to undertake to protect themselves from potentially bad invest-
+ments. Scholars have brought to light the impact of the lack of regulation on ICOs.
+Although there are positive outcomes, such as more flexibility and lower transac-
+tion costs (Dostov et al., 2019), Dean et al., (2020; Samieifar & Baur, (2021) have
+demonstrated that these gaps in ICO regulation allow for serious deficiencies, which
+in turn open the door to scams and fraud. Lack of regulation is also linked to “high
+volatility, superficial due diligence, minimal government control and lack of protec-
+tion for investors” (Ivashchenko et al., 2018, p. 70). The very absence of investor
+protection is the primary risk that ICO investors aim to reduce through the investment
+decision making process illustrated in this paper, and this process 1s made necessary
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 17 of 22) 35
+
+by this very lack of regulation. Karpenko et al. (2021) have indicated that regulation,
+particularly in terms of the content of whitepapers and the procedures required in
+connection with Know Your Customer (K YC) standards, is necessary to reduce the
+risks affecting potential investors. Some scholars are strong advocates of any regu-
+lation that would lower information asymmetry (Zetzsche et al., 2019), because, in
+an unregulated environment, [COs can lead to significant agency costs (Gan et al.,
+2021). In their study of the very first regulated ICO launched in Canada, Boulianne
+and Fortin (2020) proposed a framework demonstrating the risks and benefits of both
+regulated and unregulated ICOs, highlighting the fact that financial regulators must
+offer protection to investors because of the risks they face.
+
+Collomb et al. (2019) have studied the issue of regulation and shown that there is
+currently a great deal of heterogeneity in the regulation of various countries in rela-
+tion to ICOs, notably because, while some countries accept and attempt to legislate
+ICOs (1.e., Canada and the United States), others have banned them outright (1.e.,
+China and South Korea). This lack of regulation is due to the fact that it is particularly
+difficult to develop regulations when there are no clear or commonly approved ter-
+minology and definitions in this sector (Lai & Whitlow, 2020). Nevertheless, sugges-
+tions for future regulations have already been put forward, including the requirement
+to use cloud access broker security—able to track down and flag any irregularities on
+an exchange platform (El-Essawi and Ratti, n.d.)—and the regulation of miners, all
+with the aim of balancing innovation and accountability (Chohan, 2019) with both
+supportive and restrictive legislation (Bellavitis et al., 2021).
+
+To better protect investors and reduce the risk of fraud, several concrete regulatory
+mechanisms could be considered. One such measure would be to require mandatory
+independent audits of ICO projects before tokens are offered to the public. These
+audits could assess the legitimacy of the technical architecture, financial structure,
+and management team behind a project. In addition, standardized whitepaper formats
+with minimum disclosure requirements—such as clear explanations of token utility,
+team credentials, funding allocation, and legal jurisdiction—would greatly improve
+transparency and allow investors to make more informed decisions. Finally, the
+enforcement of Know Your Customer (KYC) and Anti-Money Laundering (AML)
+standards across jurisdictions would enhance investor security while maintaining
+ICOs’ accessibility. These practical steps could significantly reduce the asymmetry
+of information and help create a safer investment environment.
+
+In addition to these concrete measures, broader regulatory coordination is also
+needed. Regulators should seek international harmonization of ICO regulations, since
+ICOs know no physical borders. Second, regulators must coordinate their practices to
+avoid regulatory arbitrage. Third, it is important to improve the method of classifying
+ICOs into different categories—autility tokens, security tokens, and so forth—because
+better identification facilitates the development, application, and enforcement of reg-
+ulations. Finally, the promotion of sandboxing, a process to reduce the burden on fin-
+tech by allowing certain exemptions to existing regulations, should be emphasized.
+
+As long as regulations to protect ICO investors are not adopted and implemented
+worldwide, investors will need to elaborate strategies to protect themselves from
+potentially harmful consequences such as losing their investment to bad or fraudulent
+ICO projects. Using an analogy between the enactment of the Sarbanes—Oxley Act in
+
+g) Springer
+35 Page 18 of 22 A. Lecompte
+
+2002 and the recent financial crisis of 2008, Hart (2009, p. 444) states, “The extent of
+the crisis was so great that nonintervention simply was not an option.” We hope the
+authorities will not wait for that to happen before developing and enforcing sufficient
+and necessary regulation for adequate ICO investor protection.
+
+We acknowledge this study has limitations. First, almost all the investors we inter-
+viewed had great knowledge of the ICO field, since they also worked in it. The data
+are therefore not generalizable to all investors. Investors who are familiar with the
+field but not working closely in it could behave differently when investing in ICOs.
+Moreover, the investors we met were mainly based in Canada, which could influence
+the way they manage their risk, since the culture and access to information are differ-
+ent in other parts of the world. Another important limitation concerns the changing
+nature of ICO regulation. The regulatory landscape surrounding [COs is evolving
+rapidly and unevenly across jurisdictions. As a result, the investor behaviors and
+risk management strategies described in this study reflect a particular moment in a
+mostly unregulated environment. As regulatory oversight increases or becomes more
+standardized, the relevance or prevalence of these strategies may shift. This should
+be considered when interpreting the findings.
+
+Despite its limitations, this study allows for a better understanding of the way well-
+informed investors manage their risk in a highly volatile and nsky environment. It
+maps the types and sources of information and the steps taken by educated investors
+in their quest for information before investing. Moreover, this paper seeks to inform
+financial regulators and enabling them to tailor future regulations to investors’ needs.
+
+This study also advances knowledge, since it goes beyond the motives (Fisch et
+al., 2021) and investment patterns (Boreiko & Risteski, 2021) of investors by looking
+at their risk management process. It highlights current issues on ICO regulation and
+investor protection. It also demonstrates that voluntary disclosures from ICO proj-
+ects, mostly in the form of whitepapers, are not sufficiently reliable or comprehensive
+for investors’ sole reliance.
+
+Although scholars cast doubt on the seriousness of investors who put money into
+ICOs (Zetzsche et al., 2019), this study shows that some informed investors opt for
+this kind of investment after a thoughtful process. Consequently, it would be useful
+to learn more about the type of information that potential ICO investors are interested
+in, to better understand what quality information constitutes for them. Moreover, data
+could be collected, mostly through interviews, to capture how ICO investors sort and
+select the information deemed relevant to their decision making.
+
+In addition, ICO issuers have been shown to be more than ever aware of the regu-
+latory issues that affect ICOs (Fahlenbrach & Frattaroli, 2021), but the fact remains
+that the prevalence of fraudulent ICOs and lack of regulation surrounding [COs make
+them particularly risky for the potential investor. Future research should inquire
+about the views of ICO investors regarding the impact of the lack of regulation on
+their decision to invest in ICOs.
+
+Author contributions The corresponding author 1s the sole author of this article.
+
+Funding No funding was received for conducting this study.
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 190f 22) 35
+
+Data availability The data are available subject to compliance with the confidentiality clauses set out in
+the agreement with the participants.
+
+Declarations
+
+Ethical approval Interviews for this article were conducted as part of Concordia University’s ethics certifi-
+cate #30003661, as part of my doctoral thesis.
+
+Statement regarding research involving human participants and/or animals The research project involved
+meetings with people.
+
+Informed consent All those interviewed for this article were informed of the nature of the research project
+and signed an authorization form.
+
+Competing interests The authors have no competing interests to declare that are relevant to the content
+of this article.
+
+References
+
+Adhami, S., Giudici, G., & Martinazzi, S. (2018). Why do businesses go crypto? An empirical analysis of
+initial coin offerings. Journal of Economics and Business, 100, 64-75.
+
+Amsden, R., & Schweizer, D. (2018). Are blockchain crowdsales the new “gold rush’? Success determi-
+nants of initial coin offerings. Success determinants of initial coin offerings (April 16, 2018).
+
+An, J., Duan, T., Hou, W., & Xu, X. (2019). Initial coin offerings and entrepreneurial finance: The role of
+founders’ characteristics. The Journal of Alternative Investments, 21(4), 26-40.
+
+Angerer, X. W. (2004). Empirical studies on risk management of investors and banks. The Ohio State
+University.
+
+Arthur, J. N., Williams, R. J., & Delfabbro, P H. (2016). The conceptual and empirical relationship
+between gambling, investing, and speculation. Journal of Behavioral Addictions, 5(4), 580-591.
+
+Auer, R., & Tercero-Lucas, D. (2022). Distrust or speculation? The socioeconomic drivers of US crypto-
+currency investments. Journal of Financial Stability, 62, 1-23.
+
+Barberis, N. (2012). A model of casino gambling. Management Science, 58(1), 35-51.
+
+Barberis, N. C. (2013). Thirty years of prospect theory in economics: A review and assessment. Journal of
+Economic Perspectives, 27(1), 173-196.
+
+Barberis, N., & Thaler, R. (2003). A survey of behavioral finance. Handbook of the Economics of Finance,
+1, 1053-1128.
+
+Bartlett, J. (2019, December 15). The £4bn OneCoin scam: how crypto-queen Dr Ruja Ignatova duped
+ordinary people out of billions—then went missing, The Times. Retrieved from https://www.thetimes
+.co.uk/article/the-4bn-onecoin-scam -how-crypto-queen-dr-ruja-ignatova-duped-ordinary-people-ou
+t-of-billions-then-went-missing-trqpr52pq
+
+Bellavitis, C., Fisch, C., & Wiklund, J. (2021). A comprehensive review of the global development of
+initial coin offerings (COs) and their regulation. Journal of Business Venturing Insights, 15, 1-16.
+
+Bitni.com. (n.d.). Statistics for cryptocurrency, ICO, IEO and STO - Year-by-year. Retrieved from https://
+bitni.com/site/coin-schedule/stats.php
+
+Bonaparte, Y. (2022). Time horizon and Cryptocurrency ownership: Is Crypto not speculative? Journal of
+International Financial Markets Institutions and Money, 79, 1-23.
+
+Boreiko, D., & Risteski, D. (2021). Serial and large investors in initial coin offerings. Small Business
+Economics, 57(2), 1053-1071.
+
+Boulianne, E., & Fortin, M. (2020). Risks and benefits of initial coin offerings: Evidence from Impak
+finance, a regulated ICO. Accounting Perspectives, 19(4), 413-437.
+
+Bourveau, T., De George, E. T., Ellahie, A., & Macciocchi, D. (2022). The role of disclosure and informa-
+tion intermediaries in an unregulated capital market: Evidence from initial coin offerings. Journal of
+Accounting Research, 60(1), 129-167.
+
+g) Springer
+35 Page 20 of 22 A. Lecompte
+
+Bracking, S. (2012). How do investors value environmental harm/care? Private equity funds, develop-
+ment finance institutions and the partial financialization of nature-based industries. Development and
+Change, 43(1), 271-293.
+
+Cerchiello, P., Tasca, P., & Toma, A. M. (2019). ICO success drivers: A textual and statistical analysis. The
+Journal of Alternative Investments, 21(4), 13-25.
+
+Cho, C. H., Laine, M., Roberts, R. W., & Rodrigue, M. (2018). The frontstage and backstage of corporate
+sustainability reporting: Evidence from the Arctic National wildlife refuge bill. Journal of Business
+Ethics, 152, 865-886.
+
+Chohan, U. W. (2019). Initial coin offerings (COs): Risks, regulation, and accountability. In S. Goutte, K.
+Guesmi, & S. Saadi (Ed.). Cryptofinance and mechanisms of exchange. Springer.
+
+Coleman, L. (2015). Facing up to fund managers: An exploratory field study of how institutional investors
+make decisions. Qualitative Research in Financial Markets, 7(2), 111-135.
+
+Collomb, A., De Filippi, P., & Klara, S. O. K. (2019). Blockchain technology and financial regulation: A
+risk-based approach to the regulation of ICOs. European Journal of Risk Regulation, 10(2), 263-314.
+
+De Bondt, W. (2005). The values and beliefs of European investors. In K. K. Cetina & A. Preda (Ed.). The
+Sociology of Financial Markets. Oxford.
+
+Dean, T., Daluwathumullagamage, D. J., & Marsden, A. (2020). Predictability of ICO success and returns.
+Journal of Applied Business and Economics, 22(13), 20-36.
+
+Delfabbro, P., King, D., Williams, J., & Georgiou, N. (2021). Cryptocurrency trading, gambling and prob-
+lem gambling. Addictive Behaviors, 122, 1-6.
+
+Dinniss, H. H. (2012). Cyber warfare and the laws of war. Cambridge University Press.
+
+Dom, A. J., Dorn, D., & Sengmueller, P. (2015). Trading as gambling. Management Science, 61(10),
+2376-2393.
+
+Dostov, V., Shust, P., Leonova, A., & Krivoruchko, S. (2019). Soft law and innovations: Empirical analysis
+of ICO-related statements. Digital Policy Regulation and Governance, 21(5), 476-493.
+
+Doszhan, R., Alimbekova, G., Kalymbekova, Z., & Talasbek, M. (2020). Risk management in the financ-
+ing of ICO projects: prospects for the use of modern technologies in Kazakhstan. In E3S' Web of
+Conferences (Vol. 159, p. 04017). EDP Sciences.
+
+Dir, A., Griebel, M., Welsch, G., & Thiesse, F. (2020). Predicting Fraudulent initial Coin Offerings using
+Information Extracted from Whitepapers. In ECTS.
+
+El-Essawi, H., & Ratti, D. (n.d.). Fake It Till You Break It: How AI Can Impact the ICO Space. Retrieved
+from https://techundertwenty.com/wp-content/uploads/2019/03/Fake-It-Till- You-Break-It-Final.pdf
+
+Fahlenbrach, R., & Frattaroli, M. (2021). ICO investors. Financial Markets and Portfolio Management,
+35(1), 1-59.
+
+Fisch, C., & Momtaz, P. P. (2020). Institutional investors And post-ICO performance: An empirical Analy-
+sis of investor returms in initial coin offerings (ICOs). Journal of Corporate Finance, 64, 101679.
+
+Fisch, C., Masiak, C., Vismara, S., & Block, J. (2021). Motives and profiles of ICO investors. Journal of
+Business Research, 125, 564-576.
+
+Florysiak, D., & Schandlbauer, A. (2019). The information content of Ico white papers. https://papers.ssrn
+.com/sol3/papers.cfm ?abstract_id=3265007
+
+Gan, J., Tsoukalas, G., & Netessine, S. (2021). Initial coin offerings, speculation, and asset tokenization.
+Management Science, 67(2), 914-931.
+
+Geiregat, S. (2018). Cryptocurrencies are (smart) contracts. Computer Law & Security Review, 34(),
+1144-1149.
+
+Gervais, M. (2012). Cyber attacks and the laws of war. Journal of Law & Cyber Warfare, 1(1), 525-579.
+
+Giudici, G., & Adhami, S. (2019). The impact of governance signals on ICO fundraising success. Journal
+of Industrial and Business Economics, 46(2), 283-312.
+
+Goldsmith, J. (2013). How cyber changes the laws of war. European Journal of International Law, 24(1),
+129-138.
+
+Guzman, A., Pinto-Gutiérrez, C., & Trujillo, M. A. (2021). Signaling value through gender diversity: Evi-
+dence from initial coin offerings. Sustainability, 13(2), 700.
+
+Hart, O. (2009). Regulation and Sarbanes—Oxley. Journal of Accounting Research, 47(2), 437-445.
+
+Hornuf, L., Kiick, T., & Schwienbacher, A. (2022). Initial coin offerings, information disclosure, and fraud.
+Small Business Economics, 58(4), 1741-1759.
+
+Howell, S. T., Niessner, M., & Yermack, D. (2020). Initial coin offerings: Financing growth with crypto-
+currency token sales. Zhe Review of Financial Studies, 33(9), 3925-3974.
+
+Ivashchenko, A., Polishchuk, Y., & Britchenko, I. (2018). Implementation of ICO European best practices
+by SMEs. Economic Annals-XXT, 169(1-2), 67-71.
+
+g) Springer
+Gamblers going to war: preventing investment in fraudulent initial... Page 210f 22 35
+
+Joo, M. H., Nishikawa, Y., & Dandapani, K. (2019). ICOs, the next generation of IPOs. Managerial
+Finance, 46(6), 761-783.
+
+Kahneman, D., & Tversky, A. (1979). Prospect theory an analysis of decision under risk. Econometrica,
+47, 26-291.
+
+Karnes, Y., Makhiya, M., & Peng, M. W. (2017). Home country, industry, and ownership dilution: Signal-
+ing during international IPOS. In A. Rahim (Ed.), Jntelligence, sustainability, and strategic issues in
+management (p. 234). Routledge.
+
+Karpenko, O. A., Blokhina, T. K., & Chebukhanova, L. V. (2021). The initial coin offering (ICO) process:
+Regulation and risks. Journal of Risk and Financial Management, 14(12), 599-605.
+
+Koonce, L., McAnally, M. L., & Mercer, M. (2005). How do investors judge the risk of financial items?
+The Accounting Review, 80(1), 221-241.
+
+Korpinen, M. (2018). Av empirical investigation of ICO returns. [Bachelor thesis], Tallinn, Tallinn Uni-
+versity of Technology.
+
+Krause, D. G. (2005). The Art of war for executives. Penguin.
+
+Kumar, A. (2009). Who gambles in the stock market? The Journal of Finance, 64(4), 1889-1933.
+
+Lai, J., & Whitlow, L. (2020). The Spaghetti Effect of ICO Regulations: An Introduction to the Developing
+Regulatory Frameworks of Initial Coin Offerings Around The World. Retrieved from https://legaltec
+hcenter.net/files/sites/159/2020/09/The-Spaghetti-Effect-of-ICO-Regulations.pdf
+
+Lee, S. FE, & Ko, A. S. O. (2000). Building balanced scorecard with SWOT analysis, and implementing
+sun tzu’s the Art of business management strategies on QFD methodology. Managerial Auditing
+Journal, 15(1/2), 68-76.
+
+Lipe, M. G. (1998). Individual investors’ risk judgments and investment decisions: The impact of account-
+ing and market data. Accounting Organizations and Society, 23(7), 625-640.
+
+Lo, V. H. Y., Ho, C. O., & Sculli, D. (1998). The strategic insights of sun Tzu and quality management.
+The TOM Magazine, 10(3), 161-168.
+
+Lyandres, E., Palazzo, B., & Rabetti, D. (2022). Initial coin offering (ICO) success and Post-ICO perfor-
+mance. Management Science, 68(12).
+
+Michaelson, G. A., & Michaelson, S. W. (2010). Sun Tzu-The Art of war for managers: 50 strategic rules
+updated for todays business. Simon and Schuster.
+
+Miglo, A. (2020). Choice between IEO and ICO: Speed vs. Liquidity vs. Risk. University Library of
+Munich.
+
+Momtaz, P. P. (2019). Ceo emotions and underpricing in initial coin offerings. Available at SSRN 3580719.
+
+Momtaz, P. P. (2020a). Initial coin offerings. Plos One, 15(5), 1-30.
+
+Momtaz, P. P. (2020b). Initial coin offerings, asymmetric information, and loyal ceos. Small Business
+Economics, 57, 9735-997.
+
+Mosenhauer, M., Newall, P. W., & Walasek, L. (2021). The stock market as a casino: Associations between
+stock market trading frequency and problem gambling. Journal of Behavioral Addictions, 10(3),
+683-689.
+
+Nakamoto, S. (2008). Bitcoin: A Peer-To-Peer Electronic Cash System. Retrieved from https://bitcoin.or
+g/bitcoin.pdf
+
+Ofir, M., & Sadeh, I. (2020). ICO vs. IPO: Empirical findings, information asymmetry, and the appropriate
+regulatory framework. Vanderbilt Journal of Transnational Law, 53, 525.
+
+Pope, D. G., & Schweitzer, M. E. (2011). Is tiger woods loss averse? Persistent bias in the face of experi-
+ence, competition, and high stakes. American Economic Review, 101(1), 129-157.
+
+Posner, E. A. (2003). A theory of the laws of war. The University of Chicago Law Review, 70(1), 297-317.
+
+Pritchard, A. C. (2012). Revisiting truth in securities revisited: Abolishing IPOs and Harnessing private
+markets in the public good. Seattle University Law Rev, 36(2), 999-1026.
+
+Roosenboom, P., van der Kolk, T., & de Jong, A. (2020). What determines success in initial coin offerings?
+Venture Capital, 22(2), 161-183.
+
+Samierfar, S., & Baur, D. G. (2021). Read me if you can! An analysis of ICO white papers. Finance
+Research Letters, 38, 101427.
+
+Sandhu, N. (2016). Behavioural red flags of fraud—A qualitative assessment. Journal of Human Values,
+22(3), 221-237.
+
+Sheetz-Runkle, B. (2014). The Art of war for small business: Defeat the competition and dominate the
+market with the masterful strategies of sun Tzu. Amacom.
+
+Shin, L. (2017, Sep 21). Here’s the man who created ICOs and this 1s the new token he’s backing. Forbes.
+Retrieved from https://www.forbes.com/sites/laurashin/2017/09/21/heres-the-man-who-created-icos
+-and-this-is-the-new-token-hes-backing/? sh=4aa13f9f1183
+
+g) Springer
+35 Page 22 of 22 A. Lecompte
+
+Sun Tzu. (n.d.). Zhe Art of War Allandale Online Publishing. Retrieved from https://sites.ualberta.ca/~en
+och/Readings/The_Art_Of War.pdf
+
+The Block Research (2022). 2022 Digital Asset Outlook. Retrieved from https://www.tbstat.com/wp/uplo
+ads/2021/12/The-Block-Research-2022-Digital-Asset-Outlook.v2.pdf
+
+Tiwari, M., Gepp, A., & Kumar, K. (2020). The future of Raising finance-a new opportunity to commit
+fraud: A review of initial coin offering (COs) scams. Crime Law and Social Change, 73(4), 417-441.
+
+Tung, R. L. (1994). Strategic management thought in East Asia. Organizational Dynamics, 22(4), 55-65.
+
+Ullah, S., Wang, Z., Stokes, P., & Xiao, W. (2019). Risk perceptions and risk management approaches
+of Chinese overseas investors: An empirical investigation. Research in International Business and
+Finance, 47, 470-486.
+
+Wang, T. Y., Winton, A., & Yu, X. (2010). Corporate fraud and business conditions: Evidence from IPOs.
+The Journal of Finance, 65(6), 2255-2292.
+
+Wen, Y. F. (2010). Capital investment decision, corporate governance, and prospect theory. Procedia-
+Social and Behavioral Sciences, 5, 116-126.
+
+Wu, W. Y., Chou, C. H., & Wu, Y. J. (2004). A study of strategy implementation as expressed through sun
+tzu’s principles of war. Industrial Management & Data Systems, 104(5), 396-408.
+
+Zetzsche, D. A., Buckley, R. P., Arner, D. W., & Fohr, L. (2019). The ICO gold rush: It’s a scam, it’s a
+bubble, it’s a super challenge for regulators. Harvard International Law Journal, 60, 267-315.
+Zhang, S., Aerts, W., Lu, L., & Pan, H. (2019). Readability of token whitepaper and ICO first-day return.
+
+Economics Letters, 180, 58-61.
+
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps
+and institutional affiliations.
+
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive nghts to this article under
+a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted
+manuscript version of this article is solely governed by the terms of such publishing agreement and appli-
+cable law.
+
+g) Springer

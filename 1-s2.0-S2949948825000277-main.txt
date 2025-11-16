@@ -1,0 +1,1324 @@
+Journal Pre-proof
+
+Journal of
+
+The determinants of the Initial Coin Offering Economy and
+(ICO). A cross-country study. Technology
+
+Ana Claudia de A. Moxoto, Elias Soukiazis, Paulo
+Melo
+
+PI: S2949-9488(25)00027-7
+DOI: https://do1.org/10.1016/j.ject.2025.07.004
+Reference: JETS8O
+
+To appear in: Journal of Economy and Technology
+
+Received date: 28 June 2025
+Revised date: 21 July 2025
+Accepted date: 28 July 2025
+
+Please cite this article as: Ana Claudia de A. Moxot6, Elias Soukiazis and Paulo
+Melo, The determinants of the Initial Coin Offering (ICO). A cross-country
+study., Journal of Economy and Technology, (2025)
+doi:https://doi.org/10.1016/j.ject.2025.07.004
+
+This is a PDF file of an article that has undergone enhancements after acceptance,
+such as the addition of a cover page and metadata, and formatting for readability,
+but it is not yet the definitive version of record. This version will undergo
+additional copyediting, typesetting and review before it is published 1n its final
+form, but we are providing this version to give early visibility of the article.
+Please note that, during the production process, errors may be discovered which
+could affect the content, and all legal disclaimers that apply to the journal pertain.
+
+© 2025 The Author(s). Published by Elsevier B.V. on behalf of KeAj
+Communications Co., Ltd.
+The determinants of the Initial Coin Offering (ICQ). A cross-
+country study.
+
+Title Page
+
+Article Reference: JET JETECH-D-25-00243
+
+Journal: Journal of Economy and Technology
+
+The Determinants of the Initial Coin Offering (ICO): A Cross-Country
+Study
+
+Ana Claudia de A. Moxot6', Elias Soukiazis*, Paulo Melo?
+
+‘Faculty of Economics, University of Coimbra, Av. Dias da Silva 165, 3004-512 Coimbra,
+Portugal and Federal University of Amazonas, Av. General Rodrigo Otavio 6200, 69080-900 Manaus,
+Brazil
+*Faculty of Economics, University of Coimbra, Av. Dias da Silva 165, 3004-512 Coimbra, Portugal
+>Faculty of Economics, University of Coimbra, Av. Dias da Silva 165, 3004-512 Coimbra, Portugal
+
+Corresponding Author:
+
+Ana Claudia de A. Moxot6
+
+Email: : anaclaudiamoxoto@ufam.edu.br; uc2016176092@student.uc.pt.
+
+Address: Faculty of Economics, University of Coimbra, Av. Dias da Silva 165, 3004-
+512 Coimbra, Portugal
+
+Abstract
+
+This study provides a cross-country analysis of the determinants of Initial Coin Offering
+(ICO) emergence. Our empirical findings indicate a positive correlation between ICO
+activity and a country's environmental orientation, as well as the quality of its educational
+and research institutions. Conversely, the emergence of ICOs is negatively impacted by
+political instability, high country risk, significant bank concentration, high bank default
+rates, and restricted financial freedom. These results suggest [COs are more prevalent in
+environmentally conscious nations, likely driven by demand for sustainable technology.
+They also function as alternative assets in politically unstable regions where trust in
+traditional monetary policy is diminished. The study provides valuable insights for
+entrepreneurs, investors, and policymakers by identifying the key institutional and
+economic factors that shape the ICO landscape. Future research is encouraged to explore
+country-specific characteristics and the evolving regulatory framework governing this
+financing mechanism.
+
+Classification: G23; G32; O31
+
+Keywords: Initial Coin Offerings; Blockchain; Entrepreneurial finance; Environmental
+
+orientation; Cross-country analysis
+
+Abstract
+
+This study provides a cross-country analysis of the determinants of Initial Coin Offering
+(ICO) emergence. Our empirical findings indicate a positive correlation between ICO
+activity and a country's environmental orientation, as well as the quality of its educational
+and research institutions. Conversely, the emergence of ICOs is negatively impacted by
+political instability, high country risk, significant bank concentration, high bank default
+rates, and restricted financial freedom. These results suggest [COs are more prevalent in
+environmentally conscious nations, likely driven by demand for sustainable technology.
+They also function as alternative assets in politically unstable regions where trust in
+traditional monetary policy is diminished. The study provides valuable insights for
+entrepreneurs, investors, and policymakers by identifying the key institutional and
+economic factors that shape the ICO landscape. Future research is encouraged to explore
+country-specific characteristics and the evolving regulatory framework governing this
+financing mechanism.
+
+JEL Classification: G23, G32, O31
+
+Keywords: Initial Coin Offerings (ICOs), Blockchain, Entrepreneurial finance,
+Environmental Orientation, Cross-sectional Analysis.
+
+1. Introduction
+
+Initial Coin Offerings (ICOs) serve as a new financing model for high-tech,
+blockchain-based startups (Ahmad et al., 2021; Fisch, 2019; Mansouri & Momtaz, 2022).
+They enable companies to raise capital by selling digital "tokens" that are tradable on
+secondary markets or usable for company products/services (Catalini & Gans, 2018;
+Fisch & Momtaz, 2019). This marked the beginning of the digital asset market, with
+tokens representing digital currency on blockchain (Fisch, 2019). Like crowdfunding,
+
+2
+ICOs offer new avenues for capital, potentially democratising entrepreneurship (Block et
+al., 2021; Chen, 2018; Fisch et al., 2022).
+
+The cryptocurrency market is expanding, with over 17,000 cryptocurrencies
+traded and a market capitalisation of $1.6 trillion as of January 2022. While IPOs suit
+established firms seeking institutional capital (Aggarwal et al., 2002), ICOs favour
+startups needing alternative, accessible funding (Hahn & Wilkens, 2019; Ofir & Sadeh,
+2020). Both are crucial for capital market evolution, chosen based on company stage, risk,
+and capital needs.
+
+Despite substantial ICO fundraising, comprehensive cross-country studies on the
+emergence of ICOs are limited (Huang et al., 2020). However, their growing legitimacy
+positions them as a key area of financial research, driving academic interest in their
+international expansion and varied emergence (Ahmad et al., 2021; Bellavitis et al., 2020;
+Huang et al., 2020). This research examines the drivers of ICOs, focusing on three key
+dimensions.
+
+Firstly, environmental orientation is increasingly channelling investment into
+ventures with social and environmental goals, which impacts ICO volume and value
+(Guzman et al., 2020; Mansouri & Momtaz, 2022).
+
+Secondly, institutional quality is crucial. Strong institutions, marked by efficient
+governments, robust legal systems, and political stability, foster innovation by reducing
+investment risk and building trust (North, 1990; Shrestha et al., 2021). Political stability
+has a significant impact on a company's ability to secure funding and invest in innovation
+(Baker & Haddad, 2019; Law et al., 2018).
+
+Finally, economic and financial development plays a key role. Efficient financial
+systems drive economic growth and capital access (King & Levine, 1993). However,
+funding for sustainable innovation remains concentrated in developed economies. ICOs
+offer significant potential for emerging nations with limited access to traditional credit
+(Mahmood et al., 2019; Tao et al., 2023; Wats et al., 2024). By democratising funding,
+ICOs enhance innovation and development (Ahmad et al., 2021), particularly in areas
+where financial infrastructure is limited (Murinde et al., 2022). They also enhance
+financial inclusion via blockchain innovation (Schuetz & Venkatesh, 2020), thriving in
+developed financial systems and supportive regulatory environments (Bitetto &
+Cerchiello, 2023; Huang et al., 2020).
+
+This study analyses the factors driving the emergence of Initial Coin Offerings
+(ICOs) across 89 countries, using data from 3,498 ICOs between 2017 and 2021. We
+examine how environmental orientation, institutional quality, political stability,
+economic and financial development, bank concentration, and country risk influence
+ICO activity. By estimating the demand function for ICOs (considering both value
+and volume) using robust econometric techniques (OLS, GLS, and 2SLS), this
+research provides a comprehensive understanding of ICO issuance and success in
+diverse national contexts.
+
+This transnational approach is crucial for understanding the ICO phenomenon,
+particularly by examining the under-researched connection between environmental
+orientation and ICOs. This has implications for sustainable project financing and
+
+3
+policy development. As Mansouri and Momtaz (2022) suggest, understanding the
+economic implications of sustainable ventures is vital, as a lack of financial
+incentives may necessitate government intervention. This exploratory study aims to
+identify key explanatory factors, laying a foundation for future confirmatory research
+and contributing to both corporate finance and green finance.
+
+This study's primary focus was on the macro-level institutional, economic,
+and environmental factors that create a fertile ground for ICOs on a cross-country
+basis.
+
+The article is structured into six main sections: a literature review and
+hypotheses (Section 2), methodology (Section 3), empirical results (Section 4), a
+discussion of the findings (Section 5), and a summary of the implications (Section 6).
+
+2. Literature Review and Hypotheses Setting
+2.1 Initial Coin Offerings (ICQOs)
+
+Financial markets are rapidly evolving, with crowdfunding and digital financing
+reducing costs and easing startup funding (Puschmann et al., 2020). Initial Coin Offerings
+(ICOs), a blockchain-based crowdfunding model, are gaining traction, enabling efficient
+global capital raising unlike traditional methods (Howell et al., 2020).
+
+ICOs offer an alternative for early-stage projects often rejected by conventional
+sources. They leverage decentralised blockchain, digital tokens, and smart contracts to
+build trust and expand funding (Fisch, 2019). While offering rapid exits and high returns,
+ICOs are high-risk due to lax evaluation, fraud, cryptocurrency volatility, and inconsistent
+regulation.
+
+Greater disclosure and positive expert ratings correlate with fundraising success
+(Chou et al., 2023), and new metrics, such as social media sentiment, show more promise
+than traditional ratings (Rasivisuth et al., 2024). ICO success depends on team
+characteristics and the structure of the offering. Diverse and experienced teams have a
+positive impact on fundraising (Giudici & Adhami, 2019). Investors are driven by
+ideological, technological, and financial motives (Fisch et al.,2021). Management
+confidence and founder attractiveness correlate with higher valuations (Huang et al.,
+2022; Colombo et al., 2022). Institutional investor participation can signal quality, but it
+can also increase volatility. Token governance is crucial: issuer token retention signals
+commitment and boosts fundraising (Fuchs & Momtaz, 2024; Gan et al., 2023). While
+distributing ownership attracts community investors (Kotiloglu & Ometto, 2024), resale
+restrictions can harm post-ICO performance (Fuchs & Momtaz, 2024). Ultimately, post-
+ICO operational performance is a key driver, positively influencing token returns and
+negatively correlating with volatility (Lyandres et al., 2022).
+
+2.2 Environmental orientation
+
+Environmental orientation incentivises both entrepreneurs and investors. While
+research on the financial attractiveness of sustainability in business projects is limited
+
+4
+(Mansouri & Momtaz, 2022), a strong sustainability focus has a positive influence on an
+ICO's valuation. However, it may negatively impact post-funding financial performance.
+Startups with robust Environmental, Social, and Governance (ESG) objectives tend to be
+more successful in ICO fundraising. Additionally, [COs from countries with lower
+individualism and higher benevolence tend to pursue socially responsible goals.
+Stakeholder Theory (Edward, 2010) supports this, as socially responsible companies are
+often perceived as more trustworthy, attracting greater investment.
+
+The potential of ICOs to promote sustainability is not fully understood, and
+existing studies primarily focus on crowdfunding without considering cross-border
+implications. Empirical research across countries is needed to confirm this relationship.
+Early findings suggest that ICOs with a strong sustainability focus are more likely to
+achieve fundraising goals (Bitetto & Cerchiello, 2023), and founder-CEO extraversion
+can influence an ICO's commitment to sustainability (Xia et al., 2024). ICOs from
+countries with a lower individualism and a high benevolence culture are more likely to
+have socially responsible goals (Zhao et al., 2023).
+
+The intersection of ICOs, cryptocurrencies, and environmental issues is complex.
+Cryptocurrency mining, particularly using Proof of Work (PoW), raises significant
+environmental concerns due to its high energy consumption from fossil fuels (De Vries,
+2023), resulting in substantial CO2 emissions (Xiao et al., 2023). The industry is
+exploring mitigation strategies, such as renewable energy and Proof of Stake (PoS).
+Despite these challenges, cryptocurrencies could revolutionise the energy sector by
+financing renewable energy projects, especially in countries with less developed financial
+systems (Cao et al., 2021). Recognising the importance of environmental orientation in
+the emergence of ICOs, we can establish the following hypothesis to be tested:
+
+HH: A positive relationship is expected between the environmental orientation of
+countries and the volume (or value) of ICOs.
+
+According to this hypothesis, it is generally accepted to assume that awareness of
+environmental issues, such as global warming, increases the amount of funding raised
+through ICOs. We hypothesise that increased environmental awareness, like global
+warming, boosts ICO funding. However, this relationship could be reciprocal: ICOs
+might also finance eco-friendly projects, suggesting environmental orientation is an
+endogenous factor in ICO emergence.
+
+2.3 The institutional context
+
+High institutional quality (rule of Law, political stability, government
+effectiveness) fosters financial development (Law et al., 2018) and influences ICO
+emergence and success (North, 1990). Strong institutions are crucial for enhancing the
+quality of entrepreneurial investment (Chowdhury et al., 2019), reducing risk,
+encouraging innovation financing (Law et al., 2018), and boosting technology,
+productivity, well-being, and environmental quality (Khan et al., 2021). Consequently,
+ICOs from institutionally strong countries tend to raise more funds (Shrestha et al., 2021).
+
+Innovation and economic growth are driven by technology, knowledge, and
+human capital (Raghupathi & Raghupathi, 2019). Education is key to entrepreneurial
+
+5
+activity (Bras and Soukiazis, 2018), and universities collaborate on innovations (Yusuf,
+2008). Stable institutions promote political stability, which in turn influences innovation
+trends (Androschuk, 2021), whereas political instability hinders them (Allard et al.,
+2012). Thus, stable, institutionally sound environments reduce uncertainty and stimulate
+innovation. Fintechs, including ICOs, emerge due to instability and lack of trust in
+institutions. Their rise is partly linked to the 2008 financial crisis, which increased debt
+costs for small businesses (Borilli, 2021), making the emergence of fintech stronger in
+crisis-hit countries or those with inefficient crisis management (Haddad & Hornuf, 2019).
+
+Geopolitical risks negatively impact crowdfunding (Alsagr et al., 2023) and
+investment (Caldara and Iacoviello, 2022). Fintechs are more likely in politically unstable
+countries with low institutional trust (Claessens et al., 2018). ICOs become alternative
+assets during periods of uncertainty when traditional finance fails (Ahmad et al., 2021),
+as investor mistrust in unstable countries drives them to seek alternatives, such as
+cryptocurrencies.
+
+A country's institutional quality for entrepreneurship, perceived threats, and tax
+haven status shape ICO regulatory approaches (Kshetri, 2023). While regulatory
+compliance fosters trust (Howell et al., 2020), unregulated environments can result in
+agency costs (Gan et al., 2021). National cybersecurity risks negatively impact the success
+of the ICO (An et al., 2021).
+
+Considering these contrasting influences, we propose the following hypotheses:
+
+H2a: Higher institutional quality in a country will be positively associated with
+the success of [COs launched within that country.
+
+H2b: Despite the potential benefits of strong institutions, [COs may emerge more
+frequently in countries with high political instability due to reduced trust in traditional
+financial systems.
+
+This framing acknowledges the potential dual role of institutional factors. Strong
+institutions can enhance the success of ICOs by providing stability and trust, but political
+instability can also drive demand for [COs as investors seek alternative investment
+avenues. This nuanced perspective allows a more comprehensive investigation of the
+relationship between institutional context and ICO activity.
+
+2.4 Economic and Financial System Development
+
+Economic development and financial system maturity are crucial for
+entrepreneurship. Developed systems foster growth, innovation, and the emergence of
+fintech (Haddad & Hornuf, 2019), thereby boosting loan access (Muganyi et al., 2022)
+and correlating with financial development (Claessens et al., 2018). ICOs are prevalent
+in countries with advanced financial systems and digital technologies (Huang et al.,
+2020).
+
+A nation's sustainable performance links to its environmental orientation
+(Dhaliwal et al., 2012) and country risk (Oetzel et al., 2001). Signalling Theory (Spence,
+1973) suggests companies use strong teams to convey quality. Country risk, which
+reflects a sovereign's ability to meet its obligations (Sun et al., 2021), influences foreign
+investor confidence and is closely tied to external debt/interest rates (Oetzel et al., 2001).
+Lower country risk stimulates innovation, foreign investment, and economic growth
+(Husted et al., 2017), while less developed nations struggle to attract investment due to
+higher risk.
+
+Financial freedom and banking efficiency vary due to regulatory and institutional
+differences (Chortareas et al., 2013). Financial freedom, encompassing government
+intervention and market openness, can increase bank risk with less government control
+(Santoso et al., 2021). Yet, greater financial freedom also enhances bank efficiency
+(Chortareas et al., 2013), boosts private credit for innovation (Son et al., 2020), and
+provides fair financial access (Duong et al., 2022). Conversely, low financial freedom
+leads to inefficient banking, limited venture capital (Dempere & Pauceanu, 2022), and
+inefficient resource allocation (Kukk & Laidroo, 2020). [COs can be an alternative when
+financial freedom is restricted, although more research is needed on this connection
+(Kukk & Laidroo, 2020).
+
+Fintech distribution is uneven, reflecting varying economic and financial market
+development (Borilli, 2021). Competitive banking systems boost efficiency and stability
+(Goetz, 2018), promoting financial inclusion in less concentrated markets (Chauvet &
+Jacolin, 2017). Fintechs thrive in less concentrated markets (Frost et al., 2019), reducing
+bank dominance and credit restrictions (Borilli, 2021). Their growth is expected to
+increase financial sector competition. In emerging markets, fintechs expand financial
+inclusion and offer safer alternatives (Fung et al., 2020). In developed markets, however,
+they can increase systemic risk and cyberattack vulnerabilities due to rapid innovation
+and potential regulatory gaps.
+
+Robust financial systems promote economic activity, but instability incurs costs.
+Bank loan growth is positively related to non-performing loans (NPLs), with stricter
+lending practices during downturns (Vithessonthi, 2016). Fintechs offer crucial
+alternative capital during economic contractions (Cumming et al., 2021), increasing credit
+supply and reducing NPLs (Ozili, 2022; Muganyi et al., 2022). Thus, ICOs are expected
+to be more frequent in countries with fewer bank NPLs. We hypothesise that ICO demand
+is higher in countries with lower risk premiums, suggesting greater ICO emergence in
+less developed economic and financial systems.. Taking this statement into
+consideration, we can perform the following hypothesis:
+
+In line with the existing literature, we can claim that the demand for [COs is higher
+in countries with lower premium risk, thus establishing the following hypothesis:
+
+H3: ICOs emerge more frequently in countries with less developed economic and
+financial systems
+
+3. Methodology
+
+The research aims to empirically confirm the hypotheses established in the
+previous section. This study aims to understand the influence of various factors
+(economic and institutional) on the emergence of ICOs and to identify key drivers of
+digital ventures through a cross-country analysis.
+
+3.1 Variables Description and Data Sources
+
+This study analyses 3,498 ICOs from 89 countries between January 2017 and
+November 2021, sourced from Foundico and ICOmarks, a period noted for significant
+growth in [COs (Vidal-Tomas, 2021). While acknowledging data limitations that impact
+
+7
+generalizability, we consolidated ICO volume and amount raised per country,
+emphasising the importance of geographic distribution, despite ICOs transcending
+physical borders (Huang et al., 2020). Our analysis uses cross-sectional data due to
+inconsistent data availability across countries, prioritising broad country inclusion to
+avoid selection bias.
+
+We utilise two dependent variables: ICO volume (number of ICOs issued) and
+amount raised (in USD), reflecting the heterogeneity in ICO emergence and funding
+across regions. Explanatory variables, divided into environmental orientation,
+institutional quality, and economic/financial system structure, were optimised using a
+step-by-step method. This involved sequentially eliminating statistically insignificant
+variables using F-tests to achieve a parsimonious model of relevant factors (e.g.,
+excluding initial considerations such as government efficiency, R&D expenditures, and
+GDP per capita).
+
+Table 1: Description of the variables included in the model
+
+Nature Variable Description Scale Source
+Dependent ICO Volume The number of ICOs identified Number Foundico and
+variables (ICOvol) in each country ICOmarks
+
+ICO Value The amount raised by ICOs, Dollars Foundico and
+(I{COamount) identified in a country ICOmarks
+Independent
+variables
+Environmental The Environmental Yale
+Environmental Performance Performance Index ranks Index University
+orientation countries based on 32 (0-100) and Columbia
+Index (EPI) aor
+performance indicators. University
+
+Perceptions of the likelihood of
+
+Quality of Political Stability political instability and Score Worldwide
+ene ae . ; Governance
+institutions (Polest) politically motivated violence, (0-100) Indicators
+including terrorism.
+ne Quality of scientific research 1-7 World Bank
+. stitutions institutions Best (2018)
+(Qinst)
+Economic and Measures banking efficiency
+; ; and independence from ;
+financial Financial overnment control and Score The Heritage
+system Freedom (Finfd) _& ; (0-100) Foundation
+interference in the financial
+structure sector
+Bank Assets of the three largest Index Global
+. 6 commercial banks as a Financial
+concentration (%) ; (0-100)
+(Cbank) proportion of total commercial Development
+
+banking assets.
+
+Bank non-performing loans to
+
+Bank Non- total gross loans is the value of World Bank
+Performing, Loans _ (%)
+(NPL) non-performing loans divided (2018)
+
+by the total value of the loan
+portfolio.
+Interest payments on
+
+Interest payments government debt, including 3 International
+(%) Monetary
+(Interpay) long-term bonds, loans, and Fund
+
+other debt instruments for
+domestic and foreign residents.
+
+Based on the definitions of the variables and their consistency with economic Theory, the
+explanatory variables described in Table | will be used to understand the phenomenon of
+ICOs, employing a cross-country regression analysis.
+
+3.2 Descriptive statistics
+
+The ICO data exhibit high asymmetry. Eight countries (Estonia, Hong Kong, the
+Russian Federation, Singapore, Switzerland, the United Kingdom, and the United States)
+accounted for about 50% of the 3,498 ICOs sampled (1,716 ICOs). The average ICO
+volume per country was 28.21, ranging from minimal values in countries like Algeria to
+amaximum of 367 in the United States. Amounts raised varied from.a minimum of $1,267
+in North Macedonia to a maximum of $1.23 billion in the United States. The standard
+deviation for ICO volume was 60.65.
+
+Table 2: Descriptive statistics of variables.
+
+ICOvol ICO EPI Polest Qinst CBank Finfrd Interpay NPL
+
+amount
+Mean 28.21 1.23E+08 51.80 66.64 4.43 70.29 55.26 6.98 5.56
+median 7.00 2.71E+07 48.40 67.30 4.26 70.55 60.00 5.30 3.11
+Minimum 1.00 1.267 18.65 12.70 1.15 24.85 10.00 0 0.25
+Maximum 367.00 1.23E+09 82.50 100.00 9.61 100.00 90.00 36.32 52.85
+Stand. Dev. 60.65 2.32E+08 = 15.80 21.00 1.55 19.71 19.01 7.19 7.54
+
+0,82 -0,81 -0,13 3,20 ~—«-20~,81
+
+Kurtosis 16,07 8,98 -0,90 -0,82
+Skewness 3,90 2,95 0,28 -0,32 0,24 -0,28 -0,55 1,66 4.11
+missing
+- 37 5 24 6 16 12 3 33
+values
+
+Table 3's correlation matrix shows the association between variables, not
+causality. The low correlation coefficients among the explanatory variables indicate that
+multicollinearity is not a significant issue in the analysis. The correlations are stronger
+and more significant for the volume of ICOs ((COvol) than for the amount raised
+(ICOamount).
+
+Table 3: Correlation matrix of variables
+
+ICO
+
+Variable EPI Polest Qinst NPL Finfrd Cbank MInterpay ICOvol
+amount
+
+1. EPI 1.000
+2. Polest 0.677*** 1.000
+3. Qinst 0.715***0.595*** 1.000
+4. NPL -0.183  -0.284** -0.301** 1.000
+: aoe KK KK .
+5. Finfrd 0.566 0.599 0.603 0.326*# 1.000
+
+6.Cbank 0.273** 0.324** 0.085 -0.132 0.122 1.000
+
+7.Interpay -0.229* 9 xc heux -~0.212* 0.169 -0.153 -0.101 1,000
+
+8.ICOvol 0.291** 0.203* 0.471*** -0.130 0.312*** -0.156 -0.105 1.000
+. 0.052 -0.085 -0.022 -0.090 -0.174 0.002 0.123 0.003 1.000
+ICOamount
+
+Notes: ***, **, * indicate that the correlation coefficients are statistically significant at the 1%, 5%, and
+10% levels, respectively.
+
+4. Model Description and Estimation Strategy
+
+Given that the assumptions of linearity and the correct specification of the model
+are met, the OLS (Ordinary Least Squares) estimation approach can be used to estimate
+the cross-section equations shown below in Equations | and 2.
+
+lnICOvol; = a, + a,lnEPI;+azlnPolest; + a3zlnQinst; + aylnCbank; + a;lnInterpay; +
+ej
+Equation (1)
+lnICOamount; = B, + B,lnEPI;+f2lnCbank; + B3 InNPL;+f£,lnFinfd; + B;lnInterpay; + e;
+Equation (2)
+
+The dependent variable in Equation (1) expresses the logarithm of the volume of
+ICOs, as reported from January 1, 2017, to November 30, 2021. The dependent variable
+in Equation 2 represents the logarithm of the amount collected by the [COs identified in
+each country in the same period. The meaning of the explanatory variables is the same as
+that given in Table 1.
+
+Table 4 reports the regression results obtained using four estimation methods. We
+analysed ICO demand using four regression methods to obtain robust results: OLS, GLS
+(correcting for heteroscedasticity to obtain efficient estimates), and OLS with robust
+standard errors (for unbiased standard errors). A 2SLS approach was also employed,
+treating environmental orientation (EPI) as an endogenous regressor to obtain consistent
+estimates. These methods validate our hypotheses from Section 2
+
+4.1. Empirical evidence on the volume of ICOs
+
+Table 4 presents the results of the regressions considering the volume of ICOs as
+the dependent variable. Our regression analysis yielded satisfactory results, explaining
+over 48% of ICO volume variation (59% in GLS), with jointly significant coefficients
+confirmed by the F-statistic. The RESET test indicates correct model specification
+(Models 1 and 3), and the White test shows homoscedastic disturbances, confirming
+efficient estimates.
+
+Table 4: Results of estimating the volume of ICOs, Equation (1).
+
+Dependent variable Model (1) Model (2) Model (3) Model (4)
+
+10
+InICOvol (OLS) (GLS) Robust errors (2SLS)
+const -0.1376 -0.6074 - 0.1376 -1.3706
+0.9508 0.7898 0.9547 0.5726
+InEPI 1.7869(**) 2.1902(***) 1.7869(***) 2.755(***)
+0.0145 0.0004 0.0061 0.0076
+InQinst 3.2765(***) 2.6775(***) 3.2765(***) 2.6596(***)
+5.20e-05 0.0005 0.0005 0.0039
+InPolest -1.4399(***) —1.1772(**) —1.4399(***) -1.6751(***)
+0.0019 0.0112 0.0052 0.0008
+_— a 3k
+InInterpay -0.226(**) nD -0.2268(***) -0.2246(**)
+0.0112 0.0003 0.0021 0.0129
+InCbank -0.709(*) —1.0243(**) -0.7098 -0.8927(**)
+0.0909 0.0255 0.1172 0.0456
+2
+R-squared (R“) 0.4913 0.5871 0.4913 0.4320
+F(5,83=23.6
+. F-Stat F(5, 83)=16.03 1 F(5, 83)=16.04 F(5,83)=14.00
+Joint significance p-value 4.92e-11 - p-value 4.86e-11 ~
+p-value=6.43e-10
+value1.10e-
+14
+Heteroscedasticity x? (20) = 25.6356 x? (26) = 25.6356 7=1.1223
+(White test) p-value 0.178187 p-value 0.178187
+0.2617
+(RESET test) P P
+Hausman x?(1)=2.1384
+p-value=0.1436
+Weak instrument F(1,83)=88.17
+, p-value=(0.000)
+Observations (#) 89 89 89
+
+89
+
+Notes: ***, **, * indicate that the coefficients are statistically significant at the 1%, 5%, and 10% levels,
+respectively. The p-values of the coefficient significance are provided underneath the estimates., #) Due to
+missing data, the initial set of countries was significantly reduced.
+
+To further assess multicollinearity beyond the preliminary correlation matrix, we
+calculated the Variance Inflation Factor (VIF) for all explanatory variables in our models.
+The minimum possible VIF value is 1.0, with values exceeding 10.0 typically indicating
+a collinearity problem. The calculated VIF values for our explanatory variables are as
+follows: L_EPI: 2.926, L_Polest: 1.902, L_Interpay: 1.208, L_Conctbank: 1.196, And
+L_Qinstit: 2.287.
+
+11
+Interpreting the marginal impacts of the explanatory variables, we can predict, on
+average, that a 1% increase in the EPI index (which measures the country's environmental
+orientation) causes a 1.78% increase in the volume of ICOs (see Models | and 3), when
+everything else is constant, and this relationship is elastic. The evidence from the GLS
+and 2SLS estimates shows slightly higher elasticities, equal to 2.19% and 2.75%,
+respectively. The statistical significance of this impact is verified at the 1% or 5% level.
+This result validates Hypothesis H7, supporting the notion that ICOs occur more
+frequently in countries with a higher environmental orientation. Model (4) presents the
+2SLS.! Results, assuming that the variable InEPI is an endogenous regressor in the ICO
+equation. According to the Hausman test, the null hypothesis of no correlation between
+the explanatory variable InEPIi and the error term ¢; (cov(InEPIi, ¢1) = 0) 1s not rejected,
+which does not validate the hypothesis; therefore, the hypothesis that EPI is an
+endogenous factor in the emergence of the ICO process is not supported.?
+
+Our analysis reveals that the quality of research institutions (InQinst) significantly
+impacts ICO volume: a 1% increase in institutional quality correlates with a 3.27% rise
+in ICO volume (OLS and Robust S.E.) and a 2.67% rise (GLS), confirming Hypothesis
+H2. This suggests that more ICOs are occurring in countries with better educational and
+research systems.
+
+Conversely, political stability (InPolest) shows a significant negative impact. A
+1% increase in stability is associated with a 1.43% reduction in ICO volume (OLS and
+Robust S. Errors) and a 1.17% reduction (GLS). The country's risk premium (Interpay)
+also has a negative, inelastic, and statistically significant relationship with ICO volume:
+a 1% increase in risk premium predicts a 0.22% (OLS) to 0.27% (GLS) decrease in ICO
+demand. Similarly, banking concentration (Cbank) negatively affects ICO volume; a 1%
+increase in concentration correlates with a 0.71% (OLS) to 1.024% (GLS) decline in ICO
+volume.
+
+These findings suggest [COs are more appealing in countries with less developed
+or less competitive traditional financial systems, supporting Hypothesis H3. Lower risk
+premiums and banking concentration further drive ICO activity, as less developed
+financial systems often present limited traditional financing, weaker investor protections,
+and less stringent regulations, making ICOs an attractive alternative. High banking
+concentration also stifles competition, increasing the need for alternative financing.
+
+4.2. Empirical evidence on the value raised by [COs
+
+Table 5 reports the regression results of an alternative model, as specified in
+Equation 2. The dependent variable measures the value collected by the issued ICOs
+(InIJCOamount) instead of the volume (InICOvol) studied in the previous section.
+
+1 The 2SLS estimation approach involves two stages: In the first stage, the reduced form is estimated as
+InEPI; = 1) + 71,lnQinst; + 12lnPolest, + m3lnlnInterpay; + 1,lnCbank; + 1.lnGDPpc; + w;, and
+the estimated values InEPI, are retained. In the second stage, the structural Equation (1) is estimated:
+InICOvol; = a + a@,lnEPI,+a,InPolest; + azlnQinst; + a,lnCbank, + aglnInterpay; +
+
+€;, replacing the values of the endogenous regressor InEPI; by the estimated values found in the first stage.
+
+* GDP per capita (InGDPpc) was used as an instrumental variable to instrument the variable InEPI, and
+according to the F-test reported in Table 4, this variable is not a weak instrument (the null hypothesis of no
+correlation between InGDPpc and InEPI is rejected).
+
+12
+Table 5: Results of estimating the value of ICOs, Equation (2)
+
+Dependent
+variable Model (1) Model (2) Model (3) Model (4)
+InICOamount (OLS) (GLS) robust errors (2SLS)
+const 20.90(***) 22.46(***) 20.90(***) 17.59(***)
+<0.0001 <0.0001 <0.0001 0.0005
+InEPI 2.0738(**) 1.9267(**) 2.0738(**) 3.2456(***)
+0.0149 0.0180 0.0209 0.0051
+InFinfrd -1.3469(**) —1.4598(**) -1.3469(***) -1.5401(**)
+0.0434 0.0244 0.0077 0.0267
+InCbank -1.3232(*) —1.4429(***) -1.3232(*) -1.5384(**)
+0.0715 0.0017 0.0875 0.0455
+InInterpay —0.4041(***) —0.4095(***) —0.4041(***) -0.3367(**)
+0.0068 <0.0001 <0.0001 0.0311
+InNPL -0.5648(**) —0.5019(**) -0.5648(***) -0.4378(*)
+0.0236 0.0359 0.0086 0.0948)
+R-squared (R) 0.2827 0.670159 0.2827 0.2904
+F-Stat F(5, 66)=5.20 F(5, 66)=26.81 PO» 06)=8.397 vs 64)=5.437
+are _ o p-value = 3.3 le-
+joint significance p-value= p-value=1.07e- 06 p-
+0.000436 14 value=0.0003 13
+Heteroscedasticit x* (20) = 7.96 x? (20) = 7.96
+y p-value = p-value = z=0.179
+(White test) 0.9921 0.99211 p-value=0.858
+F(2, 64) =
+Specification x nvale0.9801
+(RESET test) Value=0.9801
+Hausman x?(1)=1.06515
+p-value=0.3020
+Weak instrument
+F(2,76)=117.204
+Observations (#) 77 77 p-value=0.000
+
+72
+
+70
+
+Notes: ***, **, * indicate that the coefficients are statistically significant at the 1%, 5%, and 10% levels,
+respectively; the p-values for the coefficient significance are provided underneath the estimates., #) The
+initial set of countries was significantly reduced due to missing data.
+
+To assess multicollinearity more rigorously, we calculated the Variance Inflation
+Factor (VIF) for all explanatory variables in our models. A VIF value of 1.0 indicates no
+correlation between a given explanatory variable and any other explanatory variables,
+while values exceeding 10.0 are generally considered to suggest a potential collinearity
+problem. Our analysis yielded the following VIF values: | EPI: 1.344; 1 Interpay: 1.161;
+L_Conctbank: 1.130; L_Finacifrd: 1.269; and 1 NPL: 1.286. These values are well below
+the conventional threshold of 10.0, indicating that multicollinearity is not a significant
+concern in our models.
+
+13
+It is shown that the value of ICOs is inversely related to the variables that measure
+the country's premium risk (Interpay), the Bank's non-performing loans (NPL), banking
+concentration (Cbank), and the financial freedom (Finfd) indicator. On the other hand,
+the EPI variable is positively related to the value of ICOs. The goodness of feet is
+relatively low (although higher in the GLS model, 67%). However, the joint significance
+of the population parameters is confirmed at the 1% level through the F-test.
+Heteroscedasticity is absent in the estimated models, ensuring the efficiency of the
+estimates (as indicated by the White test) and that the model specification is not rejected,
+as confirmed by the RESET test.
+
+The effect of the EPI variable is significant at the conventional 5% or 1% levels,
+predicting that a 1% increase in the environmental orientation index is associated with
+approximately a 2% increase in the value of ICOs, assuming all other variables remain
+constant. This elasticity is higher in the 2SLS model, around 3.2%. Therefore, hypothesis
+His broadly confirmed in both cases, whether considering the volume of [COs or their
+value. We should note that the hypothesis of the endogeneity of the EPI variable is tested,
+and the results of the 2SLS approach are shown in the last column of Table 5°. Once more,
+the hypothesis of the endogeneity of the EPI variable in the [COs process is rejected, as
+the Hausman statistic reveals*The null hypothesis of no correlation between the variable
+InEPI and the error term is not rejected, which does not affect the classical properties of
+the OLS estimates.
+
+Banking concentration (Cbank) negatively impacts the value of ICOs. A 1%
+increase in bank concentration correlates with a 1.32% decline in ICO value (OLS, robust
+standard errors), rising to 1.44% (GLS) and 1.54% (2SLS). This effect is statistically
+significant.
+
+The country's debt risk (Interpay) also shows a negative relationship with ICO
+value. A 1% rise in this risk predicts a 0.404% decline in ICO value (OLS, robust standard
+errors), slightly higher in GLS (0.409%) and lower in 2SLS (0.336%). This relationship
+is inelastic. Similarly, financial freedom (InFinfrd) has a negative and statistically
+significant correlation with ICO value. A 1% increase in financial freedom is associated
+with a 1.34% reduction in ICO value (OLS, robust standard errors), with slightly higher
+elasticities in GLS (1.45%) and 2SLS (1.54%).
+
+Finally, bank non-performing loans (NPL) negatively relate to ICO value, as
+expected. A 1% increase in NPLs is predicted to cause a 0.56% reduction in ICO value
+(OLS, Robust S. Errors), slightly lower in GLS (0.50%) and 2SLS (0.43%). This inelastic
+relationship is statistically significant.
+
+These results strongly support Hypothesis H3, indicating that ICOs are more
+prevalent in countries with less developed economic and financial systems. In such
+environments, where traditional financing is often limited and regulations are less
+stringent, ICOs become a crucial alternative funding mechanism for entrepreneurs and an
+attractive investment opportunity for individuals seeking higher returns or diversification.
+
+3GDP per capita (InGDPpc) and InPolest were instrumental variables in the instrumental variable (IV)
+approach to the endogenous regressor InEPI. According to the F-test in Table 5, these variables are not
+weak instruments since the null hypothesis of no correlation between them and the InEPI variable is
+rejected.
+
+“ The endogeneity testing procedure was implemented for other explanatory variables, but no indication of
+endogeneity was found through the Hausman test. The nature of the explanatory factors used in the ICO's
+equations is exogenous and driven by policies determined by independent institutions.
+
+14
+This underscores ICOs' vital role in providing alternative financing where traditional
+systems are less.
+
+We initially hypothesized a potential reciprocal relationship where ICOs might
+also finance eco-friendly projects, suggesting environmental orientation could be an
+endogenous factor. To test this, we employed a2SLS model using instrumental variables.
+However, as reported for both the ICO volume (Table 4 ) and ICO value (Table 5 )
+models, the Hausman test did not reject the null hypothesis of exogeneity. This statistical
+test indicates that, within our model, the environmental orientation variable (EPI) can be
+treated as exogenous, and therefore the OLS/GLS estimates are consistent and efficient.
+While our instrument was statistically strong, the test results did not support the initial
+endogeneity concern.
+
+5. Discussion on the findings
+
+Our study of 3,498 ICOs across 89 countries (2017-2021) identifies key drivers
+of ICO emergence and funding. We found that a country's institutional environment
+(schooling, research, environmental conditions, and political stability) and financial
+conditions (bank concentration, country risk, financial freedom, and non-performing
+loans) are dominant factors, appearing to be exogenous to the ICO process.
+
+To understand ICO success, we integrated Institutional Theory (North, 1990),
+Signalling Theory (Spence, 1973), and Stakeholder Theory (R. Edward, 2010), which
+respectively highlight the influence of regulatory environments, firm quality signals, and
+social responsibility.
+
+1. Environmental Orientation: Countries with strong environmental orientations
+significantly boost ICO issuance, both in value and volume. This aligns with the increased
+development of green technology, which is driving climate change awareness and funding
+for eco-focused [COs (Guzman et al., 202. Additionally, the positive impacts of ESG
+factors are evident in whitepapers (Bitetto & Cerchiello, 2023), as well as the role of an
+extroverted founder-CEO in promoting sustainability (Xia et al., 2024). Stricter
+environmental policies can enhance competitiveness and innovation (Porter and Van der
+Linde, 1995). Regulation, however, profoundly influences ICO activity and location
+(Fisch, 2019), with regulatory bans improving the long-term quality of ICOs (Bellavitis
+et al., 2020).
+
+2. Institutional Quality: Strong educational and research institutions are vital for ICO
+emergence, fostering innovation and a skilled workforce (D. Cumming et al., 2019). This
+supports varied country approaches to ICO regulation, from promotion to risk mitigation
+(Kshetri, 2023).
+
+3. Political Instability: Greater political instability correlates with higher ICO volumes.
+This occurs when traditional financial systems fail due to uncertainty (Ahmad et al.,
+2021), as political instability limits access to bank credit (Cumming et al., 2016) during
+crises (Cumming et al., 2021). ICOs offer an alternative investment independent of
+monetary policy (Corbet et al., 2021), and fintech credit provides funding for underserved
+segments. While trust in traditional providers decreases during periods of instability, the
+increasing use of fintech financing (Cojoianu et al., 2020) does not alleviate the
+
+15
+challenges faced by the ICO market, which remains similar to those encountered during
+past financial crises (de Andrés et al., 2022).
+
+4. Economic and Financial Development: Higher financial market development correlates
+with increased ICO emergence. [COs thrive in countries with developed financial
+systems, stock exchanges, and advanced digital technologies (Huang et al., 2020), as
+these markets provide better financing for entrepreneurial projects.
+
+5. Bank Concentration: An inverse relationship exists: higher bank concentration reduces
+ICO frequency and funding. More fintechs operate in less concentrated markets (Frost et
+al., 2019). Banks often hesitate to fund innovative, high-tech ventures, especially in
+concentrated markets with limited credit for riskier sectors.
+
+6. Country Risk: A negative relationship exists between ICOs and sovereign risk ratings.
+High-financial-risk countries tend to have lower entrepreneurship and innovation, as
+investors weigh political, social, and psychological factors (Cervell6-Royo et al., 2022).
+High-debt countries pose a greater risk for technology startup investments due to
+instability.
+
+7. Financial Freedom: Countries with low financial freedom raise less through ICOs.
+Greater monetary freedom reduces market risk and uncertainty, encouraging
+entrepreneurship (Bras & Soukiazis, 2018). Low financial freedom restricts credit access,
+making ICOs a vital alternative.
+
+8. Non-Performing Bank Loans: An inverse relationship exists between ICOs and non-
+performing bank loans; markets with fewer defaults see greater ICO financing. Stricter
+lending in limited credit markets leads to fewer defaults. Riskier high-tech sectors,
+vulnerable to credit declines, seek alternative financing options, such as [COs. Fintech
+credit, including ICOs, performs well against traditional financial institutions due to
+technological advancements (Ozili, 2022; Huang et al., 2020). Fintechs boost competition
+and reduce bank defaults by offering alternative credit access to entrepreneurs (Hornuf et
+al., 2021).
+
+6. Concluding remarks
+
+This study explores the cross-country drivers of Initial Coin Offering (ICO)
+emergence, a significant financing mechanism for digital ventures (Lehmann et al., 2018).
+Our analysis reveals a positive correlation between the emergence of [COs and
+environmental orientation, as well as the presence of intense schooling and research
+institutions. Conversely, political instability, country risk, high bank concentration, bank
+default rates, and low financial freedom negatively influence ICOs. These are key factors
+shaping the global ICO landscape.
+
+Our findings suggest [COs are more common in environmentally conscious
+nations, driven by consumer demand for sustainable tech. They also appear more
+frequently in politically unstable countries, as citizens seek alternative asset protection
+due to alack of trust in traditional monetary policies. Countries with concentrated banking
+and limited financial freedom may face capital constraints for digital businesses, making
+
+16
+ICOs sensitive to country risk and beneficial for financial sector development by
+improving credit access and reducing non-performing loans.
+
+Future research should develop a more comprehensive model by incorporating
+unexamined factors, such as individual investor traits and specific characteristics of the
+ICOs themselves. Future research should investigate country-specific determinants of
+ICOs, potentially utilising panel data. Given the evolving market, further investigation
+into regulation is crucial for enhancing transparency and reducing risk. Further research
+is needed on the role of ICOs in funding environmental innovations and the connection
+between ESG ventures and ICOs (Sharma et al., 2024). This study contributes to
+corporate finance and sustainable innovation by identifying key ICO drivers.
+
+To further enrich the understanding of this dynamic market, future research should
+extend this analysis to post-2021 data. This will capture the market's continuing evolution,
+including the impact of evolving regulatory landscapes, the emergence of new fundraising
+mechanisms, and shifts in investor sentiment. Incorporating unexamined factors, such as
+individual investor traits and specific characteristics of the ICOs themselves, would also
+contribute to a more comprehensive model and enhance the generalizability of the
+findings.
+
+This research provides valuable insights for the ICO ecosystem. Entrepreneurs
+can optimise fundraising by understanding key success drivers, while investors can
+improve their evaluation of country-specific risks and opportunities. Additionally,
+policymakers can promote a responsible market by developing regulations that encourage
+innovation, transparency, and investor protection. Future research should develop a more
+comprehensive model by incorporating unexamined factors, such as individual investor
+traits and specific characteristics of the ICOs themselves.
+
+6. Policy Recommendations
+
+Drawing upon our empirical findings, several actionable policy recommendations
+emerge to foster a robust and responsible ICO ecosystem. Given the strong positive
+correlation observed between ICOs and the quality of research institutions, governments
+aiming to cultivate a domestic digital finance landscape should consider direct investment
+in university-led blockchain research and education programs.
+
+This strategic investment would nurture the skilled workforce and innovative
+environment conducive to ICO emergence. Furthermore, our analysis indicates that ICOs
+tend to thrive in environments, with limited financial freedom and concentrated banking
+sectors. In such contexts, policymakers could establish regulatory "sandboxes" to support
+fintech innovation, thereby increasing competition and access to capital for high-tech
+ventures that might otherwise face constraints in traditional financial systems.
+
+Finally, recognizing the correlation between political instability and higher ICO
+volume, stable nations should prioritize proactive policy and regulatory clarity. This
+approach is essential to attract high-quality ICO projects that might otherwise launch in
+
+17
+less-regulated jurisdictions, ensuring that innovation occurs within a framework that
+promotes transparency and investor protection.
+
+REFERENCES
+
+Aggarwal, R., Prabhala, N. R., & Puri, M., 2002. Institutional allocation in initial public
+offerings: Empirical evidence. In Journal of Finance (Vol. 57, Issue 3, pp. 1421—
+1442. Blackwell Publishing Ltd. https://doi.org/10.1111/1540-6261.00465
+
+Agrawal, A., Catalini, C., Goldfarb, A., Policy, I., Agrawal, A., Catalini, C., &
+Goldfarb, A., 2014. Some Simple Economics of Crowdfunding. /nnovation Policy
+and the Economy, 14(1), 63-97. https://do1.org/10.1086/674021
+
+Ahmad, Kowalewski, O., & Pisany, P., 2021. What determines initial coin offering
+success: a cross-country study. Economics of Innovation and New Technology,
+32(5), 622-645. https://doi.org/10.1080/10438599.2021.1982712
+
+Allard, G., Martinez, C. A., & Williams, C., 2012. Political instability, pro-business
+market reforms and their impacts on national systems of innovation. Research
+Policy, 41(3), 638-651. https://doi.org/10.1016/J.RESPOL.2011.12.005
+
+Alsagr, N., Cumming, D. J., Davis, J. G., & Sewaid, A., 2023. Geopolitical risk and
+crowdfunding performance. Journal of International Financial Markets,
+Institutions and Money, 85(March), 101766.
+https://doi.org/10.1016/j.intfin.2023.101766
+
+An, J., Duan, T., Hou, W., & Liu, X., 2021. Cyber risks and initial coin offerings:
+Evidence from the world. Finance Research Letters, 41.
+https://doi.org/10.1016/j.frl.2020.101858
+
+Androschuk, G., 2021. Global Innovation Index 2020: Who Will Finance
+Innovations?In Law and innovations (Issue 1 (33. https://doi.org/10.37772/25 18-
+1718-2021-1(33)-1
+
+Baker, K., & Haddad, C., 2019. Political stability and the contribution of private
+investment commitments in infrastructure to GDP: An institutional perspective.
+Public Performance & Management Review, 42(4), 808.
+https://doi.org/10.1080/15309576.2018.1523064
+
+Bellavitis, C., Cumming, D., & Vanacker, T., 2020. Ban, Boom, and Echo!
+Entrepreneurship and Initial Coin Offerings. In Entrepreneurship: Theory and
+Practice (Vol. 46, Issue 5. https://doi.org/10.1177/1042258720940114
+
+Bitetto, A., & Cerchiello, P., 2023. Initial coin offerings and ESG: Allies or enemies?
+Finance Research Letters, 57(May), 104227.
+https://doi.org/10.1016/j.frl.2023.104227
+
+Block, Groh, A., Hornuf, L., Vanacker, T., & Vismara, S., 2021. The entrepreneurial
+finance markets of the future: a comparison of crowdfunding and initial coin
+offerings. Small Bus Econ, 57(2), 865 — 882. https://doi.org/10.1007/s11187-020-
+00330-2
+
+18
+Borilli, F., 2021. Concentration and competition in the Brazilian credit market. Journal
+of Corporate Accounting and Finance, 32(4), 54—64.
+https://doi.org/10.1002/jcaf.22509
+
+Bras, G., & Soukiazis, E., 2018. The Determinants of Entrepreneurship at the Country
+Level: A Panel Data Approach. Entrepreneurship Research Journal, 1-17.
+https://doi.org/10.1515/erj-2016-0060
+
+Caldara, D., & Iacoviell, M., 2022. Measuring Geopolitical Risk. American Economic
+Review, 112(4), 1194-1225. https://doi.org/10.1257/AER.20191823
+
+Campino, J., Brochado, A., & Rosa, A., 2021. Initial Coin Offerings (ICOs): the
+importance of human capital. Journal of Business Economics, 91(8), 1225 — 1262.
+https://doi.org/10.1007/s11573-021-01037-w
+
+Cao, S., Nie, L., Sun, H., Sun, W., & Taghizadeh-Hesary, F., 2021. Digital finance,
+green technological innovation and energy-environmental performance: Evidence
+from China’s regional economies. Journal of Cleaner Production, 327.
+https://doi.org/10.1016/j.jclepro.2021.129458
+
+Catalini, C., & Gans, J. S., 2018. Initial Coin Offerings And The Value Of Crypto
+Tokens. http://www.nber.org/papers/w24418/ DOI 10.3386/w24418
+
+Cervell6-Royo, R., Moya-Clemente, I., Perello-Marin, M. R., & Ribes-Giner, G., 2022.
+A Configurational Approach to a Country's Entrepreneurship Level: Innovation,
+
+Financial, and Development Factors. Journal of Business Research, 140(November
+2021), 394-402. https://do1.org/10.1016/j.jbusres.2021.11.009
+
+Chauvet, L., & Jacolin, L., 2017. Financial Inclusion, Bank Concentration, and Firm
+Performance. World Development, 97, 1-13.
+https://doi.org/10.1016/j.worlddev.2017.03.018
+
+Chen, Y., 2018. Blockchain tokens and the potential democratization of
+entrepreneurship and innovation. Business Horizons, 61(4), 567-575.
+https://doi.org/10.1016/j.bushor.2018.03.006
+
+Chortareas, G. E., Girardone, C., & Ventouri, A., 2013. Financial freedom and bank
+efficiency: Evidence from the European Union. Journal of Banking & Finance,
+37(4), 1223-1231. https://doi.org/10.1016/J JBANKFIN.2012.11.015
+
+Chou, S.C., Li, Z. A., Wang, T., & Yen, J. C., 2023. How the quality of initial coin
+offering white papers influences fundraising: Using security token offerings white
+papers as a benchmark. /ntelligent Systems in Accounting, Finance and
+Management, 30(1), 3-18. https://doi.org/10.1002/ISAF.1527
+
+Chowdhury, F., Audretsch, D. B., & Belitski, M., 2019. Institutions and
+Entrepreneurship Quality. Entrepreneurship Theory and Practice, Vol. 43(1.
+https://doi.org/10.1177/1042258718780431
+
+Claessens, S., Frost, J., Turner, G., & Zhu, F., 2018. Fintech credit markets around the
+world: size , drivers. BJS Quarterly Review, 1(September), 29-49.
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3288096
+
+Cojoianu, T. F., Clark, G. L., Hoepner, A. G. F., Veneri, P., & Wojcik, D., 2020.
+Entrepreneurs for a low carbon world: How environmental knowledge and policy
+shape the creation and financing of green startups. Research Policy, 49(6), 103988.
+
+19
+https://doi.org/10.1016/j.respol.2020.103988
+
+Colombo, M. G., Fisch, C., Momtaz, P. P., & Vismara, S., 2022. The CEO beauty
+premium: Founder CEO attractiveness and firm valuation in initial coin offerings.
+Strategic Entrepreneurship Journal, 16(3), 491 — 521.
+https://doi.org/10.1002/sej.1417
+
+Corbet, S., Hou, Y., Hu, Y., & Oxley, L., 2021. The danger of cryptocurrency pump-
+and-dumps: Analysing the development of research & regulation. Batten-Corbet-
+Lucey Handbooks in Alternative Investments, 2, 187-197.
+https://doi.org/10.1515/9783110718485-015
+
+Cumming, D. J., Martinez-Salgueiro, A., Reardon, R. S., Sewaid, A., Robert, -,
+Reardon, S., Sewaid, A., Reardon, R. S., & Cumming, D. J., 2021. COVID-19
+bust, policy response, and rebound: equity crowdfunding and P2P versus banks.
+Journal of Technology Transfer, 47(6), 1825-1846.
+https://doi.org/10.1007/s10961-021-09899-6
+
+Cumming, D., Meoli, M., & Vismara, S., 2019. Does equity crowdfunding democratize
+entrepreneurial finance? Small Business Economics.
+https://doi.org/10.1007/s11187-019-00188-z
+
+Cumming, D., Rui, O., & Wu, Y., 2016. Political instability, access to private debt, and
+innovation investment in China. Emerging Markets Review, 29, 68-81.
+https://doi.org/10.1016/J EMEMAR.2016.08.013
+
+de Andrés, P., Arroyo, D., Correia, R., & Rezola, A., 2022. Challenges of the market for
+initial coin offerings. /nternational Review of Financial Analysis, 79, 101966.
+https://doi.org/10.1016/J. IRFA.2021.101966
+
+De Vries, A., 2023. Cryptocurrencies on the road to sustainability: Ethereum paving the
+way for Bitcoin. Patterns, 4(1), 100633.
+https://do1.org/10.1016/j.patter.2022.100633
+
+Dempere, J. M., & Pauceanu, A. M., 2022. The impact of economic-related freedoms
+
+on the national entrepreneurial activity. Journal of Innovation and
+Entrepreneurship, 11(1), 1-20. https://doi.org/10.1186/s1373 1-022-00237-0
+
+Dhaliwal, D. S., Radhakrishnan, S., Tsang, A., & Yang, Y. G., 2012. Nonfinancial
+disclosure and analyst forecast accuracy: International evidence on corporate social
+responsibility disclosure. Accounting Review, §7(3), 723-759.
+https://doi.org/10.2308/accr-10218
+
+Duong, H. N., Goyal, A., Kallinterakis, V., & Veeraraghavan, M., 2022. Democracy
+and the pricing of initial public offerings around the world. Journal of Financial
+Economics, 145(1), 322-341. https://doi.org/10.1016/J JFINECO.2021.07.010
+
+Fisch, C., 2019). Initial coin offerings (ICOs) to finance new ventures: An exploratory
+study. Journal of Business Venturing, 34(1), 1-22.
+https://doi.org/10.1016/j.jbusvent.2018.09.007
+
+Fisch, C., Masiak, C., Vismara, S., & Block, J., 2021). Motives and profiles of ICO
+investors. Journal of Business Research, 125, 564-576.
+https://doi.org/10.1016/j.jbusres.2019.07.036
+
+Fisch, C., Meoli, M., & Vismara, S., 2022. Does blockchain technology democratize
+
+20
+entrepreneurial finance? An empirical comparison of ICOs, venture capital, and
+REITs. Economics of Innovation and New Technology, 31(1—2), 70 — 89.
+https://doi.org/10.1080/10438599.2020. 1843991
+
+Frost, J., Gambacorta, L., Huang, Y., Shin, H. S., & Zbinden, P., 2019). Big Tech and
+the Changing Structure of Financial Intermediation. Economic Policy, 34(100),
+761-799. https://doi.org/10.1093/EPOLIC/EIAA003
+
+Fuchs, J., & Momtaz, P. P., 2024. Token Governance in Initial Coin Offerings:
+Implications of Token Retention and Resale Restrictions for ICO Success. Small
+Business Economics. https://doi.org/10.1007/s11187-024-00945-9
+
+Fung, D. W. H., Lee, W. Y., Yeh, J. J. H., & Yuen, F. L., 2020. Friend or foe: The
+divergent effects of FinTech on financial stability. Emerging Markets Review, 45,
+100727. https://doi.org/10.1016/J EMEMAR.2020.100727
+
+Gan, J. R., Tsoukalas, G., & Netessine, S., 2023. Decentralized Platforms: Governance,
+Tokenomics, and ICO Design. Management Science, 69(11), 6667 — 6683.
+https://doi.org/10.1287/mnsc.202 1.02076
+
+Gan, J., Tsoukalas, G., & Netessine, S., 2021. Initial coin offerings, speculation, and
+asset tokenization. Management Science, 67(2), 914-931.
+https://doi.org/10.1287/mnsc.2020.3796
+
+Giudici, G., & Adhami, S., 2019. The Impact of Governance Signals on ICO
+Fundraising Success. Economia e Politica Industriale, 46(2), 283-312.
+https://doi.org/10.1007/s40812-019-00118-w
+
+Goetz, M. R., 2018. Competition and bank stability. Journal of Financial
+Intermediation, 35, 57—69. https://doi.org/10.1016/J JFI.2017.06.001
+
+Guzman, A., Pinto-Gutiérrez, C., & Trujillo, M.-A. A., 2020. Attention to Global
+Warming and the Success of Environmental Initial Coin Offerings: Empirical
+Evidence. Empirical Evidence. Sustainability, 12(23), 98(23), 9885.
+https://doi.org/10.3390/sul12239885
+
+Haddad, C., & Hornuf, L., 2019. The Emergence of the Global Fintech Market:
+Economic and Technological Determinants. Small Business Economics, 53(1), 81—
+105. https://do1.org/10.1007/s11187-018-9991-x
+
+Hahn, C., & Wilkens, R., 2019. ICO vs. IPO — Prospektrechtliche Anforderungen bei
+Equity Token Offerings. Zeitschrift Fiir Bankrecht Und Bankwirtschaft, 31(1), 10—
+26. https://doi.org/10.15375/zbb-2019-0104
+
+Hornuf, L., Klus, M. F., Lohwasser, T. S., & Schwienbacher, A., 2021. How do banks
+interact with fintech startups? Small Business Economics, 57(3), 1505-1526.
+https://doi.org/10.1007/s11187-020-00359-3
+
+Howell, S. T., Niessner, M., & Yermack, D., 2020. Initial coin offerings: Financing
+growth with cryptocurrency token sales. In Review of Financial Studies (Vol. 33,
+Issue 9, pp. 3925-3974. https://do1.org/10.1093/rfs/hhz131
+
+Huang, W., Meoli, M., & Vismara, S., 2020. The geography of initial coin offerings.
+Small Business Economics, 55(1), 77 — 102. https://doi.org/10.1007/s11187-019-
+00135-y
+
+21
+Huang, W., Vismara, S., & Wei, X., 2022. Confidence and capital raising. Journal of
+Corporate Finance, 77(January 2021), 101900.
+https://doi.org/10.1016/j.jcorpfin.2021.101900
+
+Husted, B. W., Milton de Sousa-Filho, J., & Sousa-Filho, J. M. de., 2017. The impact of
+sustainability governance, country stakeholder orientation, and country risk on
+environmental, social, and governance performance. Journal of Cleaner
+Production, 155, 93-102. https://doi.org/10.1016/J. JCLEPRO.2016.10.025
+
+Joshipura, M., Khoury, R. El, & Alshater, M. M., 2025. Open-Access ICOs
+Conceptualised: A Scholarly Review of an Entrepreneurial Finance Innovation.
+Financial Innovation, Volume 1I1,. https://doi.org/10.1186/s40854-024-0072 1-4
+
+Khan, Z., Ali, S., Dong, K., & Li, R. Y. M., 2021. How does fiscal decentralization
+affect CO2 emissions? The roles of institutions and human capital. Energy
+Economics, 94, 105060. https://doi.org/10.1016/J.ENECO.2020.105060
+
+King, R. G., & Levine, R., 1993. Finance, entrepreneurship and growth. Journal of
+Monetary Economics, 32(3), 513-542. https://doi.org/10.1016/0304-
+3932(93)90028-E
+
+Kotiloglu, S., & Ometto, M. P., 2024. An exploratory look at the role of ownership in
+initial coin offerings (ICO): Different audiences and ICO success. Journal of
+Business Venturing Insights, 21. https://doi.org/10.1016/}.jbv1.2023.e00438
+
+Kshetri, N., 2023. The nature and sources of international variation in formal
+institutions related to initial coin offerings: preliminary findings and a research
+agenda. Financial Innovation, 9(1. https://doi.org/10.1186/s40854-022-00405-x
+
+Kukk, M.-L., & Laidroo, L., 2020. Institutional Drivers of Crowdfunding Volumes.
+Journal of Risk and Financial Management, 13(12), 326.
+https://doi.org/10.3390/jrfm13 120326
+
+Law, S. H., Lee, W. C., & Singh, N., 2018. Revisiting the finance-innovation nexus:
+Evidence from a non-linear approach. Journal of Innovation and Knowledge, 3(3),
+143-153. https://doi.org/10.1016/).jik.2017.02.001
+
+Lehmann, E. E., Vismara, S., Stefano Paleari, B., Enrico Santarelli, B., Silvio Vismara,
+B., Paleari, S., Santarelli, E., & Vismara, S., 2018. Editorial note : special issue on
+comparative entrepreneurship. Eurasian Business Review, 8(1), 33-35.
+https://doi.org/10.1007/s4082 1-017-0097-1
+
+Lyandres, E., Palazzo, B., & Rabetti, D., 2022. Initial Coin Offering (ICO) Success and
+Post-ICO Performance. Management Science, 68(12), 86.
+https://doi.org/10.1287/MNSC.2022.4312
+
+Mahmood, Y., Ahmad, M., Rizwan, F., & Rashid, A., 2019. Do banking sector
+concentration, banking sector development and equity market development
+influence firms’ financial flexibility? Evidence from Pakistan. South Asian Journal
+of Business Studies, 91), 115-129. https://doi.org/10.1108/SAJBS-01-2019-0009
+
+Mansouri, S., & Momtaz, P. P., 2022. Financing sustainable entrepreneurship: ESG
+measurement, valuation, and performance. Journal of Business Venturing, 37(6),
+106258. https://doi.org/10.1016/j.jbusvent.2022.106258
+
+Muganyi, T., Yan, L., Yin, Y., Sun, H., Gong, X., & Taghizadeh-Hesary, F., 2022.
+
+22
+Fintech, regtech, and financial development: evidence from China. Financial
+Innovation, 8(1), 1-20. https://doi.org/10.1186/S40854-02 1-003 13-6/TABLES/13
+
+Murinde, V., Rizopoulos, E., & Zachariadis, M., 2022. The impact of the FinTech
+revolution on the future of banking: Opportunities and risks. International Review
+of Financial Analysis, § 1(March), 102103.
+https://doi.org/10.1016/j.irfa.2022.102103
+
+North, D. C., 1990. Institutions, Institutional Change and Economic Performance.
+Cambridge University Press.
+
+Oetzel, J. M., Bettis, R. A., & Zenner, M., 2001. Country Risk Measures: How Risky
+Are They? Journal of World Business, 36(2), 128-145.
+https://doi.org/10.1016/S1090-95 16(01)00049-9
+
+Ofir, M., & Sadeh, I., 2020. ICO vs. IPO: Empirical findings, information asymmetry,
+and the appropriate regulatory framework. Vand. J. Transnat'l L., 53, 525.
+
+Ozili, P. K., 2022. Bank non-performing loans in the fintech era. International Journal
+of Financial Innovation in Banking, 3(2), 95.
+https://doi.org/10.1504/1fib.2022.124197
+
+Porter, M. E., & Van Der Linde, C., 1995. American Economic Association Toward a
+New Conception of the Environment-Competitiveness Relationship. Source: The
+Journal of Economic Perspectives, (4), 97-118.
+http://www .jstor.org/stable/2 138392
+
+Puschmann, T., Hoffmann, C. H., & Khmarskyi, V., 2020. How Green FinTech Can
+Alleviate the Impact of Climate Change—The Case of Switzerland. Sustainability
+2020, Vol. 12, Page 10691, 12(24), 10691. https://doi.org/10.3390/su122410691
+
+R. Edward, F., 2010. Strategic Management A Stakeholder Approach. Strategic
+Management: A Stakeholder Approach, \—-82.
+https://books.google.com/books/about/Strategic_Management.html?hl=pt-
+PT&id=NpmA._ qEiOpkC
+
+Raghupathi, V., & Raghupathi, W., 2019. Exploring science-and-technology-led
+innovation: a cross-country study. Journal of Innovation and Entrepreneurship.
+https://doi.org/10.1186/s137310180097
+
+Rasivisuth, P., Fiaschetti, M., & Medda, F., 2024. An investigation of sentiment
+analysis of information disclosure during Initial Coin Offering (ICO) on the token
+
+return. [International Review of Financial Analysis, 95, 103437.
+https://doi.org/10.1016/j.1rfa.2024. 103437
+
+Santoso, W., Yusgiantoro, I., Soedarmono, W., & Prasetyantoko, A., 2021. The bright
+side of market power in Asian banking: Implications of bank capitalization and
+
+financial freedom. Research in International Business and Finance, 56.
+https://doi.org/10.1016/J.RIBAF.2020.101358
+
+Schuetz, S., & Venkatesh, V., 2020. Blockchain Adoption and Financial Inclusion in
+India: Research Opportunities. /nternational Journal of Information Management,
+52, 101936. https://doi.org/10.1016/J ISINFOMGT.2019.04.009
+
+Sharma, U., Gupta, A., & Gupta, S. K., 2024. The pertinence of incorporating ESG
+ratings to make investment decisions: a quantitative analysis using machine
+
+23
+learning. Journal of Sustainable Finance & Investment, 14(1), 184-198.
+https://do1.org/10.1080/20430795.2021.2013151
+
+Shrestha, P., Arslan-Ayaydin, O., Thewissen, J., & Torsin, W., 2021. Institutions,
+regulations and initial coin offerings: An international perspective. /nternational
+Review of Economics and Finance, 72, 102 — 120.
+https://doi.org/10.1016/j.1ref.2020.10.014
+
+Son, T. H., Cong, H., Khanh, G., Nguyen, &, Liem, T., & Liem, N. T., 2020. Credit
+information sharing, corruption and financial development: International evidence.
+
+Http://Www.Editorialmanager.Com/Cogentbusiness, 7(1).
+https://doi.org/10.1080/23311975.2020.1851856
+
+Spence, M., 1973. Job market signalling. Quarterly Journal of Economics, 87(3), 355-
+374. https://do1.org/10.2307/1882010
+
+Sun, X., Feng, Q., & Li, J., 2021. Understanding country risk assessment: a historical
+review. Https://Doi.Org/10.1080/00036846.2021.1899120, 53(37), 4329-4341.
+https://doi.org/10.1080/00036846.2021.1899120
+
+Tao, Z., Peng, B., & Ma, L., 2023. Optimal initial coin offering under speculative token
+trading. European Journal of Operational Research, 306(2), 632-644.
+https://doi.org/10.1016/j.ejor.2022.07.023
+
+Vismara, S., 2019. Sustainability in Equity Crowdfunding. Technological Forecasting
+and Social Change, 141(July 2018), 1-37.
+https://doi.org/10.1016/j.techfore.2018.07.014
+
+Vithessonthi, C., 2016. Deflation, bank credit growth, and non-performing loans:
+Evidence from Japan. [International Review of Financial Analysis, 45, 295-305.
+https://doi.org/10.1016/j.1rfa.2016.04.003
+
+Wats, S., Joshi, M., & Singh, S., 2024. Initial coin offerings: current trends and future
+research directions. Quality and Quantity, 58(2), 1361-1387.
+https://doi.org/10.1007/s11135-023-01701-z
+
+Xia, F., Thewissen, J., Huang, W., & Yan, S., 2024. Founder-CEO Extraversion and
+Sustainability Orientation in Initial Coin Offerings. Entrepreneurship: Theory and
+Practice, 48(4), 941-980. https://doi.org/10.1177/1042258723 1211012
+
+Xiao, Z., Cui, S., Xiang, L., Liu, P. J., & Zhang, H., 2023. The environmental cost of
+cryptocurrency: Assessing carbon emissions from bitcoin mining in China. Journal
+of Digital Economy, 2(August), 119-136.
+https://do1.org/10.1016/j.jdec.2023.11.001
+
+Yusuf, S., 2008. Intermediating knowledge exchange between universities and
+businesses. Research Policy, 37(8), 1167-1174.
+https://doi.org/10.1016/J. RESPOL.2008.04.011
+
+Zhao, R., Hou, W., Kumar, V., & Kumar, A., 2023. Signalling effects of doing good in
+global ICO markets. Journal of Business Research, 168, 114224.
+https://doi.org/10.1016/j.jbusres.2023.114224
+
+24
+Declaration of interests
+
+The authors declare that they have no known competing financial interests or personal
+relationships that could have appeared to influence the work reported in this paper.
+
+The author Click here to enter your name is Choose an item for Click here to enter the
+
+journal’s name and was not involved in the editorial review or the decision to publish this
+article.
+
+L|The authors declare the following financial interests (e.g., any funding for the research
+
+project)/personal relationships (e.g., the author is an employee of a profitable company) which
+may be considered as potential competing interests:
+
+Click here to enter your full declaration
+
+25

@@ -1,0 +1,1786 @@
+3. The rise and evolution of Initial Coin
+Offerings: From genesis to now
+
+INTRODUCTION
+
+In this chapter, we will systematically explore the development and evolution
+of Initial Coin Offerings (ICOs) as a primary method for raising capital within
+the blockchain and cryptocurrency ecosystem. Our discussion will begin with
+an overview of the early ICO campaigns, highlighting the characteristics
+that made them appealing to both startups and investors. We will analyse the
+factors that contributed to the rapid growth of this unregulated market, result-
+ing in a surge of projects and capital inflow.
+
+As the ICO market grew, concerns about fraud, investor protection, and
+market manipulation became increasingly prevalent. The response of govern-
+ments and financial authorities around the world, which led to the introduction
+of strict regulations and guidelines to govern ICOs, significantly impacted the
+ICO landscape, causing a decline in the popularity of ICOs as a fundraising
+method and the emergence of alternative fundraising models, such as Security
+Token Offerings (STOs) and Initial Exchange Offerings (IEOs). We will
+discuss the key differences between these new models and ICOs, as well as the
+benefits they offer to both projects and investors. Our analysis will delve into
+how these alternatives have shaped the industry, leading to a shift in focus from
+unregulated token sales to more compliant and secure fundraising methods.
+
+Furthermore, we will explore the rise of Decentralized Finance (DeF1) and
+Non-Fungible Tokens (NFTs) as innovative developments within the block-
+chain and cryptocurrency space. We will discuss the underlying concepts,
+unique features, and the potential use cases of DeFi and NFTs that have cap-
+tured the interest of both the public and the industry.
+
+INTRODUCTION TO [COs
+
+Although Bitcoin, the first blockchain, was a revolutionary idea when it was
+introduced in 2009, by 2012, it became clear that it had some deficiencies that
+limited its potential for broader applications and use cases. As awareness of
+these shortcomings grew, the search for ways to address them and expand the
+
+33
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+34 Understanding initial coin offerings
+
+capabilities of blockchain technology gained momentum. This led to the devel-
+opment of projects like coloured coins and, eventually, Mastercoin (now Omni
+Layer), and later Ethereum, which introduced new features and functionalities
+to overcome the limitations of the Bitcoin blockchain.
+
+Funding through Blockchain
+
+Mastercoin, now known as Omni Layer, was the first project to conduct an
+ICO as a fundraising method in 2013. The ICO allowed investors to purchase
+Mastercoin tokens in exchange for Bitcoin. While the concept of receiving
+funding for partial ownership of the company (equity financing), bonds, or
+loan contracts (debt financing) has been a traditional way of raising funds
+in the financial world, Mastercoin introduced a new approach to fundraising
+within the blockchain and cryptocurrency space. Investors in the Mastercoin
+ICO exchanged their bitcoins for newly issued tokens, which could be used
+within the Mastercoin ecosystem for various purposes, such as participating
+in decentralized exchanges, token creation, and other features provided by the
+platform. These tokens were not legally recognized as shares or debt instru-
+ments, or any other financial instrument that existed before in the conventional
+finance space.
+
+Table 3.1 enumerates the significant advantages that the Omni Layer proto-
+col introduced, compared to the original Bitcoin blockchain and coloured coins
+projects developed before 2013. It is evident that the Omni Layer protocol
+was considerably more advanced, boasting superior features compared to its
+predecessors.
+
+Table 3.1 Characteristics of alternative early blockchain protocols
+Bitcoin Coloured Coins Omni Layer
+Functionality Primarily a digital Mostly asset Versatile financial assets
+currency with limited representation with no and derivatives
+scripting language standard to encode or
+
+manage tokens
+Scalability Limited due to its block Limited due to operating Quicker, more
+size and block time on Bitcoin blockchain cost-effective blockchain
+transactions via
+
+meta-protocol
+
+Customization Limited — Limited due to the lack of Custom tokens with
+implementation of layers — standardized protocol versatile functionality
+(Lightning and Liquid
+networks)
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 35
+
+Bitcoin Coloured Coins Omni Layer
+
+Smart contracts Bitcoin Script is not Limited — reliance on Basic capabilities but no
+
+(SCs) Turing-complete — no Bitcoin script language support for advanced SCs
+support
+
+Protocol Limited Limited by Bitcoin High
+
+extensibility blockchain capabilities
+
+Decentralized No No Possible to implement
+
+exchange
+
+Asset issuance and No Limited High
+
+tokenization
+
+Crowdfunding No Limited Possible to implement
+
+Financial No No High
+
+engineering
+
+Definition and Concept
+
+In essence, an ICO is a fundraising mechanism where a project collects funds
+in exchange for newly created tokens or coins that represent an integral part
+of the developing project. This can be compared to a loan or a contract for
+a loan, as well as a money contribution in exchange for an equity stake, both of
+which allow investors to participate in future cash flows. Tokens issued in an
+ICO represent a digital asset that is built on blockchain technology. They can
+serve a variety of functions within the startup’s ecosystem, such as providing
+access to products or services, enabling voting nghts, or acting as a medium of
+exchange. The value of tokens is often tied to the success of the project, with
+their price expected to rise as the project develops and gains traction. However,
+tokens do not typically grant direct ownership rights or claims on a startup’s
+assets or profits.
+
+To gain a deeper understanding of tokens as a financial instrument, it can
+be insightful to draw comparisons with securitization, a significant financial
+innovation from the previous century. The securitization phenomenon shares
+some similarities with ICOs in that they both involve transforming an illiquid
+asset or investment opportunity into a more liquid, tradable, financial instru-
+ment. In securitization, assets such as mortgages and loans are pooled together
+and repackaged into tradable securities, which can then be sold to investors
+(Tavakoli 2008). This process allows investors to gain exposure to a diversi-
+fied portfolio of assets and cash flows, while also providing the originators of
+those assets with access to new sources of funding.
+
+Similarly, [COs enable startups and projects to raise funds by issuing tokens
+or coins that represent a stake in the project’s future development and success.
+These tokens can be bought, sold, and traded, providing investors with a liquid
+
+Dmitri Boreiko - 9781803921587
+
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+
+via Universiteit Leiden / LUMC
+36 Understanding initial coin offerings
+
+and accessible way to invest in the project. Like securitized assets, ICO tokens
+also give investors the opportunity to participate in the project’s future cash
+flows and profits.
+
+Shares, on the other hand, represent equity ownership in a company. By
+purchasing shares, investors become shareholders and acquire a proportional
+claim on the company’s assets and future earnings. Shareholders may receive
+dividends as a portion of the company’s profits, and they also possess voting
+rights, allowing them to influence the company’s decisions and operations.
+Shares provide a more direct link between the investor and the startup’s finan-
+cial performance.
+
+While both tokens and shares provide benefits to their holders, tokens are
+generally more versatile and flexible in their functions. However, they do
+not offer the same level of direct ownership, control, and claim on assets and
+profits that shares provide. Additionally, the regulatory environment sur-
+rounding tokens 1s often less established than for shares, which are subject to
+well-defined securities laws and regulations.
+
+Nevertheless, tokens represent an innovative class of financial instruments
+that share certain similarities with traditional ones like shares, bonds, and
+options, but are built on digital principles, specifically blockchain technology.
+These digital assets leverage the decentralized, transparent, and secure nature
+of blockchain networks to offer new functionalities and investment oppor-
+tunities. Like shares, tokens can represent a stake in a project or company,
+granting holders certain rights or benefits. However, they also possess unique
+features such as utility within a platform or ecosystem, serving as a medium of
+exchange or access to specific services. In this sense, tokens have expanded the
+scope of financial instruments by bridging traditional finance with the digital
+world, creating a new landscape for investment and innovation.
+
+The First ICOs: Pioneers and Innovators
+
+Mastercoin (Omn1) had a successful token sale in 2013, becoming the first ICO
+in the cryptocurrency space. As a new protocol layer (also known as Bitcoin
+2.0), 1t was designed to allow users to generate new smart contracts within the
+Bitcoin setup. The founding team created a Bitcoin address where participants
+sent their Bitcoins and received Mastercoin tokens in return. The dedicated
+thread on the Bitcointalk.org portal served as the only advertisement channel.
+The contributors included the project creator and numerous other individuals,
+as well as BitAngels (bitangels.network, 2013), the first investor network and
+incubator created to invest exclusively in cryptocurrency startups. The project
+managed to raise almost 4740 BTC, which generated more than 0.56 million
+Mastercoins distributed to users.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 37
+
+After the crowdsale, Mastercoin was initially traded on a dedicated website
+before being listed on various cryptocurrency exchanges, gaining traction
+within the market. The funds collected were primarily used for development,
+promotion, and expanding the project’s ecosystem. However, some con-
+troversy surrounding the project’s strategy, the weakening of the founders’
+efforts, and the creation of a competing network called Counterparty, dealt
+a blow to the project’s popularity. Upon its emergence, Counterparty instantly
+captured the market, leaving Mastercoin behind. Even after rebranding as
+Omni, the project never managed to recapture its leading position.
+
+Nevertheless, the legacy of the first ICO project should not be underesti-
+mated: the Omni platform hosted ambitious projects like the decentralized
+record-keeping network Factom, decentralized internet provider MaidSafe,
+and ultimately, the currency-backed token project Tether.' Tether (tether.to,
+2014) is a blockchain-enabled platform designed to facilitate the use of fiat
+currencies in a digital manner. As its value was pegged to the US dollar, this
+token was called a stablecoin, and as of April 2023, it ranks as the third-largest
+cryptocurrency with a market cap in excess of $82 billion.
+
+The first successful Mastercoin crowdsale was followed by the other pro-
+jects that raised money in a similar fashion. These first ICOs (before Ethereum)
+shared some common characteristics. They were innovative projects aiming to
+expand the possibilities within the blockchain and cryptocurrency space, and
+they primarily used Bitcoin as a means of raising funds. These early ICOs were
+conducted in a more informal and decentralized manner compared to the later,
+more established offerings.
+
+However, there were some differences among these initial ICOs as well.
+While Mastercoin aimed to create a platform for issuing custom tokens on top
+of the Bitcoin blockchain, other projects had their unique goals and use cases.
+For example, projects like Counterparty and MaidSafe focused on creating
+decentralized financial platforms and secure, decentralized internet services,
+respectively. Table 3.2 presents a chronological list of the first ICOs that took
+place prior to Ethereum, along with their respective statistics.
+
+According to an extensive data search on the internet, there were 11 token
+sales done in the first year following the first ICO. Not one of these fundraisers
+was referred to as an ICO by its founder, instead, the majority of token sales
+were termed as either donation or crowdsale. These projects sought to raise
+funds to develop their blockchain-based platforms or introduce layers on
+existing Bitcoin ones, create new features and applications, and promote the
+adoption of their respective digital currencies and ecosystems. Indeed, projects
+like Omni, Counterparty, NEM, and Bitshares were all competing to create
+new ecosystems that would attract users to develop their ideas based on the
+toolkits provided. Counterparty protocol (counterparty.io), created in 2013,
+was especially successful in building a decentralized financial platform on
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+38 Understanding initial coin offerings
+
+top of the Bitcoin blockchain, allowing users to create and trade digital assets,
+execute smart contracts, and perform various other functions. Several ICOs
+prior to Ethereum issued their tokens on Counterparty platform and continued
+to do so for several years even post-Ethereum.
+
+NXT (www.jelurida.com/nxt) and Bitshares (bitshares.github.10) projects,
+both originating in 2013, had their respective crowdsales shortly after that
+of Omni. These were the first ventures aimed to develop new blockchain
+platforms from scratch to address the limitations of the Bitcoin blockchain,
+such as transaction speed and scalability, while providing a more efficient and
+flexible infrastructure for its ecosystem. For example, NXT aimed to create
+amore scalable and versatile blockchain, introducing features like asset issu-
+ance, a decentralized marketplace, and a messaging system. Bitshares, in turn,
+developed a decentralized exchange (DEX) platform to trade cryptocurrencies
+and other digital assets without relying on centralized intermediaries. Bitshares
+first introduced the concept of the delegated proof-of-stake (DPoS) consensus
+mechanism, which has been adopted by several other blockchain projects since
+then.
+
+Among the first ICOs was an interesting example of the American singer,
+Tatiana Moroz, who launched a campaign to raise funds by issuing in return
+the Tatiana Coin on Counterparty blockchain. Even though the project failed to
+raise the required sum (only $10 000 were raised, or 40 per cent of the sought
+funds), nor did it gain widespread adoption or create a significant impact on
+the broader cryptocurrency market, it remains the first example of how block-
+chain technology was leveraged to support artists and foster direct connections
+between creators and their fans.
+
+Even though the initial ICO campaigns may seem trivial, amateurish, and
+low scale by later ICO standards, they showcased a variety of techniques and
+methods such as price determination, auction types, coin inflation, publishing
+of White papers, and more,” which laid the foundation for the evolution and
+refinement of the forthcoming ICO landscape. Moreover, in the absence of
+large marketing campaigns and involvement of financial intermediaries, the
+projects managed to attract enough investors (from 100-20 000) and raise
+non-trivial sums of money (up to several million US dollars in fiat equivalent).
+
+ICO ACTIVITY
+
+Looking back at the ICO activity from 2013, we see that it hit its peak in 2017
+and 2018 when thousands of projects worldwide took this route to raise funds
+in the absence of unified regulatory response. The number of ICOs went down
+considerably from the second half of 2018, and the pure ICO model had virtu-
+ally disappeared by 2021, giving way to regulatory-compliant models such as
+STOs, alongside DeF1 projects and IEOs.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+39
+
+The rise and evolution of initial coin offerings
+
+(6107) OMo10g -a2.1n0g
+‘p Joidey. Ul UDATS Oe SONSTIOPOKILYO OD] SHOLIVA JO sTIeJOp SOP] ‘(XVUT) OD] OY} 0} JOU JOpuNo;y
+oy) Aq 198 Spuny JO JUN] OY) poyowas JO ‘(soA) JYGNOS spunz oy) poster “(OU) Spun; JYSNOS OY) SSILI 0} POTIE] UTIEdUILD OY] JI SOJVOIPUL UUIN]OS ssod9Ng -sajony
+
+sod 676 61h 9 uwouyun sod vsn Ayediayunosd qespmolo =o py -3nv WOFeTd aBvIoys pnoys pezipenusseq] {101
+ways As
+sod L98 06L 006 sod vsn Ayediayunosd a[eSpMOIO rine ULIRMS
+UONRIUNUIWIODS puR d8KIO}S POZITRIUIIECT
+ou 000 OL uMouyun sod vsn Ayediayunosd uojeuop rine Aguatmso0yd Ad JsHIVy UlO* Une,
+SOV
+sof OLB PELE 000 07 sod vsn UMO —- BUISIeIpUNT rine UleYYIoTG B UO I[INg asuLYyoXa pazipeUasac]
+sorwysved
+xeul €6199h  UMoUyUN ou uMoUyuN UMO Odl rine uojjeyd (ddecq) uoneorydde pazipenuesac{ nda
+sod €6S LYl Pel ou uMoUyUN LXN Odl-aid pf -ARy Wd}SAS BBvIO}S POTS poziTeyUssac] spunyeisg
+sauao eyep saovida yeu) YIOMIOU
+xeul 000 000 8 OSO0T sod pia) ee) g[espmolo yp [-idy ULODEFeS PIPL
+SUOTROTUNTIUIOS puR aBRIO}s LEP pozITeyUsseC]
+surellopqns pur ‘soovdsoureu ‘sjasse
+xeul SVT 8E OrLe ou ueder umo — Suisieipuny =p [-Ga] WAN
+Jo UoTyeaID oy) SUIMOTIe Woe Urey yso[_
+suoneordde [erouvury Jaad-0j-1aed Ioj smoyye
+sof 90F PSL I OLOE sod Vsn urls suming =p 1-qaud : Ayrediayuno)
+yey) Wojey]d pozipequasep ‘aomos-uadg
+dov[djayreul B
+sod OTL FI 66 ou uMoUyUN uUMOo uoneuop = ¢ [-AON pure “3ulj0A pozijequasap ‘sorouaLmo LXN
+Joyo Jo uoTeald Buryioddns unoyeTg
+SOLOUdLINS pue sjosse
+sod THE O19 Iss sod vsn Lticersl tal uoneuop = ¢ [-3nv TUWIQ
+ee , [USIP Woysnd SuIpey pue BuTvaIS OJ WIOFe] ,
+sn$ slapunoy
+‘poste. —- $.10) SO AUT jo se
+ssooong spuny JO ‘ON Ayyuepy =  Aayunog WAOFV[ —JTPSIT PoVD eq uondiiossq  s9ueu yd0fo1g
+
+poaload BuisipApunf uinaday] yy] adofag UNA SUBIDAUIDI COI
+
+CE AGEL
+
+Dmitri Boreiko - 9781803921587
+
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+
+via Universiteit Leiden / LUMC
+40 Understanding initial coin offerings
+
+Determining the exact number of ICOs that have occurred since 2013 1s chal-
+lenging for several reasons. Firstly, there was no reliable database that would
+track this activity, as is done in case of conventional financial deals such as
+venture capital investments (Crunchbase, Pitchbook), Initial Public Offerings
+(Refinitive, IPO Monitor), or mergers and acquisitions (FactSet Mergerstat,
+S&P Capital IQ). Secondly, the definition of what constitutes an ICO can vary.
+Some might consider only larger, public sales, while others might also count
+smaller, private token sales. Indeed, with Ethereum smart contract toolkit,
+the ease of creating, pitching, and running an ICO campaign for projects of
+any size 1s unparalleled. This toolkit allows even entrepreneurs with limited
+blockchain knowledge to create and distribute new tokens on its blockchain.
+Indeed, to deploy the smart contract for creating and selling new tokens takes
+very little time, and many services have promised to teach individuals how to
+run an ICO in as little as 5—20 minutes.*
+
+As aresult, at the height of ICO activity in 2017-2018, thousands of pro-
+jects worldwide launched their own token sales. Sometimes, these were run
+by development teams consisting of a single person with only a vague idea of
+their project’s viability. Often, they failed to raise any funds or managed to sell
+only a negligible number of tokens. In other instances, fraudsters deliberately
+published false information about the proposed project to collect funds in
+cryptocurrency and then disappear. Some projects sold their tokens and then
+abandoned development, leaving investors with worthless tokens of no value.
+
+Lastly, over the years, dozens of ICO tracking portals were launched.
+These included both large, well-known platforms and smaller, niche websites
+(Boreiko and Vidusso 2019). However, as the ICO frenzy died down, many
+of these platforms ceased their tracking activities or went out of business.
+Moreover, the majority of them simply published the general information
+about ICOs, compiled from company announcements or from cross-sources,
+rarely validating the data. As a result, the ICO lists were mostly incomplete,
+reported erroneous information, or provided data that could not be confirmed
+by other sources. This was reported by many researchers who attempted to
+study the ICO phenomenon. Some studies preferred to focus only on large,
+publicly visible projects that raised funds in excess of some considerable
+threshold (Fahlenbrach and Frattaroli 2021), to rely on one source of data of
+higher quality (Fisch 2019), or leverage blockchain data to validate the actual
+ICO funds collection (Boreiko and Risteski 2021).
+
+In order to look at the overall ICO activity across time, we have compiled
+several sources of data. First, we use the data from Boreiko and Risteski (2021)
+who studied ICOs from 2013 to 2017 and have constructed the most complete
+database of early ICOs. Second, we have obtained the database from Momtaz
+(2021), which contains a limited set of data for all potential ICOs announced
+between 2014 and 2021. Next, as of March 2023, we have found only two ICO
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 41
+
+portals (icodrops.com and Icomarks.com) that are still active and web-scraped
+the list of ICOs and funds collected. It must be stressed that after some screen-
+ing of the deals listed on these two portals, we have some doubts about the
+numbers reported. First, the funds raised data that could not be confirmed or
+validated by other sources. Second, these two databases do not distinguish
+ICOs from STOs, IEOs, or Initial Dex Offerings (IDOs, discussed later in the
+chapter).
+
+Table 3.3 reports basic statistics about the databases used in our study. As
+is obvious from the table, the reported figures differ wildly across the sources.
+Even though the total collected funds reported for the years 2014—2022 are
+similar (around $25 billion), the number of reported deals varies greatly across
+all sources. Whereas the Boreiko and Risteski (2021) database contains only
+the actual concluded fundraising campaigns, the other databases include all
+potential ICO announcements, and their data should be treated with caution.
+Indeed, exactly two-thirds of ICOs in Momtaz (2021) do not have information
+on the collected funds and for around 12 per cent of them, the database has no
+information on the campaign dates.
+
+Table 3.3 ICO databases statistics
+
+ICO databases Boreiko & Momtaz Icodrops Icomarks
+Risteski (2021) (2021) (2023) (2023)
+
+Coverage 2013-2017 2014-2021 2014-2022 2015-2022
+
+Funds collected, $m 6665 25 639 25 039 27 981
+
+Total number of ICOs 948 6415 1567 1996
+
+ICOs with missing dates 0 761 0 165
+
+ICOs with missing funds 361 4276 52 0
+
+Deals in 2017 852 813 189 422
+
+Deals in 2018 - 3090 265 1048
+
+Notes: The data includes all completed ICOs, STOs, and IEOs. [COs with missing dates display
+the number of ICOs with no information about the campaigns’ start and end dates. JCOs with
+missing funds reports the number of ICQOs that do not have the information about collected funds.
+
+Figures 3.1 and 3.2 illustrate the annual numbers of ICOs and total collected
+funds across time for all four databases. We can observe the peak of ICO
+activity in 2017 and in the first half of 2018, after which the numbers decline
+rapidly. Almost all deals reported for the subsequent years were either STOs
+or IEOs.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+42 Understanding initial coin offerings
+
+@ Boreiko (2019) @ Momtaz (2021) ™ Icodrops (2023) —Icomarks (2023)
+
+3090
+
+1234
+
+1048
+
+422
+463
+567
+
+265
+
+XN
+a)
+u
+a
+©
+2 > ot a) N
+~~ a aa) N
+roa) om nN a da Nn st N
+Nrttm™ Noa ° ° ° N on a coo N
+— a
+
+2013- 2015 2016 2017 2018 2019 2020 2021 2022
+
+Figure 3.1 ICO activity by year, number of deals
+
+@ Boreiko (2019) @ Momtaz (2021) MIcodrops (2023) —Icomarks (2023)
+
+15,374
+
+13,368
+
+10,222
+
+6,254
+6,395
+6,019
+
+2,911
+2,475
+
+2013-2015 2016 2017 2018 2019 2020 2021 2022
+Figure 3.2 ICO activity by year, funds collected in $m
+ICO STAGES
+
+The entrepreneurial literature identifies the typical stages that startup develop-
+ment might go through (Churchill and Lewis 1983, Harper 2003). These stages
+represent common progressions that many businesses experience as they grow
+and evolve in time, and a similar framework might also be applied to block-
+chain funding (Boreiko 2019). Looking back at the panorama of ICO activity,
+we observe the full cycle of stages typical for any startup-like phenomenon and
+can identify several distinct periods of development of ICOs.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 43
+
+The first ICOs were conceptualized in 2013 (Idea Stage), with the first
+campaigns running in 2014 (Seed Stage), followed by ICOs growing bigger
+and featuring the involvement of institutional investors in 2015—2016 (Startup
+Stage), rapidly growing internationally and facing the first regulatory obsta-
+cles or opposition in 2017 (Growth Stage), culminating in the middle of 2018
+(Established Stage), and quickly going into decline due to regulatory crack-
+down in 2019-2020 (Decline Stage). Since then, the industry has evolved, and
+other forms of fundraising such as STOs and IEOs have grown in popularity,
+along with DeFi projects, which we discuss briefly later in this chapter and
+provide an in-depth analysis later in the book.
+
+Table 3.4 outlines the stages of ICO evolution while providing some
+common features and peculiarities of each. The Idea and Seed Stages were
+already discussed above. The Startup Stage was characterized by ICOs gaining
+traction within the cryptocurrency and blockchain communities. More pro-
+jects started considering [COs as a viable fundraising mechanism. There was
+growth in the development of token standards, like ERC-20 on the Ethereum
+blockchain, which facilitated the process of launching an ICO. During the
+Startup Stage, ICOs started to gain significant momentum. A larger number
+of projects launched, and the amount of funds raised through ICOs began to
+increase dramatically. Regulation was still unclear or non-existent in many
+jurisdictions, leading to a kind of Wild West atmosphere.
+
+Table 3.4 ICO evolution stages
+
+Stage Period No.of Leading Prominent Stage Features
+IcOs ICO ICOs
+
+Bitcointalk.org forum announcements.
+
+Crypto-enthusiasts and projects’
+
+1. Idea/
+2013 2 Mastercoin NXT community as investors. No legal entity
+Concept . . 1.
+or compliance. First non-Bitcoin platform
+(NXT).
+More frequent usage of social media and
+novel marketing campaigns. Experiments
+with various token sale types. Projects
+Counterparty ; ;
+; "create independent blockchains platforms
+2. Seed 2014 10 Ethereum Maidsafecoin i
+; or use new ones developed. Limited
+Bitshares
+
+investor base and lack of infrastructure to
+tun the campaigns. First professionally
+organized ICO (Ethereum).
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+44 Understanding initial coin offerings
+Stage Period No.of Leading Prominent Stage Features
+IcOs ICO ICOs
+Fast growth of number of ICOs, total and
+average funds raised. Higher investment
+in marketing campaigns. Selection of
+Waves So
+2015- ; benevolent jurisdiction and attempts for
+3. Startup 84 The DAO — Iconomi ; ; ;
+2016 Lisk self-compliance using legal advice. The
+18
+term ‘ICO’ is used for the first time.
+Few VC-backed startups conducting
+crowdsales.
+Exclusion or limitations for investors from
+selected jurisdictions. Large investors
+; (whales) participation. Many tokens sales
+Binance . .
+800- . . raise unseen before funds in a very short
+4. Growth 2017 Filecoin Tezos ; j ; j
+850 time. Pioneering of SAFT sales. Chinese
+Bancor , _
+instigate complete ban on ICO activity.
+SEC guidance on ICOs as security
+offerings. Large-scale fraud activity.
+Legal debate about sold tokens’ nature.
+Increased regulators’ attention and
+comments. Increased participation of
+Telegram ; ae
+5. 1100- private and venture capital in private sales
+; 2018 EOS TaTaTu ; ;
+Established 2970 D before / instead of public small pre-sale
+ragon
+6 followed by several rounds of main token
+sales. Peak of ICO volumes in mid-2018.
+SEC enforcement actions on the rise.
+Disappearance of ICOs as successful
+fundraising method. Mostly private
+; 2019- — Avalance oo.
+6. Decline ~1700  Bitfinex sales to qualified investors. Subsequent
+2023 Algorand
+
+smaller-scale fundraising activity through
+STOs and IEOs.
+
+Note: The data for ICO volumes from 2018 to 2023 comes from various sources and is
+unconfirmed, thus only approximate.
+
+Idea and Seed Stages
+
+When Ethereum entered the scene with its ICO in 2014, it introduced several
+advancements that further differentiated it from the earlier ICOs discussed
+in previous sections. Ethereum aimed to create a blockchain platform that
+allowed developers to build and deploy decentralized applications (dApps)
+using smart contracts, a functionality not present in previous projects. It had
+a well-organized structure with the Ethereum Foundation, a Swiss non-profit
+organization, behind the project. Ethereum’s ICO also attracted interest and
+
+Dmitri Boreiko - 9781803921587
+
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 45
+
+investment from institutional investors, venture capitalists, and experienced
+players in the cryptocurrency and blockchain space. The ICO was supported
+by comprehensive documentation, including a White paper and detailed
+technical specifications, which set a new standard for ICO campaigns going
+forward.
+
+Ethereum’s ICO, which ended in August 2014, raised approximately 31 500
+Bitcoins from over 9000 investors ($18 million). This was one of the largest
+ICOs in the early years, successfully reaching the maximum cap with all 60
+million Ether (ETH) tokens sold to the public. Additionally, 12 million ETH
+were allocated to the Ethereum Foundation and early contributors to the
+project, bringing the total initial supply of ETH to 72 million. It was only The
+DAO ICO two years later that first collected more funds.
+
+However, it was not the size of the offering, the well-organized structure, or
+the publicity that made ETH stand out from all other projects. Ethereum signif-
+icantly contributed to the growth and popularity of ICOs by providing a power-
+ful and flexible platform that made it easier for projects to create and distribute
+tokens. One of the key features of Ethereum is its smart contract capabilities,
+which allow developers to create versatile token sales and post-service using
+the Solidity programming language. This made it much more accessible for
+projects to create custom and secure ICOs with ease. Even though some of the
+later ICOs used other platforms to run their fundraising campaigns and issue
+tokens, by the middle of 2017, virtually every new ICO used its platform. Even
+those earlier alternative-platform-based tokens eventually migrated to the
+Ethereum platform, given its superior flexibility. Ethereum actually freed the
+founders of new blockchain startups from investing 1n the creation of their own
+platforms and provided a cost-effective toolkit to create new tokens.
+
+Startup Stage
+
+This period featured 84 ICOs that raised above $3 million on average. The first
+campaign that utilized the Ethereum blockchain after its ICO was the Augur
+token sale in September 2015, which raised $5 million both in Bitcoin and
+ETH, and by the end of 2016, only a dozen of ICOs followed suit. The majority
+of ICOs either developed their own platforms or issued tokens on earlier devel-
+oped ones. Figure 3.3 illustrates that prior to becoming the number one token
+blockchain platform in 2017, Ethereum faced considerable competition from
+earlier platforms in this period, especially from concurrently developed alter-
+native blockchains (own platform in Figure 3.3) and the Waves project block-
+chain (waves.tech, 2016) that was developed in 2016 and had a market share
+of 8 per cent and 7 per cent of the ICO market in 2016 and 2017, respectively.
+
+In fact, Waves was developed as a blockchain platform that allowed for the
+easy creation of custom tokens, which could be used for a variety of purposes
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+46 Understanding initial coin offerings
+
+100%
+90%
+80% 25
+70%
+60% 5 286
+50%
+40%
+30%
+20%
+2 23
+10%
+21
+0% ——f——
+2013 2014 2015 2016 2017
+
+Mothers mBitshares Counterparty Own Waves Ethereum
+
+Notes: ‘Own platform’ stands for projects issuing tokens on their own, independently developed
+blockchain platforms. The numbers reported show the quantities of the projects issued on each
+platform.
+
+Figure 3.3 ICO tokens blockchain platform choice in 2013-2017, O3
+
+including ICOs. Many projects used the Waves standard to issue tokens
+because the blockchain was easy to use, fast, scalable, had low fees, and, more
+importantly, had a built-in DEX. In fact, the DEX feature was a significant
+advantage of the Waves platform, as it allowed for immediate liquidity and
+trading of any token pairs without the need for a third-party intermediary.
+We will see in the forthcoming chapters how DEXs have become an impor-
+tant part of the fundraising landscape in the blockchain and cryptocurrency
+space, particularly with the advent of Initial DEX Offerings (IDOs).* Still,
+Ethereum blockchain’s main feature of built-in smart contracts allowed for
+the creation of dApps and more complex token functionality. Coupled with
+a larger ecosystem with more developers, users, and dApps, and the developed
+ERC-20 Standard, which has become the industry standard for ICO tokens, the
+Ethereum blockchain has emerged as a winning blockchain platform.
+
+Despite not being in the top 100 coins by market capitalization as shown in
+Table 3.5, and trailing behind the top ten crypto tokens in terms of LinkedIn
+followers, Waves has managed to sustain its relevance over the years, thanks
+to a robust and engaged community. Even in 2023, the project continues to
+command a significant following on X (formerly known as Twitter), compa-
+rable to many higher-ranked coins. This enduring popularity attests to Waves’
+ability to captivate public interest and underscores the project’s resilience in
+a highly competitive market.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 47
+
+Table 3.5 Waves platform and top ten crypto tokens
+Token Ranking, X followers (000) Rank, X LinkedIn followers Rank,
+Coinmarketcap (000) LinkedIn
+
+Bitcoin 1 5700 2 214 3
+Ethereum 2 3000 4 16 8
+Tether 3 367 8 7 9
+BNB 4 10500 1 708 1
+USD Coin 5 148 10 79 5
+XRP 6 2600 5 320 2
+Cardano 7 1300 7 33 7
+Dogecoin 8 3700 3 1 10
+Solana 9 2200 6 75 6
+Polygon 10 70 11 142 4
+Waves 153 244 9 1 11
+
+Notes: Ranking data as of March 2023. Coinmarketcap ranking is by market capitalization of
+each token. Rank, X and Rank, LinkedIn stand for relative ranking by the number of followers
+among top ten tokens and Waves.
+
+At the startup stage, the majority of ICO projects required some form of
+formal user registration before allowing investment. Approximately 40 per
+cent sought legal advice and drafted purchase agreements that outlined risks
+and emphasized the unique nature of tokens, distinguishing them from con-
+ventional securities. Not all fundraising campaigns warned or excluded US
+investors from participating, and around 25 per cent of all ICOs originated
+in the USA, where regulators were largely overlooking token sales at the
+time. Precisely 25 per cent of ICOs explicitly chose a governing jurisdiction
+for token sales, with 30 per cent opting for Swiss law, 30 per cent for US or
+Canadian law, and the remainder predominantly choosing the laws of their
+teams’ countries of origin.
+
+As early as August 2016, some ICOs either warned or outright prohibited
+the participation of all US residents. The Elastic ICO was the first token sale
+(referred to as a donation) that clearly stated in its sales terms and conditions
+document: ‘By participating in our donation-based project support campaign,
+you attest that you are neither a corporation, an unincorporated association,
+nor a citizen/resident of, nor located in the USA (including any region under
+the sovereign jurisdiction of the federal government of the USA) or Canada,
+and neither a citizen/resident of, nor located in any jurisdiction where running
+this donation-based project support campaign as I do it, or participation in
+this donation-based project support campaign or the general use of Elastic’s
+website or software or Bitcoin itself, might be illegal.” This was followed by
+
+Dmitri Boreiko - 9781803921587
+
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+
+via Universiteit Leiden / LUMC
+48 Understanding initial coin offerings
+
+the Flashcoin ICO in September 2016; however, neither of the founding teams
+conducted Know-Your-Customer (K YC) checks.
+
+This stage also featured token sales that were structured with a pre-sale,
+followed by the main sale, and often involved venture capital (VC). In fact, it
+was the GetGems ICO in January 2015 that pre-sold approximately 15 per cent
+of its tokens in an invite-only round. This ICO also attracted VC funding from
+one of Israel’s leading VC firms, Magma Venture Partners (magmavc.com,
+established in 1999), marking their first foray into the crypto space. Overall,
+only about 10 per cent of ICOs reported attracting VC investors, but 20 per
+cent of ICOs were conducted with pre-sales.
+
+During this period, one-third of all ICOs successfully ran funding cam-
+paigns, raising the equivalent of millions of dollars, without publishing
+a formal White paper (which later became standard practice, much like issuing
+a prospectus in conventional IPOs). Most ICOs offered deep discounts (up to
+50 per cent) to early buyers to create an impression of high investor interest
+and maximize the campaign’s chances of success. Various distribution models
+were experimented with to allocate tokens to investors — including a Dutch
+auction in one instance — but the majority of these models set a cap on the
+accepted funds, either in terms of tokens or monetary value. This limit, later
+termed a hard cap in subsequent ICOs, was reached in seven [COs (around 8
+per cent of all sales). However, every eighth deal failed to collect funds above
+the declared minimum target (min cap).
+
+Nine startups chose an uncapped model, where the firms were prepared
+to accept unlimited funding from investors, issuing an uncapped number of
+tokens, limited only by demand. One of these was ‘The DAO’, a well-known
+uncapped ICO that eventually met a tragic end and was the first to attract
+significant regulatory attention. The DAO’s ICO was one of the largest in
+history, raising over $150 million in ETH at the time. However, The DAO is
+perhaps best known for its significant security vulnerability that was exploited
+in ahack shortly after the ICO, resulting in the theft of approximately a third of
+its funds. This event led to a hard fork in the Ethereum blockchain to recover
+the funds, creating what we now know as the Ethereum and Ethereum Classic
+(ETC) blockchains.
+
+Apart from The DAO and Waves token sales, several other prominent
+projects conducted their ICOs during this period and are worth mentioning.
+Iconomi (iconomi.com, established in 2016), a digital asset management
+platform, allows users to easily invest in various digital assets or combinations
+of digital assets, known as Digital Asset Arrays (DAAs). The platform aims
+to provide the infrastructure for the decentralized economy, enabling users to
+manage and invest their digital assets. Iconomi’s ICO took place in September
+2016, and it was one of the more successful ICOs of that year, raising over $10
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 49
+
+million. The project continues to be actively developed and attracted some VC
+funding in 2022.
+
+Another successful ICO was conducted by Lisk (lisk.com, established in
+2016), an open-source blockchain application platform written in JavaScript.
+Lisk bridges the gap between accessibility and web3 adoption. It allows devel-
+opers to create, distribute, and manage decentralized blockchain applications,
+thereby making blockchain technology more accessible with a focus on user
+experience and developer support. Lisk’s ICO took place in March 2016, and
+the project raised around 14 000 Bitcoin, which was worth approximately $6
+million at the time, attracting around 4000 investors.
+
+Growth Stage
+
+The year 2017 was a time of intense excitement and activity in the ICO market,
+but it was also a period when the inherent risks and emerging regulatory
+challenges associated with ICOs became increasingly evident. Bitcoin’s price
+reached an all-time high in December 2017, growing 20-fold from the start
+of the year, while Ethereum appreciated by 10 000 per cent. This had a ripple
+effect on the entire crypto market, including ICOs, leading to heightened
+media attention and increasing investment interest from outside the crypto
+community.
+
+During this period, the ICO phenomenon began to evolve into the form we
+recognize today. Initial efforts often involved modest advertising and bounty
+campaigns via social media to garner crowd attention, followed by small-scale
+fundraising initiatives known as pre-sales. These pre-sales targeted large
+investors, business angels, or VCs, who could acquire tokens at substantial
+discounts. The funds raised from these pre-sales were then used to intensify
+advertising efforts ahead of the main public sale, which often offered signifi-
+cant discounts to early participants.
+
+It became standard practice for startups to present their pitches in White
+papers, maintain active communication channels with the community through
+platforms like Slack, Discord, Telegram, or other blockchain forums, and
+release detailed information about fundraising and business development
+through blogs or specialized blockchain news websites. Tokens sold were
+often distributed automatically by smart contracts, either during the crowd-
+sale or immediately after, with issuers arranging for the tokens to be listed
+on various online crypto exchanges. During this period, companies began to
+invest substantial funds in attracting potential investors. This was achieved
+through a variety of means, including PR articles and press releases, partici-
+pation in hackathons or other blockchain events, and social media campaigns.
+Additionally, companies started to allocate tokens to active private promoters
+through what were known as bounty campaigns. Despite the increase in
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+50 Understanding initial coin offerings
+
+fraudulent activities during this time, the term ‘ICO’ did not carry a negative
+connotation.
+
+Having sensed an opportunity to raise funds quickly and cheaply, many
+startups (deploying blockchain or not) rushed to announce and run their token
+sales. More than 800 ICOs raised in excess of $6 billion in total during the
+year. The median ICO size grew to above $10 million, with eight ICOs raising
+more than $100 million. Around a quarter of all ICOs reached their hard cap
+targets, and only one in ten failed to raise the minimum required funds. Every
+fifth ICO was backed by VC investors, and their involvement in pre-sales often
+served as a certification of projects’ superior quality, attracting funds from
+retail investors in the main crowdsale.
+
+In this period, technology company Block.one, specializing in high-
+performance blockchain software, conducted a year-long ICO for EOS,
+starting in June 2017. This record-breaking campaign raised $4 billion over
+a continuous one-year campaign. Other prominent projects developed during
+this time included the Binance (binance.com, established 2017) ICO in July
+2017. Despite raising a modest $15 million, it later evolved into the world’s
+largest crypto exchange. The Binance Coin (BNB), issued during the ICO, cur-
+rently ranks third in terms of cryptocurrency market capitalization and serves
+multiple functions within the Binance platform, including offering reduced
+trading fees and facilitating participation in token sales, among other uses.
+
+Tezos (Tezos.com, established 2014) ran its ICO in July 2017 and raised
+about $232 million, one of the largest amounts at the time. Tezos is a decen-
+tralized, open-source blockchain network that can execute peer-to-peer trans-
+actions and serve as a platform for deploying smart contracts. Its unique aspect
+is an on-chain governance model where all stakeholders can participate in
+network upgrades. However, the project faced several legal and internal chal-
+lenges post-ICO, delaying the launch of its network.
+
+Lastly, Bancor (bancor.network, established 2017) held its ICO in June
+2017, raising approximately $153 million in ETH. Bancor was envisaged as
+an ecosystem of decentralized, open-source DeF1 protocols to foster on-chain
+trading and liquidity. The Bancor Network Token (BNT) serves as a hub
+network connecting all tokens in the Bancor Network, allowing easy conver-
+sion between them.
+
+Nothing seemed to be able to stop [COs from taking the finance world by
+storm. However, regulators worldwide started to voice concerns and take
+a closer look at the activity. In response, many ICOs proactively allocated
+considerable funds to legal compliance, choosing Switzerland or Singapore
+as governing jurisdictions for token sales. Sixty per cent of sales prohibited
+US residents from participating, and founders began to take the identity of
+investors and the security of the fundraising process more seriously. The first
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 351
+
+significant regulatory signal came in July 2017 from the US Securities and
+Exchange Commission (SEC).
+
+In the aftermath of the crypto attack on The DAO ICO, the SEC decided
+to investigate the case. In July 2017, the SEC released a report of its inves-
+tigation, providing guidance on ICOs and marking a pivotal moment in the
+regulatory oversight of this new fundraising method.* The SEC determined
+that DAO tokens were securities and, therefore, subject to federal securities
+laws. Following the verdict, the ICO industry reacted in various ways. Many
+players argued that ICO tokens are predominantly utility tokens and thus not
+securities per se, so they are not subject to SEC regulation. An alternative
+approach was pioneered in August of 2017 when the US-based startup for
+a blockchain-based data storage network, called Filecoin, managed to raise
+$284 million from institutional and private investors. The company also aimed
+to comply with any future forthcoming regulation on ICOs. The campaign
+included running K YC checks on all investors, allowing only accredited inves-
+tors from selected jurisdictions (such as the USA and the UK) to participate,
+warning investors from other jurisdictions (such as China and Canada), and
+selling a new product called a ‘Simple Agreement for Future Tokens’ (SAFT),
+which is not tradable on exchanges and will be converted into real tokens only
+after the network’s launch.
+
+SAFTs were modelled after Simple Agreements for Future Equity (SAFE),
+which were originally created by the startup accelerator Y Combinator in
+2013. A SAFE is an agreement between a startup and investors that provides
+rights to the investor for future equity in the company without determining
+a specific price per share at the time of the initial investment. The SAFE
+investor receives the future shares when a priced round of investment or
+a liquidation event takes place. The SEC has not issued specific guidance on
+SAFEs but treats these instruments as securities, which means they are subject
+to federal securities laws.° A similar regulatory approach was taken regarding
+SAFT offerings. The third way was chosen by Blockchain Capital in its token
+sale in April 2017, as one of the first examples of a token that was explicitly
+marketed and sold as a security in compliance with existing securities offer-
+ings regulations. Such offerings were later termed as STOs (Security Token
+Offerings), and these will be discussed in detail later in the book.
+
+Whatever the industry’s response was to increased regulatory attention, it
+became clear that the uncontrolled growth of ICOs was coming to an end. First,
+China banned all ICO activity in August 2017, labelling it as fraudulent and
+detrimental to the development of the financial industry. Then, in September
+2017, the SEC acted for the first time against two fraudulent ICO offerings run
+by the Recoin Group Foundation.’ In December 2017 two more SEC interven-
+tions followed. First, its newly created Cyber Unit halted PlexCorps ICO fraud
+and, later that month, the SEC halted an ICO by a company called Munchee
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+52 Understanding initial coin offerings
+
+Inc., which was the regulator’s first action to halt an ICO for unregistered
+securities.* The age of explosive growth of token sales had come to an end.
+
+Established Stage
+
+Despite increased regulatory scrutiny, 2018 was a pivotal year for ICOs.
+Following the fundraising boom of 2017, the subsequent year kicked off with
+sustained momentum. As depicted in Figure 3.4, which illustrates the number
+of ICOs and total funds raised each month, ICO activity appeared relentless.
+Even when excluding the year-long EOS ICO that concluded in July and
+Telegram’s $1.7 billion private placement in March, the momentum seemed
+unstoppable. However, as the year unfolded, the ICO market encountered
+a series of challenges.
+
+First, the SEC intensified its efforts to monitor the crypto industry, and in
+that year, took 16 enforcement actions, with four of them being interventions
+in what the SEC deemed to be unregistered sales of securities in ICOs. Apart
+from that, the SEC quietly subpoenaed dozens of firms and their lawyers who
+conducted ICOs, asking for information on the sale’s details and participating
+investors. This sent ripples through the market and indicated that the good old
+times of uncontrolled token issuance were gone. As it turned out later, the road
+
+160 6,000
+mam |CO volume = ICO value, $m
+140 P
+\ 5,000
+120
+/ \ 4,000
+100 / \
+80 /™ | \ 3,000
+vo y ‘ i \ Vv
+Ss f \ { | ©
+fe) \ 1 2,000 2
+Y ——= \ A )
+40 ) va
+& 1,000
+20 \
+iat.
+Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+
+Source: The data is from Momtaz (2021). Number and funds raised are reported only for ICOs
+with funds raised data available (1166 out of 3091 ICOs reported for 2018).
+
+Figure 3.4 ICO activity in 2018
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 53
+
+of using SAFTs in token sales had not placated the SEC, and these were also
+treated as security offerings.
+
+Second, the beginning of 2018 marked the end of the 2017 cryptocurrency
+bull market, with the prices of many cryptocurrencies, including Bitcoin and
+Ethereum, falling significantly from their all-time highs. This market down-
+turn, often referred to as the crypto winter, had a negative impact on the ICO
+market, as both project founders and investors became more cautious.
+
+Third, the ICO market was rapidly filled with low-quality projects that
+proposed blockchain implementation in virtually every business sector, with
+the sole purpose of obtaining funding through token sales. This trend was
+partially due to the market hype and crypto bull market in 2017, partially due
+to the low barriers to entry in this business, and largely due to the flexibility
+of the Ethereum toolkit that permitted the creation of proprietary tokens on its
+platform and the introduction of the ERC-20 standard, which eased listing and
+trading on various burgeoning crypto platforms.
+
+Lastly, after the ICO boom of 2017, which saw many projects fail to deliver
+on their promises, investors became more sceptical and discerning. The quality
+of projects and their ability to deliver became more significant factors in the
+success of ICOs. Given the considerable fraud that permeated the ICO market,
+it was challenging for retail investors to identify genuinely promising projects.
+As a result, there was a drastic reduction in the value of the total funds raised
+by the ICOs, with many strong projects cancelling or postponing their token
+sales and urgently seeking alternative ways to attract financing.
+
+Despite these challenges, several significant projects managed to sell tokens
+during this period, raising hundreds of millions of dollars. Among them was
+Dragon Coin, also known as DRG. This digital currency was introduced by
+Dragon Inc., a company aiming to revolutionize the casino gaming industry
+through the integration of blockchain technology. The DRG was one of the
+largest of the year, reportedly raising over $400 million. The saga surrounding
+this ICO could rival a Hollywood blockbuster, featuring a Finnish investor
+allegedly defrauded of $24 million, the arrest of a Thai film star’s family for
+fraud, the backing of the project by a former triad leader known as Broken
+Tooth, and a staggering drop in the value of the DRG token by more than 80
+per cent within the first week of trading.’
+
+Another notable ICO from the 2018 period was conducted by TaTaTu,
+a social entertainment platform that leverages blockchain technology to
+incentivize user engagement and content consumption. Launched by Italian
+entrepreneur Andrea Lervolino, TaTaTu’s ICO in June 2018 reportedly raised
+a staggering $575 million. This impressive amount came primarily from
+a select group of private investors, which included renowned investment firms
+such as BlockTower Capital and high-profile celebrities like Johnny Depp.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+54 Understanding initial coin offerings
+
+However, evaluating the project’s subsequent progress proves to be a dif-
+ficult task. The most concrete result seems to be the development of an app,
+available both on Google Play, where it has gathered around a thousand
+reviews, and on the App Store, where it has approximately 400 reviews. Critics
+of TaTaTu have labelled the token sale as opportunistic, a characterization that
+seems hard to refute. The TaTaTu token has not been listed on any cryptocur-
+rency exchange, and there have been no transactions on its blockchain since
+2021. Adding to the confusion, the legal entity behind the project later listed
+its shares on the Euronext stock exchange and seemingly shifted away from
+blockchain technology altogether.
+
+This situation underscores the challenges and potential risks inherent in
+the rapidly evolving world of blockchain and cryptocurrency, particularly
+in the often-tumultuous landscape of ICOs. It serves as a cautionary tale and
+a reminder that due diligence is essential for both investors and regulators to
+navigate this complex and sometimes unpredictable sector.
+
+Decline Stage
+
+In 2019, the era of token sales via ICOs drew to a close. Regulatory bodies
+ramped up their efforts to prosecute the most blatant instances of ICOs that
+they considered illegal security offerings. Globally, investors grew increas-
+ingly wary of ICO campaigns, as fraudulent activities reached unprecedented
+levels. While Hornuf et al. (2022) identified one in five ICOs as fraudulent in
+their sample of 1393 ICOs from 2016 to 2018, Grobys et al. (2022) claimed
+that over half of their sample of 1014 ICOs conducted up until the end of 2019
+were accused of scam activities. Two large SAFT offerings (Telegram and
+Kik) were halted and fined by the SEC, effectively banning this type of token
+sale in the US. Consequently, the SEC seemed to view the two-step SAFT
+issuance process as a mere artificial attempt to circumvent securities laws.
+
+Fromberger and Haffke (2021) reported that of a thousand ICOs run in 2019
+alone, only one-third had the data on collected funds. Even this self-reported
+and unreliable data of $3 billion of funds raised indicates a five-time fall in
+funds raised from the previous years. This seems to be a good indicator of the
+dramatically reduced ICO activity. Statista data (Statista Search Department
+2023) shows an alternative view of virtually stopped ICO activity by the
+second quarter of 2019. The ongoing ICOs were attempting to circumvent
+the US regulation by running the offers privately, without sales to the general
+public, structuring sales as SAFTs, or implementing strict Know Your
+Customer (K YC) and Anti-Money Laundering (AML) procedures to identify
+the customers and exclude the US residents.
+
+Despite the evident decline in the ICO market, several large ICOs still
+managed to secure funding. Bitfinex, one of the world’s largest cryptocur-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 55
+
+rency exchanges, conducted a token sale for its native token, LEO, in 2019.
+This token sale reportedly raised $1 billion, primarily from private inves-
+tors. However, US citizens were explicitly prohibited from participating in
+the offering. Avalanche, a decentralized, open-source platform designed to
+facilitate the launch of dApps, new financial primitives, and interoperable
+blockchains, conducted a public sale of its AVAX token in July 2020, raising
+approximately $42 million. The sale was open to retail investors, but citizens
+of the US and certain other countries were excluded.
+
+SAFTs, STOs AND IEOs
+
+In response to the above-mentioned challenges, many projects started to
+explore alternative fundraising methods. Many founders of ICOs, in an attempt
+to avoid falling under multiple jurisdictions, began to exclude investors from
+certain countries. This was particularly true for US investors, who were often
+excluded due to the complex regulatory environment in the United States. This
+approach mirrors the practices seen in traditional finance, such as Swiss banks’
+reluctance to open accounts for US citizens due to the extensive reporting
+requirements imposed by US tax laws. By excluding certain investors, these
+institutions aim to reduce their regulatory burden and potential legal risks.
+
+Another strategy adopted by some projects was to limit participation to
+qualified or accredited investors. This is a concept borrowed from US securi-
+ties regulation, where certain investments are only available to investors who
+meet specific income or net worth criteria. By limiting participation to these
+accredited investors, projects could further ensure compliance with securities
+laws and potentially avoid regulatory penalties.
+
+SATFs
+
+SAFTs emerged as a fundraising mechanism in the blockchain space as
+a response to the regulatory uncertainty surrounding ICOs. The framework was
+introduced in a White paper titled “The SAFT Project: Toward a Compliant
+Token Sale Framework’ (Batiz-Benet et al. 2017). Filecoin, a project by
+Protocol Labs, was among the first to use the SAFT framework during its ICO
+in August 2017.
+
+SAFTs are investment contracts offered to accredited investors during
+a token pre-sale. These contracts entitle the investors to receive a certain
+number of tokens at a future date when the project’s network or platform is
+functional. By focusing on accredited investors and tying token distribution to
+project development, SAFTs aimed to address regulatory concerns and reduce
+the risk of the token being classified as a security.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+56 Understanding initial coin offerings
+
+It is hard to identify exactly how many SAFTs were issued from the first one
+in 2017. However, the SAFT framework became increasingly popular follow-
+ing its introduction, with numerous projects adopting it for their token sales.
+Some well-known projects that used SAFTs include Telegram (2018) with
+$1.7 billion raised, Filecoin (2017) $257 million, Basis (2018) $133 million,
+Hedera Hashgraph (2018) $124 million, and Kik (2017) $98 million.
+
+The SEC has not explicitly endorsed the SAFT framework as a compliant
+solution for token sales. However, it effectively quashed this innovation
+by bringing charges against two SAFT sales — those of Kik Interactive and
+Telegram — for conducting unregistered securities offerings through their
+respective ICOs. Both projects had used a SAFT-like structure to raise funds
+from accredited investors in the United States. The ensuing legal battles
+resulted in settlements, with Telegram returning $1.2 billion to investors and
+paying an $18.5 million penalty, and Kik paying a $5 million penalty. These
+cases underscored that the SAFT framework did not guarantee immunity from
+regulatory scrutiny.
+
+STOs
+
+Security Token Offerings (STOs) emerged as a response to the regulatory
+scrutiny that [COs and SAFTs faced. They were seen as a way to offer tokens
+while complying with securities laws, providing a level of legal certainty that
+was often lacking with ICOs. Contrary to what the name suggests, the tokens
+sold in STOs do not represent the shares or other ownership claims on the
+project legal entity but refer to the representation of the token sales as offerings
+of the securities according to the regulation. There were some ICOs that were
+offering tokens that represented the conventional shares or bonds tokenized
+— these were not termed as STOs but classified as usual ICOs. One of the
+earlier examples is ICO of Lykke Corporation (Switzerland) in 2016, where
+it issued Lykke Coins (LKK). The LKK token is a cryptographic token that
+represents ownership in the Lykke Corporation. Each LKK token represents
+1/100 of a share of Lykke Corp, a Swiss registered corporation, but without
+voting rights.
+
+The vast majority of STOs in the United States have been limited to
+accredited investors due to regulatory requirements. Accredited investors
+are individuals or entities that meet certain income, net worth, asset size,
+governance status, or professional experience thresholds. In 2015, the SEC
+effected Regulation A+, a type of offering that allows companies to raise
+a limited amount of funds from the general public, not just accredited inves-
+tors. However, the process to qualify for a Regulation A+ offering is rigorous
+and includes audited financial statements and filing an offering circular with
+the SEC. As a result, the first STO offering opened to retail investors was done
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 57
+
+in September 2019 only by Blockstack PBC (USA), followed by INX crypto
+exchange STO (Gibraltar) in 2000.
+
+STOs emerged as a unique fundraising mechanism in the blockchain arena,
+blending features of traditional securities with the innovative potential of
+blockchain technology. While IPOs and private equity sales are time-honoured
+methods of raising capital, STOs present several unique advantages that have
+made them an appealing option for numerous firms. However, regulatory com-
+pliance proved to be complex and costly, and with the waning trend of token
+sales and a general decline in cryptocurrency market capitalization, STOs
+never reached the funding volumes seen with ICOs. Recently, South Korean
+regulators approved legislation permitting STOs in their country, indicating
+that STOs are not entirely obsolete. We delve into more detail about them in
+the forthcoming chapters.
+
+IEOs
+
+As previously discussed, by mid-2019, fundraising through ICOs had come
+to a standstill. The initial hype had waned, frauds and project failures had
+reached alarming levels, and regulators were actively investigating past issues
+for violations. The SEC was launching approximately 20 proceedings annually
+in the crypto industry, leading to a complete dry-up of the primary source of
+funds for blockchain startups. STOs were a rarity, occurring in very limited
+numbers. SAFTs had proven to be a weak shield against SEC scrutiny, and
+following the halt of Telegram’s token sale, many firms ceased their SAFT
+offers. For instance, Basis, a notable project in the cryptocurrency space that
+aimed to create a stablecoin (a type of cryptocurrency designed to maintain
+a Stable value relative to a specific asset or a pool of assets), returned money to
+its SAFT investors and cancelled the token sale in December 2018."°
+
+Emerging crypto VC was still in its infancy and could only support a select
+few projects. However, at that time, another group of influential players were
+forming in crypto space — cryptocurrency exchanges. By that time, they had
+already established themselves as trusted platforms for trading digital assets,
+and they had the infrastructure and user base to facilitate large-scale token
+sales. By hosting projects’ capital raising, exchanges could provide a more
+secure and regulated environment for token sales, which helped to restore
+investor confidence and opened up new funding opportunities for projects.
+
+In an IEO, a cryptocurrency exchange conducts due diligence on a project
+and, if approved, lists the project’s token for sale directly on its platform.
+This process adds an extra layer of trust, as the exchange stakes its reputa-
+tion on the project’s legitimacy. Additionally, the exchange handles many
+logistical aspects of the token sale, such as KYC/AML checks, as well as
+marketing, thereby reducing the burden on project developers. Furthermore,
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+58 Understanding initial coin offerings
+
+the exchanges provide immediate, much-sought-after listings of the tokens.
+Indeed, the earliest ICOs often had to secure their tokens’ listing in order to
+attract a sufficient number of investors. In this case, it was offered as part
+of the service. Much like crowdfunding platforms, these new intermediaries
+were ideally positioned to offer their services in facilitating the flow of funds
+between interested investors and startups.
+
+The first IEO on the Binance Launchpad was the sale of the Bread BRD
+token in December 2017, six months after Binance itself was created and
+raised funds through ICO. The first IEO ran relatively unnoticed as it was still
+the time of the full swing of the conventional ICO market. However, the launch
+of BTT token for the BitTorrent project in January 2019 was a great success.
+In times of dried ICO activity, it raised more than $7 million in a matter of
+minutes. This event marked the beginning of the IEO trend, with many other
+cryptocurrency exchanges launching their own IEO platforms shortly after.
+
+Crypto exchanges play a crucial role in the IEO process. They not only
+provide the platform for the token sale but also handle KYC/AML checks,
+marketing, and sometimes even advisory roles for the project. This can sig-
+nificantly reduce the burden on project developers and increase the chances of
+a successful token sale. Furthermore, once the IEO is completed, the token can
+be immediately listed for trading on the exchange, providing instant liquidity.
+While most IEOs are conducted on crypto exchanges, there are also some
+platforms specifically designed for launching IEOs. These platforms provide
+a range of services to assist with the token sale process, including smart con-
+tract creation, token issuance, and marketing. We discuss in more detail, the
+cryptocurrency exchanges in forthcoming chapters.
+
+IEOs have been hosted on a number of well-known exchanges, such as
+Binance, Huobi, and OKEx, among others. These platforms have launched
+numerous successful IEOs, contributing to the growing popularity of this
+fundraising method. In fact, IEOs have today replaced the ICOs completely.
+We discuss IEOs in greater details in the next chapters.
+
+The Rise of Decentralized Finance
+
+While IEOs provided a more secure and regulated platform for token sales,
+they were not without limitations. Firstly, the due diligence process for IEOs
+can be rigorous and time-consuming, and not all projects can meet the strin-
+gent criteria set by exchanges. Secondly, IEOs require a significant amount of
+resource, both in terms of time and money. Listing fees for major exchanges
+can be prohibitively expensive for many projects, particularly those in the
+early stages of development, which excluded many smaller or less-established
+projects from conducting an IEO. Thirdly, IEOs are typically limited to the
+user base of the hosting exchange. This means that a project’s potential inves-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 59
+
+tor pool is restricted to users of that specific exchange, which can limit the
+reach and impact of the token sale.
+
+Lastly, the whole idea of blockchain was decentralization and removal of
+inefficient intermediation in financial transactions. Here, the crypto industry
+found itself again dependent upon the will and benevolence of a particular
+exchange that was deciding on the fate of startups, not the investors and users
+themselves. Many have thought it was not right and against the spirit of the
+genesis blockchain idea. Indeed, as early as 2016, the Waves project created
+blockchain-powered custom tokens platform with built-in DEX. The Waves
+DEX is a key feature of the Waves platform, offering fast and secure trading
+with low fees. Even as recently as 2019 there were still projects that used
+Waves platform, rather than the Ethereum one, to create their tokens.
+
+So, DeFi listings emerged as a response to the evolving needs of the block-
+chain and cryptocurrency industry. DeFi listings offer a more accessible and
+inclusive alternative. DeFi projects can list their tokens on a DEX or automated
+market maker (AMM) platform, such as Uniswap or SushiSwap, without the
+need for an extensive approval process or high listing fees. This opens up
+opportunities for a wider range of projects and allows for greater participation
+from the community. It 1s DeFi listings that align more with the ethos of
+decentralization that underpins much of the blockchain and cryptocurrency
+industry. They allow for permissionless innovation and open access, which can
+be appealing to many projects and investors in the space. We discuss DeFi in
+the last chapter of the book, where we focus more on its challenges and risks,
+including smart contract vulnerabilities, price volatility and liquidity issues,
+regulatory uncertainty, and scalability concerns.
+
+THE DARK SIDE: SCAMS AND FAILED PROJECTS
+
+The longer one studies ICOs and the blockchain and cryptocurrency industry,
+the more one can draw parallels to the era of stock market trading before
+the Great Depression. Both periods were marked by a surge in speculative
+investment, fuelled by the promise of high returns and the allure of a new,
+largely unregulated market. However, this lack of regulation and oversight
+also created an environment ripe for fraud, scams, and manipulation, leading
+to significant losses for many investors.
+
+In the early 20th century, the stock market was a burgeoning field, attracting
+investors with the prospect of substantial profits. However, the absence of
+regulatory oversight allowed for widespread market manipulation and fraud-
+ulent practices. Pump-and-dump schemes, insider trading, and misleading or
+false information were common, creating an unstable market environment.
+This culminated in the stock market crash of 1929, which triggered the Great
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+60 Understanding initial coin offerings
+
+Depression and led to the introduction of the Securities Act in 1933 to protect
+investors and ensure fair and transparent market practices.
+
+Fast forward to the 21st century, and we see a similar narrative unfolding
+in the ICO market. The emergence of blockchain technology and cryptocur-
+rencies has created a new frontier for investment. ICOs, in particular, have
+attracted significant attention due to their potential for high returns. However,
+the lack of regulation and oversight in this nascent market has also opened the
+door to fraudulent activities. ICO scams, such as exit scams where founders
+disappear after raising funds, and pump-and-dump schemes involving tokens,
+have become all too common.
+
+Despite these similarities, the scale and nature of fraudulent activities have
+been greatly aided by technological advancements. ICO frauds are often global
+in nature, leveraging the borderless and pseudonymous characteristics of cryp-
+tocurrencies to evade detection. Additionally, the complexity of blockchain
+technology and the lack of understanding among many investors have made it
+easier for fraudsters to deceive investors.
+
+An additional factor that has added greatly to widespread fraud is the ano-
+nymity and pseudonymity it affords to project developers. It is not uncommon
+for developers to be known only by aliases, particularly in the early stages of
+a project. This practice, while offering privacy protection, can also contribute
+to the opaqueness of the market, making it difficult for investors to verify the
+legitimacy of a project or the credibility of its team. This is reminiscent of the
+stock market in the early 20th century, where misleading or false information
+was often used to manipulate stock prices.
+
+The use of aliases by developers is not always indicative of fraudulent
+intent. Some developers may choose to maintain their anonymity to avoid
+potential legal issues, protect their privacy, or simply because they prefer to
+let their work speak for itself. One of the most famous examples is Satoshi
+Nakamoto, the pseudonymous creator of Bitcoin, whose true identity remains
+unknown. However, this anonymity can also be exploited by malicious actors
+to perpetrate frauds and scams. In the ICO market, exit scams, where devel-
+opers disappear after raising funds, have become a common occurrence. This
+has led to significant losses for investors and has tarnished the reputation of
+the ICO market.
+
+Fraudsters were quick to recognize the opportunities presented by this new,
+largely unregulated market. The anonymity offered by cryptocurrencies, com-
+bined with the lack of cross-border enforcement, made it an ideal environment
+for scams and fraudulent schemes. This international investor base, coupled
+with the difficulty of enforcing regulations across borders, has made the cryp-
+tocurrency market particularly susceptible to fraud.
+
+From the outset, scammers and opportunists have actively exploited these
+characteristics. The ICO market, in particular, has seen a surge in fraudulent
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 61
+
+activities, from exit scams where developers disappear after raising funds, to
+pump-and-dump schemes involving tokens. These activities have not only
+resulted in significant losses for investors but have also greatly tarnished
+the reputation of the cryptocurrency market. Some researchers went as far
+as identifying 80 per cent of all ICOs as frauds in 2018 (Dowlat 2018), even
+though, the actual reported total of funding stolen due to scams is only 11 per
+cent. Still, these numbers are by no means tiny. However, these numbers are
+only marginally higher than the losses due to credit card scams that account for
+below 7 per cent of the total transaction volume.'' The ICO frauds are analysed
+in detail in the following chapters.
+
+THE FUTURE OF ICOs AND TOKEN OFFERINGS
+
+We have discussed that the traditional ICO era is gone, and the only surviving
+types of fundraising on blockchain that have remained are the IEOs and DEX
+offerings. It is unclear how long these will continue to dominate the scene,
+as the final word from the regulators is yet to be heard. At the same time, the
+crypto industry has continued to innovate and create new ways for startups to
+attract funds. As of the start of 2023, two main streams of innovation deserve
+to be mentioned here -NFTs and metaverse tokens.
+
+Innovations in Tokenization and NFTs
+
+As discussed in Chapter 2, the artistic industry was the driving force behind
+crowdfunding innovation as the first campaigns and platforms were in fact
+the artists trying to get funds to develop their projects. This was not the case
+for blockchain fundraising except for some non-representative cases at the
+early stage of ICOs development. ICOs democratized fundraising by allowing
+blockchain startups and projects to bypass traditional VC and directly access
+funds from the public. Similarly, NFTs have democratized the art world by
+allowing creators to sell their digital works directly to collectors and buyers
+on decentralized platforms. Unlike cryptocurrencies and tokens, which are
+fungible and can be exchanged on a one-for-one basis, NFTs are unique and
+cannot be replaced with something else. This uniqueness is what gives NFTs
+their value and sets them apart in the world of digital assets.
+
+NFTs are digital assets that represent ownership or proof of authenticity of
+a unique item or piece of content, stored on a blockchain, which is a decen-
+tralized and distributed digital ledger. The blockchain technology ensures the
+security, transparency, and immutability of the NFTs, making it possible to
+prove ownership and trace the history of the asset. There are various types
+of NFTs, each with its own unique characteristics and uses. Digital art and
+collectibles are among the most popular types of NFTs. These include digital
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+62 Understanding initial coin offerings
+
+paintings, animations, music, and virtual collectibles. Virtual real estate and
+goods represent ownership of virtual land or items in virtual worlds or video
+games. Tokenized physical assets are NFTs that represent ownership of
+a physical item, such as a piece of real estate or a luxury good. Domain names
+and social media handles can also be tokenized as NFTs, providing a way to
+prove ownership and control over these digital properties. Sports, music, and
+event tickets can be issued as NFTs, providing a secure and transparent way to
+prove ownership and authenticity.
+
+In reality, NFTs have opened up new avenues for the artistic industry to
+raise funds for various projects. Artists can create and sell NFTs of their work,
+providing them with a new source of income that can be used to fund future
+projects. This is a significant shift from traditional funding methods and has
+the potential to revolutionize the way artists finance their work by providing
+several distinct advantages:
+
+1. Removal of intermediaries. One of the key advantages of NFTs is
+that they allow artists to sell their work directly to collectors without
+the need for intermediaries such as galleries or auction houses. This
+direct-to-consumer model can result in higher profits for artists, as they
+are able to retain a larger portion of the sale price.
+
+2. Royalty automation. NFTs can be programmed to include ‘smart con-
+tracts’ that automatically pay the artist a royalty every time the NFT is
+resold on the secondary market. This means that artists can continue to
+earn from their work long after the initial sale, providing them with a sus-
+tainable source of income.
+
+3. Collaboration and community-driven projects. For example, artists can
+raise funds for a project by selling NFTs that represent a stake in the
+project or rights to future profits. This allows fans and collectors to
+directly support the artists they love and become stakeholders in their
+creative process.
+
+4. New collector experience. NFTs can be used to create unique experiences
+or rewards for collectors. For example, an NFT could include access to
+exclusive content, early access to new works, or even a personal experi-
+ence with the artist. This can add additional value to the NFT and create
+a deeper connection between the artist and the collector.
+
+The first noticeable NFT project was started in June 2017 by Larva Labs,
+a two-person team of developers who wanted to conduct an experiment, an
+antipode to the malleable and centralized nature of mainstream collectibles
+like Pokémon cards. CryptoPunks, a set of 10 000 algorithmic 24 x 24 8-bit
+images, was randomly generated and unalterable once it went live on the
+Ethereum network. Nine thousand of them were freely distributed to those
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 63
+
+interested in possession of an Ethereum wallet. What started as a humorous
+experiment later turned into a billion-dollar industry of NFT trading, with
+the most expensive CryptoPunk NFT, No. 7523, sold at Sotheby’s for $11.8
+million.”
+
+Later that year, a blockchain-based virtual game, CryptoKitties, was devel-
+oped by Axiom Zen. The game allows players to adopt, raise, and trade virtual
+cats. These two projects and the launch of Decentraland (a decentralized
+virtual reality platform powered by the Ethereum blockchain, where users can
+create, experience, and monetize content and applications) in 2017, demon-
+strated the potential for unique digital assets and paved the way for the NFT
+boom that we see today. Currently, the value of the NFT market is projected
+to reach over $1.5 billion in 2023, with an expected annual growth rate of 18.6
+per cent in the next five years.’°
+
+Various NFT marketplaces have emerged where users can create, buy,
+and sell NFTs. These include OpenSea, Rarible, SuperRare and many other
+places which cater to digital art and collectibles. These platforms provide
+a user-friendly interface for interacting with NFTs and facilitate transactions
+between buyers and sellers. As the NFT space continues to evolve, we are also
+seeing developments in cross-chain NFTs and interoperability. This allows
+for NFTs to be moved across different blockchain networks, expanding their
+potential use cases and increasing their accessibility.
+
+The Role of ICOs in the Metaverse
+
+The metaverse 1s the latest buzzword, ranking second in Oxford’s Word of the
+Year 2022 list. The metaverse is a digital space that mirrors the physical world,
+evolving into a virtual reality with endless possibilities. It empowers a world
+where people can interact virtually, exchange digital assets for real-world
+value, own digital land, and much more. Several tech giants have recognized
+the viability and potential of the metaverse, among which is Facebook, now
+unsurprisingly renamed Meta. Today, we use this term to refer to many
+different types of enhanced online environments, from online video games
+to virtual workplaces. Given fierce competition and no barriers to entry, the
+current version of the metaverse is shaping up as a multiverse: a composition
+of metaverses with limited interoperability competing to gain the dominant
+position.
+
+Metaverses are digital ecosystems built on various kinds of 3D technology,
+real-time collaboration software, and blockchain. Metaverse tokens are digital
+assets used to make digital transactions within the metaverse. Users holding
+the metaverse tokens can access multiple services inside the virtual space.
+While some tokens grant in-game abilities, others represent unique items for
+virtual avatars. The best part about metaverse tokens is their associated value
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+64 Understanding initial coin offerings
+
+both inside and outside the virtual world. Some examples of metaverse tokens
+are Decentraland (MANA), The Sandbox (SAND), Solana (SOL), Fantom
+(FTM), Render Token (RNDR), Harmony (ONE), and Axie Infinity (AXS).
+The Enjin metaverse has the ENJ token as the native token of its ecosystem,
+and is currently the world’s largest game NFT networks.
+
+The role of ICOs in the metaverse can be seen as a potential fundraising
+mechanism and as a catalyst for the development and growth of the virtual
+world. As the metaverse refers to a collective virtual space encompassing
+various interconnected digital environments, blockchain technology and cryp-
+tocurrencies are expected to play a significant role in its development in the
+following ways:
+
+1. Fundraising for Metaverse Projects: ICOs can serve as a means to raise
+funds for various metaverse projects, enabling developers to create and
+expand virtual worlds, platforms, and applications. By offering tokens to
+investors, projects can gain the necessary capital to develop infrastructure,
+create content, and improve user experiences in the metaverse.
+
+2. Tokenization of Virtual Assets: ICOs can facilitate the tokenization of
+virtual assets in the metaverse, enabling the creation of digital currencies
+and tokens representing virtual real estate, goods, and services. These
+tokens can then be traded, bought, and sold, fostering a thriving virtual
+economy.
+
+3. Incentivizing Participation: ICOs can be used to incentivize participation
+in the metaverse by distributing tokens that serve as rewards for users
+who engage with the virtual world. These tokens can have utility within
+the metaverse, providing access to premium content, virtual goods, or
+Services.
+
+Even though the total market capitalization of metaverse tokens constitutes
+only around | per cent of the total cryptocurrency market capitalization, 11
+tokens have made it into the Top 100 as reported by CoinMarketCap.'* The
+metaverse token universe is expanding rapidly, with 206 metaverse tokens
+already listed and traded. This trend is expected to continue its growth trajec-
+tory in the coming years.
+
+CONCLUSION: [COs AND THE ONGOING DIGITAL
+ASSET EVOLUTION
+
+ICOs marked a significant milestone in the evolution of digital assets. They
+demonstrated the potential of blockchain technology as a means of raising
+capital, paving the way for a new era of DeFi. The lessons learned from the
+ICO boom and its decline under subsequent regulatory scrutiny have shaped
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+The rise and evolution of initial coin offerings 65
+
+the development of the digital asset landscape and proved the viability of
+blockchain-based fundraising methods — they showed that it was possible
+to raise substantial amounts of capital quickly and from a global pool of
+investors. However, they also highlighted the need for greater transparency,
+accountability, and regulatory compliance in the crypto space.
+
+The transition from ICOs to IEOs and IDOs was a response to these lessons.
+IEOs and IDOs provide an additional layer of trust and security for investors,
+as they are conducted by established cryptocurrency exchanges that perform
+due diligence on the projects they list. Later evolution in the form of NFTs
+opened up new possibilities for tokenization, allowing for the creation and
+exchange of unique digital assets. This has led to an explosion of creativity
+and innovation in the realms of digital art, virtual real estate, and beyond.
+The concept of the metaverse, a collective virtual shared space created by the
+convergence of virtually enhanced physical reality and physically persistent
+virtual reality, presents even more potential uses for digital assets. As we
+move towards increasingly virtual experiences, digital assets will likely play
+a crucial role in representing ownership and value in these spaces.
+
+However, ten years after the first ICO, regulation remains a significant chal-
+lenge. While regulators have made strides in recent years, the rapidly evolving
+nature of the digital asset space means that regulation 1s often playing catch-up.
+The legal status of various types of digital assets is still not settled in many
+jurisdictions, creating uncertainty for both projects and investors. Looking
+ahead, the future of digital assets is not entirely clear. However, one thing is
+certain: the evolution of digital assets continues and seems to be unstoppable.
+As technology advances and new use cases emerge, we can expect to see
+further innovation and growth in this exciting space.
+
+NOTES
+
+1 In total, our constructed ICO database have seven projects that created coins on
+Omni platform.
+
+2 We discuss the ICO economics in more details in Chapter 4.
+
+3 sudonull.com/post/14946-How-to-write-a-smart-contract-for-IC O-in-5-minutes.
+
+4 An IDO is atype of ICO that is conducted on a DEX. This method of fundraising
+is more accessible and inclusive, as DEXs are typically permissionless, meaning
+that anyone can participate. It also provides immediate liquidity for the token, as
+it can be traded as soon as the IDO is complete. Furthermore, conducting an IDO
+on a DEX can be more cost-effective and efficient than traditional methods of
+fundraising. Lastly, it offers a level of transparency and security, as transactions
+are recorded on the blockchain and are not controlled by a centralized entity.
+www.sec.gov/litigation/investreport/34-3 1207. pdf.
+www.sec.gov/oiea/investor-alerts-and-bulletins/ib_safes.
+www.sec.gov/news/press-release/2017-185-0.
+www.sec.gov/litigation/admin/2017/33-10445 pdf.
+
+On AN
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC
+66 Understanding initial coin offerings
+
+9 fullycrypto.com/dragon-coin-the-floating-casino-ico-that-stole-24-million.
+
+10  www.wsj.com/articles/stablecoin -project-basis -is-shutting -down -after -raising
+-135-million-11544730772?mod=article_inline.
+
+11 =moneytransfers.com/news/2022/09/21/credit-card-fraud-statistics.
+
+12 www _=sothebys .com/en/buy/ auction/ 2021/ natively -digital -cryptopunk -7523/
+cryptopunk-7523.
+
+13. =www:sstatista.com/outlook/dmo/fintech/digital-assets/nft/worldwide.
+
+14 coinmarketcap.com/view/metaverse/.
+
+REFERENCES
+
+Batiz-Benet, J., Santori, M., and Clayburgh, J. (2017) ‘The SAFT project: Toward
+a compliant token sale framework’, White Paper. Available at: https://saftproject
+.com/static/SAFT-Project-Whitepaper.pdf (accessed: 1 July 2023).
+
+Boreiko, D. (2019) Blockchain-based Financing with Initial Coin Offerings (ICOs):
+Financial Industry Disruption or Evolution? Mantova: Universitas Studiorum.
+
+Boreiko, D. and Risteski, D. (2021) ‘Serial and large investors in Initial Coin Offerings
+(ICOs)’, Small Business Economics, 57, pp. 1053-1071.
+
+Boreiko, D. and Vidusso, G. (2019) ‘New blockchain intermediaries: Do ICO rating
+websites do their job well?’, Zhe Journal of Alternative Investments, 21(4), pp.
+67-79.
+
+Churchill, N.C. and Lewis, V.L. (1983) ‘The five stages of small business growth’,
+Harvard Business Review, 61(3), pp. 30-50.
+
+Dowlat, S. (2018) ‘Cryptoasset market coverage initiation: Network creation’, Bloo-
+mberg Research. Available at: research.bloomberg.com/pub/res/d28giW28 tf6G7T_
+Wr77aU0gDegFQ (accessed: 1 July 2023).
+
+Fahlenbrach, R. and Frattaroli, M. (2021) ‘ICO investors’, Financial Markets Portfolio
+Management, 35(1), pp. 1-59.
+
+Fisch, C. (2019) ‘Initial coin offerings (ICOs) to finance new ventures’, Journal of
+Business Venturing, 34(1), pp. 1-22.
+
+Fromberger, M. and Haffke, L. (2021) ‘ICO Market Report 2019/2020 — Performance
+Analysis of 2019’s Initial Coin Offerings’, SSRN. Available at: https://ssrn.com/
+abstract=3 770793 (accessed: 1 July 2023).
+
+Grobys, K., King, T., and Sapkota, N. (2022) ‘A fractal view on losses attributable
+to scams in the market for initial coin offerings’, Journal of Risk and Financial
+Management, 15(12), pp. 1-18.
+
+Harper, D.A. (2003) Foundations of Entrepreneurship and Economic Development,
+New York: Routledge.
+
+Hornuf, L., Kuck, T., and Schwienbacher, A. (2022) ‘Initial coin offerings, information
+disclosure, and fraud’, Small Business Economics, 58, pp. 1741-1759.
+
+Momtaz, P.P. (2021) ‘Token Offerings Research Database (TORD)’. Available at:
+https://www.paulmomtaz.com/data/tord (accessed: 1 July 2023).
+
+Statista Search Department (2023) ‘Total funding raised by blockchain initial coin
+offerings (ICO) worldwide in 2017 and 2019, by quarter (in million U.S. dollars)
+[Graph]’, Statista. Available at: Statista.com/statistics/804748/worldwide-amount
+-crytocurrency-ico-projects/ (accessed: 1 July 2023).
+
+Tavakoli, J.M. (2008) Structured Finance and Collateralized Debt Obligations: New
+Developments in Cash and Synthetic Securitization. New Jersey, US: Wiley.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:54AM
+via Universiteit Leiden / LUMC

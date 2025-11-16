@@ -1,0 +1,1679 @@
+4. The law applicable to (digital) transfer
+of digital assets: the transfer of
+cryptocurrencies via blockchains
+
+Burcu Yiksel Ripley
+
+1. INTRODUCTION
+
+The term ‘digital assets’ is usually used as a broad umbrella term to accom-
+modate different types of assets which have emerged with the use of technol-
+ogy, including cryptocurrencies. For example, the International Institute for
+the Unification of Private Law (UNIDROIT) has defined a digital asset as ‘an
+electronic record which is capable of being subject to control’ under Principle
+2(2) of the draft UNIDROIT Principles on Digital Assets and Private Law.!
+Under the draft UNIDROIT Principles, a cryptocurrency on a public block-
+chain (e.g., Bitcoin) is a digital asset.* The Law Commission of England and
+Wales, in its final report on digital assets published in the scope of one of its
+law reform projects in the area,° has defined a digital asset as ‘any asset that
+
+' For the most up-to-date draft of the Principles at the time of writing this
+chapter, see UNIDROIT, Adoption of draft UNIDROIT Instruments (c) Principles
+on Digital Assets and Private Law (2023) 10-77 <www.unidroit.org/wp content/
+uploads/2023/04/C.D. 102 6 Principles on Digital Assets and Private Law.pdf>
+accessed 31 July 2023.
+
+2 See the Commentary, ibid, para 2.8.
+
+> For this project on digital assets, which was reported with recommendations,
+see <www.lawcom.gov.uk/project/digital-assets> accessed 31 July 2023. For the
+project on digital assets: electronic trade documents, which had been reported with
+a draft Bill that received royal assent on 20 July 2023, see <www.lawcom.gov
+.uk/project/electronic-trade-documents> accessed 31 July 2023. For the project
+on digital assets: which law, which court? (previously called conflict of laws and
+emerging technology), which is at the pre-consultation stage, see <www.lawcom
+.gov.uk/project/digital-assets-which-court-which-law> accessed 31 July 2023 and
+Burcu Yiiksel Ripley, ‘Law Commission of England and Wales’s New Project on
+Conflict of Laws and Emerging Technology’ (EAPIL Blog, 30 November 2021)
+
+123
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+124 Private international law in an era of change
+
+is represented digitally or electronically’ and used the term in a broad sense.*
+The Commission has also considered ‘crypto-tokens’> among the broadly
+defined categories of digital assets, along with digital files, digital records,
+email accounts, domain names, in-game digital assets, digital carbon credits,
+and Non-fungible Tokens (NFTs).°
+
+Under this broad umbrella of digital assets and, in comparison to some other
+types of digital assets, the emergence of cryptocurrencies is relatively recent
+given that they were introduced in 2009 with the first cryptocurrency, Bitcoin,
+underpinned by a new technology, i.e., blockchain, for payments. Arguably,
+the introduction of blockchain, which is a type of distributed ledger technol-
+ogy (DLT), was more revolutionary than the introduction of cryptocurrencies
+themselves. Blockchain has opened up possibilities for creating truly global
+systems that can operate in an entirely peer-to-peer manner among (pseu-
+donymous) participants across the world without any involvement of a central
+trusted authority acting as an intermediary between parties to execute trans-
+actions and record them on central ledgers. In these systems underpinned by
+blockchain, intermediation is replaced by disintermediation and central ledg-
+ers are replaced by decentralised and distributed ledgers shared among the
+system participants across the world. An argument was initially raised if the
+law too is replaced by code (or technology) in the systems underpinned by
+
+<https://eapil.org/2021/11/30/law-commission-of-england-and-waless-new-pro-
+ject-on-conflict-of-laws-and-emerging-technology> accessed 31 July 2023. For
+the project on Decentralised Autonomous Organisations (DAQOs), which is at the
+pre-consultation stage, see <www.lawcom.gov.uk/project/decentralised-autono-
+mous-organisations-daos> accessed 31 July 2023.
+
+4 Law Commission of England and Wales, Digital Assets: Final Report (Law
+Com No 412, 2023) ix <https://s3-eu-west-2.amazonaws.com/lawcom-prod-stor-
+age-11jsxou24uy7q/uploads/2023/06/Final-digital-assets-report-FOR-W EBSITE
+-2.pdf> accessed 31 July 2023 (LCEW Digital Assets Final Report).
+
+> *Cryptocurrency’ is not a term used in the United Kingdom (UK) as crypto-
+currencies are currently not considered money or currency. Instead, they are usu-
+ally referred to as exchange tokens as a category of crypto-tokens. See Amy Held,
+Alisdair MacPherson and Burcu Yiiksel Ripley, ‘United Kingdom (UK) Report on
+Cryptocurrencies: With a Focus on the Law of England and Wales and the Law of
+Scotland’ in Matthias Lehmann and Tetsuo Morishita (eds), Cryptocurrencies: the
+impossible domestic law regime? (Brill, forthcoming) <https://ssrn.com/abstract
+=4543838> accessed 31 July 2023; Burcu Yiiksel, ‘Is the UK heading towards
+regulation of cryptoassets? Findings from the UK Cryptoassets Taskforce Final
+Report’ (Aberdeen Law School Blog, 15 December 2018) <www.abdn.ac.uk/law
+/blog/is-the-uk-heading-towards-regulation-of-cryptoassets-findings-from-the-uk
+-cryptoassets-taskforce-final-report/> accessed 31 July 2023.
+
+6 See LCEW, Digital Assets: Final Report (n 4) para 1.3 and also ch 4.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 125
+
+blockchain.’ Over time and with the emergence of particularly private law
+issues arising from the use of blockchain, it became clear that the law is not
+replaced in its entirety by code but is significantly challenged by it.8 This is
+especially true in relation to PIL which traditionally uses techniques based on
+localisation. One particular challenge is how those techniques would or could
+work for systems with an entirely decentralised and distributed nature under-
+pinned by blockchain operating among (pseudonymous) participants whose
+location is usually unknown.
+
+Against this background, one of the key PIL questions that arises in rela-
+tion to cryptocurrencies is the law applicable to their transfers on block-
+chains, which has also been identified by the Hague Conference on Private
+International Law (HCCH) in the scope of its work with respect to PIL implica-
+tions of the digital economy, including DLT and its applications.? This method
+of (digital) transfer of digital assets is sometimes called ‘on-chain’ transfer,
+which takes place within the cryptocurrency system by being executed and
+
+’ For the origins of the famous quote of ‘code is law’, see Lawrence Lessig,
+Code and Other Laws of Cyberspace (Basic Books 1999) and Lawrence Lessig,
+‘Code is Law’ (Harvard Magazine, 1 January 2000) <www.harvardmagazine
+.com/2000/01/code-is-law-html> accessed 31 July 2023, who actually raised the
+opposite argument.
+
+8 See generally Florian Méslein, ‘Conflicts of Laws and Codes: Defining the
+Boundaries of Digital Jurisdictions’ in Philipp Hacker and others (eds), Regulating
+Blockchain: Techno-Social and Legal Challenges (OUP 2019) 275-288; Matthias
+Lehmann, ‘Who Owns Bitcoin? Private Law Facing the Blockchain’ (2019) 21
+Minnesota Journal of Law, Science & Technology 93 <https://scholarship.law
+.umn.edu/mjlst/vol21/iss1/4> accessed 31 July 2023.
+
+° See HCCH, Developments with respect to PIL implications of the digital econ-
+omy, including DLT, Prel. Doc. No. 4 REV of January 2022, paras 8 and 36 <https://
+assets. hcch.net/docs/b06c28c5-d183-4d81-a663-f7bdb8f32dac.pdf> accessed 31 July
+2023 and Prel. Doc. No. 4 of November 2020, para 7 <https://assets.hcch.net/docs
+/8bdc7071-c324-4660-96bc-86efba6214f2.pdf> accessed 31 July 2023 and HCCH,
+Proposal for the Allocation of Resources to Follow Private International Law
+Implications relating to Developments in the Field of Distributed Ledger Technology,
+in particular in relation to Financial Technology, Prel. Doc. No. 28 of February 2020,
+para 11 <https://assets.hcch.net/docs/f787749d-9512-4a9e-ad4a-cbc585bddd2e.pdf>
+accessed 31 July 2023.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+126 Private international law in an era of change
+
+recorded on the ledger'® or, in other words, on blockchain.'! The determination
+of the law applicable to cryptocurrency transfers within systems underpinned
+by blockchain gets difficult under the usual conflict of laws rules because of
+the decentralised and distributed nature of these systems, the lack of concen-
+tration of connections in the systems, and the pseudonymity of participants.
+Additionally, although a transfer can raise contractual and proprietary ques-
+tions (which may not necessarily be governed by the same law), in the context
+of cryptocurrency transfers via blockchains, the boundaries between propri-
+etary and obligatory rights are blurred significantly given that this (digital)
+transfer does not involve the transfer of anything tangible.'* This potentially
+makes characterisation difficult in the determination of the applicable law.
+The purpose of this chapter is to analyse the law applicable to the transfer
+of cryptocurrencies via blockchains. The focus of the chapter is on voluntary
+transfers and contractual issues. However, given that cryptocurrency systems
+are self-contained systems with blurred boundaries between contractual and
+proprietary issues, there seems to be no strong reason for all issues (contrac-
+tual and proprietary) arising from cryptocurrency transfers via blockchains
+not to be subject to the same applicable law. The chapter first considers the
+emergence of cryptocurrencies underpinned by blockchain and then moves
+on to their transfer via blockchains. Building on that foundation, the chapter
+then examines some of the key questions, including internationality, charac-
+terisation, and determination of the applicable law under the unitary approach
+(leading to the application of a single law) and the segmented approach (result-
+ing in splitting the applicable law). In doing so, the chapter utilises, where
+appropriate, an analogy to electronic funds transfers (EFTs) and funds transfer
+systems in order to offer an alternative way of thinking to find solutions to the
+problems concerning cryptocurrency transfers via blockchains. It also aims to
+contribute to the current academic discourse and ongoing law reform projects
+in the area with a new perspective. The analysis that the chapter provides and
+
+10 See UK Jurisdiction Taskforce, Legal statement on cryptoassets and smart
+contracts (2019) para 45 <https://35z8e83m lih83drye28009d1-wpengine.netdna
+-ssl.com/wp-content/uploads/2019/11/6.6056_JO_Cryptocurrencies_Statement
+_FINAL_WEB_111119-1.pdf> accessed 31 July 2023.
+
+'! This is in contrast to an off-chain transfer which takes place outside of the
+cryptocurrency system without being executed or recorded on the ledger or block-
+chain, for example, by the passing of the private key to the transferee by the trans-
+feror as per their agreement. See ibid, para 48.
+
+© Burcu Yiiksel Ripley and Florian Heindler, ‘The Law Applicable to Crypto
+Assets: What Policy Choices Are Ahead of Us?’ in Andrea Bonomi, Matthias
+Lehmann and Shaheeza Lalani (eds), Blockchain and Private International Law
+(Brill, forthcoming).
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 127
+
+the proposals it puts forward can also be useful more broadly for the transfer
+of other types of digital assets via blockchains.
+
+2. EMERGENCE OF CRYPTOCURRENCIES
+UNDERPINNED BY BLOCKCHAIN
+
+The first cryptocurrency, Bitcoin, was introduced in 2009 by its pseudonymous
+founder, Satoshi Nakamoto, following the publication of a 9-page whitepaper
+in 2008 where the core structure of the system was defined as ‘a purely peer-
+to-peer version of electronic cash allowing online payments to be sent directly
+from one party to another without going through a financial institution serving
+as a trusted third party’.!’ Since the emergence of the early banking system in
+the 16th century, non-cash payments (both domestic and international) have
+traditionally been executed by banks, acting as intermediaries between payers
+and payees, in the form of bank-to-bank (interbank) funds transfers through
+bank accounts and recorded by the banks on central ledgers.'* The system
+created by Bitcoin has fundamentally disrupted modern payments systems by
+demonstrating the possibility of a shift from centralisation to decentralisation
+and from intermediation to disintermediation.
+
+The underlying technology of Bitcoin that makes this possible is block-
+chain, a type of DLT. A distributed ledger can be understood as a synchro-
+nised database that includes the entire history of all the transactions that have
+ever happened within the system, updated, validated, and recorded by system
+participants in accordance with a consensus mechanism, and shared across the
+system participants.!° Although blockchain is sometimes used synonymously
+
+'3 Satoshi Nakamoto, ‘Bitcoin: A Peer-to-Peer Electronic Cash System’
+<https://bitcoin.org/bitcoin.pdf> accessed 18 June 2021.
+
+‘4 Benjamin Geva, ‘Banking in the Digital Age — Who is Afraid of Payment
+Disintermediation?’ (2018) 4 <http://digitalcommons.osgoode.yorku.ca/all_papers
+/322> accessed 31 July 2023; Robleh Ali and others, ‘Innovations in Payment
+Technologies and the Emergence of Digital Currencies’ (2014) 54 Bank of England
+Quarterly Bulletin 262, 263 <www.bankofengland.co.uk/-/media/boe/files/quar-
+terly-bulletin/2014/innovations-in-payment-technologies-and-the-emergence-of
+-digital-currencies.pdf> accessed 31 July 2023.
+
+‘5’ See UK Cryptoassets Taskforce, Final report (2018) para 2.1 <https://
+assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment
+_data/file/752070/cryptoassets_taskforce_final_report_final_web.pdf> accessed
+31 July 2023 (UK Cryptoassets Taskforce Final Report); Riccardo de Caria, ‘A
+Digital Revolution in International Trade? The International Legal Framework for
+Blockchain Technologies, Virtual Currencies and Smart Contracts: Challenges and
+Opportunities’ in Modernizing International Trade Law to Support Innovation
+and Sustainable Development, United Nations Commission on International
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+128 Private international law in an era of change
+
+with DLT, it technically refers to a specific way of structuring data on a distrib-
+uted ledger!® where the ledger is updated in groups of validated transactions
+called blocks and chained to each other by the use of cryptography, forming
+‘blockchain’.!” Distributed ledger or blockchain represents, in general terms,
+an electronic (or digital) record documenting who has transferred what to
+whom in a cryptocurrency system. In pseudonymous systems, like Bitcoin,
+public addresses are used for this purpose rather than identities of persons, and
+true identities of participants are not disclosed or known. Blockchain offers
+several advantages, such as traceability and transparency, privacy, data integ-
+rity, immutability, verification of receipt, direct peer-to-peer real-time transac-
+tions, and the elimination of the need for a trusted third party/intermediary,
+like a bank, to execute transfers and record transactions centrally.'®
+
+Bitcoin has been followed by other cryptocurrencies inspired by or based
+on Bitcoin, sharing common characteristics of having an electronic existence
+only G.e., not physical), privately issued (.e., not by a central bank or author-
+ised institution in a given country)!? and underpinned by DLT or blockchain
+(i.e., not reliant on centralisation and intermediation). Many cryptocurrencies,
+including Bitcoin, are designed as ‘public’ or ‘permissionless’ systems which
+are open for anyone to become a participant and which have a public ledg-
+er.”° In the example of Bitcoin, the ledger is updated by consensus of miners
+who informally work in a peer-to-peer manner as transaction verifiers and
+
+Trade (ed) (2017) 106 <https://uncitral.un.org/sites/uncitral.un.org/files/media
+-documents/uncitral/en/5-de_caria-a_digital_revolution_in_international_trade
+.pdf> accessed 31 July 2023.
+
+‘© UK Cryptoassets Taskforce Final Report, ibid, para 2.5.
+
+'7 Ali and others (n 14) 266 and 268-269.
+
+'8 See, e.g. Burcu Yiiksel and Florian Heindler, ‘Use of Blockchain
+Technology in Cross-Border Legal Cooperation under the Conventions of the
+Hague Conference on Private International Law (HCCH)’ (Aberdeen Law School
+Blog, 15 August 2019) <www.abdn.ac.uk/law/blog/use-of-blockchain-technology
+-in-crossborder-legal-cooperation-under-the-conventions-of-the-hague-confer-
+ence-on-private-international-law-hcch/> accessed 31 July 2023.
+
+9 Stablecoins, which aim to maintain their value against one or more refer-
+ence assets like a fiat currency or a commodity (e.g., Tether), and Central Bank
+Digital Currencies, which are being explored by various central banks and mon-
+etary authorities, are usually considered separately from cryptocurrencies like
+Bitcoin.
+
+°0 UK Cryptoassets Taskforce Final Report (n 15) 10-11. All transac-
+tions involving Bitcoin can be viewed in real time by anyone without any need
+for a Bitcoin account registration or log in at <www.blockchain.com/explorer>
+accessed 31 July 2023.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 129
+
+bookkeepers around the world with no central coordination?! and they receive
+in return an allocation of the cryptocurrency and any transaction fees offered
+by the transacting parties as a reward.” ‘Private’ or ‘permissioned’ systems, on
+the other hand, can be accessed by only predefined and approved participants
+and have a private ledger updated by trusted participants, known as trusted
+nodes, under the permission of an entity which is generally the company that
+has developed the cryptocurrency in question.”
+
+Cryptocurrencies now constitute a sub-category of cryptoassets, as over
+time other types of cryptoassets have emerged with functions other than pay-
+ment. Although the terminology and categorisation are not entirely settled in
+this area, cryptoassets broadly refer to cryptographically secured digital rep-
+resentations of value that can be transferred, stored, or traded electronically
+by the use of DLT or a similar technology,** and they are placed under the
+umbrella term digital assets.
+
+In relation to cryptocurrencies and other digital assets underpinned by DLT
+or blockchain, it would be useful to highlight two points at this stage to assist
+with PIL analysis in Part 4 below. The first point is that since the ledger is dis-
+tributed across system participants, it does not exist in one single place. This,
+in combination with the fact that DLT or blockchain can give a system a truly
+international nature, can pose difficulties with the localisation of a distributed
+ledger or blockchain and an asset digitally recorded on it. For PIL purposes,
+this may result in the ledger and the asset digitally recorded on it being artifi-
+cially ascribed to a place in the application of connecting factors based on the
+location of the ledger or blockchain and of the asset respectively for the deter-
+mination of the applicable law. The second point is that, due to pseudonym-
+ity in the systems, true identities of participants are not disclosed or known.
+For PIL purposes, this can pose certain difficulties with the identification of
+participants and their locations in the application of PIL rules requiring such
+identification for the determination of the applicable law.
+
+21 See generally Ali and others (n 14) 266 and 268.
+
+22 Ibid, 277-278.
+
+23 Bank for International Settlements (BIS), Annual Economic Report (2018)
+95-97 <www.bis.org/publ/arpdf/ar2018e.pdf> accessed 31 July 2023 (BIS Annual
+Economic Report 2018); UK Cryptoassets Taskforce Final Report (n 15) 10.
+
+*4 For similar definitions of cryptoassets, see e.g., Regulation (EU) 2023/1114
+of the European Parliament and of the Council on markets in crypto-assets, and
+amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010 and Directives
+2013/36/EU and (EU) 2019/1937 [2023] OJ L150/40, art 36); Money Laundering
+and Terrorist Financing (Amendment) Regulations 2019, SI 2019/1511, reg 1413)
+(a).
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+130 Private international law in an era of change
+
+3. TRANSFER OF CRYPTOCURRENCIES VIA
+BLOCKCHAINS
+
+In cryptocurrency systems underpinned by blockchain, each system partici-
+pant has a public key (used to encrypt data) paired with a private key (used
+to decrypt data) to facilitate the transfer of cryptocurrencies via blockchains,
+and transactions take place between the digital wallets of the participants.”°
+Although this resembles a bank account that a customer holds with a bank to
+send and receive funds and accesses with a username and password, the struc-
+ture of cryptocurrency systems, as well as how cryptocurrency transfers are
+executed and recorded on distributed ledgers, is very different from modern
+payment systems and how typical funds transfers are executed and recorded on
+central ledgers within those systems.*°
+
+A typical EFT is executed by banks and between separate bank accounts.
+The amount is transferred from one bank account to another by adjusting
+the accounts’ balances via debiting the amount from one account and credit-
+ing it to another.*’ The process is, in essence, the same in both domestic and
+international EFTs. The main difference between domestic and international
+EFTs, from a technical point of view, lies in the number of banks involved in
+transfers, which accordingly adds further interbank segments to the transfer.
+International EFTs traditionally include one or more correspondent banks, in
+addition to the banks of the payer and payee and usually also a central bank
+that domestic EFTs include. The interbank payments are processed through
+clearing and settlement. This happens either on a bilateral basis between the
+two respective banks that are correspondents holding an account with each
+other*® or on a multilateral basis on the books of a common correspondent
+bank or of a central bank in a funds transfer system.”? As is seen, modern pay-
+ment systems entirely rely on centralisation and intermediation where banks,
+as trusted third parties/intermediaries, execute transactions and record them
+on central ledgers. On the other hand, cryptocurrency systems underpinned
+
+25 Ali and others (n 14) 268-270, 273-274.
+
+76 Tbid, 262.
+
+*7 Richard Cox and John C. Taylor, ‘Funds Transfer’ in Michael Brindle and
+Raymond Cox (eds), Law of Bank Payments (Sweet & Maxwell 2017) para 3-002;
+Eliahu P. Ellinger, Eva Z. Lomnicka and Christopher V. M. Hare, Modern Banking
+Law (Sth edn, OUP 2011) 559.
+
+*8 Benjamin Geva, The Law of Electronic Funds Transfers (Matthew Bender
+1994) 1-28; Ellinger, Lomnicka and Hare, ibid, 564; Ali Malek and John Odgers,
+Paget’s Law of Banking (14th edn, Lexis Nexis 2014) para 22.32.
+
+22 Geva, ibid; Ellinger, Lomnicka and Hare (n 27) 564; Malek and Odgers,
+ibid, para 22.32.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 131
+
+by DLT or blockchain need neither centralisation, as the ledger is distributed
+across the system and shared across system participants, nor intermediation
+as transactions are carried out on a purely peer-to-peer basis, enabling cryp-
+tocurrencies to be transferred directly from one participant to another after
+being verified by other participants, e.g., miners or trusted nodes, in the sys-
+tem. These systems, instead, have distributed ledgers and disintermediation.
+
+From a PIL point of view, in addition to the difficulties with localisation
+arising from the distributed nature of the systems and pseudonymity in the sys-
+tems mentioned in Part 2 above, disintermediation can pose certain difficulties
+in determining the law applicable to cryptocurrency transfers via blockchains.
+As will be examined in detail in Part 4 below, intermediation helps to identify
+the service provider or characteristic performer in typical funds transfers in
+modern payment systems, which is the bank, in determining the applicable
+law of these transfers through the conflict of laws rules using connecting fac-
+tors based on the service provider or characteristic performer. Such an obvious
+service provider or characteristic performer is usually not found in cryptocur-
+rency transfers via blockchains as they are carried out on a purely peer-to-
+peer basis due to disintermediation. This can make the interpretation of such
+conflict of laws rules based on a service provider or characteristic performer
+difficult or render them inapplicable in a given case.
+
+4. THE LAW APPLICABLE TO TRANSFER OF
+CRYPTOCURRENCIES VIA BLOCKCHAINS: GENERAL
+OBSERVATIONS AND SPECIFIC PROBLEMS
+
+Cryptocurrency transfers via blockchains may give rise to a range of issues.
+Certain matters arising in relation to EFTs may also appear in relation to cryp-
+tocurrency transfers via blockchains, for example, where a cryptocurrency
+transfer is not completed, or it is completed erroneously or with delay because
+of a contingency that occurs in the system. These all seem to be largely
+dependent on how well-engineered a given system is and whether the underly-
+ing cryptography is correct. There may therefore be legal issues, such as the
+finality of the transfer, the completion of the transfer and its consequences on
+the discharge of the transferor’s debt, and the allocation of risk of delay or
+loss in failed, erroneous, or delayed transfers made in cryptocurrencies via
+blockchains.*?
+
+30 For these issues raised in the context of international EFTs, see Michel
+Pelichet, ‘Note on conflicts of law occasioned by transfrontier data flows’, HCCH,
+Prel. Doc. No. 5 of November 1987, 13-123, 119.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+132 Private international law in an era of change
+
+There is currently no widely accepted international substantive law regime
+for cryptocurrency transfers. UNIDROIT’s project on Digital Assets and
+Private Law*! resulted in the adoption of the UNIDROIT Principles on Digital
+Assets and Private Law in May 2023, and, at the time of writing this chap-
+ter, the UNIDROIT Secretariat is working towards the final publication of
+the instrument. The UNIDROIT Principles consist of 19 principles ‘dealing
+with the private law relating to digital assets’,** each accompanied by com-
+mentary. The success of this initiative will largely depend on how widely the
+UNIDROIT Principles will be adopted and implemented by states. However,
+even in the case of a wide adoption and implementation of the Principles inter-
+nationally, the scope of application of the Principles is limited to only cer-
+tain aspects of private law (in particular, property law and insolvency law)
+relating to digital assets.*> There are also different law-making initiatives on
+aspects of digital assets or cryptocurrencies that are in progress in various
+jurisdictions. Any legislation at the national level in this area will be shaped
+by the country-specific needs and interests, and there are different views or
+approaches regarding cryptocurrencies in general among countries. Therefore,
+it seems very likely that there will be divergence in substantive laws of dif-
+ferent countries concerning cryptocurrency transfers in the absence of widely
+accepted international substantive law rules with a broad scope of application
+in the area.
+
+This brings in a greater need for internationally agreed conflict of laws
+solutions for cryptocurrencies and emphasises the importance of the ongoing
+work of the HCCH and UNIDROIT concerning the digital economy, including
+cryptocurrencies and digital assets respectively.
+
+The UNIDROIT Principles include a principle on the applicable law, 1.e.,
+Principle 5, under Section II entitled private international law.*4 It addresses
+the applicable law for proprietary issues in general and is not limited to the
+
+31 See UNIDROIT, ‘Digital Assets and Private Law: Study LXXXII Digital
+Assets and Private Law Project?’ <www.unidroit.org/work-in-progress/digital
+-assets-and-private-law/> accessed 31 July 2023.
+
+32 See Principle 1 (n 1).
+
+33° See paras 1.1 and 1.2 of the Commentary (n 1). See also Principle 3(3), ibid,
+for excluded matters.
+
+34 According to the most up-to-date draft at the time of writing this chapter,
+Principle 5: Applicable Law states that:
+
+(1) Subject to paragraph (2), proprietary issues in respect of a digital asset are
+governed by:
+
+(a) the domestic law of the State expressly specified in the digital asset, and
+those Principles (if any) expressly specified in the digital asset; or, failing that,
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 133
+
+(b) the domestic law of the State expressly specified in the system on which the
+digital asset is recorded, and those Principles (if any) expressly specified in the
+system on which the digital asset is recorded; or, failing that,
+
+(c) in relation to a digital asset of which there is an issuer, including digital
+assets of the same description of which there is an issuer, the domestic law of the
+State where the issuer has its statutory seat, provided that its statutory seat is read-
+ily ascertainable by the public; or
+
+(d) if none of the above sub-paragraphs apply:
+
+OPTION A:
+
+(i) those aspects or provisions of the law of the forum State as specified by that
+State;
+
+(i1) to the extent not addressed by sub-paragraph (d)(i), those principles as spec-
+ified by the forum State;
+
+(i11) to the extent not addressed by sub-paragraphs (d)() or (d)(i1), the law appli-
+cable by virtue of the rules of private international law of the forum state.
+
+OPTION B:
+
+(i) those principles as specified by the forum State;
+
+(ii) to the extent not addressed by sub-paragraph (d)(i), the law applicable by
+virtue of the rules of private international law of the forum state.
+
+(2) In the interpretation and application of paragraph (1), regard is to be given
+to the following:
+
+(a) Proprietary issues in respect of digital assets, and in particular their acquisi-
+tion and disposition, are always a matter of law;
+
+(b) In determining whether the applicable law is specified in a digital asset, or
+in a system on which the digital asset is recorded, consideration should be given
+to records attached to, or associated with, the digital asset or the system, if such
+records are readily available for review by persons dealing with the relevant digital
+asset;
+
+(c) by transferring, acquiring, or otherwise dealing with a digital asset, a person
+consents to the law applicable under paragraph (1)(a), (1)(b), or ()@);
+
+(d) The law applicable under paragraph (1) applies to all digital assets of the
+same description;
+
+(ce) if, after a digital asset is first issued or created, the applicable law changes by
+operation of paragraph (1)(a), (1)(b), or (1)(c), proprietary rights in the digital asset
+that have been established before that change are not affected by it;
+
+(f) The ‘issuer’ referred to in paragraph (1)(c) means a legal person:
+
+(i) who put the digital asset, or digital assets of the same description, in the
+stream of commerce for value; and
+
+(i1) who, in a way that is readily ascertainable by the public,
+
+(A) identifies itself as a named person;
+
+(B) identifies its statutory seat; and
+
+(C) identifies itself as the person who put the digital asset, or digital assets of
+the same description, into the stream of commerce for value.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+134 Private international law in an era of change
+
+issues covered by the Principles.*> The principle, which seems to have been
+inspired by the new Uniform Commercial Code (UCC) Article 12 on Electronic
+Controllable Records in the United States (US),*° has been subjected to vari-
+ous changes at different stages of the project.*’ Although it is not the purpose
+of this chapter to provide an analysis of the principle, it is worth noting that
+the principle received some criticism at the public consultation stage.*® This
+
+(3) The law applicable to the issues addressed in Principles 10 to 13, including
+whether an agreement is a custody agreement, is the domestic law of the State
+expressly specified in that agreement as the law that governs the agreement, or, if
+the agreement expressly provides that another law is applicable to all such issues,
+that other law.
+
+(4) Paragraphs (1) and (2) are subject to paragraph (3).
+
+(5) Other law applies to determine:
+
+(a) the law applicable to the third-party effectiveness of a security right in a
+digital asset made effective against third parties by a method other than control;
+
+(b) the law applicable to determine the priority between conflicting security
+rights made effective against third parties by a method other than control.
+
+(6) Notwithstanding the opening of an insolvency-related proceeding and sub-
+ject to paragraph (7), the law applicable in accordance with this Principle governs
+all proprietary issues in respect of digital assets with regard to any event that has
+occurred before the opening of that insolvency-related proceeding.
+
+(7) Paragraph (6) does not affect the application of any substantive or proce-
+dural rule of law applicable by virtue of an insolvency-related proceeding, such as
+any rule relating to:
+
+(a) the ranking of categories of claims;
+
+(b) the avoidance of a transaction as a preference or a transfer in fraud of
+creditors;
+
+(c) the enforcement of rights to an asset that is under the control or supervision
+of the insolvency representative.
+
+3° See para 5.1 of the Commentary (n 1).
+
+36 For 2022 Amendments to the UCC including art 12, see <www.uniformlaws
+.org/committees/community-home?communitykey=1457c422-ddb7-40b0-8c76
+-39a199165lac> accessed 31 July 2023.
+
+37 See the UNIDROIT Digital Assets and Private Law Working Group meet-
+ing documents <www.unidroit.org/work-in-progress/digital-assets-and-private
+-law/#1622753957479-¢442fd67-036d> accessed 31 July 2023.
+
+38 See in particular the European Association of Private International Law
+(EAPIL) Working Group on the Law Applicable to Digital Assets, Position paper
+in response to the public consultation on the UNIDROIT draft Principles and
+Commentary on Digital Assets and Private Law issues (2023) <https://eapilorg
+/wp-content/uploads/2023/03/EA PIL-WG-Digital-Assets-Position-paper-March
+-2022-Final.pdf> accessed 31 July 2023 (EAPIL Position Paper) and Burcu
+Yiiksel Ripley and others, ‘The response of the Centre for Commercial Law at
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 135
+
+probably does not come as a surprise, as is recognised by paragraph 5.1 of the
+Commentary: ‘a conflict-of-laws rule will always be imperfect’.
+
+PIL challenges raised by ‘digital and crypto currencies’ as well as ‘DLT
+and blockchain’ are also under consideration by the HCCH?’? as part of its
+work with respect to PIL implications of the digital economy, including DLT
+and its applications.*° Building on one of the outcomes of the HCCH CODIFI
+(Commercial, Digital and Financial Law Across Borders) Conference that
+‘work on private international law (PIL) relating to digital assets, specifi-
+cally the determination of applicable law, is both timely and desirable’,*! the
+Permanent Bureau developed the Proposal for Joint Work: HCCH-UNIDROIT
+Project on Law Applicable to Cross-Border Holdings and Transfers of Digital
+Assets and Tokens.” This proposal, which aims to jointly examine ‘the desir-
+ability of developing coordinated guidance and the feasibility of a norma-
+tive framework on the law applicable to cross-border holdings and transfers
+of digital assets and tokens, covering relevant private law aspects”? starting
+with Principle 5 of the UNIDROIT Principles,** was approved by the HCCH
+Council on General Affairs and Policy in March 2023* and by the UNIDROIT
+
+the University of Aberdeen to the UNIDROIT Digital Assets and Private Law
+Consultation’ (2023) <www.abdn.ac.uk/law/documents/CCL%20response%20to
+%20the%20UNIDROIT%20Consultation%200n%20Digital%20Assets%20and
+%20Private%20Law %20final%2020.2.23.pdf> accessed 31 July 2023. For other
+consultation responses, see also <www.unidroit.org/wp-content/uploads/2023/03
+/W.G.8-Doc.-4-Public-Consultation-Comments-with-Annexes-l.pdf> accessed 31
+July 2023.
+
+39 See HCCH, Prel. Doc. No. 4 REV of January 2022 (n 9) paras 13-17 and
+29-31.
+
+40 See HCCH documents (n 9).
+
+41 See HCCH, Digital Economy and the HCCH Conference on Commercial,
+Digital and Financial Law Across Borders (CODIFI Conference): Report, Prel.
+Doc. No. 3A of January 2023, para 2 <https://assets.hcch.net/docs/a61a1225-2eb0
+-Afef-8a7e-24cal86b5919.pdf> accessed 31 July 2023.
+
+#2 See HCCH, Proposal for Joint Work: HCCH-UNIDROIT Project on Law
+Applicable to Cross-Border Holdings and Transfers of Digital Assets and Tokens,
+Prel. Doc. No. 3C of January 2023 <https://assets.hcch.net/docs/a91fd233-acf7
+-4c42-9aad-a426c4565068.pdf> accessed 31 July 2023.
+
+43 Tbid, para 3.
+
+44 Tbid, para 18.
+
+45 See HCCH, ‘Launch of the HCCH-UNIDROIT Digital Assets and Tokens
+Joint Project? <www.hcch.net/en/news-archive/details/?varevent=913> accessed
+31 July 2023.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+136 Private international law in an era of change
+
+Governing Council in May 2023.46 The HCCH Permanent Bureau will report
+to the Council on General Affairs and Policy on the project results, including
+suggestions on the desirability and feasibility of continuing work on the topic
+through the establishment of a joint Experts’ Group, in advance of its 2024
+meeting.*” Although the ongoing work of the HCCH and UNIDROIT in the
+area are welcome developments at the international level, there are not yet
+widely accepted conflict of laws solutions for cryptocurrency transfers.
+
+Such conflict of laws solutions also do not exist regarding EFTs, so there
+is no solution which can be adopted for or applied analogously to cryptocur-
+rency transfers via blockchains. There were two initiatives at the international
+level regarding EFTs which attempted to address the law applicable to inter-
+national funds transfers. One of them was by the United Nations Commission
+on International Trade Law (UNCITRAL) and led to the adoption of the
+UNCITRAL Model Law on International Credit Transfers in 1992.48 The
+UNCITRAL Model Law is still considered as the major legal document deal-
+ing with the subject of EFTs.*? The issue of applicable law was reported in the
+minutes as one of the issues where no consensus had ever been reached”? and,
+as aresult, the conflict of laws provision was placed in a footnote in the Model
+
+46 See further the Project Proposal as presented to the UNIDROIT Governing
+Council, UNIDROIT, Proposal for Joint Work: HCCH-UNIDROIT Project on
+Law Applicable to Cross-Border Holdings and Transfers of Digital Assets and
+Tokens (2023) <www.unidroit.org/wp-content/uploads/2023/05/C.D.-102—12-Pr
+oposal-for-Joint-Work-HCCH-UNIDROIT.pdf> accessed 31 July 2023.
+
+47 See HCCH, ‘Kick-off Meeting of the HCCH-UNIDROIT Digital Assets
+and Tokens Joint Project?’ <www.hcch.net/en/news-archive/details/?varevent
+=921> accessed 31 July 2023.
+
+48° For the text of the Model Law and its explanatory note, see <https://unci-
+tral.un.org/sites/uncitral.un.org/files/media-documents/uncitral/en/ml-credittrans
+.~pdf> accessed 31 July 2023. On this issue, see also Burcu Yiiksel, ‘Facilitating
+International Trade between Turkey and China by International Payments via
+Electronic Funds Transfer: Problems and Possible Solutions under the UNCITRAL
+Model Law on International Credit Transfers’ in Caner Yenidiinya, Mustafa
+Erkan and Rayhan Asat (eds), Reopening the Silk Road in the Legal Dialogue
+Between Turkey and China (Adalet 2013) 365-393 <http://dosya.marmara.edu.tr
+/huk/Sempozyumyay%C4%B Inlar%C4%B1/ipekyolucanlan%C4%B lyor/BurcuY
+_KSEL.pdf> accessed 31 July 2023.
+
+49 See Prefatory Note to art 4A of the UCC <www.law.cornell.edu/ucc/4A/
+overview.html#> accessed 31 July 2023.
+
+°0 United Nations Commission on International Trade Law, Report of the
+United Nations Commission on International Trade Law on the work of its twenty-
+Jifth session (A/47/17) para 61.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 137
+
+Law as a suggestion for states that might wish to adopt it.*! The second initia-
+tive was by the HCCH on international credit transfers and EFTs carried out
+between 1984 and 1993, but did not result in the adoption of any legal instru-
+ment. This demonstrates that the determination of the law applicable to the
+transfer of cryptocurrencies via blockchains is a challenging task.
+
+4.1 Internationality
+
+Internationality is a requirement deriving from ‘the traditional understand-
+ing that private international law applies only to international cases’.* This
+means that in order for a cryptocurrency transfer to be subject to a conflict of
+laws analysis, there needs to be an element that gives the transfer an interna-
+tional character. Given that ‘DLT and blockchain do not recognise traditional
+national borders and have global reach’,>* the question therefore arises as to if,
+and how, internationality is to be ascertained in the transfer of cryptocurren-
+cies via blockchains to trigger the conflict of laws analysis.
+
+It has been argued that the use of blockchain is sufficient to give blockchain
+transactions an international scope due to the role of the nodes in the network
+and that it is statistically unlikely that all the nodes in the network involved
+in a given transaction will be located in the same state.*° It has therefore been
+
+»! According to Article Y entitled Conflict of Laws:
+
+(1) The rights and obligations arising out of a payment order shall be governed
+by the law chosen by the parties. In the absence of agreement, the law of the State
+of the receiving bank shall apply.
+
+(2) The second sentence of paragraph (1) shall not affect the determination of
+which law governs the question of whether the actual sender of the payment order
+had the authority to bind the purported sender.
+
+(3) For the purposes of this article:
+
+(a) where a state comprises several territorial units having different rules of law,
+each territorial unit shall be considered to be a separate state;
+
+(b) Branches and separate offices of a bank in different states are separate
+banks.
+
+> On this issue, see further Burcu Yiiksel Ripley, ‘When is a cryptocurrency
+transfer international in distributed ledger technology-based systems?’ in (2023) 7
+EU and Comparative Law Issues and Challenges Series (ECLIC): Special Issue —
+Law in the Modern Technologies (forthcoming).
+
+3 Para 1.13 of the Commentary of the HCCH 2015 Principles on Choice of
+Law in International Commercial Contracts <www.hcch.net/en/instruments/con-
+ventions/full-text/?cid=135> accessed 31 July 2023.
+
+>4 HCCH, Prel. Doc. no. 28 of February 2020 (n 9) 2.
+
+*° See Florence Guillaume, ‘Aspects of private international law related to
+blockchain transactions’ in Daniel Kraus, Thierry Obrist and Olivier Hari (eds),
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+138 Private international law in an era of change
+
+suggested that the starting point is ‘the assumption that all blockchain transac-
+tions must be considered international by nature’ and contain ‘a potential con-
+flict between the laws of different States’, with the only exception being that
+‘all nodes, all the users, as well as the operator of the blockchain are located in
+the same State’.°° This would suggest a rebuttable presumption of internation-
+ality for the transfer of cryptocurrencies via blockchains.>’
+
+At this point, it might be useful to distinguish between a transfer involving
+a foreign element and a transfer that is international for conflict of laws pur-
+poses.°® Cryptocurrency systems underpinned by DLT or blockchain would
+ordinarily and unavoidably involve a foreign element since these systems have
+participants located in different jurisdictions and the ledger, distributed across
+the system participants, exists potentially in many places.°? However, this does
+not necessarily mean that a transfer of cryptocurrency within that system is
+always an international one given that cryptocurrencies are used and give rise
+to legal questions in purely domestic situations as well, including domestic
+
+Blockchains, Smart Contracts, Decentralised Autonomous Organisations and the
+Law (Edward Elgar 2019) 49-82, 59. See also Garriga Suau who argues that a
+criterion based on the location of the nodes can be considered for internation-
+ality in relation to permissionless blockchains unless the terms and conditions
+of the blockchain network specify otherwise regarding the internationality of
+its network; see Georgina Garriga Suau, “‘Blockchain-based smart contracts and
+conflict rules for business-to-business operations’ (2021) Revista Electrénica de
+Estudios Internacionales 1, 22, 23 <www.reei.org/en/index.php/journal/num41/
+notes/blockchain-based-smart-contracts-and-conflict-rules-for-business-to-busi-
+ness-operations> accessed 31 July 2023.
+
+56 Guillaume (n 55) 59.
+
+7 The idea of a presumption of internationality for transactions in digital
+assets that can be rebutted in exceptional cases, e.g., a permissioned network lim-
+ited to participants established in the same country, was suggested by the EAPIL
+in its position paper in response to the public consultation on the UNIDROIT draft
+Principles to address the issue of allowing an unlimited choice of law for domestic
+transactions under the Principles. See the EAPIL Position Paper (n 38) para 15.
+
+°8 For an argument in favour of the same distinction regarding EFTs, see
+Burcu Yiiksel, Uluslararast Elektronik Fon Transferine Uygulanacak Hukuk (XI
+Levha 2018) 39-40.
+
+°° For the argument that if a smart contract is operated on a blockchain that
+involves nodes across various jurisdictions, this should be considered a sufficient
+connection to a foreign country, see Giesela Riihl, “Smart (Legal) Contracts, or:
+Which (Contract) Law for Smart Contracts?’ in Benedetta Cappiello and Gherardo
+Carullo (eds), Blockchain, Law and Governance (Springer 2021) 159-180,
+163-164.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 139
+
+payments and family°? and succession matters. It would be a costly and time-
+consuming exercise to conduct a conflict of laws analysis in all cases arising
+from cryptocurrency transfers merely because of the use of blockchain, irre-
+spective of the nature of the dispute. Internationality also plays an important
+role in defining and determining the scope of application of legal instruments
+through different techniques and approaches®! and in the operation of the
+principle of party autonomy and choice of law. Based on these considerations,
+there is therefore a need for the consideration of a criterion or criteria on the
+internationality for the transfer of cryptocurrencies via blockchains.
+
+The approaches of the UNIDROIT and the HCCH to internationality in the
+context of their current projects concerning digital assets and the digital econ-
+omy including cryptocurrencies, are not clear. There is not yet a sufficient
+body of case law to be able to reach any concrete conclusions regarding the
+issue of internationality for cryptocurrency transfers. The usual test of inter-
+nationality for EFTs,© which is based on the location of banks, is not directly
+applicable to cryptocurrency transfers due to disintermediation. Ascertaining
+internationality based on the location of miners or trusted nodes would not
+be feasible either since their location is usually unknown in pseudonymous
+systems and also coincidental, and therefore might lead to unexpected results
+for transacting parties. One suggestion could be considering the parties’ loca-
+tion if this is known or identifiable, or the internationality of a cryptocurrency
+transfer can be subject to the internationality of the underlying relationship
+between the parties to the transfer.°* A presumption of internationality would,
+however, be preferable for transfers taking place within systems that operate
+under the permission of an entity and among participants known to each other.
+As will be analysed in Section 4.3.1 below, there is the possibility for all trans-
+fers within these systems being subject to the same law, and for the coherency
+
+60 See e.g., David Hodson, ‘Cryptocurrency and the Family Courts — Some
+International Experiences’ (2023) Financial Remedies Journal <https://financialre
+mediesjournal.com/content/cryptocurrency-and-the-family-courts-some-interna-
+tional-experiences.4fc550f56143411ca515055b2ce2872d.htm> accessed 31 July
+2023.
+
+61 See Herbert Kronke, ‘Connecting Factors and Internationality in Conflict
+of Laws and Transnational Commercial Law’ in Katharina Boele-Woelki and
+others (eds), Convergence and Divergence in Private International Law — Liber
+Amicorum Kurt Siehr (Eleven International Publishing 2010) 57—70, 67-69.
+
+62 See further Yiiksel Ripley (n 52).
+
+63 See, e.g., art 1(1) of the UNCITRAL Model Law on International Credit
+Transfers.
+
+64 See further Yiiksel Ripley (n 52).
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+140 Private international law in an era of change
+
+of blockchain or the ledger, the applicable law should not change depending on
+the internationality of individual transfers.
+
+4.2 Characterisation
+
+The identification of the international character of a cryptocurrency transfer
+is followed by characterisation (classification or qualification) in a conflict of
+laws analysis for the determination of the applicable law.® Characterisation of
+cryptocurrencies is a debated issue. It has been argued that cryptocurrencies
+can be characterised as money, as a thing/property, or as a claim which can be
+transferred by way of assignment.® Each of these characterisations of cryp-
+tocurrencies may potentially affect the law applicable to their transfers and
+raises further questions and uncertainties.
+
+Characterisation of cryptocurrencies as money gives rise to uncertainties
+relating to the application of the lex monetae, which refers to the law of the
+country in whose currency the debt is expressed and which has a broad scope
+of application to issues relating to money and currency.®’ The lex monetae
+builds on a long-standing acceptance that money issuance is an exercise of
+sovereignty by states®® and it does not conceptualise privately issued cryp-
+tocurrencies. It, therefore, seems that the lex monetae does not have a scope
+of application for privately issued and non-state-backed cryptocurrencies as
+there is no issuing state whose law could be applied to them.®? However, the
+
+65 On this issue, see further Burcu Yiiksel Ripley, ‘Cryptocurrency Transfers
+in Distributed Ledger Technology-Based Systems and Their Characterisation in
+Conflict of Laws’ in Justin Borg-Barthet, Katarina Trimmings, Burcu Yiiksel Ripley
+and Patricia Zivkovié (eds), From Theory to Practice in Private International
+Law: Geddchtnisschrift for Professor Jonathan Fitchen (Hart, forthcoming).
+
+66 See generally Yiiksel Ripley and Heindler (n 12); Felix Krysa, ‘Taxonomy
+and Characterisation of Crypto Assets’ in Andrea Bonomi, Matthias Lehmann
+and Shaheeza Lalani (eds), Blockchain and Private International Law (Brill,
+forthcoming); Andrew Dickinson, ‘Cryptocurrencies and the Conflict of Laws’
+in David Fox and Sarah Green (eds), Cryptocurrencies in Public and Private
+Law (OUP 2019) 118-137; Charles Proctor, ‘Cryptocurrencies in International
+and Public Law Conceptions of Money’ in David Fox and Sarah Green (eds),
+Cryptocurrencies in Public and Private Law (OUP 2019) 33-S5S.
+
+67 On the lex monetae, see, e.g., Lord Collins of Mapesbury and others (eds),
+Dicey, Morris & Collins on the Conflict of Laws (16th edn, Sweet & Maxwell
+2022) paras 37—009 and 37-010.
+
+68 Charles Proctor, Mann on the Legal Aspect of Money (7th edn, OUP 2012)
+para 1.12.
+
+69 Yiiksel Ripley and Heindler (n 12). For the lex monetae in relation to obli-
+gations denominated in Bitcoin or analogous cryptoassets, see Dickinson (n 66)
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 141
+
+adoption of Bitcoin as legal tender by El Salvador, the first country to do so in
+the world,”” followed by the Central African Republic,’! raises further ques-
+tions as to the applicability of the lex monetae to privately issued cryptocur-
+rencies but backed by a state. The answer is not yet clear.
+
+Characterisation of cryptocurrencies as a thing/property gives rise to uncer-
+tainties relating to the application of the lex situs, which is the law predomi-
+nantly applied in the area of international property, referring to the law of the
+country where the thing/property is located.’? This is due to the fact that it is
+not clear where the situs of a blockchain or distributed ledger, or of an asset
+recorded on it is.’> Although this difficulty also appears in relation to other
+types of intangibles with no physical location, such as money debts, shares,
+rights of action, and intellectual property, conflict of laws solutions have been
+developed for them by ascribing them to an artificial or fictional legal situs
+where they can be pursued or enforced.“ Such solutions have yet to be devel-
+oped for cryptocurrencies, which have no physical location like the other types
+of intangibles and which, additionally and differently from other types of intan-
+gibles, exist on a blockchain distributed across system participants located in
+different places. In the UK,” the situs of a cryptoasset was considered for
+
+120-121.
+
+70 See, e.g., Fernando E. Alvarez, David Argente and Dianna van Patten, ‘Are
+Cryptocurrencies Currencies? Bitcoin as Legal Tender in El Salvador’ (2022)
+National Bureau of Economic Research (NBER) Working Paper 29968 <www
+-nber.org/system/files/working_papers/w29968/w29968.pdf> accessed 31 July
+2023.
+
+71 Ryan Browne, ‘Central African Republic becomes second country to adopt
+bitcoin as legal tender’ CNBC (29 April 2022) <https://www.cnbc.com/2022/04
+/28/central-african-republic-adopts-bitcoin-as-legal-tender.html> accessed 31
+July 2023. This was, however, later revoked.
+
+ Krysa (n 66).
+
+® See Yiiksel Ripley and Heindler (n 12); Krysa (n 66); Amy Held,
+‘Cryptoassets and Decentralised Ledgers: Does Situs Actually Matter?’ in Andrea
+Bonomi, Matthias Lehmann and Shaheeza Lalani (eds), Blockchain and Private
+International Law (Brill, forthcoming); Financial Markets Law Committee
+(FMLC), ‘Distributed Ledger Technology and Governing Law: Issues of Legal
+Uncertainty’ (2018) paras 4.4—4.8 <http://fmlc.org/wp-content/uploads/2018/05/
+dit_paper.pdf> accessed 31 July 2023.
+
+™ See, e.g., Lord Collins of Mapesbury and others (n 67) para 23-25;
+Elizabeth Crawford and Janeen M. Carruthers, International Private Law: A Scots
+Perspective (4th edn, Wood Green 2015) para 17—04.
+
+® On the issue of the situs of cryptocurrencies in the UK, see Held, MacPherson
+and Yiiksel Ripley (n 5).
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+142 Private international law in an era of change
+
+the first time in Jon Science Ltd v Persons Unknown’ and interpreted as the
+place where the person or company who owns it is domiciled.”” The cryptoas-
+set in question was Bitcoin. This approach was also followed in Fetch.Al Ltd
+v Persons Unknown" and D’Aloia v Persons Unknown.’? However, in Tulip
+Trading Ltd v Bitcoin Association For BSV,°° the English High Court sug-
+gested that the situs is the place of residence or business of the owner, not
+domicile.*! The ‘owner’ in this context is perhaps better understood as the
+‘holder’ regarding proprietary disputes.** The authority has not been settled on
+this matter, and the digital location®> of a digital asset is likely to be one of the
+issues that the Law Commission of England and Wales will be considering as
+part of its new project on digital assets: which law, which court?
+Characterisation of cryptocurrencies as a claim which can be transferred by
+way of assignment raises questions relating to the application of the conflict of
+laws rules on assignment of claims, such as Article 14 Rome I. However, these
+rules are considered to be of little or no relevance in cryptocurrency transfers
+
+7% Unreported, 21 December 2020 (Commercial Court).
+
+7! This was based on Professor Dickinson’s proposal in an analogy to good-
+will; see Dickinson (n 66) paras 5.97 and 5.119. On this solution based on the
+owner’s location and the ascertainability and control justifications, see also Lord
+Collins of Mapesbury and others (n 67) para 23—050.
+
+78 [2021] EWHC 2254 (Comm), para 14. The cryptoasset in question was
+Bitcoin.
+
+7 [2022] EWHC 1723 (Ch), para 10. The cryptoassets in question were USD
+Tether (USDT) and USD Coin (USDC), so-called stablecoins.
+
+80 [2022] EWHC 667 (Ch). The cryptoasset in question was Bitcoin.
+
+81 This was due to the fact that Professor Dickinson’s proposal (n 66) actually
+referred to the law of the place of residence or business, not domicile. For the dis-
+cussion on the /ex situs, see paras 141-158 of the judgment. The Court of Appeal
+allowed an appeal but did not address this issue in its decision; see [2023] EWCA
+Civ 83. See also Lord Collins of Mapesbury and others (n 67) who find at para
+23-050 that a habitual residence or place of business test would be preferable to a
+domicile test given the uncertainties around identifying domicile in difficult cases.
+
+82 According to Lord Collins of Mapesbury and others (n 67) para 23—050, the
+‘owner’ should generally be understood as ‘the party in possession of the private
+encryption key giving access to the cryptocurrency at the time of the relevant
+transaction’ and, in cases where an encryption key is duplicated, as ‘the party who
+in fact exercises control over the cryptocurrency, for example, through effecting a
+sale to a third party’.
+
+83 Law Commission of England and Wales, Smart legal contracts: Advice
+to Government (Law Com No 401, 2021) para 7.145 <https://s3-eu-west-2.ama-
+zonaws.com/lawcom-prod-storage-11ljsxou24uy7q/uploads/2021/11/Smart-legal
+-contracts-accessible.pdf > accessed 31 July 2023.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 143
+
+on the grounds that they frequently do not involve a claim in the sense of a
+legally enforceable right arising under the law applicable to the relationship
+between participants in the system.** Therefore, strictly speaking, there may
+be neither a law governing the assigned claim nor an assigned debtor within
+the meaning of Article 14 Rome I.®
+
+As is seen, the above approaches to characterisation have certain shortcom-
+ings when trying to apply them to cryptocurrencies. In addition to the difficul-
+ties in determining the law applicable to cryptocurrency transfers created by
+such characterisations, it is also likely that they would result in the ledger or
+blockchain splitting in terms of its applicable law. Different cryptocurrency
+transfers would therefore be governed by different laws within a given crypto-
+currency system, which is generally not desirable for systems facilitating vari-
+ous transactions among their participants.°° This suggests that an alternative
+approach is needed to characterisation for cryptocurrency transfers by taking
+into consideration the effect of characterisation on the applicable law. Such
+an alternative approach could be developed by analogy to EFTs. Depending
+on characterisation,®’ one could see an EFT as a single transaction under ‘the
+unitary approach’ or as a series of successive bilateral operations under ‘the
+segmented approach’.8® From the perspective of the payer and payee, there
+is indeed one single transaction that credits and debits their respective bank
+accounts, whereas from the perspective of the banks involved in the transfer,
+there is rather a series of individual payment orders.*? The unitary approach
+leads to the application of a single law to the whole transfer, while the seg-
+mented approach gives rise to the possibility of subjecting the different legs
+
+84 See Dickinson (n 66) paras 5.101 and 5.106; Lord Collins of Mapesbury and
+others (n 67) para 25—080.
+
+85 Held (n 73); Krysa (n 66); Held, MacPherson and Yiiksel Ripley (n 5). See
+also FMLC (n 73) paras 6.12—6.15 and 6.25—6.27.
+
+86 See generally FMLC (n 73).
+
+87 See generally Yiiksel (n 58) 52-59.
+
+88 This terminology on the approaches is used in the context of EFTs by Geva
+(see Benjamin Geva, Bank Collections and Payment Transactions (OUP 2001)
+211) and others.
+
+89 United Nations, ‘Working paper submitted to the Working Group on
+International Payments at its twenty-second session: International Credit Transfers:
+Comments on the draft Model Law on International Credit Transfers’, A/CN.9/
+WG.IV/WP.49 (1991) XXII United Nations Commission on International Trade
+Law Yearbook 214, Comment 4, 259 <https://uncitral.un.org/sites/uncitral.un.org
+/files/media-documents/uncitral/en/acn9_wg. iv_wp.49_e.pdf> accessed 31 July
+2023.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+144 Private international law in an era of change
+
+of the transfer to different laws.°° This characterisation can be adapted and
+applied by analogy to cryptocurrency transfers by focussing on cryptocur-
+rency systems as a whole within which transfers are taking place (i.e., unitary
+approach) and, in cases where this is not feasible, on individual cryptocurrency
+transfers (i.e., segmented approach).”!
+
+4.3 Determination of the Applicable Law
+
+Under the unitary approach, as suggested by this chapter, cryptocurrency trans-
+fers taking place in a given system will be, in principle, subject to one single
+law, which is the law governing the system. Under the segmented approach, on
+the other hand, each cryptocurrency transfer in a given system will be subject
+to its own applicable law. The next question to examine is how the applicable
+law will be determined under unitary and segmented approaches.””
+
+4.3.1 Unitary approach and application of a single law
+
+It is ideal for systems that facilitate various transactions among different par-
+ticipants to be governed by a single law?? to ensure consistency regarding the
+rights and obligations of the participants within the system and to bring sim-
+plicity to the applicable law issues.** This idea of ‘one system-one law’ has
+also been discussed for cryptocurrency systems underpinned by blockchain.”°
+Various suggestions have been made as to what this law should be, each with
+some advantages as well as disadvantages.”° Since cryptocurrency transfers
+taking place in systems underpinned by blockchain resemble in some aspects
+EFTs being executed in funds transfer systems, this may offer some insights
+for an alternative way of thinking for the determination of the applicable law.
+
+° Yiiksel (n 58) 98-101, 123-124; Luca G. Radicati di Brozolo, ‘International
+Payments and Conflicts of Laws’ (2000) 48 American Journal of Comparative
+Law 308, 317-322.
+
+°! See further Yiiksel Ripley (n 65).
+
+92 On this issue, see also ibid.
+
+°3 For example, see art 4(1)(h) Rome I concerning contracts concluded within
+a multilateral system which brings together or facilitates the bringing together of
+multiple third-party buying and selling interests in financial instruments.
+
+°4 For this approach regarding international EFT, sce, ¢.g., Yiiksel (n 58)
+175-177.
+
+°° See generally Yiiksel Ripley and Heindler (n 12).
+
+°6 See, e.g., FMLC (n 73) 14-23; HCCH, Prel. Doc. No. 4 of November 2020
+(n 9) Annex I.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 145
+
+Funds transfer systems?’ are electronic systems established, owned, and
+operated in a given country or region by a central bank or by a private com-
+pany in accordance with their rules and regulations. As funds transfers are
+processed via accounts of participating banks (or financial institutions) held
+with the central bank or company within the system, a bank must uncondition-
+ally agree to the system rules and regulations to participate in the system and
+comply with these rules and regulations once it participates. Funds transfer
+systems are typically governed by multilateral contracts’® and involve con-
+tractual relationships: (1) between participants and the system itself based on
+existing provisions of the contract;?? and (2) between participants themselves,
+presumed to be established by implication based on their participation in the
+system.!0° The law governing the system, in principle, also governs the rights
+and obligations of the system owner and participants, and this law is typically
+designated via a choice of law clause in the system rules.'®! A special provision
+is explicitly provided in the US UCC in §4A-507(c), which gives funds transfer
+systems the freedom of selecting the law of a particular jurisdiction to govern
+
+°7 E.g., the Clearing House Automated Payment System (CHAPS) in the UK;
+the Federal Reserve Wire Network (Fedwire) and the Clearing House Interbank
+Payments System (CHIPS) in the US; the Trans-European Automated Real-time
+Gross Settlement Express Transfer System (TARGET2) in the European Union.
+
+°8 Ross Cranston, ‘Law of International Funds Transfers in England’ in
+Walther Hadding and Uwe H Schneider (eds), Legal Issues in International Credit
+Transfers (Duncker & Humblot 1993) 225.
+
+°9 Cranston, ibid, 225.
+
+100 For this view in Swiss law, see Jacques Bischoff, ‘The Factual Significance
+and Legal Regulation of International Funds Transfers in Switzerland’ in Walther
+Hadding and Uwe H. Schneider (eds), Legal Issues in International Credit
+Transfers (Duncker & Humblot 1993) 319-344 and, in Turkish law, see Arif B.
+Kocaman, ‘Banka Havalesi-Kavram ve Islemin Késeleri Arasindaki [liskiler’ in
+Mehmet Unal, Veysel Baspinar and Siileyman Yilmaz (eds), Prof Dr Fikret Eren’e
+Armagan (Yetkin 2006) 693-714, 712; Arif B. Kocaman, ‘Banka Havalesinde Ciro
+Sézlesmesi Cercevesinde Verilen Odeme Talimatinin Hukuki Niteligi’ (2000) 20
+Banka ve Ticaret Hukuku Dergisi 17, 21. On the issue, see generally Yiiksel (n 58)
+95-96.
+
+101 See, e.g., s 15(1) of the CHAPS Reference Manual (version: 6 January
+2023), which selects English law as the governing law <www.bankofengland.co
+.uk/-/media/boe/files/payments/chaps/chaps-reference-manual.pdf> accessed 31
+July 2023. See also Rule 3 of the CHIPS Rules and Administrative Procedures
+(effective, 20 February 2023), which selects the law of the State of New York
+<https://media.theclearinghouse.org/-/media/New/TCH/Documents/Payment
+-Systems/CHIPS_Rules_and_Administrative_Procedures_02-20_2023.pdf?rev
+=8aa38f84713d40flaebaf30dd2fef130> accessed 31 July 2023.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+146 Private international law in an era of change
+
+the rights and obligations of all parties to a funds transfer, and provides that
+this choice of law is binding on them if they have notice that the funds transfer
+system might be used in the funds transfer and notice of the choice of law by
+the system.!°? Such a choice of law can, in principle, be considered effective
+as well under legal frameworks that accept the principle of party autonomy
+in contractual conflicts through a general rule, such as Article 3 Rome I. An
+absence of a choice of law would be very rare for funds transfer systems. In
+such a case, the applicable law would most likely be the law of the central
+bank or company that operates the system, as the law of the service provider or
+the characteristic performer, or the law with which the system is most closely
+connected, depending on the forum’s objective conflict of laws rules on con-
+tractual relationships.
+
+This model can translate well for cryptocurrency transfers taking place
+within systems that operate under the permission of an entity and among par-
+ticipants known to each other. The kind of association that connects partici-
+pants in such permissioned or private systems is akin to that in funds transfer
+systems and is contractual in nature.'°> This suggests that all cryptocurrency
+transfers via blockchain within a given cryptocurrency system can be subject
+to the same law, which is the law that governs the cryptocurrency system.
+This law can be designated by a choice of law clause through consensus rules
+or protocols in a given system and deemed binding on all system participants
+
+102 UCC §4A-507(c): ‘A funds-transfer system rule may select the law of a
+particular jurisdiction to govern (i) rights and obligations between participating
+banks with respect to payment orders transmitted or processed through the system,
+or (ii) the rights and obligations of some or all parties to a funds transfer, any part
+of which is carried out by means of the system. A choice of law made pursuant
+to clause (i) is binding on participating banks. A choice of law made pursuant to
+clause (ii) is binding on the originator, other sender, or a receiving bank having
+notice that the funds transfer system might be used in the funds transfer and of the
+choice of law by the system when the originator, other sender, or receiving bank
+issued or accepted a payment order. The beneficiary of a funds transfer is bound
+by the choice of law if, when the funds transfer is initiated, the beneficiary has
+notice that the funds transfer system might be used in the funds transfer and of
+the choice of law by the system. The law of a jurisdiction selected pursuant to this
+subsection may govern, whether or not that law bears a reasonable relation to the
+matter in issue.’
+
+103 See Dickinson (n 66) para 5.31, Lord Collins of Mapesbury and others (n
+67) para 25—080, and Denas Grigaitis, ‘Determining the law applicable to relation-
+ships between participants in cryptocurrency systems’ (2021) 28 Jurisprudencija
+158, 165-167 who reach a similar conclusion on the contractual nature of relation-
+ships between participants in cryptocurrency systems through different grounds;
+cf Krysa (n 66).
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 147
+
+who have unconditionally agreed to these system rules (including the choice of
+law) to be able to participate in the system and to comply with them once they
+participate in the system. Such choice of law can be considered effective under
+the conflict of laws rules, which accept the principle of party autonomy in con-
+tractual conflicts, such as Article 3 Rome I.!% In rare cases where there would
+be no choice of law or where the choice is invalid, the law that governs the
+cryptocurrency system will most likely be the law of the company that owns or
+operates the system, as the law of the service provider or the characteristic per-
+former, or the law with which the system is most closely connected, depending
+on the forum’s objective conflict of laws rules on contractual relationships.
+Under Article 4 Rome I, it can be considered that the system is based on a con-
+tract for the provision of services under Article 4(1)(b), and this would result in
+the application of the law of the habitual residence of the company that owns
+or operates the system to all cryptocurrency transfers within that system. As
+per Article 19 Rome I, the habitual residence of companies and other bodies is
+the place of central administration or, in the circumstances defined in Article
+19(2), the place where another relevant establishment is located at the time of
+the conclusion of the contract. If it is deemed that the system is not based on a
+contract for the provision of services under Article 4(1)(b) Rome I,! the appli-
+cable law would possibly still be the same under the characteristic performer
+rule under Article 4(2) Rome I.
+
+Although the method for determining the law applicable to cryptocurrency
+transfers can differ from one forum to another, all cryptocurrency transfers
+under the unitary approach will be subject to the same law, which is an ideal
+conflict of laws solution preserving the coherency of the ledger or blockchain
+in its applicable law. However, the unitary approach may not always be feasi-
+ble to apply to permissionless cryptocurrency systems such as Bitcoin. Since
+there is no obvious entity that owns or operates permissionless systems, there
+would typically be no choice of law designated by consensus rules or pro-
+tocols. Pseudonymity among participants located across the world almost
+entirely eliminates the possibility for them to agree upon an applicable law
+
+104 Tn cases where there is a choice of law by the system rules and a choice of
+law between parties to a given transfer taking place within the system, and where
+they are different laws, the interplay between them may require further considera-
+tion. The effect of such choice by the parties should be confined to only off-chain
+transfers so that the coherency of the blockchain or the ledger can be preserved.
+
+105 Tn that case, there seems to be no other category of contract appropriate
+to consider under the list provided in art 4(1) Rome I. Art 4(1)(h) Rome I is not
+applicable in this context as cryptocurrency systems are not currently considered
+financial instruments within the meaning of that provision. See Dickinson (n 66)
+paras 5.50-5.51.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+148 Private international law in an era of change
+
+(and also upon the same applicable law). In the absence of such a choice of law,
+the applicable law would be determined according to the forum’s objective
+conflict of laws rules. However, objective conflict of laws rules based on the
+service provider or characteristic performer, such as Article 4(1)(b) and Article
+4(2) Rome I respectively, will not offer a workable solution here either in the
+absence of an obvious entity that can be considered as the service provider
+or the characteristic performer. Objective conflict of laws rules based on the
+closest connection, such as Article 4(4) Rome I, are also difficult to apply to
+permissionless systems. It has been argued that it is impossible to determine
+the state with the closest connection here since these systems are completely
+delocalised and de-nationalised with no connections to any particular state.!0°
+In the absence of widely accepted and internationally agreed conflict of laws
+rules, the national conflict of laws rules likely give rise to the identification
+of different applicable laws (potentially indicating only a tenuous connec-
+tion) by different courts because of the decentralised and distributed nature of
+these systems and the lack of concentration of connections in the systems. It
+is doubtful if there exists a single law that governs a permissionless system in
+its entirety under the unitary approach. Given the importance of mining and/
+or the role of miners in cryptocurrency systems, it has been argued that the
+applicable law can be the law of the place where mining is centred in a given
+system under Article 4(4) Rome I'® or where the highest concentration of full
+nodes is.'°8 However, connections based on mining activity and/or miners are
+rather temporal and coincidental in permissionless systems. The application of
+a law determined based on such temporal and coincidental connections would
+not be desirable as it would not be foreseeable by participants and would not
+provide legal certainty to them.
+
+4.3.2 Segmented approach and splitting the applicable law
+
+Many permissionless systems would require a different approach for the deter-
+mination of the law applicable to cryptocurrency transfers. As is analysed
+above, in most cases, it is difficult to identify a single law that governs these
+systems in their entirety, including the transfers taking place within them.
+Therefore, focussing on the system itself as a whole under the unitary approach
+for the purposes of determining the applicable law would not be feasible for
+these systems. The segmented approach, instead, is a better method to deter-
+mine the law applicable to cryptocurrency transfers taking place within these
+systems by focussing on individual transfers (not the system itself) and making
+
+106 Lehmann (n 8) 112.
+
+107 Tn relation to Bitcoin, see Dickinson (n 66) para 5.63 and Grigaitis (n 103)
+172-173.
+
+108 Grigaitis (n 103) 173-174.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 149
+
+each transfer subject to its own applicable law. This would, however, mean that
+the ledger will split in its applicable law.
+
+Both cryptocurrency transfer and EFT can be seen as transactions that
+involve different stages and actors but aim to realise one single economic pur-
+pose (i.e., the transfer of value from the transferor to the transferee without the
+need for any physical transfer taking place). Therefore, on the question of how
+the law applicable to cryptocurrency transfer will be determined under the
+segmented approach, an analogy to EFT can offer some useful insights.
+
+Party autonomy and choice of law can possibly work under the segmented
+approach depending on what is understood from the term ‘parties’ in the con-
+text of cryptocurrency transfers via blockchains and whether the term is limited
+to the transferor and the transferee or also includes miners. This interpretation
+issue has also been raised in relation to EFTs as to whether the term includes
+banks involved in a given transfer in addition to the payer and payee.!° If
+the term is limited to the transferor and the transferee, this means that it is
+only their agreement that is needed on the applicable law. Choice of law can
+function effectively under this narrow interpretation, and the given transfer
+can be governed by the law chosen by the transferor and the transferee. If the
+term is not limited to the transferor and the transferee but also includes min-
+ers involved in a given transfer, this means that the miners’ agreement is also
+needed on the applicable law. The existence of such an agreement between
+all these parties would be highly unlikely given the way that cryptocurrency
+transfers are executed via blockchains within permissionless systems among
+pseudonymous participants. Although it is theoretically possible that all of
+these parties may agree on the applicable law after a dispute arises, in practice,
+it is not very probable given the unlikelihood of them being present before the
+same court. Therefore, choice of law will not function effectively under this
+broad interpretation, and the law applicable to the cryptocurrency transfer will
+almost always be determined according to the objective conflict of laws rules.
+Adopting a narrow interpretation by considering that it is only the transferor
+and transferee whose agreement is needed for a choice of law would be more
+aligned with the essence of the principle of party autonomy, as it cannot be
+reasonably expected from parties who are unknown to each other to agree on
+the applicable law. In cases where there is an agreement on the applicable law
+between some of these parties, i.e., the transferor and transferee, this agree-
+ment is to be respected and protected under the principle of party autonomy.
+
+In cases where there would be no choice of law or where the choice is inva-
+lid, certain difficulties will still be faced in the determination of the law appli-
+cable to cryptocurrency transfers under the segmented approach depending on
+
+109 See generally Yiiksel (n 58) 166-168.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+150 Private international law in an era of change
+
+the forum’s objective conflict of laws rules on contractual relationships. Under
+Article 4 of Rome I, the question would be whether it can be considered that
+the relationship arising out of the transfer is based on a contract for the provi-
+sion of services and, if so, whether miners could be deemed as service provid-
+ers for this purpose under Article 4(1)(b) of Rome I. If not, the next question
+would be if they could be deemed as characteristic performers in the transfer
+under Article 4(2) of Rome I. As is stated above, it is coincidental which miner
+will be involved in a transfer and it is not something that can be foreseen
+in advance. Given this and the pseudonymity of miners, there should not be
+much weight attached to miners as either service providers or characteristic
+performers in determining the applicable law of the cryptocurrency transfer.!'°
+A different approach would lead to results that would not be in line with the
+reasonable expectations of the parties in the vast majority of cases.
+
+This leads the analysis to the determination of the objectively applicable law
+of cryptocurrency transfers based on the closest connection test under Article
+4(4) Rome I. Some connections, such as the location of the transferor or the
+transferee, could be deemed relevant in a transfer in question to the extent
+that these are known or identifiable and given appropriate weight depending
+on the facts of the case. The relationship arising out of the transfer could be
+considered most closely connected to the law of the country where the trans-
+feror is located on the ground that the transfer is initiated in this country, and
+the following steps on the blockchain mainly serve the purpose of carrying
+out the transferor’s transfer message.''! Alternatively, the relationship arising
+out of the transfer could be considered most closely connected to the law of
+the country where the transferee is located on the ground that the transferee
+receives payment (or value) in this country, and this is the decisive act in the
+transfer,!!* Another possibility could be applying the technique of the ‘acces-
+sory connection’ and making the transfer subject to the law of the underlying
+relationship between the transferor and the transferee as the main connec-
+tion." Although the location of the asset being transferred could potentially
+
+!10 This is in contrast to the weight to be attached to banks in determining the
+applicable law of EFT due to centralisation and intermediation; see Yiiksel (n 58)
+168-173.
+
+‘ll This argument is inspired by Michel Vasseur, ‘Law and Practice of Foreign
+Funds Transfers in France’ in Walther Hadding and Uwe H. Schneider (eds), Legal
+Issues in International Credit Transfers (Duncker & Humblot 1993) 237-265, 266.
+
+‘2 This argument is inspired by the views reported in Michel Pelichet,
+‘Questionnaire on the law applicable to international credit transfers — Synthesis
+of replies’, HCCH, Prel. Doc. No. 20 of March 1993, 264-279, 269.
+
+‘3° This argument is inspired by Christoph von der Seipen, ‘The Law
+Applicable to International Credit Transfers from the German Perspective’ in
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 151
+
+be deemed a relevant connection, there is no single place where the asset is
+located on a blockchain due to decentralisation and the distributed nature of
+the ledger unless the asset is ascribed to a place artificially. The same logic
+applies to the location of the transaction on the blockchain as well as the loca-
+tion of the blockchain itself. Therefore, they are not very useful connections
+in this context. It has also been argued that the application of the lex fori is
+inevitable before state courts and the only viable option in the absence of such
+a choice of law since it is difficult to find any other objective connection than
+the forum.!!4 However, that would promote forum shopping.
+
+Regardless of the method adopted to determine the applicable law, the
+ledger will split in its applicable law under the segmented approach since each
+cryptocurrency transfer recorded on the ledger or blockchain will be subject
+to its own applicable law. Although this is not ideal for systems facilitating
+various transactions among their participants, as it would, in many cases, lead
+to the application of different laws to transactions taking place within a single
+system,!!> the segmented approach at least offers a workable solution for indi-
+vidual transfers within permissionless systems with no obvious service pro-
+vider or characteristic performer. Any unsatisfactory result arising from the
+potential application of the law identified under the segmented approach can
+be addressed on a case-by-case basis by using the devices that exist in conflict
+of laws for that kind of situation, such as escape clauses like the one in Article
+4(3) Rome I, as appropriate. It is doubtful whether efforts to find a single law to
+govern these systems, including the transfers taking place within them, would
+lead to any better result in the absence of widely accepted and internationally
+agreed conflict of laws rules providing such a single law governing these sys-
+tems. Likewise, further segmentation of each transfer into the transfer’s stages
+for the purpose of determining the law applicable to each stage of the transfer,
+which is a method applied to EFTs,!!® would be neither feasible nor desirable
+for cryptocurrency transfers since tracking down all participants involved in
+different stages of a cryptocurrency transfer would be difficult, costly, time-
+consuming, and probably unnecessary given the pseudonymity of participants.
+
+4.3.3 Other relevant issues
+
+Under both approaches, there might be further issues arising in the determi-
+nation of the applicable law. One of these is consumer protection. It might
+be the case that some cryptocurrency transfers via blockchains are consumer
+
+Walther Hadding and Uwe H. Schneider (eds), Legal Issues in International Credit
+Transfers (Duncker & Humblot 1993) 77-96, 88-91.
+
+4 See Guillaume (n 55) 79-81.
+
+‘5 For a criticism of splitting the ledger, see generally FMLC (n 73).
+
+16 See generally Yiiksel (n 58) 124-165.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+152 Private international law in an era of change
+
+transactions. This raises the question of whether, and if so how, consumer
+protection considerations can affect the applicable law. The answer would
+potentially differ under the unitary approach and the segmented approach.
+The application of a single law to a given cryptocurrency system under the
+unitary approach would require that the protection of consumers be left to the
+relevant substantive law rules, rather than conflict of laws rules. Otherwise,
+different transfers taking place in a given system would be subject to different
+laws depending on whether they are consumer transactions or not, and this
+would contradict the idea of the application of a single law under the uni-
+tary approach. A similar rationale is reflected in Article 6(4)(e) Rome I, which
+removes protection provided to consumers under the conflict of laws rules in
+Articles 6(1) and 6(2) Rome I for contracts concluded within the type of sys-
+tem falling within the scope of Article 4(1)(h) Rome I. Under the segmented
+approach, however, consumer protection considerations can have an impact
+on the applicable law depending on the forum’s conflict of laws rules. In the
+context of Rome I, it seems that in most cases Article 6 will not be applicable
+since mere participation in a cryptocurrency system may not be sufficient, on
+its own, to indicate that a professional ‘pursues his commercial or professional
+activities in the country where the consumer has his habitual residence’, or
+‘by any means, directs such activities to that country or to several countries
+including that country’ within the meaning of Article 6.!'7 However, particular
+circumstances of a given case may suggest otherwise.!'®
+
+Another potential issue relates to third-party intermediaries. The very
+idea behind cryptocurrencies was to create a peer-to-peer system, removing
+the need for a trusted third party to record and execute transfers within the
+system. However, as the size of the ledger or blockchain has been growing
+substantially in cryptocurrency systems with the addition of each new trans-
+action to it, this has led to scalability issues and ironically the emergence of
+third-party intermediaries in the crypto market, such as cryptocurrency wal-
+let providers or cryptocurrency exchanges, through which participants access
+and manage their cryptocurrency holdings.!!? A conflict of laws analysis may
+therefore be required in a given case concerning the effect of the law applica-
+ble to the relationship between transferor/transferee and third-party intermedi-
+ary on the determination of the law applicable to cryptocurrency transfer via
+blockchain.!*°
+
+"7 See Dickinson (n 66) paras 5.69—5.70.
+
+8 Tbid. See also Riihl (n 59) 175-176.
+
+419 BIS Annual Economic Report 2018 (n 23) 99, 105.
+
+20 A recent English case constitutes an interesting example, raising further
+PIL questions, where the Commercial Court refused to enforce a foreign arbitra-
+tion award concerning a crypto dispute between a cryptocurrency trading platform
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+The law applicable to (digital) transfer of digital assets 153
+5. CONCLUSION
+
+‘[A]lthough the topic was very interesting, obviously nobody really understood
+the problems which arose in this area...’. This was an observation by Professor
+Arthur T. von Mehren, one of the most eminent scholars in the field of inter-
+national and comparative law, as recorded in the minutes of the 17th session of
+the HCCH concerning its work on international credit transfers and EFTs in
+1993.!*! Approximately three decades later, PIL is now being challenged once
+more with technology and this time by blockchain and DLT.
+
+Compared to EFTs and indeed to any other technology-related concepts seen
+so far, the difficulties raised by cryptocurrency transfers are arguably more
+significant because of the use of blockchain technology. Disintermediation
+makes it difficult to identify a service provider or characteristic performer. The
+distributed nature of the ledger raises issues with ascribing the ledger or block-
+chain and an asset digitally recorded on it to a real-world location and also
+gives rise to the lack of concentration of connections with a particular place.
+Pseudonymity poses problems with the identification of system participants
+as well as their locations. In addition to PIL techniques based on localisation,
+some of the key PIL concepts are also challenged, such as internationality and
+characterisation.
+
+This does not, however, mean that the existing PIL rules cannot provide any
+solutions to these problems, and there is a need for creating an entirely new
+PIL regime for cryptocurrency transfers or other types of digital assets under-
+pinned by blockchain or DLT. There are already some existing tools that can
+be utilised for determining the law applicable to the transfer of digital assets,
+including cryptocurrencies via blockchains. It is, however, the case that those
+existing tools may need a different interpretation (e.g., party autonomy) or may
+benefit from an alternative way of thinking by analogy to similar concepts
+(e.g., EFTs and funds transfer systems) to be able to address the applicable law
+issues raised by cryptocurrency transfers.
+
+By adopting such methods, it can be possible for all cryptocurrency trans-
+fers to be subject to the same law under the unitary approach, which is an
+ideal solution for preserving the coherency of the ledger or blockchain in its
+
+and its customer on public policy grounds; see Payward Inc v Chechetkin [2023]
+EWHC 1780 (Comm). The court found that Mr. Chechetkin, a British citizen resi-
+dent in England, was a consumer for the purposes of the Consumer Rights Act
+(CRA) 2015 and that both the CRA and the Financial Services and Markets Act
+2000 were expressions of English/UK public policy and therefore enforcement
+would be contrary to public policy.
+
+1 HCCH, ‘Proceedings of the Seventeenth Session’, 10 to 29 May 1993,
+Minutes No. 2, 326.
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC
+154 Private international law in an era of change
+
+applicable law. This law, which governs the system, can be designated by a
+choice of law clause through consensus rules or protocols in a given system
+and deemed binding on all system participants. In the absence of a choice,
+this law will most likely be the law of the company that owns or operates
+the system, if there is one; otherwise, it may be the law of the service pro-
+vider or the characteristic performer, or the law with which the system is most
+closely connected, depending on the forum’s objective conflict of laws rules
+on contractual relationships. If the system does not have a system owner or
+operator, it is difficult to identify a single law that governs these systems in
+their entirety, including the transfers taking place within them. The segmented
+approach would be more preferable in such circumstances to determine the
+law applicable to cryptocurrency transfers taking place within these systems
+by focussing on individual transfers (not the system itself), although this would
+lead to splitting the ledger or blockchain in its applicable law. Each transfer
+can accordingly be subject to its own applicable law. This law can be cho-
+sen by the parties, i.e., the transferor and the transferee, or in the absence of
+such a choice it can be determined by the assessment of relevant connections,
+including the location of the transacting parties or their underlying relation-
+ship if these are known or identifiable. This will not be an easy task, and in the
+absence of widely accepted and internationally agreed conflict of laws rules, it
+will possibly result in the identification of different laws to apply to a transfer
+by different courts or the adoption of a lex fori approach by them, which would
+promote forum shopping. The HCCH’s ongoing work in the area is particularly
+important to reduce such undesirable results. It is also to be borne in mind that
+although the adoption of technological neutrality is important to accommo-
+date future technological innovation and varieties between the legal systems,
+ensuring flexibility and providing legal certainty are equally important in any
+law reform in this area.!**
+
+122 See, e.g., Yiiksel Ripley and Heindler (n 12).
+
+Burcu Yiiksel Ripley - 9781035331802
+Downloaded from https://www.elgaronline.com/ at 11/15/2025 02:13:21PM
+via Universiteit Leiden / LUMC

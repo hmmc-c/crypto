@@ -1,0 +1,2230 @@
+OPSEARCH (2025) 62:1843-1882
+https://doi.org/10.1007/s12597-024-00889-4
+
+THEORETICAL ARTICLE
+
+®
+
+Check for
+updates
+
+Optimal joint initial coin offering and production
+under regulation
+
+Bo Peng'®.- Zhijie Tao'
+
+Accepted: 28 November 2024 / Published online: 11 December 2024
+© The Author(s), under exclusive licence to Operational Research Society of India 2024
+
+Abstract
+
+Initial coin offerings (COs) have recently gained prominence as an innovative fun-
+draising mechanism for blockchain-based startups. Despite their growing popular-
+ity, the relatively unregulated nature of ICOs has precipitated a surge in fraudulent
+activities. A primary factor attributed to the swift proliferation of ICOs is believed
+to be that this financing method can circumvent traditional regulatory frameworks
+to facilitate rapid investment in production processes. This paper investigates
+whether regulatory intervention will significantly affect the production and prof-
+its of the company while protecting investors. An estimate by the research group
+SATIS suggests that 78% of all ICOs to date that successfully raise their targets have
+turned out to be scams. As the SEC released the DAO Report on July 25, 2017,
+and has increased its enforcement activity in connection with ICOs, understanding
+the impact of ICO regulation adoption and its interaction with company production
+and profitability is practically relevant and of great importance. Also, modeling the
+effect of the ICO regulation complements the existing academic literature. In this
+study, we delineate two types of fraud risks inherent in ICO financing. We develop
+a two-stage game-theoretic model, comprising three phases, to analyze and compare
+the production and profit of the firm under scenarios with and without regulatory
+intervention, thereby elucidating the regulatory impact. We find that in an ideal sce-
+nario devoid of regulatory costs, regulations tend to enhance both the firm’s and
+investors’ profitability versus non-regulated ICOs. Furthermore, in cases where the
+consumers’ willingness-to-pay is high and the demand fluctuation is low, there is
+no difference between the supervision situation and no supervision situation. Spe-
+cifically, we portray the firm’s profit change under different circumstances to meas-
+ure the firm’s ability before the firm bears the regulatory costs in reality. Our find-
+ings provide guidelines for and insights into when regulatory intervention should be
+adopted and its interactions with the total social welfare. In particular, regulatory
+intervention does not always benefit the total social welfare.
+
+Keywords Initial coin offering - Fraud risk - Regulation - Newsvendor model -
+Finance-operations interface - Game theory
+
+Extended author information available on the last page of the article
+
+9) Springer
+1844 OPSEARCH (2025) 62:1843-1882
+
+1 Introduction
+
+New technologies built on blockchain are revolutionizing the business world. For
+blockchain-based startups, such innovations offer a new fundraising mechanism—
+initial coin offerings (ICOs), wherein entrepreneurs issue tokens to investors to raise
+capital for their operations. In contrast to traditional funding avenues such as Initial
+Public Offerings (IPOs), venture capital (VC), and crowdfunding, ICOs offer a suite
+of appealing characteristics, including (i) minimal entry restrictions and an absence
+of geographical barriers, (ii) potential for rapid and substantial growth, and (iii) sim-
+ple validation processes, while offering considerable financial returns to investors
+[12].
+
+Due to these features, ICOs have significantly facilitated the emergence and
+expansion of new businesses. The concept was initially proposed by J.R. Willett
+in 2012, leading to the inception of the first ICO, Mastercoin (later renamed Omni
+Coin), on the Bitcoin blockchain in July 2013. Since their introduction, [COs have
+rapidly ascended in popularity within the blockchain and cryptocurrency commu-
+nities, predominantly executed via the distributed application (AAPP) framework
+of the Ethereum blockchain. By November 2018, the ICO landscape had witnessed
+over 2000 projects amassing upwards of $10 billion in just two years (2017-2018).
+This surge in ICO activity has posed a significant challenge to conventional capital-
+raising methods. For example, in the second quarter of 2018, ICOs garnered approx-
+imately $9.0 billion, accounting for 56% of the capital raised in the US IPO market
+during that timeframe, as reported by CB Insights and PwC. Prominent examples of
+successful ICOs include Tezos and Blockstack, raising $232 million and $52 million,
+respectively, both serving as decentralized networks and ecosystems for dAPPs [19].
+
+Unlike IPOs, which are subject to strict legal regulations, the unregulated nature
+of the ICO market enables swift capital acquisition for companies, thus bringing
+substantial returns to investors. The surge in wealth generated by ICOs has not only
+globally popularized this financing method but has also led to the continuous emer-
+gence of fraudulent projects within the ICO sphere, sparking widespread debate.
+The lack of regulation fosters conditions conducive to fraudulent activities, such as
+"ICO scams’. In the first 11 months of 2021, virtual cryptocurrency crimes in South
+Korea resulted in losses of up to 3.87 trillion won (approximately 3 billion dollars).
+In some instances, the founders of an ICO project will abscond with a large amount
+of the funds raised after successful financing. In others, if the founders realize the
+project is not profitable while continuing operations, they may decide to interrupt
+the project and abscond with the remaining funds.
+
+The first type of fraudulent activity is the Exit Scam, where funds are explicitly
+misappropriated after an ICO’s success.' Contrary to the commitments outlined in
+the white paper, these funds are not utilized for production but are illicitly diverted.
+A famous case is Squid Game Coin (SQUID), launched on October 26, 2021, based
+on the hit Netflix series Squid Game. Modeled after the series’ plot, users can earn
+
+ https://www.binance.com/en/square/post/506423.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1845
+
+rewards by participating in games that reward some users while eliminating others.
+To participate, users must first purchase SQUID and exchange a portion of it for a
+Non-Fungible Token (NFT) as an admission ticket. However, this financing was a
+scam. Instead of continuing operations, the founders intended to abscond with the
+money. On November 1, 2021, less than a week after the launch, the price of SQUID
+increased from $38.19 at 1:35 a.m. to $2,856.64 at 5:35 a.m., an increase of more
+than 2300 times compared to the opening price. However, just five minutes later, at
+5:40 a.m., the price of SQUID dropped to $0.0008, almost zero.” This price collapse
+is tied to the founder’s disappearance with the raised funds. $3.36 million that had
+been invested into Squid Game coin was yanked out of the project by its creators.°
+On November 3, all token exchanges indicated that SQUID could not be traded, and
+the operation team was accused of absconding with the money. According to data
+from the blockchain tracking and analysis platform BscScan, approximately 40,000
+people still hold SQUID after the flash crash. Other examples of Exit Scams include
+the case of Confido. In November 2017, this escrow-related cryptocurrency startup
+vanished overnight after collecting $375,000 through its ICO, causing its market cap
+to crash from about $6 million to $70,000 within a week. LoopX, another crypto
+startup, shut down abruptly in February 2018 after raising $4.5 million from inves-
+tors, promising "guaranteed profits every week" due to its advanced trading soft-
+ware. Additionally, in 2020, the definance project Yfdex. Finance (Yfdex) absconded
+with $20 million of investors’ money just two days after promoting itself online,
+according to Bitcoin.com.*
+
+The second type of fraudulent activity involves halting operations when the enter-
+prise realizes that operational revenues are insufficient to cover costs. This involves
+reneging on commitments made during the ICO phase, thereby avoiding a loss-mak-
+ing deal. A case in point is Terra, once the third-largest cryptocurrency ecosystem
+after Bitcoin and Ethereum. Terra experienced a dramatic collapse and ceased oper-
+ations in May 2022, erasing approximately $50 billion in market value, attributed to
+its failure to uphold the promises set forth in its white paper. Subsequently, its South
+Korean founder, Do Kwon, was apprehended at Montenegro’s Podgorica Airport on
+March 23, 2023, facing allegations of fraud and financial misconduct.° According to
+the “2023 List of Dead Crypto Projects” published by RootData, 116 crypto projects
+including Prime Trust, Yield Protocol, Wyre, Multichain, and Clockwork announced
+their closure or bankruptcy during 2023. In total, the amount of funds previously
+allocated for the creation and financing of “dead projects of 2023” exceeded $940
+million.°
+
+> https://www.livemint.com/market/cryptocurrency/amid-squid-game-crypto-scam-here-s-how-inves
+tors-can-keep-frauds-at-bay-11636116434388-html.
+
+3 https://www.wired.com/story/squid-game-coin-crypto-scam/.
+
++ https://www.investopedia.com/tech/whats-cryptocurrency-exit-scam-how-spot-one/.
+
+> https://apnews.com/article/montenegro-cryptocurrency-kwon-extradition-terraform-south-korea-ea966
+ff4132b84759c0dd7d4e1d19d17.
+
+© https://www.binance.com/en-BH/square/post/2 168173975617.
+
+Q) Springer
+1846 OPSEARCH (2025) 62:1843-1882
+
+These cases illustrate the risks associated with absconding with funds after ICO
+financing. Regardless of when it happens, once the project team absconds with
+funds, investors lose everything. From this perspective, the existence of regulation is
+critical. Before mid-2017, ICOs operated in a regulatory grey area. Thereafter, dif-
+ferent countries have taken various measures. In China, ICOs were banned in Sep-
+tember 2017. In the USA, the SEC stepped in with the "DAO Report" in July 2017
+to assert its jurisdiction and provide legal guidance.’ Therefore, it is important to
+investigate whether regulation is a hindrance to companies using ICO financing or
+not. The answer to this question is important because it can inform policy makers
+seeking to better understand the impact of regulation in this largely unregulated mar-
+ket, and could contribute to the development of future regulation designed to protect
+market participants.
+
+This paper focuses on two fraud risks mentioned before. These fraud risks make
+investors look at ICO projects more rationally and not participate in ICO projects
+that are obviously not credible. The failure of clearly fraudulent ICO projects is pre-
+dictable, while only credible ICO projects are likely to succeed. We explore what
+types of ICO projects will fail to raise funds given the existence of fraud risks, and
+how ICO firms can adjust their production and operation strategies to match success-
+ful funding. The introduction of regulation can significantly eliminate fraud risks in
+ICO financing through fines and special accounts for funds, which objectively makes
+the financing commitments of ICO firms credible, and benefits investors. However,
+we raise questions regarding the impact of regulation on a firm’s output and profit-
+ability. We inquire whether more or fewer ICO projects finance successfully if reg-
+ulation exists and under which circumstances the introduction of regulation exerts
+the greatest influence on a firm’s profitability. We propose to explore the impact of
+regulation on the firm that adopts the ICO financing method by constructing an ideal
+regulation model.
+
+The rest of the paper is structured as follows. Section 2 contains the literature
+review. Section 3 presents the basic model. In Sect. 4, we provide a detailed descrip-
+tion of the specific strategy available to the firm when faced with rational inves-
+tors and how they determine production quantity and token issuance under different
+behavioral strategies. In Sect. 5, we demonstrate how the firm makes strategic deci-
+sions under different ICO parameters and how investors can expect their future profit
+based on the corresponding scenarios. Then, we exhibit the speculator’s expected
+profit under no regulation situation. Section 6 presents a regulatory model in the
+ideal state and compares firms’ production decision with and without regulation.
+In Sect. 7, we summarize the findings of our study and highlight the limitations of
+existing models, offering suggestions for future research. Finally, we conclude in
+Sect. 8 with an overview of this paper.
+
+T https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_coinofferings.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1847
+
+2 Literature review
+
+As we mentioned before, the rapid development of ICOs is due to the benefits it
+offers, such as decentralization, high efficiency, and convenient financing. Bohme
+et al. [5] describes the economic mechanism, technology, and community gov-
+ernance of Bitcoin in detail. The most distinctive feature of ICO financing is the
+usage of cryptocurrency, which we generally call "token". Goldstein et al. [10]
+show that utility tokens can limit the rent-seeking activities of two-sided digital
+platforms with market power while preserving efficiency gains due to network
+effects. Cong et al. [7] find that the introduction of tokens lowers users’ transac-
+tion costs on the digital platform, accelerates user adoption, and dampens user-
+base volatility. For investors, the success of ICO projects has resulted in substan-
+tial profits. Benedetti and Kostovetsky [4] analyze a dataset of 2390 completed
+ICOs and find evidence of significant ICO underpricing, indicating that investing
+in high-quality ICO projects can yield considerable returns.
+
+However, ICOs are often associated with a significant risk of fraud, a factor
+that has contributed to the emergence of terms such as ’aircoin’. [COs differ from
+traditional IPOs in that they are typically associated with the launch of a new
+venture, rather than an established corporation, and do not necessarily comply
+with securities regulations. This lack of regulatory compliance has contributed to
+a significant number of ICO projects either failing or absconding with substantial
+funds post-successful fundraising. Grobys and Sapkota [11] analyze the default
+risk of 143 cryptocurrencies from 2014 to 2018, estimating a high default rate.
+Howell et al. [15] discusses the risks associated with the ICO market, empha-
+sizing its unregulated nature and the general confusion regarding the under-
+lying technologies. The paper points out that these factors contribute to a high
+potential for scam-related fraud, which poses significant risks to investors. Gro-
+bys et al. [12] investigate expected losses due to scams in the ICO market using
+power laws. They screened over 5000 ICOs, selecting 1014 with data on funding.
+Findings reveal that while 97 ICOs were listed as scams on specific websites,
+479 had scam accusations on bitcointalk.org, underscoring the risks to investors.
+Phua et al. [17] indicates that ICO issuers strategically screen for naive investors
+by misrepresenting the characteristics of their offerings across listing websites.
+Several studies have focused on exploring the theory of asymmetric information
+in relation to ICO issuances. Notably, Hornuf et al. [14] investigate whether the
+degree of prior information exposure to investors predicts various ICO frauds.
+They show that fraudulent ICOs are typically associated with significantly higher
+funding amounts raised, and that issuers who post their code on GitHub are at
+a greater risk of phishing and hacker activities. The present study both comple-
+ments and reinforces these streams by showing that the expected losses attrib-
+utable to ICO fraud are of economic significance because the sums of financial
+means involved are substantial and by modeling the costs associated with ICO
+scams.
+
+Given these characteristics, governments have increasingly regulated ICOs in
+recent years. Several papers have analyzed the current measures from legal and
+
+Q) Springer
+1848 OPSEARCH (2025) 62:1843-1882
+
+other perspectives. Gurrea-Martinez and Remolina [13] analyze the legal clas-
+sification of the token in ICOs and find the classification will depend on the
+features, structure, distribution, and marketing of the issuance of tokens, as
+well as a particular country’s applicable law. They then list the existing regula-
+tory approaches, such as Contractual Approach, Bans, and Security Token Reg-
+istration. Mendelson [16] summarizes the regulatory status of ICOs and digital
+token financing from a securities law perspective. The author provides a legal
+framework and method for analysis in the aggressive, case-by-case approach laid
+down by the SEC in the DAO Report, and recommends best practices for compa-
+nies considering an ICO to follow. Alekseenko [1] explores the ICO regulations
+in Russia and argues that Russia should use its approach to regulate all digital
+tokens constituting different financial products not only company’s shares based
+on the experience of Singapore. As more and more countries issue ICO-related
+regulatory laws or other rules, Deng et al. [8] analyze the regulatory approaches
+in some advanced economies, including the US, Canada, Australia, Singapore,
+Hong Kong, the UK, and the EU in order to propose a regulatory framework for
+ICOs in China. They think most types of ICOs should be considered as financial
+securities and subject to securities laws. Other studies involving the regulation
+of ICOs have adopted different perspectives. Shrestha et al. [18] investigate the
+dynamics of ICOs and their dependence on institutional strength in the country
+of origin. Analyzing 2077 ICOs from 105 countries between 2015 and 2018,
+they find that ICOs from countries with stronger institutions are more likely to be
+traded, raise more funds, and experience lower price volatility. This suggests that
+in the absence of regulations, investors rely on the country’s institutional strength
+as a heuristic for assessing the trustworthiness of ICOs. Bellavitis et al. [3] dem-
+onstrate how country ICO bans and the role of the media and universities can
+influence the diffusion of [COs across the world. Alshater et al. [2] use a blend of
+bibliometric and content analysis to consolidate ICOs’ prior findings and explore
+the semantic discourse and underlying theories in entrepreneurial finance, which
+concludes regulatory frameworks, frauds, and scams. It contributes to a better
+understanding of the ICOs hype under the speculative behaviour and herding ver-
+sus market efficiency context.
+
+Most of the existing literature focuses solely on economic or legal aspects
+when examining the effects of ICO regulation. A few papers consider the role of
+regulation for the blockchain-based company in a numerical model. This study
+contributes to the emerging literature on ICOs. In this paper, we build a model
+to explore the effect of ICO regulation on the firm’s operations. Related litera-
+ture includes studies on the circulation of cryptocurrencies, the interface between
+operations and finance, among others. Gans [6] analyze that the token value
+derives from buyer competition under the ICO mechanism, and find that ven-
+ture returns are independent of token supply growth, but initial funds raised can
+be maximized by setting that growth to zero. Gan et al. [9] examine how ICOs
+should be designed and discuss the implications of ICO on firm’s decisions com-
+pared to traditional financing. Tao et al. [19] propose a model to study the firm’s
+optimal ICO strategy and the equilibrium token price dynamics when there is a
+multi-period trading market for tokens.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1849
+
+3 The model
+
+We consider a single-period model in which there are three participants: the
+monopolist firm, the speculators, and the customers. We assume that all information
+in this model is publicly available, and there is no information asymmetry. The time
+horizon is divided into three phases (shown in Fig. 1): the ICO phase, the production
+phase, and the operation phase.
+
+In the ICO phase, the firm raises money by selling coins to the speculator as it
+has no initial capital. The firm releases a white paper to disclose the specific ICO
+terms, which includes 1) the number of tokens issued in the ICO phase /, 2) the
+ICO token price t (dollar per token), 3) the amount of tokens reserved for sale in
+the operation phase m, and 4) the capacity Q for its product with unit capacity cost
+c. We assume the total number of tokens for the project is fixed at M to simplify
+the model without loss of generalization, that is / + m= M. The firm can choose to
+make the production decision after the financing succeeds in the production phase.
+But since all information is common knowledge and there are no other stochas-
+tic events, the firm is assumed to make the production decision in the ICO phase.
+Apparently, all the money the firm spends on production capacity comes from the
+ICO, which means It > cQ.
+
+We call investors in this system the speculators due to their speculative behav-
+ior. We assume there is a single representative speculator that buys tokens from
+the firm in the ICO phase, and may buy/sell a portion or all of them in the opera-
+tion phase. We suppose the product has no value for the speculators so they will
+never exchange the token for the product as long as they can sell the token at a posi-
+tive price. If the expected profit of buying a single token for the speculators is not
+negative, then the speculators will purchase all the tokens issued in the ICO phase.
+In turn, the firm must guarantee the speculators’ expected profit. Therefore, we can
+consider the tokens held by the speculators after the ICO phase as ICO issuance /.
+
+In the production phase, the firm uses the funds raised in the ICO phase
+for production research and development. Following successful R&D, the firm
+will then invest in production capacity. Moreover, there is a possibility of R&D
+failure, and in such case, there may be leftover funds. If the project follows a
+crowdfunding model, the regulation platform can supervise the return of these
+
+Speculators ICO success H
+
+decide to buy or failure Demand realied D |
+
+or not L
+
+1 jw Time
+
+| ICO Phase | Production Phase | Operation Phase |
+
+nn _/
+~—
+
+Firm decides Firm decides Project
+I,t,m,Q whether to fraud or not finished
+
+Fig. 1 Sequence of events
+
+Q) Springer
+1850 OPSEARCH (2025) 62:1843-1882
+
+Table 1 Table of notation
+
+Firm’s decision The number of tokens issued in the ICO phase
+
+The token price in the ICO phase
+
+Production capacity
+
+Number of additional tokens sold in the operation phase
+
+Other parameters The willingness-to-pay of consumer
+
+Sn ee
+
+Equilibrium token price in the operation phase
+
+The product price counted by the token
+
+=<
+
+The total number of tokens in the whole project
+
+funds. However, in the ICO model, due to a lack of regulation, developers
+probably will not return the remaining funds. While the probability of R&D
+success can be added to the model (which is equivalent to adding a probability to
+the revenue of the operation phase), it does not substantially impact the model’s
+results or conclusions. Therefore, we have disregarded the factor of R&D success
+and have defaulted to the assumption that the R&D in the production phase will
+be successful (with a probability of 1).
+
+In the operation phase, a random number D of consumers enter the marketplace
+and purchase tokens from the secondary market in order to redeem products. Since
+the products can only be redeemed via tokens, consumers can buy tokens from the
+firm or the speculator without distinction. The firm earns revenue not by selling
+products directly, but by selling retained tokens and incurring operating costs 6Q.
+Assuming that consumers have a homogeneous willingness-to-pay v for a product,
+and each customer will demand one unit of product. Thus, suppose the total con-
+sumer demand D for the product follows a two-point distribution, consisting of high
+demand H with the probability of 6 and low demand L with the probability of 1 — f.
+Specifically, H = (1 + y)L, where y represents the degree of difference in consumer
+
+demand.
+A,
+D= P
+
+Therefore, the firm will wait until consumer demand D is realized, and then decide
+whether to sell the remaining tokens held and bear the operating costs, represented
+by 6Q, in order to continue the project. Whether a firm decides to operate during
+the operation phase is not only dependent on the demand realized, but also on the
+parameters set by the firm in the ICO phase, specifically the number of tokens /
+issued. In the instance of high demand, the firm must ensure that it will operate in
+the operation phase; if not, it would result in the failure of ICO financing in the ICO
+phase. And when demand is low, the firm cannot guarantee to operate as promised
+in the ICO phase, thereby we necessitate the discussion of the firm’s strategy.
+
+To summarize, a firm faces two critical decision points regarding its operations. The
+first occurs after completing fundraising in the ICO phase, where the decision is influ-
+enced by the difference between the total expected profit and the funds raised during
+the ICO. The second decision point arises after recognizing consumer demand in the
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1851
+
+operational phase, where the firm’s decision hinges on the comparison between the
+operational revenue and cost in that phase.
+
+Here we assume that the product that the firm sold is of a service nature. This is
+analogous to an inventory system with fixed capacity, zero production cost and perish-
+able inventory. This assumption is consistent with most ICO practices we presented
+in the introduction section where raised capital is mostly used for R&D and building
+infrastructure. For example, /CObench.com classified 5728 ICOs according to industry,
+finding less than 1000 ICOs fund projects that relate to physical manufacturing.
+
+In practice, the ICO white paper usually awards the firm additional coins, the pur-
+pose of which is to incentivize the R&D team and to stabilize token supply. Henceforth
+we further assume the firm is awarded a total of m incentive tokens at the beginning of
+the operation phase and sell all tokens in hand to the secondary market.
+
+We summarize the notation in Table | below and the decision timeline in Fig. 1.
+
+We use backward induction here to analyze the firm’s strategy. Now we discuss the
+detailed sequence of events in the operation phase.
+
+Lemma 3.1 Jn the operation phase, both the speculator and the firm sell all the
+tokens they hold, i.e., the amount of tokens sold by the speculator is I and the amount
+of tokens sold by the firm is m.
+
+At the beginning of the operation phase, customer demand D, realizes. Then the
+firm sets the product price p in tokens per product (rather than in dollar per product).
+This is common in ICO practice, as most of the issued tokens are used for exchang-
+ing the product in the production phase. For example, to use the EOS network service,
+RAM costs about 0.027 EOS per kilobytes. Simultaneously, the firm sells all the m
+tokens and the speculator also sells all the 7 tokens to the customers. The total product
+demand is min{Q, D}, henceforth the total demand for tokens is p min{Q, D} and the
+total token supply is M = m + J, therefore we have
+
+pmin{Q,D}=m-+TI_ (token-product market clearance) .
+
+On the other hand, since the customers’ willingness-to-pay is v (dollar per product),
+the token price 7’ in equilibrium will satisfy
+
+v>pt' (token-dollar market clearance) .
+
+With the above two equations, we can get that, when the customer demand D is
+given, the firm’s optimal pricing decision and the token market price satisfy
+
+—_ mt!
+Pp min{Q, D}’
+m+I |
+
+Rational firm and speculator will plunder the entire consumer surplus, i.e., the equi-
+
+librium token price is c’ = mie
+m
+
+9) Springer
+1852 OPSEARCH (2025) 62:1843-1882
+
+In addition, the firm must decide whether to operate once customer demand is
+realized. In different market conditions, the firm faces two choices: operate as
+scheduled (denoted as O) or run away with the money (denoted as R). Accord-
+ingly, there are two operational strategies available: the Full Operational Strat-
+egy (represented by F) and the High Operational Strategy (represented by A).
+The Full Operational Strategy entails the firm committing to operate as sched-
+uled and to sell the remaining tokens after entering the operation phase. The
+High Operational Strategy, however, allows the firm to decide based on observed
+demand; if the demand is high, the firm will operate as scheduled; in low demand
+situations, it will choose not to operate and instead abscond with the funds
+(because the operating cost is higher than the operating revenue at this time). As
+a result of the existence of R&D investment costs, if the firm intends not to oper-
+ate at all, the optimal choice may be to abscond with the funds before the produc-
+tion phase post a successful ICO. This possible situation may in turn affect the
+firm’s parameter decision-making in the ICO phase.
+
+Here we use V; to denote the firm’s actual profit made in the operation phase,
+and let V3,, V3, represent the firm’s expected profit obtained in the operation
+phase under full operational strategy or high operational strategy, respectively.
+
+V3~ =(1 — B)V3(D = L) + BV3(D = H) — 6Q (1)
+
+Vs =BV3(D = H) — B5Q (2)
+
+Proceeding to the production phase, it is important to acknowledge the potential for
+failure in the firm’s R&D activities. However, as previously mentioned, we can over-
+look such an event. This is because a failure in R&D does not impact the ultimate
+conclusions of this paper. Let V, be the firm’s optimal profit obtained in the last two
+phases:
+
+V>(1) = max { V3, V3} — cO (3)
+
+We now turn to the ICO phase to explore how the firm determines ICO terms. Since
+the total token volume M is constant, the firm only needs to decide on three vari-
+ables: J, , and Q. The most important parameter in these is the token issue price T.
+As there is no consumer surplus in the operation phase, the token price 7 determines
+how the surplus is divided between the firm and speculator. Let V, be the firm’s opti-
+mal profit obtained in the whole profit:
+
+V, =max {max(It + V9(), I)} (4)
+
+Given that both the firm and the speculator are engaged in a game with complete
+information, the speculator’s decision to participate in the ICO phase is influenced
+by the firm’s potential operational strategy and the terms of the ICO. The condi-
+tions under which the enterprise will opt for a particular operational strategy, and
+the prerequisites for a successful ICO under various operational strategies, will be
+thoroughly analyzed in the subsequent sections.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1853
+
+Particular attention should be paid to the parameter 7. For the firm, the optimal ICO
+pricing is determined as t = E[r’], where E[r’] represents the expected equilibrium
+token price during the operational phase. However, in light of fraud risks, the firm
+might lower the ICO token price to ensure successful financing. Consequently, the firm
+faces two potential ICO pricing strategies: setting t = E[r’], whereby the firm captures
+the entire consumer surplus, rendering the speculator’s expected profit nil; or setting
+t < E[r’], leading to a distribution of the surplus between the firm and the speculator,
+with the firm relinquishing a portion of the surplus to the speculator. The conditions
+under which each pricing strategy is adopted will be explored in detail in the next two
+sections.
+
+4 Optimal ICO decision with given operational strategy
+
+Building on the analysis from the previous section, the firm has two strategies dur-
+ing the operational phase: the Full Operational Strategy and the High Operational
+Strategy. In this section, we will explore how a profit-maximizing firm selects its
+operational strategy to ensure the success of ICO financing. To elucidate the firm’s
+decision-making parameters, we will separately describe the optimal problems the firm
+faces under each operational strategy.
+
+4.1 Full operational strategy
+
+Whether in a state of low or high demand during the operational phase, if the revenue
+earned from the sale of the remaining tokens exceeds the operational costs, the firm
+will choose the full operational strategy, i.e., a commitment that it will definitely oper-
+ate as scheduled until the project’s completion and this commitment is credible.
+
+As mentioned before, the firm lacks initial capital, necessitating that all capacity
+costs be financed by the capital accrued from the ICO. Consequently, this leads to the
+Capital Requirement Constraint /t > cQ. To capture the fraud risk in the current token
+universe, we assume that the firm may divert all funds raised through the ICO should
+the amount accumulated during the ICO exceed the total expected future payoff. To
+ensure the project’s credibility, it is required that IT > /7. Finally, under the Full Opera-
+tional Strategy, the operational revenue in scenarios of low customer demand must sur-
+pass the operational cost, 1.e., eae > dQ.
+
+Then we can express the firm’s optimization problem as following:
+
+vQ L
+
+v
+Il =/t —cQ+ fm— +(1 - —6
+
+max tT-cQ pm—— ( pm Q (5)
+
+S.t. It >cQ_ (Capital Requirement Constraint) (6)
+Il 2/r_ (Project Proceeding Constraint) (7)
+
+Q) Springer
+1854 OPSEARCH (2025) 62:1843-1882
+
+mM
+
+rae 26Q (Full Operational Strategy Constraint) (8)
+Given that consumer demand adheres to a two-point distribution, the firm’s produc-
+tion decision is constrained within the range of L < Q < H. Consequently, produc-
+ing an output Q exceeding the high demand level H would result in unsold surplus
+production. Conversely, producing less than the low demand level L leads to con-
+stant undersupply, conflicting with the firm’s goal of maximizing profits.
+
+In the previous discussion, we did not consider the speculator’s participation;
+we now focus on this aspect. If the speculator opts not to participate, no tokens are
+purchased. Conversely, if participation occurs, the speculator must determine the
+quantity of tokens to sell during the operational phase. According to Lemma 3.1,
+from the speculator’s perspective, it is advantageous to sell all held tokens / during
+the operational phase, as the tokens will be worthless after the project ends. Conse-
+quently, the speculator’s expected return during the operational phase can be articu-
+lated as follows:
+
+vQ vL
+RS = plI—— + (1- pl
+Pp Il+m ( P) I+
+Since the speculator is risk-neutral and rational, the pricing constraint the firm
+faces is tT < E[t’]. Two pricing strategies exist for the firm: ct = E[r’] and t < E[r’].
+Clearly, the former pricing is better than the latter for the firm. First we consider the
+case where the firm’s optimal pricing is the former:
+vQ
+
+T= pr + #)
+
+vL _ Elc’]
+Il+m
+
+Lemma 4.1 Let a = —— the optimal decision-making problem of the firm under
+m
+
+the full operational strategy can be equated to the following problem:
+max PvO+(1 - PvL—-(c+46)O
+
+st. BvO+(1—-fpvL—-(c+5)0>cO
+60 <(1-ayL
+
+Lemma 4.2 Under ICO pricing t = E[t’], the Capital Requirement Constraint
+and the Project Proceeding Constraint become binding before the full operational
+strategy constraint. When the full operational strategy constraint does not hold, the
+Capital Requirement Constraint and the Project Proceeding Constraint must not
+hold.
+
+Lemma 4.1 shows that if the firm adopts the pricing t = E[r’], then the origi-
+nal problem can be simplified and the firm only needs to determine the pro-
+duction capacity Q. While Lemma 4.2 outlines the relationship between the
+three constraints. Obviously, the firm’s ICO pricing t = E[r’] is to appropriate
+the entire consumer surplus alone. However, it is noted that under this pricing,
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1855
+
+the firm may experience a significant number of financing failures. It is worth
+considering if the firm can make an otherwise failed financing plan feasible by
+changing its pricing to t < E[r’]. Thus, by utilizing these two lemmas, we can
+compute the optimal parameters setting of the firm under different scenarios.
+
+Proposition 4.1 When the firm adopts the full operational strategy, the optimal
+parameters setting in ICO are designed as
+
+2c+6 (c+6)LH—vl?
+vy? @+6)LH-6H?—vL2
+tion capacity is Q=H, the token number issued in ICO is
+
+cHM : _ __(€+6)HM (vL—6H) oo . .
+Ie LSpreacpg? MntM WpHHI=pL) VL M}], the token pricing in ICO is
+
+t=E[r']= lbH + (1 — pP)L], and the expected profit of the firm is
+
+Il = fvH + (1 — BL - (c+ 6)H;
+-¢ Qc+d)H—-vL cQc+6) > . -
+2. whenv > 2c +6éand Bp < min{ MHD? Saden5yane }, the firm s optimal produc
+ot an the token number issued in ICO is [ = M , the
+token pricing in ICO is t = E[t’] = VEC CCT?) "and the expected profit of the
+
+M(2c-+6—fyv)
+firm is 1 = pe 7.
+
+1. whenv > 2c + 6and B > max{ }, the firm’ s optimal produc-
+
+tion capacity is Q =
+
+2c+6—fyv
+3. W hen v>2ct+6 an a
+—yf2 : _ .
+max { 242 (c+6)LH—vL } > B > min{ (2c+6)H—-vL c(2c+6) 1, there exists an
+
+vy ? (+6)LH-6H?-yl2 WH-L) ° 6(v—2c—6)+ve
+appropriate ICO pricing, t < E[r’];
+
+4. Whenv < 2c + 6, the ICO financing will fail regardless of the ICO pricing used
+by the firm.
+
+The aforementioned proposition indicates that ICO financing is not feasible
+for the firm if consumers’ willingness-to-pay v is excessively low. Successful
+ICO financing is only achievable if v > 2c+6, assuming the full operational
+strategy is employed. It is further noted that in the general newsvendor model
+under a two-point distribution, the optimal solution of production does not take
+the value in the interval when ICO pricing t = E[r’]. Moreover, in the ICO
+financing, the speculator requires the firm to demonstrate that its operational
+profits exceed non-operational ones, thereby mitigating fraud risk after ICO
+financing. In case (2) of Proposition 4.1, although the firm sets Q = H as the
+optimal capacity in the general newsvendor model, in the ICO model, the firm
+reduces the expected funds /r by reducing production Q, thereby ensuring to the
+speculator that the firm will not abscond with the funds.
+
+These results imply that a firm’s production strategy depends not only on con-
+sumers’ willingness-to-pay v but also on the probability factor #. Furthermore,
+the success of an ICO is influenced by the firm’s pricing strategy. In case (3)
+of Proposition 4.1, we highlight the pricing range with t < E[z’], and a more
+detailed exploration of optimal parameter settings is forthcoming in Sect. 5.
+
+9) Springer
+1856 OPSEARCH (2025) 62:1843-1882
+
+4.2 High operational strategy
+
+When the firm is only able to generate operational revenue that meets or exceeds its
+operational costs in scenarios of high demand, it may choose the high operational
+strategy, which involves operating exclusively under high demand and ceasing oper-
+ations under low demand. Similarly, the firm is subject to the Capital Requirement
+Constraint and the Project Proceeding Constraint. The key distinction under the high
+operational strategy is that the firm continues operation as scheduled in times of
+high demand (imposing the High Demand Constraint 7 vH > 6Q), but opts to
+abscond with the funds in times of low demand (leading to the Low Demand Con-
+straint ae < 6Q).
+Then we can express the firm’s optimization problem as follows:
+
+vQ
+Il =/t —cQ + — -6
+
+max t-—cQ p(n — Q) (9)
+S.t. It >cQ_ (Capital Requirement Constraint) (10)
+Il 2/r_ (Project Proceeding Constraint) (11)
+mivH 26Q (High Demand Constraint) (12)
+
++m
+vL <6Q (Low Demand Constraint) (13)
+
++m
+
+The production capacity of the firm under high demand scenarios ranges within
+the interval L < Q < H. The expected return of the speculator during the operation
+phase can be expressed as:
+
+vQ
+
+RS = £1
+Bln
+
+Similarly, as the speculator is rational and risk-neutral, the firm’s pricing is con-
+strained by t < E[r’]. We will discuss the scenario where the optimal pricing for the
+firm is tT = E[r’]:
+
+_ vQ _ /
+T= BT, ole
+
+Lemma 4.3 Under the ICO pricing t = E[{t’], if the Capital Requirement Constraint,
+the Project Proceeding Constraint, and the Low Demand Constraint are all satisfied,
+then the High Demand Constraint must be satisfied.
+
+Lemma 4.4 Let a = Tam the optimal decision-making problem of the firm under
+m
+
+the high operational strategy can be equated to the following problem:
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1857
+
+max BvO — (c+ Bd)O
+st. 6dQO2>(1-ayvL
+
+Lemma 4.3 shows that the High Demand Constraint is effectively redundant and
+does not affect the firm’s decision. Lemma 4.4 simplifies the original problem, and
+the firm only needs to decide on the production capacity Q.
+
+Proposition 4.2 When the firm operates only under high demand H, the ICO
+parameters are set as:
+
+1. when B > max{ ie De =}, the firm’ s optimal production capacity is Q = H, the
+token number issued in ICO is IT € [manly 7M, —M },M—- o_ (4PM) the token
+
+pricing in ICO is t = E[r'] = ae and the expected profit of the firm is
+Il = Pv —- (c+ PO)A;
+2. If these conditions are not met, the ICO financing will inevitably fail.
+
+The use of a less-than-or-equal-to sign in the firm’s low demand constraint for
+its optimization problem is not critical here, as the next section will delve into the
+firm’s optimal strategy when the firm can choose either the Full Operational Strat-
+egy or the High Operational Strategy.
+
+Under the high operational strategy, the solution for the ICO token issuance / is
+not unique. This is because the existence of the Low Demand Constraint makes the
+speculator more cautious, reducing potential profits for the firm and increasing the
+threshold to raise funds. As a result, there are fewer circumstances in which the firm
+can successfully conduct an ICO.
+
+Similarly, under the high operational strategy, appropriating the entire consumer
+surplus may lead to numerous ICO failures. The question arises: by lowering their
+pricing to t < E[r’], can the firm render feasible those ICO financing plans that
+might otherwise fail? Reducing the ICO token price t does not affect the Project
+Proceeding Constraint, High Demand Constraint, and Low Demand Constraint. It
+primarily impacts the Capital Requirement Constraint, making it harder to meet.
+Therefore, even with reduced ICO pricing, the firm is unlikely to salvage an ICO
+project destined to fail. This implies that the viable pricing strategy for a firm
+employing the high operational strategy remains at t = E[t’].
+
+5 Optimal operational strategy
+
+In the previous section, we elaborated on the operational strategies that the firm
+can adopt during the operational phase. Which strategies should the firm employ
+to maximize profits under various circumstances? We will address this question in
+the following discussion, focusing on the parameters v and H as key variables for
+consideration.
+
+9) Springer
+1858 OPSEARCH (2025) 62:1843-1882
+
+2c+6 > 2c and (c+6)LH—vL? 2c+6
+yo 6? (v+6)LH—-6H?—-vL? vy?
+
+Lemma 5.1 Given the conditions v > 2c + 6,
+
+2c+5 . +5)L
+c+? isereaterthan 2,
+y 6H
+
+it follows that
+
+Proposition 5.1 Zhe firm’s optimal operational strategy varies based on several
+conditions:
+
+_ ap 2
+1. When p> max{ =, oe} and vL > 5H, the firm chooses the full
+
+operational strategy. The firm’ s optimal production capacity is Q = H. The num-
+ber of tokens issued in ICO is determined by
+
+cHM : _ __(c+6)HM (vL—6ff) +s : .
+€ lpedcpo ,min{M PHHI-A Ly? vL M}). The token pricing in ICO is
+set at T=E[t']= jlBH + (1-—£,)L], resulting in an expected profit of
+Il = fvH + 1 — BL —- (c+ 6)H.
+2c+6 5)LH—vL? .
+
+2. When B > max{ —, PE 1 and vL < 6H, the firm opts for the high
+operational strategy. The firm’ s optimal production capacity remains Q = H. The
+number of tokens issued in ICO ranges from [max{ nM , tM },M—- ah
+
+The token pricing in ICO is t = E[t'] = a with an expected profit of
+
+Il = Pv — (c+ Bo)A.
+
+: (2c+6)H-vL c(2c+6) 2c_ .
+3. When Bp < min{ MHD? Boxdowbyave? Yad }, the firm reverts to ine an operational
+—Pp)V.
+
+strategy. The firm’s optimal production capacity is set at Q = 345 fv
+ber of tokens issued in ICO is T= sg. The token pricing in ICO is
+
+_ 17 vL(—f)(2c+6)
+T=E[r]= M(2c+6—fyv)
+
+. The num-
+
+Pe yy,
+
+, and the expected profit is 1 = Bet bf
+
+Proposition 5.1 outlines the scenarios in which the firm captures all the con-
+sumer surplus with ICO pricing c=E£[r’]. Additionally, when
+
+cL 2c 2c+6 (c+6)LH—vL?
+—., — } < Bp < max{—
+6(H-L)’ 3h <B { vy? (+6)LH-SH?-yL2
+
+operational strategy. The firm’s production capacity will be Q =H, the token
+number issued in ICO will range within [max{ nM ; —_M },M- om and
+
+the expected profit of the firm will be II = #vH — (c+ £6)H. Whether the high
+operational strategy is optimal in this situation requires further discussion.
+
+max { }, the firm can opt for the high
+
+Proposition 5.2 In the region v>2ct+6 and
+2c+6 (c+6)LH—vL? : (2c+6)H-vL c(2c+6)
+
+vy ? (+6)LH-6H?—-yl2 } 2B 2 mint WH-L) ° 6(v—2c—8)+ve
+be successfully achieved with pricing t < E[t'| under the following parameters:
+
+max { }, ICO financing can
+
+(2c+6)H—-vL c(2c+6) . v(d+ce) _
+“HD Socdensywer hen H< 52045) ae the firm chooses the full opera
+
+tional strategy. The firm’ s optimal production capacity is Q = H, the token num-
+
+ber issued in ICO is T= aM. the token price in ICO is t = cm and the
+
+expected profit of the firm is II = ve [PH+(1 — BL] - 6H.
+
+1. when
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1859
+
+(b) B=0.5 (c) B=0.8
+
+Fig. 2. Choice of the firm’s operational strategy (A) f = 0.2 (B) 6 = 0.5 (C) 6 = 0.8
+
+(2c+6)H-vL c(2c+6) . v(6-+c) _
+2. when Heb > Fosters hen He Sets)? the firm opts for the full opera
+
+tional strategy. The firm’s optimal production capacity is Q = OL, the token
+number issued in ICO is [ = aM. the token price in ICO is t = ee
+
+v(c+6)" L — Coy
+6(2c+6) B °
+
+and the expected profit of the firm is II =
+
+In the previously discussed propositions, it is evident that the firm’s strategic
+choice is influenced not only by its position within the v-H region but also by the
+probability @ associated with demand distribution. Assuming that cost parameters
+c and 6 are exogenously given, the firm’s choice under a given f level is dictated
+by the value of v: for low v, the high operational strategy is not chosen, and the
+firm will only choose the full operational strategy with varying production capac-
+ities. Conversely, when v is sufficiently high, and there is a significant difference
+between high and low demand, the firm will opt to ignore the low demand sce-
+nario and choose the high operational strategy. The firm’s operational strategies
+vary with different 6 values, influencing the optimal parameters set in the ICO
+phase. When f is small, the firm chooses the full operational strategy with low
+production, and the specific production decision depends on the other parameters;
+as # increases, so does production under the full operational strategy; when f is
+
+9) Springer
+1860 OPSEARCH (2025) 62:1843-1882
+
+large, the firm chooses the full operational strategy with high production (Q = H)
+or a high operational strategy, depending on other parameters.
+
+To provide a clear and intuitive presentation, we take the example of c = 2,
+6 = 1, and L = 1 to analyze further. Here, v represents the consumer’s willingness-
+to-pay, which is the highest price paid for the product. Since L = 1, H directly
+represents the difference between high and low market demand. When v < 2c + 6,
+the firm is unable to successfully raise money. Thus, we consider the case where
+v > 2c + 6, as demonstrated in the following figures from v 2 5.
+
+Figure 2 presents the optimal strategy choice for the firm under overall situa-
+tions when # = 0.2/0.5/0.8. The different color blocks represent the different
+strategies chosen by the firm. The optimal ICO pricing in the S1-S3 region is
+t = E[r’]. The S1 region indicates that the firm adopts the full operational strat-
+egy and sets the capacity Q = H. The S2 region indicates that the firm opts for
+the high operational strategy. The S3 region indicates that the firm adopts the full
+
+operational strategy and sets the capacity Q = rere which yields a lower pro-
+
+duction than S1. The S4 region indicates that the firm adopts the full operational
+strategy and has ICO pricing t < E[r’], which is detailed in Proposition 5.2. In all
+regions except the S2 region, the firm will keep its promise and will definitely
+operate in the operation phase after ICO financing. The S2 region indicates that
+the firm will choose to abandon the market in low-demand scenarios if faced with
+a large difference between high and low demand and high consumer
+willingness-to-pay.
+
+The firm’s financing transitions from failure to success as v increases. Initially,
+it fails because the consumers’ willingness-to-pay v is too low to make the project
+profitable. Initially, it is optimal to set the ICO price at t = E[r’]. However, as v
+increases, if the pricing continues to capture all consumer surplus, then the funds
+raised in the ICO will increase at a rate much greater than the firm’s expected
+profit. When /z > II, the firm will abscond with the funds, and the speculator
+likewise knows this. To ensure successful financing, the firm will reduce the ICO
+issue price to ensure that the project can continue to operate. This adjustment is
+reflected in the graph, where the firm’s operational strategy in regions $3 to $4
+remains unchanged (both are full operational strategies), but the pricing and other
+ICO parameters change. This corresponds to a shift from zero to positive profits
+for the speculator, indicating that the presence of fraud risk compels the firm to
+concede a portion of the profit to the speculator to achieve successful financing.
+Proposition 5.2 details the specific ICO terms in the S4 region, where a critical
+threshold value for H exists.
+
+As v continues to increase, the firm may either abandon the low-demand mar-
+ket (S2 region) or continue with the full operational strategy (S1 region). In the
+former case, as v increases and the gap between two demand scenarios becomes
+significant, it is more valuable to set a high production capacity H to satisfy the
+high demand. If the reality is a low-demand situation, the high operational cost
+makes the firm likely to abscond. In the latter case, the firm can benefit from
+both potential scenarios with a high production capacity H. In both cases, the
+firm adjusts its pricing by increasing the issuing token price in the ICO phase so
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1861
+
+(0, 0.5) 5.44
+(0.5, 1]
+(1, 1.5)
+(1.5, 1.75]
+(1.75, 2)
+
+(0, 0.1]
+(0.1, 0.2]
+(0.2, 0.3]
+(0.3, 0.4]
+(0.4, 0.5)
+
+oa
+Pitil
+Pilil
+
+40. 45 50
+
+©
+e
+°
+re
+°
+re
+wu
+N
+o
+N
+uw
+w
+o
+w
+uw
+
+2 4 6
+
+H H
+(b) B=0.5 () B=0.8
+
+Fig. 3 Expected profits for the speculator in the S4 region (A) f = 0.2 (B) B = 0.5 (C) B = 0.8
+
+that the expected return to the speculator changes to zero. The firm can choose
+the number of tokens issued in the ICO phase within a certain range, i.e., the
+total return of the firm is divided between the ICO phase and the operation phase
+within a certain range.
+
+Additionally, it is worth noting that as H increases, it has two effects. Firstly, it
+widens the range where the full operational strategy constraint holds, as indicated
+by the increased area of the S1 region in Fig. 2. Secondly, when the difference
+between high and low demand is too large, the firm is more likely to discard the
+low demand scenario and operate solely on the high demand scenario.
+
+Overall, the analysis shows that the choice of firm strategy depends not only on
+the v-H region but also on the probability of the demand distribution. For the lat-
+ter factor, by increasing market expectations of future capacity, it can reduce the
+overall range of areas where the firm fails the financing. However, whether this
+factor necessarily leads to increased production capacity and profit requires fur-
+ther analysis. And the optimal parameters set at ICO vary depending on the firm’s
+operational strategy and the probability of the demand distribution.
+
+Now we turn to the speculator. Since the speculator is risk-neutral and rational,
+in general, the firm sets the ICO price which makes the expected profit of the
+
+9) Springer
+1862 OPSEARCH (2025) 62:1843-1882
+
+speculator to be zero. However, due to fraud risk, the firm will concede a por-
+tion of its profit to make the financing successful. In this section, we will simply
+explore the change of the speculator’s expected profit.
+
+Proposition 5.3. The maximum profit of the speculator in S4 is Pcl.
+
+Figure 3 depicts the expected profit for the speculator in the S4 region, as in
+other regions, the speculator’s expected profit is zero. As shown in the figure, the
+speculator’s profit increases with the increasing consumer’s willingness-to-pay v
+for the same H. As f increases, the $4 region subsequently becomes smaller, and
+fewer situations require the firm to concede profit to the speculator. Proposition 5.3
+specifies the upper bound on the profit that the firm can concede to the speculator,
+which decreases as f increases. This is because as f increases, the likelihood of
+realizing high demand increases, and the risk of uncertainty for the speculator and
+the firm decreases, leading the firm to concede less profit to the speculator.
+
+6 The impact of regulation
+
+The ICO financing method is notably characterized by its lack of regulation, present-
+ing a spectrum of both advantages and disadvantages. On the one hand, companies
+can obtain funds quickly and with minimal regulatory restrictions, thereby facilitat-
+ing their production. On the other hand, the lack of regulation significantly increases
+investors’ exposure to fraud risks. To explore whether regulation benefits or hinders
+firms, further analysis is required.
+
+In this section, we consider an ideal regulatory model and explore its impact
+on the firm’s production capacity and profit by comparing it with the unregulated
+financing model. Regulatory intervention may require the firm to deposit ICO
+financing funds into a custodian bank for exclusive use. Alternatively, regulation
+could ensure that projects stay on schedule by imposing high penalties on firms
+that fail to operate as promised. Regulatory measures can thus prevent the earlier
+mentioned fraud risks. Ideally, regulation would eliminate fraud risk entirely. For
+the sake of simplicity, we assume that the cost of regulation is zero in the following
+model.
+
+The speculator in the ICO phase can expect the same profit in the operation phase
+as under the full operational strategy in an unregulated situation:
+
+s vQ vL
+R= pl—— +(1 pl
+
+With fraud risk eliminated, the firm captures all consumer surplus when facing a
+rational speculator. In other words, the firm’s optimal pricing at the ICO stage is:
+
+vQ v
+
+_— _ L _— ,
+t= PTT Drm Fle
+
+The firm’s optimization problem is expressed as follows:
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1863
+
+vO vL
+ih 7c pms +m ( Pyne +m g (14)
+s.t. It >cQ_ (Capital Requirement Constraint) (15)
+
+Proposition 6.1 When regulation exists, the optimal parameters setting in ICO are
+designed as follows:
+
+1. when Bv >c +, the firm’s optimal production capacity is Q = H, the token
+
+number issued in ICO is I € [—““"\—., M], and the expected profit of the firm
+vV[BH+1—A)L]
+
+isIl= pPvH +1 - PL -(c+6)H;
+
+2. whenv >c+éand Pv < c+, the firm’s optimal production capacity is Q = L,
+the token number issued in ICO is I € [-M ,M], and the expected profit of the firm
+isIl=Ww—c-—Od)L;
+
+3. whenv < c+, the project will fail by the ICO financing method.
+
+Proposition 6.1 reveals that in the presence of regulation, the firm’s production
+decision can only fall into two categories: high capacity (Q = H) or low capac-
+ity (Q = L), with no intermediate possibilities. This finding aligns with the tradi-
+tional newsvendor model. Figure 4 illustrates the impact of regulation on produc-
+tion under various distribution probabilities 6. As there are two potential demand
+scenarios (high and low) during the operation phase, the actual production can
+vary despite a fixed capacity decision made during the production phase. Specifi-
+cally, if the firm opts for the high operational strategy, the actual production will
+be equal to its capacity in high-demand scenarios and zero in low-demand sce-
+narios. Therefore, we present the high- and low-demand scenarios separately for
+different probability distributions.
+
+Figure 4 delineates four distinct areas: Area I, Area II, Area III, and Area IV,
+each representing varying outcomes of a firm’s production under different regu-
+latory scenarios. Specifically, Area I corresponds to scenarios in which a firm’s
+ICO financing, initially unsuccessful in an unregulated environment, becomes
+viable when subject to regulation. Area IT represents situations where regulatory
+intervention does not affect the firm’s production level, leading to equivalent out-
+comes with or without regulation. Area ITI illustrates instances where regulation
+positively impacts the firm’s production, resulting in higher output compared to
+an unregulated scenario. Conversely, Area IV illustrates instances where regu-
+latory measures lead to a decrease in firm production, underscoring a negative
+regulatory impact relative to an unregulated environment.
+
+The comparison suggests that the most evident change is the expansion of pro-
+duction areas that would not have been financed without regulatory intervention
+(Area I). This expansion is fixed and does not vary with #. Additionally, regula-
+tory intervention reduces production in some certain areas (Area IV).
+
+9) Springer
+1864 OPSEARCH (2025) 62:1843-1882
+
+Area | Area |
+
+35 4 Area II 4 Area II
+Area Ill Area Ill
+304 Area IV 1 Area IV
+
+H H
+(a) 8=0.2 and D=H (b) @=0.2 and D=L
+144
+Area | Area |
+Area Il Area Il
+127 Area Ill 1 Area Ill
+
+Area lV Area IV
+
+(c) 8=0.5 and D=H (d) @=0.5 and D=L
+
+Area | mm Areal
+Area Il mm Area Il
+
+74 Area Ill 4 mm Area Ill
+
+(e) 2=0.8 and D=H (f) 6=0.8 and D=L
+
+Fig.4 Variation in production: comparing scenarios with and without regulatory presence (A) fp = 0.2
+and D= H (B)f =0.2and D=L(C) 6 =O05and D= A (D) 6 =05and D=L(E) 6 =0.8and D=H
+(F) 6 =0.8 and D=L
+
+The consumer surplus is divided between the firm and the speculator. All
+consumers have a uniform willingness-to-pay v, and thus the total social welfare
+BvQ + (1 — PL is dependent on the firm’s production Q. As the firm’s production
+increases, the total social welfare also increases, and vice versa. Therefore, Area I
+and Area III shown in Fig. 4 correspond to the situation that regulatory intervention
+leads to an increase in total social welfare, while Area IV corresponds to the
+situation that regulation results in a decrease in total social welfare. However, Area
+II corresponds to the situation that regulation does not affect total social welfare.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1865
+
+Based on Fig. 4, it is evident that when f is large, regulatory intervention is always
+beneficial to the firm‘s production, changing the failed financing to succeed and
+increasing production in some cases. The presence of regulation also safeguards the
+speculator’s future returns. When f is small, the effect of regulatory intervention may
+be positive or negative to the firm’s production. In such cases, it is necessary to deter-
+mine whether the benefits of regulatory intervention outweigh the drawbacks. As
+B decreases, Area IV increases due to regulatory intervention. The current threshold
+between being absolutely beneficial and partially being beneficial is 6 = 0.6 under the
+current parameter.
+
+The reason for the existence of Area IV in Fig. 4 is that in the absence of regula-
+tion, although the optimal production for the firm is L, the speculators are exposed to
+fraud risks. The firm needs to increase its production Q > L to finance successfully and
+make a credible commitment to operate. The firm that makes a credible commitment
+increases their production, leading to an increase in the ICO capital funded by the spec-
+ulator. When regulation exists, the firm’s commitment to operate is already credible, so
+the firm reduces its production to Q = L to maximize its profit. Consequently, the firm
+does not need to make extra efforts to make the commitment credible and obtains much
+less capital.
+
+Proposition 6.2 When fp > ~~ the firm’s production Q increases or remains the
+Cc
+same under regulatory intervention. This results in an increase in total social wel-
+
+fare and in most cases is a Pareto improvement to the system.
+
+Overall, the presence of regulation can enable the firm to expand their scope of
+financing, making projects that were previously unfinanceable now financeable, par-
+ticularly in market circumstances where consumers’ willingness-to-pay v is low. When
+high demand is more likely to realize, the introduction of regulation is beneficial to the
+firm. However, if low demand is more likely, the introduction of regulation may result
+in a decline in firm production, leading to a decrease in total social welfare. There-
+fore, in such scenarios, the benefits and drawbacks of regulation need to be carefully
+considered.
+
+In an idealized scenario devoid of regulatory costs, regulatory intervention might
+result in either an increase or decrease in the firm’s profits. We will then assess the
+impact of this ideal state of regulation as opposed to the absence of regulation on the
+firm’s profit fluctuation. This is crucial because it reflects the influence of regulatory
+costs on the firm’s profitability. When the cost of regulation far exceeds the profit
+improvement of the firm, the firm will choose not to use ICO financing. This explora-
+tion provides a new research method for assessing the impact of regulation on the firm
+in reality.
+
+Here we use a percentage increase to describe the difference. The specific formula
+for calculating the percentage increase in profit due to regulatory enhancements is as
+follows:
+
+profit in regulatory — profit without regulatory
+
+profit increase percentage = profit in regulatory x 100%
+
+Q) Springer
+1866 OPSEARCH (2025) 62:1843-1882
+
+Figure 5 illustrates the approximate rise in firm profits resulting from regulatory
+intervention compared to the absence of regulation. Specifically, an increase in
+profitability is categorized as low if it is at or below 20
+
+According to Fig. 5, it is apparent that, with the exception of region S2 as deline-
+ated in Fig. 2, the profits of the firm in most areas have either increased or remained
+unchanged. Specifically, in region $2, if vl < 6H, regulation evidently decreases
+the firm’s profit by enforcing operation in an unprofitable scenario. Conversely, if
+vL > 6H, regulation assures the speculator of the firm’s commitment to the full
+operational strategy, thereby enhancing the firm’s profitability. Furthermore, the
+effect of regulatory presence on the firm’s profit diminishes across a broad range
+as the value of # increases. It is important to recognize that the coordinate ranges
+and scales of the X/Y axes differ in these three plots, indicating that a decrease in
+demand uncertainty correlates with a diminished positive impact of regulation on
+the firm. In an idealized context with no demand uncertainty, regulation would not
+influence the firm’s operations. Due to the firm’s adoption of different operational
+strategies in various regions, the delineation between areas of low and high profit
+growth is irregular, with the region of low growth expanding leftward and to the
+upper right as # increases.
+
+== Profit decrease
+= Stay the same
+
+40 4 == Low profit increase
+
+== High profit increase
+
+204
+
+10 5
+
+(a) B =0.2
+
+== Profit decrease = Stay the same
+
+= Stay the same 8.04 == Low profit increase
+
+14 4 a
+== Low profit increase
+
+== High profit increase
+== High profit increase 7.54
+
+10 +
+
+H H
+(b) 8=0.5 (c) B=08
+
+Fig.5 Comparative Impact of Regulatory Presence versus Absence on Firm Profit (A) f = 0.2 (B)
+P=0.5(C) P= 0.8
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1867
+
+With a more detailed examination of profit changes, we observed that in the $2
+region, the increment in the firm’s profit diminishes as the variable v increases
+
+alongside H. However, within the range where v < =, the profit growth for the
+
+firm is minimal in the central region, with a gradual increase observed in the periph-
+ery. As the value of # escalates, the area experiencing a similar magnitude of profit
+increase contracts, suggesting that rising market demand uncertainty reduces the
+beneficial impact of regulation on the firm. Conversely, decreasing market demand
+uncertainty enhances the positive effect of regulation. The following Fig. 6 deline-
+ates the specific variations in the percentage growth of the firm’s profit relative to
+high demand H for diverse v values when f = 0.2, corresponding to Fig. Sa.
+Inflection points on this graph indicate shifts in the firm’s operational strategies,
+either through alterations in production decisions or changes in the operational
+Strategy.
+
+7 Results and discussion
+7.1 Managerial implications and contributions
+
+Despite its reliance on basic assumptions such as complete information symmetry
+and a two-point demand framework, our model has revealed numerous intriguing
+insights. In an unregulated environment, a company employing a High Operational
+Strategy - characterized by high product value and highly variable demand,
+yet breaking its promise in low demand situations - encounters scenarios akin to
+speculative ventures. The expected profits for investors can be negligible, yet
+scenarios of high demand can lead to considerable returns, where outcomes hinge
+on the probability of high demand materializing. In contrast, regulatory engagement
+in specific ICO projects that guarantee operational integrity enhances investors’
+perceived credibility, thereby escalating token prices in ICO and concurrently
+
+20 <<
+
+profit growth percentage
+profit growth percentage
+
+(a) 6 = 0.2, v = 23 (b) 6 =0.2, v= 17
+
+Fig.6 Comparative Impact of Regulatory Presence versus Absence on Firm Profit (A) 6 = 0.2, v = 23
+(B) 6 = 0.2, v= 17
+
+9) Springer
+1868 OPSEARCH (2025) 62:1843-1882
+
+reducing the expected gains for investors. Such regulation does not universally result
+in advantages for investors.
+
+Working under the presupposition of nonexistent regulatory expenses, we have
+developed a profit fluctuation graph in a regulated context. This graph delineates
+the utmost regulatory expenses a company could feasibly afford, suggesting that
+further delineation of regulatory costs could enrich our understanding. Mostly, in
+instances where ICOs are unlikely to default, the presence of regulations tends to
+erode company profits, a consequence that is amplified when considering the tempo-
+ral and other regulatory expenses. However, in situations where regulatory expenses
+are insubstantial, particularly in cases teetering on the brink of default, regulatory
+intervention seems to favor both company and investors. More frequently encoun-
+tered, though, are circumstances characterized by low product value and substan-
+tial demand volatility, signifying modest market endorsement and marked demand
+inconsistencies. In such scenarios, not only do regulations provide a safety net for
+investors, but they also furnish previously unfeasible ICOs, plagued by credibility
+concerns, with opportunities for successful issuance.
+
+In today’s evolving landscape of blockchain regulation, these management
+insights enhance our understanding of the regulatory impact on companies and
+provide theoretical foundations for future regulatory directions. From a corporate
+perspective, the absence of regulation is not necessarily more beneficial than its
+presence. Previous studies have extensively employed empirical methods or legal
+perspectives for quantitative or qualitative analyses of this subject. However, there
+has been a dearth of literature examining the effects of regulation on companies and
+investors from a model-based perspective. Our research contributes to the theoreti-
+cal study of ICOs by filling this gap, offering a unique viewpoint on how regula-
+tory frameworks shape the interactions between enterprises and investors in the ICO
+space.
+
+7.2 Limitations and future research
+
+Our model encompasses certain limitations that merit acknowledgment. Primarily,
+the basic model is structured as a simplistic single-period framework, confined to
+the scenario where the demand exhibits a two-point distribution, and presupposes
+consumer homogeneity. This basic structure overlooks the potential diversity and
+variability inherent in consumer behavior and market demand. Consequently, future
+research endeavors could beneficially extend these premises by considering multi-
+period analyses and incorporating a more comprehensive spectrum of demand
+distributions.
+
+First, in a multi-period context characterized by variable demand, even when fac-
+ing two-point distribution, we must take into account that the firm may be antici-
+pated to adopt a forward-looking perspective. This means that even if a particular
+period is unprofitable, the firm may choose to continue operations in anticipation of
+future profitability, rather than halting operations in that period. This context is not
+only more realistic but also adds complexity to the analysis.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1869
+
+Second, in the realm of our model’s future enhancements, we can broaden the
+scope of the demand distribution, transitioning from a simplified, discrete framework
+to a more generalized and continuous model. Such a progression would allow for a
+more nuanced representation of market behaviors.
+
+Third, we assume the consumers have homogeneous willingness-to-pay, meaning
+the tokens possess identical characteristics and values in the secondary market. This
+uniformity underpins the prevailing economic models for ICOs. Contrastingly, with
+the evolution of the cryptocurrency domain, the advent of Non-Fungible Tokens
+(NFTs) introduces a paradigm shift toward heterogeneity. Each NFT is distinct, pos-
+sessing unique attributes that preclude uniform valuation.
+
+Such extensions would potentially offer a deeper understanding of the regulatory
+impacts on a firm’s production dynamics and profitability over an extended temporal
+horizon.
+
+Additionally, within the scope of our regulatory model, we have confined our
+focus to assessing the immediate effects of regulatory interventions. This narrow
+approach precludes a thorough exploration of the practicalities and complexities sur-
+rounding the implementation of effective regulations in the context of ICO financ-
+ing. Crucially, we have not characterized the multifaceted regulatory costs borne by
+the firm and the speculator.
+
+8 Conclusion
+
+In ICO financing, investors are likely to encounter the fraud risk, including the
+misappropriation of raised funds or suspension of operations by the company,
+potentially resulting in considerable financial losses for investors and subsequent
+societal issues. The main reason for the proliferation of such news is the speedy
+nature of ICO financing and the lack of regulation. The implementation of regula-
+tory measures tends to mitigate these risks and safeguard investor interests. There-
+fore, it is inconclusive whether regulation is beneficial or detrimental to blockchain
+companies.
+
+This paper explores the operational strategies of a monopolistic firm and the
+responses of investors who are cognizant of the firm’s potential for fraudulent activi-
+ties by constructing a regulation-free model to derive the optimal strategy of the
+firm and its profits under different circumstances. We discover that only when the
+willingness-to-pay of consumer is high and the difference between high and low
+demand is significant, the firm may take the high operational strategy, that is dis-
+card the low demand situation. Otherwise, the firm will operate as promise or fail
+to finance. To investigate the effect of regulation on the firm, then we construct a
+regulation model and compare the results with the previous model. Findings suggest
+that without regulation costs, regulation will increase the firm’s profit and produc-
+tion in most cases and thus contributing to total social welfare. Regulation enables
+the firm to secure successful financing as opposed to a situation with no regulation.
+However, in some cases as the firm halts operation at low demand situation, regula-
+tion will reduce the firm’s profit. In other cases the regulation will reduce the firm’s
+production and thus decreases total social welfare. For the investors, the presence of
+
+9) Springer
+1870 OPSEARCH (2025) 62:1843-1882
+
+regulation eliminates the fraud risk, but at the same time reduces the firm’s compen-
+sation, which will decrease the investors’ expected profit.
+
+Appendix
+
+Proof of Lemma 3.1 Since the behavior of the firm and the speculator is similar, first
+consider that the speculator sells the tokens / held, assuming that the firm sells m’
+(m’ € [0,m] and m’ € Z) tokens during the operation phase, according to the market
+clearing conditions, the equilibrium price of tokens is obtained
+
+JH vmin{Q, D}
+om +1
+Therefore, the revenue of the firm during the operation phase can be expressed as
+
+,»vymin{Q, D}
+
+Pmj=m m +1
+
+Because f’(m’) = 1 ae > 0, that is, the firm’s revenue increases as the amount
+of tokens sold m’ increases, so the optimal amount of selling tokens is m. Similarly,
+
+we can proof that the optimal amount of tokens to be sold by investors is /.
+
+Proof of Lemma 4.1 The analysis of the objective function reveals that the original
+function can be reduced to a univariate function on Q by substituting the ICO price r
+
+7p VQ _ ve
+
+Wd,Q) =It-cO+ pm m1 +(1 pn 6Q
+— pp Ve _ ve vg _ ve
+=A td le, cQ+ pm + pn 00
+
+II(Q) = BvQ + (1 — B)vL — (c + 6)Q
+
+Again combining the Capital Requirement Constraint and the Project Proceeding
+Constraint can be reduced to a constraint on Q
+
+BvQ + (1— pvL—(c+6)Q2cQ
+
+If the production decision Q is made, now consider the token issuance /. From the
+Capital Requirement Constraint, the ICO issue volume needs to satisfy
+
+I> —&" _ which is obtained from the Project Proceeding Constraint
+vV[PO+A—/)L]
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1871
+
+1<M— —G22” | that is ——2-— <a<l — —H)2 from the Full Opera-
+~ vIBOHI-p)L]’ vipOHI-p)L] ~~ ~ v[BO+—A)L] P
+
+tional Strategy Constraint we get J < aM . The above specific derivation pro-
+cess is as follows.
+
+vQ vL
+a ra +a I
+
+cOM
+I>
+vIbQO+ CU - PL]
+vQ vL
+
+V[BQ + CU — ALI
+M
+
+>cQ
+
+—-dQ>It
+
+(M — I)
+
+2 (c+ 4)Q
+(c +6)OM
+v[pQ+ (1 - ALI
+L> _0QM
+~ WM —-T1)
+I< (VL - oQ)
+vL
+
+I<M-
+
+Therefore, the Capital Requirement Constraint and the Project Proceeding Con-
+straint can be combined into one constraint (hereinafter referred to as the "Com-
+bined Constraint"), and when this constraint is loose, both the Capital Requirement
+Constraint and the Project Proceeding Constraint are loose; when this constraint is
+binding, both the Capital Requirement Constraint and the Project Proceeding Con-
+straint are binding; when this constraint does not hold, neither the Capital Require-
+ment Constraint nor the Project Proceeding Constraint holds. That is, the Combined
+Constraint is a sufficient condition for both the Capital Requirement Constraint and
+the Project Proceeding Constraint.
+
+Proof of Lemma 4.2 Consider the case where the Combined Constraint is binding
+first or the Full Operational Constraint is binding first, respectively.
+
+Case 1: Consider the case where the Combined Constraint is binding first and the
+Full Operational Constraint is loose.
+
+Since the Combined Constraint is binding, the production Q is required to satisfy
+
+vV[PQ + U1 — BL] = 2cQ+6Q
+— Ud — Bk
+O= pv -—2c-6
+
+The precondition of the discussion is fv < 2c + 6 (ie., v > 2c + 6 and there exists
+L <Q satisfying the Combined Constraint), and to satisfy L < Q < H, it is only
+necessary
+
+9) Springer
+1872 OPSEARCH (2025) 62:1843-1882
+
+—U = Ak
+Bv —2c-—6 —
+bv( — L) < (Qc4+6)H -—vL
+p< (2c + 6)H —vL
+WH —L)
+And since “BE cre = =, it is only necessary that p< “#44
+
+wWH-L) ~~ wWH-L) wWH-L)
+that there exists Q (Q € [L, Q]) satisfying the binding Combined Constraint. Next, it
+is sufficient to verify that this solution satisfies the Full Operational Constraint.
+Since the Combined Constraint is binding, the ICO issuance / is a unique solution
+c
+
+as is the production Q, i.e./ = aM
+
+Verify that the ICO issuance / can hold under the Full Operational Constraint, so
+there is
+Cc uw < Wh eQ) ct+6
+
+M < +9
++5. ~ wh OS cate
+
+—U-A)vL
+Pv-2c-6
+which is transformed by the Full Operational Constraint, i.e.
+
+~U-Avk +6
+Ppv-—2c-6 ~~ 6(2c+6)
+B< c(2c + 6)
+d(v — 2c — 6) + ve
+
+Therefore, the production solution Q = needs to satisfy the above conditions
+
+When v > 2c +6 c(2c+6) < c(2c+6) _ 2c+6
+_ * 6(v—2c—5)+0e ve °
+
+v
+
+In summary, under the precondition Bv < 2c+6, when
+B < min{ SD ; ae }, there exists a production solution Q = 7 sat-
+isfying both the Combined Constraint (binding constraint) and the Full Operational
+Constraint (loose constraint).
+
+Case 2: Consider the Full Operational Constraint first binding and the Combined
+Constraint as loose.
+
+Since the Combined Constraint is loose, the production is defined in the domain
+of QO € [L, H] and the objective function is an increasing function of the production
+Q. So under the optimum situation, Q = H. And when the Full Operational Con-
+straint is binding, combined with the Capital Requirement Constraint, it is found
+that there exists only one ICO issuance amount / such that all constraints can be
+satisfied, i.e., the condition
+
+cOM _ MWL-6Q)
+v[BO+(- BL] — vL
+
+Clearly the solution Q 4 H contradicts the conclusion that the Combined Constraint
+is loose. Therefore there is no case that the Full Operational Constraint is binding
+first and the Combined Constraint is loose. In summary, it is only possible that the
+Combined Constraint is binding first.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1873
+
+Proof of Proposition 4.1 For the sake of narration, it may be useful to set =l-a,
+
+then —— =a, 6Q <(1—a)L. Since Q€[L,H], when Q=L, £<a<s1-%;
+
+Q vV[PH+U-A)L] ~~ vV[PH+0—-f)L]
+
+According to the Lemma 4.2, only the remaining three cases are considered
+below.
+
+Case 1: Under ICO pricing + = E[r’], consider that both the Combined Con-
+straint and the Full Operational Constraint are loose constraints.
+
+According to the following equation, the Combined Constraint must hold when
+Pv > 2c + 6, ie., v > 2c+6 and p> = Le., both the Capital Requirement Con-
+
+straint and the Project Proceeding Constraint will be satisfied.
+
+v[BQO+ 1 — PL] => 2c-Q0+6Q
+vL + Pv(Q — L) = (2c + 6)L + (2c + 6)(Q — L)
+
+With the Combined Constraint satisfied, the firm must set the production to Q = H
+
+since the objective function is an increasing function of the production Q. For the
+ICO issuance J, we have HM ic yy — COHN _ Consider the conditions
+C vVIPH+(1—f)L] ~~ vV[BH+U1—A)L]
+
+under which Q = H can satisfy the Full Operational Constraint.
+
+1. The Full Operational Constraint is satisfied for the entire interval of the ICO issu-
+ance / under the Combined Constraint.
+
+(c+5)HM__ _ (vL~6H),,
+
+vV[PH+1 - fl] — vL
+vL[PH +(1 -— PL] —(c+6)LH < WL-6A)[PBH +0 - fl]
+(—f6 — c)LH < —B6H? (al)
+—cL < pé(L—- HA)
+
+——
+
+6(H —L)
+So, when f < SoD the Full Operational Constraint does not work at all
+
+; cHM _ _(c+8)HM
+
+and the ICO issuance J € Lama Aipyy Wpi+U=po ].
+
+2. The partial interval of the ICO issuance / under the Combined Constraint satisfies
+the Full Operational Constraint.
+cHM < WL - oH) 1
+v[pH+0 - Al] vL
+cLH < WL- 6A)[PH + (1 - BL]
+
+(c+ 6)LH — vL? < Bl(v + 5)LH — 6H? — vL"]
+
+(c + 6)LH — vL?
+
+(v + 6)LH — 6H? — vl?
+
+(a2)
+
+po
+
+Q) Springer
+1874 OPSEARCH (2025) 62:1843-1882
+
+where
+
+(v + 6)LH — 6H? — vL? = vL(H — L) — 6H(H - L)
+= (H — L)(vL- 6H) > 0
+
+— 2 . .
+(CHO)LH VE the Full Operational Constraint works and
++5)LH—6H2—vL
+
+. cHM _ (vL~6H)
+the ICO issuance J € [[~7 5]
+
+Since distinguishing whether the Full Operational Constraint works or not does
+not affect the firm’s production decision Q, it only causes the narrowing of the
+optional interval of the ICO issuance /, so they can be considered together.
+
+When v > 2c + 6 and f > max{ a Sa ae }, the optimal solution of the
+firm’s production Q = H.
+
+Case 2: Under ICO pricing t = E[r’], consider constraints that do not hold.
+
+The problem is unsolvable as long as one constraint does not hold. That is, the
+Capital Requirement Constraint or Project Proceeding Constraint does not hold
+
+when v < 2c + 6; or the Full Operational Constraint does not hold when v > 2c + 6
+2c+6 (c+6)LH—vL? (2c+6)H—vL
+
+and max{ vy ? (v46)LH-6H?—-yV2 J2B2 v(H-L)
+
+Case 3: Consider the firm takes the ICO token price t < E[r’].
+
+Combining the Capital Requirement Constraint with the Project Proceeding
+
+Constraint:
+
+Therefore, when f > rs
+
+Il>cQ
+
+It + pm +(- Bym > (2c +6)Q (Combined Constraint)
+Ii+m Ii+m
+When the firm’s pricing is c = E[r’], the firm plunders away the entire consumer
+
+surplus and the investor’s expected profit is zero, i.e.
+
+Ss vQ vL
+Substituting the Combined Constraint, we get: 6vQ+(1 -—f)vL = (2c4+6)Q.
+Clearly, this Combined Constraint does not hold when v < (2c +6). Therefore,
+when the firm’s pricing is t < E[r’], the firm concedes to the speculator and obtains
+smaller return, and this Combined Constraint still does not hold.
+
+The Full Operational Constraint can be deformed to J < uM , Le., there is an
+
+. vy,
+upper bound on the ICO issuance. When v2>2c+6 _— and
+2c+6 (c+6)LH—vL? : (2c+6)H-vL c(2c+6)
+
+v ? LH —oIP—dE 2 B > min{ v(H-L)  ” 5(v—2c—-6)+ve
+choose (the parameters of (2) in proposition 4.1) the ICO issuance J = sy! and
+oe when the token issuance satisfies the Full Operational
+
+Constraint and the ICO token price t < E[r’] (there exists an interval for the issue
+price tT).
+
+max { } when the firm can
+
+the production Q =
+
+Proof of Lemma 4.3 The Project Proceeding Constraint under the high operational
+strategy can be deformed as
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1875
+
+m
+Il+m
+
+vBQ 2 (c + Bd)Q
+
+Since L < O < H and Pf < 1, vA > ve > dQ, i.e., the condition vi > 5O
+must be satisfied.
+
+Proof of Lemma 4.4 As with the full operational strategy, substituting the pricing 7 at
+the time of the firm’s ICO productions
+
+I,m, Q) = It -cO + Bom ~ 5)
+T+m
+_ p72 _ VQ
+7 Ble +m cQ + Alms +m 0Q)
+
+II(Q) = BvQ — (c + Bd)Q
+
+Again combining the Capital Requirement Constraint and the Project Proceeding
+Constraint can be reduced to a constraint on Q. Obviously, this combined condition
+holds.
+
+BvQ —(c + Bd)Q2cQ
+(v—6)Q 20
+
+If the production decision Q is known, the initial issue J > 7 is obtained from the
+
+_ (ct PSM :
+Vv
+
+Capital Requirement Constraint, and J < M is obtained from the Project
+
+Proceeding Constraint, i.e., m <a<l- an from the Low Demand Constraint,
+
+we get [ > OM . The above specific derivation process is as follows.
+
+vQ
+Al =cQ
+
+p>
+
+a By
+
+f >ct+ pd
+(c+ B5)M
+Bv
+
+"2 _8Q)>K
+
+(M — I)
+
+I<M-
+< 6QOM
+~ WM —-T1)
+
+I> WL - oD) 4
+vL
+
+Therefore, the Capital Requirement Constraint and the Project Proceeding Con-
+straint jointly set a feasible range for the problem, i.e., fv > 2c + Bd.
+
+Q) Springer
+1876 OPSEARCH (2025) 62:1843-1882
+
+Proof of Proposition 4.2 When the firm adopts a high operational strategy in
+Operation Phrase, consider the following three scenarios.
+
+Case 1: The optimal production of the firm is Q = H.
+
+Since the objective function is an increasing function of Q, it is sufficient to ver-
+ify that the Low Demand Constraint is also satisfied, i.e., that there exist some solu-
+tions in this range that satisfy / > —_— and then Q = H is the optimal solution to
+
+the firm’s production problem.
+
+(LOM) cy (c+ B5)M
+vL Bv
+c+ pd < 6H
+pv ovkL
+
+pi - 8) >c
+cL
+pe 6(A — L)
+Pv > 2c + po
+2c
+pas
+
+cL 2c : : : _
+SoD? yo5 }, the optimal production of the firm is Q = H
+
+and the ICO issuance J € [max{ iM, aM 1M-— ol in the ICO period.
+Case 2: The optimal production of the firm is Q # H.
+
+Therefore, when f > max{
+
+(VL — 6Q) <M- (c+ B5)M
+vL Bv
+(c + Bd)L
+Q> Rs
+
+This means that for — < Q < H, all the constraints of the problem can be satis-
+
+fied. The firm’s profit increases with the increase in production Q, so the firm’s pro-
+duction must be taken to be O = H, 1.e., there is no O # H.
+
+Case 3: The firm escapes with money and does not go into production.
+
+In the remaining case, the constraints of the problem cannot all be satisfied, and
+the ICO must fail and cannot proceed into production.
+
+Proof of Lemma 5.1 The impact of the two demand parameters, H and L, depends
+mainly on the proportional difference between them, and the assumption that L is set
+to | for ease of computation and illustration does not affect the generality of the con-
+clusion. We prove this conclusion using reductio ad absurdum, assuming that when
+
+(c+6)LH—vL? 2c+d 2c+6 < (c+6)L Th
+— < ——. That we h
+(v+6)LH—6H?2—vL? vy? y 6H ave
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1877
+
+(c + 6)LH — vi? +56
+(v + 6)LH — 6H? — vL? v
+(2c + 6)\(v + 6)H — (2c + 6)6H* — v2c + 6) < (C+ 6)vH - Vv"
+v? — (2c + 6)v + cHv — (2c + 6)5H* + (2c + 6)6H <0
+
+Let A= V/ (Qc + 6—cH)* + 4(2c + 6)6H* — 4(22c + 5)6H, so the solution interval
+of the above inequality is
+
+s(2c+5-cH-Al<v< sc+5—cH +A]
+
+Since = [2¢+6 — cH —6| < 2c +6, therefore 2c +6 <v< s22c+6 —cH +6], we
+disregard the lower bound and just consider the upper bound.
+
+2c+6 < (c+6)L
+
+vy 6H
+p> 2049 sy
+c+6
+
+Let v\(H) = [2c +6 —cH + V(c + 26)H — 2c — 6? + 4c6H?], v>(H) = “4H,
+just consider when v,(H) 2 2c + 6 and v,(H) = 2c + 6, whether the above inequality
+holds or not.
+
+v,(H) =2c+6
+
+2c+6= si2c+6 — cH + V(e+25H — 2c — 6). + 4c6H?|
+
+2(2c + 6)\cH + 7H? = (c* + 8c6 + 467)H? — (4c? + 10c6 + 46°)H
+0 = (8c6 + 467)H? — (8c? + 12c6 + 467)H
+
+_ 82 412c5 +46? _ Qct+d(e+5) _ct6
+8c6 + 462 (2c + 6)6 7)
+v,(H) = 2c + 6
+
+Obviously two functions intersect at the point ( “. 2c +6). When H > =, since
+the slope of v,(H) is smaller than v,(H), and v,(H)<v,(H), that is, when
+
+2c+6 (ct+6)LH-vL? _ 2c+6 < Gt
+— < GinuisiPo? < must not hold, and the opposite holds.
+
+When v > 2c + 6, it is trivially derived that > =¢
+
+2
+
+2c+6 (c+6)LH—vL? 2c+6
+
+v ? THOLH- SIP & PZ » the firm
+using the full operational strategy can definitely finance successfully (the case | in
+proposition 4.1) and the profit I] = #vH + (1 —- f)vL—(c+6)H; the firm can
+
+definitely finance successfully (the case | in proposition 4.2) by using the high
+
+Proof of Proposition 5.1 When f > max{
+
+9) Springer
+1878 OPSEARCH (2025) 62:1843-1882
+
+operational strategy, and profit II = @vH — (c+ 66)H. Further comparison of the
+profits of both strategy is needed. When vL > 6H, it is clear that the full operational
+strategy is more profitable; conversely, when vL < 6H, the high operational strategy
+is more profitable.
+- (2c+d)H-vL __c(2c+6) 2
+When B < min{ WH-L) ” 6(v—2c—8)+ve" v—6 i
+full operational strategy (the case 2 in proposition 4.1) and the profit IT = parece
+the firm fails to finance using a high operational strategy (the case 2 in Proposition
+4.2). Clearly the firm can only use the full operational strategy.
+
+}, the firm can be financed using the
+
+Proof of Proposition 5.2 For the region v>2c+6 and
+2c+6 (c+6)LH—vL? : (2c+6)H-vL c(2c+6) : >
+max { > GED LHAsIP oD } > Pp > min{ MHD? Sondens)4ne } in terms of the firm’s
+
+adoption of the high operational strategy will definitely fail to finance (the case 2 in
+proposition 4.2), the firm can only choose the full operational strategy.
+
+In this region, when the firm’s ICO pricing is t = E[t’], the Full Operational
+Constraint does not hold, 1.e., the firm cannot guarantee that the operating revenue is
+greater than the operating cost under low demand. The firm needs to reduce the
+token issuance price t, thus reducing the total ICO funds and the production Q in
+order to satisfy the Full Operational Constraint. For the choice of other parameters,
+it is clear that the firm can only benchmark the case 2 rather than case | in proposi-
+tion 4.1, where the token issuance is J] = ——M
+
+2c+6
+When Tae ares we have H < Fons and the proof is as follow:
+(2c + 6)H -—vL c(2c + 6)
+vW(Afs— L) d(v — 2c —6)+ ve
+c(2c + 6)
+2c+6)H-vL< H-L
+Gc +9) . 5 —2e—6) 400" )
+ve c(2c + 6)
+
+2c + 6)[1 - H<v[l- L
+Ce + opt 5 —2e—6) +00! vl 5 —2e—6) +00!
+
+vo +c)\v—2ce-—6) — vd+t+c) L
+6(2c + 6)\(v—-2c—-6) 6(2c+6)
+
+When f > Ccho\HT vk we have 2&4 5 , and the proof is as follow:
+
+wWH-L) 2c+6—pyv
+A> (2c + 6)H —vL
+VW —L)
+
+pv -—L) > 2c + 6)H — vb
+(Bv —2c —6)H > BvL—vL
+(1 — B)vL
+2c +6 — pv
+
+Thus, when p > S424 *F the optimal production is Q = H, the Capital Require-
+
+v(H-L) (2c+6)(c+Pd)L
+
+ment Constraint is binding, so the ICO token price is tT = aeM and the firm’s
+
+profit is
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1879
+
+vQ
+
+Il = 7/7 —cQ + Bm— +01 -8
+Il+m
+C (2c + 6)H o46 c+6 vL
+= . —cH+ C40 vil +0 - — -6H
+2c+6 M Prot +6 M a aye +6M
+yl +06
+= V7 5 BH + (1 — BL] -
+(2c-+5)H-vL c(2c+6) .
+When vH-L) 2 6(v—2e-8) 40" there is
+c(2c + 6) c(2c + 6) (2c + d)(c + fd)
+< d(v—2c¢—6 < —— <
+P 6(v — 2c —6)+ ve (v~2ce~ 6) + ve B , B(64+c)
+
+At this point, the firm’s optimal parameter setting is equivalent to that when the ICO
+
+pricing is t = E[r’] under v = — and since the Project Proceeding Con-
+straint is binding, i.e.
+vQ B vL It
+m I+m
+c+é e+ 2 B(O +c)
+Ls
+Porta (I~ P) = (c+ Cor + Ae + Ba)
+46. + 5
++ -AfL=
+PQ+1-AL=Q 4 BS
+o — +88),
+Bé
+
+So the optimal production is Q = OL, the ICO token issuance is J = M , the
+
+2
+CorNCtPO" the profit of the firm is I = “4p, — 97,
+
+token price in ICO is tT = 6M 5(2c+5) B
+
+2c+6
+
+Proof of Proposition 5.3 When v > , the firm chooses to loot away the entire
+consumer surplus and the speculator’s expected profit is zero. Consider the limiting
+
+case in the S4 region, i.e., v = oct? ‘and the profit earned by the speculator:
+
+When Q = A andt = cm
+
+E(M’] = WE[r’] — 1)
+
+= Ip “< — + (1 pz
+VL (2c + 6)H
+=> pt (i - pe O
+wT =P),
+
+= GIBH + (1 ~ )L] ~ cH = 3
+
+When Q = (c+) (+89) 7 andr = Cet d(C POL
+Bé psM
+
+9) Springer
+1880 OPSEARCH (2025) 62:1843-1882
+
+E(’] = (E[c’] — 7)
+a
+
+= I[p—— + (1 -
+yeu L Qc+d)(c+ payL
+_  ¢€ pé _ avy. c c
+7 74 6 va ( Dy BbM
+__¢ (2c + 6) ~ Bd, _ Op),
+2c +6 Bo B
+
+In summary, the limit of the maximum profit that the speculator can obtain in the S4
+region is 2 Pe cL.
+
+Proof of Proposition 6.1 As with the unregulated model, the original function can be
+reduced to a univariate function on Q by substituting the firm’s pricing 7 at the time
+of the ICO
+
+MU, Q) = In —cO + pm +1 — 8B)
+l+m
+
+I(Q) = BvQ + (1 — ByvL—(c + 6)Q
+Capital Requirement Constraints can be transformed into
+
+~
+
+B)-
+
+2 cQ
+
+Since Q € [L, H] and II(Q) is a linear function on Q, the firm’s optimal production is
+Q = H (taking the upper bound) when fv > c + 6 and the Capital Requirement Con-
+straint clearly holds when / > Wiapo and the firm The expected profit is
+Il= fvH +(1 -— Pvlh - (c+ 5H.
+
+When v > c +6 and fv <c +6, the firm’s optimal production is Q = L (taking
+the lower bound) and when / > “M, the Capital Requirement Constraint clearly
+holds and the firm’s expected profit i isTl=(v-c-O)L.
+
+When v < c+ 6, even if Q = L, II(Q) < 0, so the firm fails in ICO financing.
+
+Proof of Proposition 6.2 Based on Proposition 6.1, when v > c+ 6 and pv <c+6,
+the optimal production quantity for the firm is Q = L. According to Proposition 4.1,
+
+when v > 2c + 6 and ff < min { GereyHA yh __c(2ct9)
+
+W(H-L) ” 6(v—2c—6)+ve
+: O-pyvL CUAL > PyvL
+
+quantity Q = Doh 5—p . Notably, se ria aT > L. Therefore, within Area IV of
+
+Fig. 4, the presence of regulation results in a reduction in the firm’s production.
+
+Hence, it is only when “< 2c +6 that the regulated area with Q = L lies
+
+(1-pvL
+2c+6— pv?
+where the firm could not successfully conduct ICO financing under unregulated con-
+
+>), the presence of regulation enables successful
+
+\ the firm sets the production
+
+beneath the unregulated area with low production Q = that is, the area
+
+ditions. In such instances (f >
+
+financing by the firm, thereby enhancing the welfare of both the firm and the inves-
+tors and representing a Pareto improvement to the system.
+
+g) Springer
+OPSEARCH (2025) 62:1843-1882 1881
+
+Data availability Data sharing is not applicable to this article as no new data were created or analyzed in this
+study.
+
+Declarations
+
+Conflict of interest The authors declare that we have no known competing financial interests or personal
+relationships that could have appeared to influence the work reported in this paper.
+
+References
+1. Alekseenko, A.: Russian approach to ico regulation. Revista Genero Direito 9(4), 874-881 (2020)
+2. Alshater, M.M., Joshipura, M., Khoury, R.E., Nasrallah, N.: Initial coin offerings: a hybrid empirical
+
+review. Small Bus. Econ. 61(3), 891-908 (2023)
+
+3. Bellavitis, C., Cumming, D., Vanacker, T.: Ban, boom, and echo! entrepreneurship and initial coin
+offerings. Entrep. Theory Pract. 46(5), 1136-1169 (2022)
+
+4. Benedetti, H., Kostovetsky, L.: Digital tulips? returns to investors in initial coin offerings. J. Corp. Finance
+66, 101786 (2021)
+
+5. Béhme, R., Christin, N., Edelman, B., Moore, T.: Bitcoin: economics, technology, and governance. J.
+Econ. Perspect. 29(2), 213-238 (2015)
+
+6. Catalini, C., Gans, J.: Initial coin offerings and the value of crypto tokens. Technical report, National
+Bureau of Economic Research (2018)
+
+7. Cong, L.W., Li, Y., Wang, N.: Tokenomics: dynamic adoption and valuation. Rev. Financ. Stud. 34(3),
+1105-1155 (2021)
+
+8. Deng, H., Huang, R.H., Qingran, W.: The regulation of initial coin offerings in china: problems, prognoses
+and prospects. Eur. Bus. Organ. Law Rev. 19, 465-502 (2018)
+
+9. Gan,J., Tsoukalas, G., Netessine, S.: Inventory, speculators and initial coin offerings. The Wharton School
+Research Paper (2019)
+
+10. Goldstein, I., Gupta, D., Sverchkov, R.: Utility tokens as a commitment to competition. Available at
+SSRN 3484627 (2019)
+
+11. Grobys, K., Sapkota, N.: Predicting cryptocurrency defaults. Appl. Econ. 52(46), 5060-5076 (2020)
+
+12. Grobys, K., King, T., Sapkota, N.: A fractal view on losses attributable to scams in the market for initial
+coin offerings. J. Risk Financ. Manag. 15(12), 579 (2022)
+
+13. Gurrea-Martinez, A., Remolina, N.: The law and finance of initial coin offerings. The law and finance
+of initial coin offerings, In: Chris B. (ed.) Cryptoassets: Legal, Regulatory and Monetary Perspectives
+(OUP, 2019), pp. 117-156 (2018)
+
+14. Hornuf, L., Kiick, T., Schwienbacher, A.: Initial coin offerings, information disclosure, and fraud. Small
+Bus. Econ. 58(4), 1741-1759 (2022)
+
+15. Howell, S.T., Niessner, M., Yermack, D.: Initial coin offerings: financing growth with cryptocurrency
+token sales. Rev. Financ. Stud. 33(9), 3925-3974 (2020)
+
+16. Mendelson, M.: From initial coin offerings to security tokens: a us federal securities law analysis. Stan.
+Tech. L Rev. 22, 52 (2019)
+
+17. Phua, K., Sang, B., Wei, C., Yu, G.Y.: Don’t trust, verify: the economics of scams in initial coin
+offerings. Available at SSRN, 4064453 (2022)
+
+18. Shrestha, P., Arslan-Ayaydin, O., Thewissen, J., Torsin, W.: Institutions, regulations and initial coin
+offerings: an international perspective. Int. Rev. Econ. Finance 72, 102-120 (2021)
+
+19. Tao, Z., Peng, B., Ma, L.: Optimal initial coin offering under speculative token trading. Eur. J. Oper.
+Res. 306(2), 632-644 (2023)
+
+Publisher’s Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and
+institutional affiliations.
+
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under
+a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted
+manuscript version of this article is solely governed by the terms of such publishing agreement and
+applicable law.
+
+9) Springer
+1882 OPSEARCH (2025) 62:1843-1882
+
+Authors and Affiliations
+Bo Peng'®.- Zhijie Tao'
+
+b< Bo Peng
+misakiaoba.peng @ gmail.com
+
+Zhyie Tao
+
+tao.zhijie@ mail.shufe.edu.cn
+
+1 Shanghai University of Finance and Economics, 777 Guoding Road, Shanghai 200434, China
+
+g) Springer

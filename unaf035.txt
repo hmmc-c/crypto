@@ -1,0 +1,2003 @@
+Uniform Law Review, 2025, 1-27
+https://doi.org/10.1093/ulr/unaf035
+
+Article
+
+OXFORD
+
+Focus
+
+The challenges of blockchain arbitration
+from a private international law
+perspective’
+
+Cayetana Santaolalla Montoya’*
+
+‘Associate Professor of Private International Law, Public University of Navarra, Campus Arrosaldia
+s/n, Encinas Building, Room 1018, 31006, Pamplona, Navarra, Spain
+
+*Corresponding author. Email: cayetana.santaolalla@unavarra.es
+
+Abstract
+
+This article aims to explore the emergence of blockchain arbitration and the legal challenges it poses
+from a private international law perspective. It examines the legal implications of this new type of arbi-
+tration and its feasibility under international regulatory frameworks (including the European Union, the
+USA, and the 1958 New York Convention), and it assesses leading decentralized justice platforms
+such as Kleros, Aragon, and Jur. The study highlights the fundamental differences between blockchain
+arbitration and traditional arbitration, identifying challenges such as the absence of a seat, the anonym-
+ity of parties and arbitrators, and the tension between decentralization and legal oversight. Finally, it
+explores future trends and proposes recommendations to adapt existing regulatory frameworks, con-
+cluding that, while blockchain arbitration will not replace classical arbitration in the short term, it could
+establish itself as a valuable complement to resolve disputes in the global digital economy.
+
+t Cayetana Santaolalla is: Member of the European research project ‘ELI’s Access to Digital Assets Project’
+(2019-2025), by the European Law Institute (ELI), Principal Investigators: Teresa Rodriguez de las Heras Ballell
+and Jos Uitdehaag; Member of the project research team: ‘Towards a procedural consumer law: a step in the
+modernisation of civil jurisdiction in the European context’, 2022-2025, by the State Research Agency (Spain),
+project: PID2020-117624GB-100, Principal Investigator: Carmen Jerez Delgado. Cayetana Santaolalla is
+Principal Investigator of the research project ‘La Denominacion de Origen Calificada Rioja vs la Denominacion
+de Origen de Vinedos alaveses: alcance juridico’, by the Institute of Riojan Studies, competitive concurrence,
+August 2024—August 2025. And the author is Principal Researcher of the Project ‘Digital assets: property rights,
+privacy, centralisation, smarts contracts, technologically vulnerable consumer, antitrust law and intellectual
+property rights’, REf: PJUPNA2025-11918, by the Public University of Navarra, competitive concurrence,
+1 January 2025-31 December 2025. Cayetana Santaolalla Montoya is a member of the European Law Institute
+(ELI), a member of the European Association of Private International Law (EAPIL), a member of the Institute
+for Advanced Research in Economics and Business (INARBE), a member of the Academic Network for the
+Defence of Competition in Spain (RADC) and a member of the Network of Professors and Experts in Private
+International Law (APEDIP). This article was presented as a paper under the title “Is arbitration the method of
+dispute resolution in the crypto-world?” at the II International Congress on Real Cases of Private International
+Law in a post-pandemic world, held at the University of Murcia, on 15 and 16 June 2023. Part of the work was
+carried out during the author’s Research Stay at the Tech & Law Cluster at the Dublin City University (DCU),
+September-December 2024.
+
+© The Author(s) (2025), Published by Oxford University Press on behalf of UNiprorr. All rights reserved.
+
+For commercial re-use, please contact reprints@oup.com for reprints and translation rights for reprints. All other
+permissions can be obtained through our RightsLink service via the Permissions link on the article page on our
+site—for further information please contact journals.permissions@oup.com.
+
+SZOZ JOQWSAON GC}, UO Jasn UsJaEaH gooer Aq ZHOPSZE/SEQVeUN/JIN/E6O | OL /lop/ejone-soueApeyjjn/wuod dno‘sluepeoe//:sdyjy Wo pepeojumog
+2 Cayetana Santaolalla Montoya
+
+|. Introduction
+
+The advance of new technologies is challenging the classic paradigms of international arbi-
+tration. Blockchain technology became known to the world in 2008 with a bitcoin white
+paper, created by Satoshi Nakamoto,! presenting a decentralized digital currency system.”
+The blockchain is a form of distributed ledger technology? that records information on a
+network of computers (nodes) rather than on a single central server. Each node maintains
+an identical copy of a growing chain of data blocks, linked and secured by cryptography.
+Once new data is validated by the network and added as a block to the chain, the record
+becomes immutable and indelible. This decentralized and tamper-proof design allows se-
+cure peer-to-peer transactions without relying on a central authority or intermediary.*
+
+Initially applied to cryptocurrencies such as bitcoin and later Ethereum, the functionality
+of blockchain technology has expanded beyond simple payment transfers to support smart
+contracts, which are automatically executed when predefined conditions are met.> These
+smart contracts, encoded in software within the blockchain, have been likened to a form of
+lex cryptographia,© an autonomous system of rules governed by code. This technological
+autonomy poses a challenge to traditional legal oversight: how can laws ensure fairness
+and accountability when agreements are self-executing in the blockchain? The doctrine is
+actively examining how existing legal frameworks (in areas such as contract law, data pro-
+tection, or securities law) apply to blockchain-based activities.” In the context of dispute
+resolution, blockchain capabilities enable new forms of self-enforcing arbitration based on
+smart contracts, testing the adaptability of existing legal regimes.
+
+The growing use of blockchain raises a number of legal challenges. By creating a global
+registry of information that operates beyond traditional jurisdictional boundaries, the var-
+ious forms of blockchain complicate the application of national laws and regulations.
+Questions of jurisdiction and applicable law can become complex when transactions and
+data are dispersed around the world in a registry not tied to the territory of any country.?
+
+1 §, Nakamoto, Bitcoin: A peer-to-peer electronic cash system, 2008.
+
+2 —D. Bradbury, The problem with Bitcoin, Computer Fraud & Security, 2013, pp. 5-8.
+
+3 A, Sunyaev & A. Sunyaev, Distributed ledger technology, Internet computing: Principles of distributed sys-
+tems and emerging internet-based technologies, 2020, pp. 265-99.
+
+4 R. Toorajipour, P. Oghazi, V. Sohrabpour, P. C. Patel & R. Mostaghel, ‘Block by block: A blockchain-
+based peer-to-peer business transaction for international trade’, Technological Forecasting and Social Change,
+180, 2022, p. 121714.
+
+5 B. K. Mohanta, S. P. Soumyashree & J. Debasish, An overview of smart contract and use cases in block-
+chain technology, 9th international conference on computing, communication and networking technologies
+(ICCCNT), IEEE, 2018.
+
+6 A,L. Calvo Caravaca & J. Carrascosa Gonzalez, Los contratos internacionales y el mito de la nueva lex
+mercatoria. Cadernos da Escola de Direito, (12), 2010; A. L. Calvo Caravaca & J. Carrascosa Gonzalez, J, Lex
+mercatoria y arbitraje privado internacional. Cuadernos de Derecho Transnacional, 12(1), 2020, pp. 66-85; A.
+Stone Sweet, The new Lex Mercatoria and transnational governance. Journal of European Public Policy, 13(5),
+2006, pp. 627-46; A. L. Calvo Caravaca & J. Carrascosa Gonzalez, J, Lex mercatoria y arbitraje privado inter-
+nacional. Cuadernos de Derecho Transnacional, 12(1), 2020, pp. 83-4; A. Wright & P. De Filippi,
+Decentralized blockchain technology and the rise of lex cryptographia, 2015; N. D. C. G. Proto, Da Lex
+Mercatoria a Lex Cryptographia: analise juridica da regulamentacao global do blockchain e os seus impactos no
+comércio internacional, 2020
+
+7 P. Hacker, I. Lianos, G. Dimitropoulos & S. Eich (Eds.), Regulating blockchain: techno-social and legal
+challenges. Oxford University Press, 2019; K. majcher, T.H.L. Beck, O. Bedre defolie, L. Bosoer, M. Botta, E.
+Brogi & T.F.W. Streinz, Charting the digital and technological future of Europe: what priorities for the
+European Commission in 2024-2029?, European University Institute, 2024; M. E. Sdnchez Jordan, Principles of
+the European Law Institute (ELI) on blockchain technology, Smart contracts and consumer protection, Revista
+de Derecho Civil 10.2, 2023, pp. 253-355.
+
+8 B. Ruined, Prospects of blockchain in contract and property, European Property Law Journal, vol. 8, n. 3,
+2020, pp. 231-59; R. S. Mangrulkar & P. Vijay Chavan, The blockchain essentials. Springer: Berlin/Heidelberg,
+Germany, 2024.
+
+9 G. Cosio Patifio, Lex Cryptographia Guidelines for Ensuring Due Process in Transnational Blockchain-
+Based Arbitration: Study on the Kleros Model, Transnational Dispute Management (TDM), vol. 19, n.
+5, 2022.
+
+red
+3
+=
+Mh
+=
+xs
+Ss
+a
+Pes
+S8
+
+NE tbat!
+WEE
+WAS ne
+
+rts (tutes
+Pedy athe
+
+OEMIGTI ART)
+Lanes
+
+” v7
+OES CGE
+
+hep FE.
+The Challenges of Blockchain Arbitration 3
+
+As the blockchain operates in a decentralized global manner, with no specific physical loca-
+tion, determining the competent jurisdiction is problematic.
+
+In traditional arbitration, the arbitral seat helps define which courts can support or su-
+pervise the process. In blockchain-based arbitration there may be no clear physical seat,
+making it difficult to know which law governs the proceedings and which court might set
+aside or enforce the award. The pseudonymous or anonymous digital identity of partici-
+pants adds another layer of complexity, as it makes it difficult to link parties to specific
+jurisdictions and poses challenges for identification (know your customer or KYC)!° and
+compliance with legal obligations (anti-money laundering rules).!! In this scenario, plat-
+forms are emerging that propose decentralized blockchain arbitration. The doctrine defines
+blockchain arbitration as arbitration proceedings conducted on-chain—that is, within a
+blockchain platform and according to the rules of that digital environment.!* This concep-
+tion differs from other forms of online dispute resolution, as here the blockchain is not
+merely an object of litigation or a means of evidence but the very environment in which the
+entire arbitration process takes place.!3
+
+A paradigmatic example of this phenomenon is the Kleros platform, considered a leading
+decentralized arbitration system today. In Kleros, disputes are settled entirely digitally: the
+request for arbitration, the claim and other written submissions are submitted electroni-
+cally; the arbitrators (jurors) are selected algorithmically from network users holding a cer-
+tain token (pinakion), and they issue their binary decision by anonymous voting recorded
+on the chain following criteria from game theory or Schelling’s focal points.'4
+
+This new type of arbitration, which we can call blockchain arbitration, promises speed,
+low cost, and cross-border reach. However, it raises essential questions: can it be consid-
+ered arbitration for legal purposes? And, if so, are its decisions enforceable and subject to
+challenge in court? These questions underlie this study.
+
+ll. Key decentralized justice platforms: analysis and evaluation
+
+Several platforms have been pioneers in offering decentralized justice systems through
+blockchain arbitration. Three of the most prominent initiatives, such as Kleros, Aragon,
+and Jur, are discussed, comparing their approaches, achievements, and challenges.
+
+1. Kleros
+
+Kleros is an online dispute resolution platform launched on the Ethereum blockchain in
+2018, by Federico Ast and Clement Lesaege.!* It works as a decentralized arbitration pro-
+tocol where users holding their native token (Pinakion [PNK]) can register as potential
+jurors. When a dispute arises—usually initiated through a smart contract or the Kleros web
+interface—the system randomly selects a panel of jurors from PNK holders who have
+expressed willingness to participate, using the cryptographic randomness of the blockchain
+
+10 P, Pauwels, ZkKYC: A solution concept for KYC without knowing your customer, leveraging self-
+sovereign identity and zero-knowledge proofs, Cryptology ePrint Archive, 2021.
+
+11 L, Dalla Pellegrina & D. Masciandaro, The risk-based approach in the new European anti-money laun-
+dering legislation: a law and economics view, Review of law ¢ economics, vol. 5, n. 2, 2009, pp. 931-52.
+
+12M. Lehmann, The New York Convention’s Borderline. The Blockchain Arbitration and Artificial
+Intelligence, in M. Piers & S. McCarthy, Transforming Arbitration: Exploring the Impact of AI, The
+Blockchain, Metaverse and Web3, Radboud University Press, 2025, pp. 72-90.
+
+13. ©, Puertas Alvarez, O. V. Vidal & L. Diaz Vallespinés, ‘Unlocking Blockchain Evidence in International
+Arbitration’, Iurgium [previously Spain Arbitration Review], vol. 2022, n. 43, 2022.
+
+14 Kleros Whitepaper, pp. 2-8; C. Lesaege, Long Paper v1. 0.0 Clément Lesaege, William George, and
+Federico Ast March 2020 2020, p. 4; R. Sugden & I. E. Zamarr6én, Finding the key: the enigma of focal points,
+Journal of Economic Psychology, 27(5), 2006, pp. 609-21.
+
+1s F, Ast & B. Deffains, When online dispute resolution meets blockchain: The birth of decentralized justice,
+Stan. ]. Blockchain L. & Pol’y, vol. 4, 2020, p. 1; A. Zhuk, Applying blockchain to the modern legal system:
+Kleros as a decentralised dispute resolution system, International Cybersecurity Law Review, vol. 4, n. 3, 2023,
+pp. 351-64.
+
+ree)
+Mh
+<
+3
+S
+a
+3
+
+NE tbat!
+aoe ah ra
+WAS ne
+
+rts (tutes
+Pedy athe
+
+IOVS AT
+AAG /
+
+” [4
+GELS COLE
+
+hep FE.
+4 Cayetana Santaolalla Montoya
+
+to ensure impartiality.!6 The more pinakions they hold, the more likely they are to be se-
+lected. The disputing parties present their evidence and arguments digitally on the plat-
+form. The jurors—independently, anonymously, and without deliberation among
+themselves (without seeing, meeting, or knowing each other)—cast their vote on the issue
+raised.!” Typically, Kleros structures their cases for a binary (yes/no) verdict.!8 This vote is
+taken within a set period of time and remains secret until the end of the period.!?
+
+To incentivize honesty, Kleros employs an economic incentive mechanism inspired by
+game theory:2° jurors must deposit a certain amount of PNK to participate, and those
+whose vote is in the minority lose part of their deposit (which is redistributed among jurors
+who voted in line with the majority), while those who voted with the majority also receive
+rewards.”! This model, based on Schelling’s focal point,?2 seeks to align decisions towards
+what an honest jury would deem correct, on the premise that the truth or just solution usu-
+ally concentrates the majority of votes if jurors act in good faith. Once the vote is over, the
+Kleros smart contract automatically executes the result voted by the majority. If, for exam-
+ple, the case is about releasing an escrow to the seller or the buyer, the blockchain will
+transfer the funds to the winner according to the verdict. In addition, Kleros allows for a
+system of staggered appeals: the losing party can, by paying a higher fee and depositing
+more tokens, request a new round with an expanded number of jurors (usually twice as
+many, plus one, as the previous round).23 Appeals can be made multiple times,?+ although
+each appeal makes the process more expensive, deterring frivolous appeals.?5
+
+This mechanism ensures that, in the face of possible errors or atypical results in the first
+instance, a larger group of jurors can reconsider the case, increasing the likelihood of cor-
+recting deviations. At the same time, it makes it exponentially more difficult to corrupt the
+system: to buy an adverse verdict, an increasing number of jurors would have to be bribed
+at each instance, which quickly becomes unfeasible. Kleros offers speed and low cost in
+small-scale, cross-border disputes, a segment where traditional arbitration is often unfeasi-
+ble due to costs.2© Decisions can be made in days or weeks, and fees are relatively low, de-
+mocratizing access to online justice. In addition, the automated and immediate
+enforcement of awards (for digital assets) avoids the need for subsequent litigation to force
+compliance—a common bottleneck in conventional arbitration. Finally, the entire proce-
+dure is transparent and auditable on the blockchain: evidence, votes (once disclosed), and
+results are publicly recorded, reinforcing confidence in the integrity of the process thanks
+to the immutability of the blockchain.?” Another positive aspect is the randomness and an-
+onymity of the jurors, which minimizes potential biases. Parties cannot choose a friendly
+arbitrator or easily influence the jury, and jurors are protected from external pressure as
+
+16 M. Buchwald, ‘Smart contract dispute resolution: The inescapable flaws of blockchain-based arbitration’,
+U. Pa. L. Rev., vol. 168, 2019, p. 1369.
+
+17 B. Koksal, ‘A Trade-off in Smart Contract Arbitration; Sacrificing Arbitrators’ Anonymity for
+Transparency?’, Fordham Intell. Prop. Media & Ent. L], vol. 35, 2024, p. 131.
+
+18 Q, Ding, D. Liebau, Z. Wang & W. Xu, A survey on decentralized autonomous organizations (daos) and
+their governance, World Scientific Annual Review of Fintech, vol. 1, 2023, p. 2350001.
+
+19 C, Lesaege, Long paper v2. 0.2 Clément Lesaege, William George, and Federico Ast, July 2021.
+
+20 E, P. Ermakova, Blockchain, metaverses and NFT in civil procedure and arbitration in Russia, China and
+USA, RUDN Journal of Law, 27(1), 2023, pp. 148-65.
+
+21 C, Lesaege, Kleros, Long Paper v1. 0.0 Clément Lesaege, William George y Federico Ast, 2020, pp. 145.
+
+22 BR, Sugden y I. E. Zamarr6n, ‘Encontrar la clave: el enigma de los puntos focales’, Journal of Economic
+Psychology, 27(5), 2006, pp. 609-21; Kleros Whitepaper, pp. 2-8.
+
+23 Kleros Whitepaper, pp. 2-8.
+
+24 §. Barona Vilar, Justicia poliédrica en periodo de mudanza: Nuevos conceptos, nuevos sujetos, nuevos
+instrumentos y nueva intensidad, Tirant lo Blanch, 2022.
+
+25 Kleros Forum, Kleros TCR: A Deep explanation, Link: <hitps://foram. kleros.io>.
+
+26 TD), Rainey, M. S. Abdel Wahab & E. Katsh, Online Dispute Resolution-Theory and Practice: A Treatise
+on Technology and Dispute Resolution, 2021.
+
+27 J. Kamalova, ‘Exploring Blockchain-Based Alternative Dispute Resolution: Limitations of Traditional
+Methods and Prospects for Further Research’, Harvard Negotiation Law Review, Forthcoming, 2022.
+
+The Challenges of Blockchain Arbitration 5
+
+their identity is unknown.28 Kleros harnesses the wisdom of crowds, trusting that a diverse
+group of individuals can reach fair decisions, especially in relatively objective disputes.
+
+However, Kleros also faces challenges. A first question mark is the legal recognition of
+its decisions. Although Kleros goes to great lengths to show that its process meets the essen-
+tial elements of arbitration (agreement of parties, neutrality, and binding decision) and
+there is even at least one reported case of a Mexican court recognizing a Kleros outcome as
+a valid arbitral award,? in general, its rulings have operated in a stand-alone environment,
+applying mostly to digital assets without needing State coercion. There is no known case
+yet where a Kleros award has been challenged before a judge for nullity, which means that
+it remains to be verified in practice how courts would react to formal aspects, such as the
+lack of a signed award document or the difficulty to identify arbitrators (jurors) in case of a
+suspected conflict of interest.
+
+Another potential drawback is the manipulation of the voting mechanism. Kleros relies
+on economic incentives to guide jurors, but critics point to risks of collusion or deviant
+strategic behaviour.?° For example, a malicious actor might try to bribe some jurors out-
+side the system to vote a certain way, promising them a higher return than they would get
+by voting honestly. The random and anonymous structure makes it difficult to coordinate
+such an attack, and successive appeals increase the uncertainty of its success, so no effective
+attack of this type has been evidenced to date. Still, theoretically the possibility exists, and
+the mere perception that jurors might vote according to economic incentives (maximizing
+their profit) rather than convictions of fairness raises a concern: the system rewards the
+conformist (the one who gets the majority opinion right) rather than the deliberative arbi-
+ter who legally analyses the case.3! This differs from the classical paradigm of arbitration.
+
+Anonymity in Kleros, while protecting jurors, leads to a lack of accountability. Jurors do
+not give reasoned opinions and their identities are not known, so losing parties may per-
+ceive the decision as an impersonal black box. In traditional arbitration, even when the
+award is adverse, it usually provides arguments and legal grounds that at least give the im-
+pression of a fair and rational process.3+ Kleros sacrifices such argumentative transparency
+in favour of efficiency. Moreover, Kleros depends on the integrity of its PNK token for the
+security of the system. If the majority of PNKs were concentrated in a few hands, an actor
+with enough tokens could potentially register as a juror in many cases and influence the
+outcome. Kleros governance, while open, requires vigilance if the system is to remain truly
+decentralized.
+
+The Kleros team has published due process guidelines for their cases and encourage best
+practices, such as providing a written record of the case for purposes of eventual judicial re-
+view.>4 They have also widely distributed PNK tokens to avoid concentrations, and even
+operate under a cooperative established in France to give the project some legal face.
+Kleros represents the archetype of decentralized arbitration: it has shown that dispute
+
+28 J. Davila, Blockchain Radicals: How Capitalism Ruined Crypto and How to Fix It, Watkins Media
+Limited, 2023.
+
+29 Dispute over the payment of rent (case 479), Taken from the Kleros website, which is public. Each case
+allows access to the evidence and the voting results; C. Sharma, Blockchain Arbitral Award: Potential
+Challenges in Recognition and Enforcement under the New York Convention, Rom. Arb. J., vol. 16, 2022,
+p. 85.
+
+30 N. I. Schwartzbach, Smart Contracts and Rationality, 2023, PhD, Aarus University, <https:i/cs.an.dk/>,
+op, 1-277,
+
+31 -Y, Sintomer, The government of chance: Sortition and democracy from Athens to the present, Cambridge
+University Press, 2023.
+
+32. T, M. Tan & S. Saraniemi, Trust in blockchain-enabled exchanges: Future directions in blockchain mar-
+keting, Journal of the Academy of marketing Science, vol. 51, n. 4, 2023, pp. 914-39; B. Koksal, A Trade-off in
+Smart Contract Arbitration; Sacrificing Arbitrators’ Anonymity for Transparency?, Fordbam Intell. Prop.
+Media & Ent. LJ, vol. 35, 2024, p. 131.
+
+33 J. Paulsson, The idea of arbitration. OUP Oxford, 2013.
+
+34 N. Shiddiq, D. Budhijanto & M. Maulana, ‘Blockchain Arbitration in Confidentiality and Impartiality
+Principles: Lex Digitalis Arbitri: Lex Digitalis Arbitri?, Unram Law Review, vol. 8, n. 1, 2024.
+
+6 Cayetana Santaolalla Montoya
+
+resolution without identified judges, without a seat, without signed documents, but with
+cryptography and game theory, can technically work. The question remains whether these
+sui generis awards will be accepted by the traditional legal system.
+
+2. Aragon
+
+Aragon is another arbitration platform on the blockchain, launched in 2019 with a differ-
+ent philosophy to that of Kleros. Aragon was born as part of an ecosystem aimed at the cre-
+ation and management of decentralised autonomous organizations (DAQOs).75 DAQOs are
+organizations whose rules and operations are governed by smart contracts on the block-
+chain—typically, Ethereum. They allow coordinating collective efforts without a tradi-
+tional hierarchy; decision-making is communal (by voting of participants, who have
+previously acquired tokens from the platform), rules are transparent and immutable on the
+blockchain, and they do not depend on a single legal entity. The Aragon Court was con-
+ceived to resolve disputes arising within the online community itself.3¢
+
+Structurally, the Aragon Tribunal is inspired by Kleros. It uses a native token (called
+ANJ, later merged with Aragon’s ANT token)?” that jury candidates must possess and
+stake to be randomly selectable and also employs a system of random jury selection and
+voting with economic incentives (those who vote in the minority can lose part of their de-
+posited tokens).
+
+The main difference is that Aragon was designed for a more limited scope. Initially, only
+members of a DAO affiliated with the Aragon service could use it. In fact, the DAO was re-
+quired to pay a subscription to be covered by the court’s jurisdiction. This contrasts with
+Kleros, which anyone can use for any type of dispute. A typical case for Aragon, for exam-
+ple, would be to decide whether a particular proposal voted on in the DAO violates the
+rules (constitution) of that DAO, or whether a member took an action contrary to the com-
+munity statutes.38
+
+The advantage of this targeting is that Aragon Court is integrated into the governance of
+the DAOs that use it. If a dispute arises in an adhering DAO, the parties go to the Aragon
+Court and the Aragon Court issues a decision by which the DAO itself, through its smart
+contracts, will automatically abide. For example, if the dispute is about invalidating a vote
+suspected of fraud, and the court rules in favour of invalidating it, the DAO can be pro-
+grammed to reverse that vote in its internal system. This creates a kind of very efficient pri-
+vate jurisdiction: decentralized communities can self-regulate and enforce their own rules
+without the need to go to external State courts.7? From the perspective of such communi-
+ties, this is valuable because it keeps matters domestic and in accordance with their particu-
+lar rules.
+
+In terms of limitations, the Aragon model, being limited to disputes of subscribed DAOs,
+does not seem to aspire to be a universal forum for the time being. This makes it less acces-
+sible to the general public. A trader outside these DAOs cannot, in principle, bring his dis-
+pute to the Aragon Court. It is a specific resource for those who adhere to the Aragon
+ecosystem. Furthermore, although Aragon is a decentralized project, it is maintained by an
+
+35 Q, Ding, A survey on decentralized autonomous organizations (daos) and their governance, World
+Scientific Annual Review of Fintech, vol. 1, 2023, p. 2350001; K. Saurabh, N. Rani & P. Upadhyay, Towards
+blockchain led decentralized autonomous organization (DAO) business model innovations, Benchmarking: An
+International Journal, vol. 30, n. 2, 2022, pp. 475-502.
+
+36 F, Ast & B. Deffains, “When online dispute resolution meets blockchain: The birth of decentralized jus-
+tice’, Stan. J. Blockchain L. & Pol’y, vol. 4, p. 1, 2020.
+
+37 C, Nicolas & M. Devos, Could Decentralized Finance replace Traditional Finance? A comparative analy-
+sis of the components of financial systems, Louvain School of Management, Université catholique de Louvain,
+2022, pp. 1-147.
+
+38 C, Brummer & R. Seira, Legal Wrappers and DAOs. 2022, pp. 1-35; A. Kashin, Wyoming’s DAO
+Statutes, European Journal of Law Reform, vol. 25, 2023, p. 1-2.
+
+39° W. Kaal & C. Calcaterra, ‘Crypto transaction dispute resolution’, The Business Lawyer, vol. 73, no 1,
+2017, pp. 109-52.
+
+red
+3
+=
+Mh
+=
+xs
+Ss
+a
+Pes
+S8
+
+NE tbat!
+WEE
+WAS ne
+
+rts (tutes
+Pedy athe
+
+MOANING LC
+AAG /
+
+” v7
+OES CGE
+
+hep FE.
+The Challenges of Blockchain Arbitration 7
+
+organization (the Swiss-based Aragon Association) that provides software updates and
+some leadership.*° This implies that it is not completely acephalous because there is a de-
+gree of organizational centralization in how the protocol evolves. This moderate centraliza-
+tion, however, could be an advantage in terms of reliability for business users, as there are
+identifiable decision-makers behind the system.
+
+Legally, the Aragon Court’s findings have not yet been tested before State courts, in part
+because, operating within DAOs, it is rarely required to be enforced outside the chain. If,
+in the future, Aragon Court were to expand its scope to general contract disputes, it would
+face similar challenges to Kleros with respect to recognition and enforcement.
+
+An interesting feature is that Aragon emphasizes the existence of a kind of constitution
+or set of substantive rules for each community whose cases it adjudicates. Each DAO has
+its rules and the Aragon Tribunal decides according to those rules. This reflects the tradi-
+tional requirement for any arbitration to have a background normative framework (be it a
+national law or contractual rules). In Aragon, the rules of each DAO are that framework,
+formalized as a governing document that the parties know in advance.*! This can represent
+an increase in legitimacy. Jurors are often part of the DAO community and understand its
+context, which can lead to decisions that are more sensitive to the particular environment
+of the dispute. On the other hand, the fact that jurors and litigants belong to the same com-
+munity may raise questions of impartiality.
+
+In summary, Aragon Court shows a niche-oriented blockchain arbitration path (DAOs)
+with strong integration in its specific context. It is less ambitious in its universal scope than
+Kleros, but more specialized. Its success will depend on the proliferation of DAOs demand-
+ing an internal dispute resolution mechanism. So far, it has worked in limited cases and is
+still evolving.* It represents a hybrid model*? where decentralization operates within a rel-
+atively closed community framework, with some guarantees of cohesion and common un-
+derstanding among participants.
+
+3. Jur
+
+Jur is a platform founded in 2018 by Alessandro Palombo and Giacomo Giotto De Filippi,
+based in Switzerland, that adopted a multi-layered approach to decentralized dispute reso-
+lution. In contrast to Kleros and Aragon, Jur has from the outset proposed a system with
+three differentiated tiers:44
+
+i) Jur Corte (Court Layer),4> which represents a level of traditional arbitration for high-
+value cases, employing professional arbitrators who can issue legally binding awards,
+with the idea that they can be enforced in state courts. This level attempts to integrate
+with the real legal world, providing a direct bridge to formal enforceability under the
+New York Convention;
+
+40 R. Ziolkowski, G. Miscione & G. Schwabe, Consensus through blockchains: Exploring governance
+across interorganizational settings, ICIS, 2018.
+
+41 R. Ziolkowski, G. Miscione & G. Schwabe, Exploring decentralized autonomous organizations: Towards
+shared interests and ‘code is constitution’, 2020.
+
+42 R. Morrison, N. Mazey & S. C. Wingreen, The DAO controversy: the case for a new species of corporate
+governance?, Frontiers in Blockchain, vol. 3, 2020, p. 25; F. Santos & V. Kostakis, The DAO: a million dollar
+lesson in blockchain governance. School of Business and Governance, Ragnar Nurkse Department of
+Innovation and Governance, 2018; E. Baninemeh, S. Farshidi & S. Jansen, A decision model for decentralized
+autonomous organization platform selection: Three industry case studies Blockchain: Research and
+Applications, vol. 4, n. 2, 2023, p. 100127.
+
+43 FE, Ermakova, ‘The philosophical and legal rationale for a systematic analysis of digital dispute resolution
+models in modern arbitration’, Wisdom, vol. 28, n. 4, 2023.
+
+44 Jur Documentation Hub, Architecture, Technical description of Court, Dispute and Judgement pal-
+lets, 2022.
+
+45 Y, Aouidef, F. Ast, and B. Deffains, ‘Decentralized justice: A comparative analysis of blockchain online
+dispute resolution projects’, Frontiers in Blockchain 4, 2021, p. 564551.
+
+8 Cayetana Santaolalla Montoya
+
+ii) Jur Community (Open Layer),4° which represents an open level similar to Kleros,
+where a multitude of juries resolves medium-sized disputes. Here, decentralization and
+community decision-making is exploited, for cases where such a method is sufficient
+and efficient; and
+
+iii) Private Jur (Community Layer), which represents a layer where communities or private
+companies can create their own mini-courts with customized rules. It would be analo-
+gous to allowing corporations or groups to design their private resolution mechanism,
+using Jur’s infrastructure.
+
+The reason for this tiered structure is to accommodate different types of disputes
+according to their complexity and amount. Small disputes could be resolved quickly and
+cheaply by many anonymous juries (Open Layer).4” If they escalate in importance, they
+could move up to the Court Layer to have expert arbitrators and the formality needed to
+enforce the award globally. It is about combining the best of two worlds: the massive effi-
+ciency of the crowd for simple cases, and reliance on experts for complex cases.
+
+Another innovation that Jur explored is the integration of reputation systems and jury
+specialization. Unlike Kleros’ purely random selection, Jur envisaged that jurors would
+accumulate reputation scores as they participate and get majority decisions right. Those
+with high reputations or specific expertise might be preferred or required for certain
+cases.48 For example, for a technical dispute, jurors who have demonstrated expertise in
+that area could be selected. This is intended to raise the quality of decisions, responding
+to criticism that random juries may lack expertise in complex matters, affecting the award
+itself.
+
+At the time of writing, Jur was still in the development and testing phase, without hav-
+ing launched a fully operational platform for the general public. There have been changes
+in its technical approach, including migration to a different blockchain (VeChain)4?
+geared towards enterprise uses, suggesting that Jur is targeting corporate adoption of its
+system rather than individual cases in fully open environments. This could mean that Jur
+is looking for niches such as corporate consortia requiring an internal dispute resolution
+tool, or sectors where integrating blockchain into mediation/arbitration is in demand.
+
+Jur’s model is conceptually attractive because it explicitly recognizes the need for a tra-
+ditional element to ensure the enforceability of the award (its Court Layer). In a sense, it
+is a pragmatic admission that an award not validated by professional arbitrators might
+have problems in being recognized by the Convention on the Recognition and
+Enforcement of Foreign Arbitral Awards (1958 New York Convention).5° Thus, Jur
+would propose that, ultimately, a human arbitrator (or panel of human arbitrators)
+would take over and sign the final award if the case reaches the top layer, combining the
+initial efficiency of the multitude with the ultimate strength of a formal award.
+
+We will have to observe how Jur implements this vision in practice, how it is received
+in the legal and business community, and whether it strikes the balance between decen-
+tralization and formalism. Its success could pave the way for blockchain arbitration to en-
+ter more confidently into traditional sectors by presenting a more familiar face (expert
+arbitrators) when needed.
+
+46 A, Palombo & R. Battaglini, ‘Justice for All: Jur’s Open Layer as a Case Study, Towards a More Open
+and Sustainable Approach’. In: Cappiello, B., Carullo, G. (eds) Blockchain, Law and Governance, Springer,
+Cham, 2021.
+
+47 JUR Documentation Hub, Intro, JUR architecture as a layer 1 blockchain on Substrate/Polkadot, 2022.
+
+48 B. E. Howell & P. H. Potgieter, Uncertainty and dispute resolution for blockchain and smart contract
+institutions, Journal of Institutional Economics, vol. 17, n. 4, 2021, pp. 545-59.
+
+49 Y, Aouidef, F. Ast, and B. Deffains, Decentralized justice: A comparative analysis of blockchain online
+dispute resolution projects, Frontiers in Blockchain 4, 2021, p. 564551.
+
+50M. Sweify, ‘Domestic Courts’ Impact on Arbitral Awards: Pragmatic Reflections on the New York
+Convention’, J. Disp. Resol., 2021, p. 1.
+
+The Challenges of Blockchain Arbitration 9
+
+4. Other hybrid platforms and efforts
+
+In addition to the above decentralized, blockchain-based justice platforms, there are other
+initiatives and pilot studies. For example, the decentralized online marketplace
+OpenBazaar implemented a dispute resolution mechanism using cryptocurrency escrow.>!
+To operate, the buyer and seller mutually appointed a human moderator, who, in the event
+of a dispute, had the ability to release the disputed funds to one party or the other through
+a multi-signature transaction.
+
+While OpenBazaar did not use a collective jury or on-chain votes, it is illustrative for un-
+derstanding decentralization in arbitration.52 The parties chose their arbitrator from an
+open list, and the blockchain (bitcoin, in this case) was used to secure the payment deposit.
+It is a semi-decentralized approach that combines blockchain with traditional human inter-
+vention, although without the formal institutional framework of an arbitration chamber.
+
+At the academic level, experimental platforms such as OpenCourt or even the use of arti-
+ficial intelligence as an arbitrator in smart contracts have been proposed, although for now
+these are conceptual aspects. Likewise, consolidated arbitration institutions, such as the
+International Chamber of Commerce and the American Arbitration Association, have be-
+gun to investigate the use of the blockchain to improve their services.°? One example is
+sealing on the blockchain the date and time of submission of pleadings or evidence, thus en-
+suring their integrity and receipt, or even issuing awards on the blockchain to facilitate
+their enforcement. This does not mean that institutions become decentralized but rather
+that they leverage the technology for specific tasks. They represent adaptations to the digi-
+tal environment rather than outright disruptions.
+
+The platform landscape reflects a laboratory of legal innovation, from purely decentral-
+ized models (Kleros), through community hybrids (Aragon) and scalable propositions
+(Jur), to adaptations of traditional players.>+ All share the goals of streamlining dispute res-
+olution, reducing costs, expanding global access, and leveraging immutability and trans-
+parency on the blockchain. They also all face the common challenge of the legal
+recognition of their decisions outside the environment in which they operate.
+
+lll. Arbitrability in the context of blockchain arbitration
+
+A central precondition for the validity and enforceability of any arbitral award is that the
+dispute must concern a subject matter that is legally arbitrable.>> Arbitrability refers to the
+capacity of a given dispute to be resolved by arbitration instead of through State courts. In
+practice, arbitrability defines the outer boundaries of party autonomy;°® even the most
+technologically sophisticated blockchain arbitration cannot validly decide matters that the
+relevant legal system reserves exclusively for State adjudication.
+
+Most jurisdictions adopt a broad approach for commercial matters, allowing contractual
+and property disputes to be arbitrated, provided they involve rights of a private nature and
+
+51 P, C. Earle, M. Gulker, E. P. Stringham, Decentralized Marketplaces with Privately Enforced Contracts: A
+Case Study of OpenBazaar. Journal of Private Enterprise, vol. 37, n. 4, 2022; W. Kaal & C. Calcaterra, Crypto
+transaction dispute resolution, The Business Lawyer, vol. 73, n. 1, 2017, pp. 109-52.
+
+52 F, Ghodoosi, Contracting in the age of smart contracts. Wash. L. Rev., vol. 96, 2021, p. 51; K. Werbach,
+Trust, but verify: Why the blockchain needs the law. Berkeley Technology Law Journal, 2018, vol. 33, n. 2, pp.
+487-550.
+
+53M. Chevalier, From smart contract litigation to blockchain arbitration, a new decentralized approach
+leading towards the blockchain arbitral order. Journal of International Dispute Settlement, vol. 12, n. 4, 2021,
+pp. 558-84.
+
+54 §. Bonnet & F. Teuteberg, ‘Decentralized autonomous organizations: A systematic literature review and
+research agenda’, International Journal of Innovation and Technology Management, 21(04), 2024, p. 2450026.
+
+55 A. J. Belohlavek, ‘Law Applicable to Arbitration Agreement and Arbitrability of a Dispute’, Methods of
+Alternative Dispute Resolution in Central And Eastern Europe, Vilnius (Lithuania), 2012, vol. 2012, pp. 1-36.
+
+56 M. O. Dickson, ‘Party autonomy and justice in international commercial arbitration’, International
+Journal of Law and Management, vol. 60, n. 1, 2018, pp. 114-34.
+
+ree)
+Mh
+<
+3
+S
+a
+3
+
+NE tbat!
+aoe ah ra
+WAS ne
+
+rts (tutes
+Pedy athe
+
+IOVS AT
+AAG /
+
+” [4
+GELS COLE
+
+hep FE.
+10 Cayetana Santaolalla Montoya
+
+the parties have the legal capacity to dispose of them.” However, certain categories are tra-
+ditionally excluded from arbitration, including disputes involving criminal liability, family
+law, the status or capacity of persons, insolvency proceedings, and in many countries, cer-
+tain consumer protection or employment claims.*? The rationale is that such matters impli-
+cate public interests, mandatory protections, or rights that cannot be waived by
+private agreement.
+
+For blockchain arbitration, this creates both conceptual and practical challenges.
+Conceptually, decentralized platforms operate on a ‘borderless’ basis, without regard to
+territorial jurisdiction.©? A smart contract on Ethereum, for example, can be deployed and
+accessed globally, making it possible for a dispute that is non-arbitrable in one jurisdiction
+to be submitted to an on-chain process without any filtering.©° Practically, this can render
+an award vulnerable to annulment or non-recognition if later brought before a national
+court. For instance, a blockchain award resolving a consumer dispute in a jurisdiction
+where pre-dispute consumer arbitration is prohibited would almost certainly be set aside
+locally, regardless of how procedurally sound the blockchain process may have been.
+
+This risk is magnified by the absence of institutional oversight in many decentralized sys-
+tems. In traditional institutional arbitration, case managers or Secretariats may refuse to
+administer disputes that appear to fall outside the scope of arbitrability under the chosen
+seat’s law. In blockchain arbitration, there is often no such gatekeeping function—any
+party able to trigger the on-chain protocol can commence proceedings, even for non-
+arbitrable claims. Without embedded safeguards, the platform risks generating awards that
+are unenforceable from the outset.
+
+To address this, designers of blockchain arbitration systems could incorporate arbitrabil-
+ity filters—either in the form of automated checks at the smart contract level or through
+human review in hybrid models.®! These filters could screen disputes for subject matter
+compatibility before initiating proceedings, applying jurisdiction-specific rules.
+Alternatively, platforms could require parties to select a governing law and arbitral seat at
+the outset, with automated prompts warning if the chosen law excludes arbitration for the
+dispute type in question.
+
+Another preventive measure is transparency through contractual disclaimers.®? Parties
+could be required to acknowledge, before starting the process, that certain disputes may
+not be legally arbitrable under applicable law and that awards might be unenforceable in
+those cases. While disclaimers do not create arbitrability where the law denies it, they serve
+to manage expectations and reduce reliance on awards that cannot survive judi-
+cial scrutiny.®?
+
+57 J, Resnik, ‘Diffusing disputes: the public in the private of arbitration, the private in courts, and the erasure
+of rights’. Yale fj, vol. 124, 2014, p. 2804.
+
+58 j, a, uwamusi, ‘Crafting sophisticated commercial contracts focusing on dispute resolution mechanisms, li-
+ability limitations and jurisdictional considerations for small businesses’. Int | Eng Technol Res Manag, vol. 9,
+n. 2, 2025, p. 58.
+
+59° CM. J. Ryngaert & M. Zoetekouw, The End of Territory?: The Re-Emergence of Community as a
+Principle of Jurisdictional Order in the Internet Era. Cambridge University Press, 2017; N. Y. Damap, K. D.
+Maza, Jurisdictional Challenges in Cryptocurrency Disputes: Navigating the Legal Maze of a Borderless
+Technology. African Journal of Stability and Development (A]SD), vol. 17, n. 1, 2025, pp. 132-60.
+
+60 P, Ortolani, “The impact of blockchain technologies and smart contracts on dispute resolution: arbitration
+and court litigation at the crossroads’, Uniform law review, vol. 24, n. 2, 2019, pp. 430-48.
+
+61 C, Salger, ‘Decentralized dispute resolution: using blockchain technology and smart contracts in arbitra-
+tion’, Pepp. Disp. Resol. L], vol. 24, 2024, p. 65; O. Puertas Alvarez, O. Valenti Vidal and L. Diaz Vallespinos,
+‘Unlocking Blockchain evidence in international arbitration’. Iurgium [previously Spain Arbitration Review], n.
+43, 2022.
+
+62 B. Koksal, ‘A Trade-off in Smart Contract Arbitration; Sacrificing Arbitrators’ Anonymity for
+Transparency?’, Fordham Intell. Prop. Media & Ent. L], vol. 35, 2024, p. 131.
+
+63 §. a. mckinney, r. landy, r. wilka, ‘Smart contracts, blockchain, and the next frontier of transactional
+law’, Wash. JL Tech. & Arts, vol. 13, 2017, p. 313.
+
+The Challenges of Blockchain Arbitration 11
+
+Ultimately, arbitrability functions as the legal ‘filter’ that separates disputes suitable for pri-
+vate resolution from those reserved to public adjudication.®+ For blockchain arbitration to
+gain traction in the formal legal order, its designers and users must recognize that this bound-
+ary still applies—regardless of the platform’s decentralization, technological sophistication, or
+cross-border scope. Building mechanisms to respect arbitrability constraints is not a limitation
+on innovation, but an essential step towards ensuring that blockchain-based awards can oper-
+ate within, rather than outside of, the global enforcement framework.°®>
+
+IV. Broader legal implications of blockchain arbitration
+
+Beyond the threshold issue of arbitrability, blockchain arbitration entails a wider set of le-
+gal implications stemming from its transnational, decentralized, and technically innovative
+nature. First, there is the question of the validity of the arbitration agreement concluded by
+decentralized electronic means. Traditionally, an arbitration agreement must be in writing.
+In the blockchain context, such an agreement can be materialized through the acceptance
+of terms in a smart contract or on the online platform itself (for example, by clicking on a
+box, known as a click-wrap agreement).°°
+
+The question is whether such digital consent satisfies the formal legal requirements. The gen-
+eral trend in comparative law is to take a broad view of the requirement and term ‘writing’.°”
+For example, the United Nations Commission on International Trade Law (UNCITRAL), in
+2006, recommended interpreting as writing a form that includes accessible electronic commu-
+nications.®8 Similarly, different national arbitration laws recognize the validity of electronic
+agreements.°? This provides a basis for understanding that an arbitration clause incorporated
+in a smart contract or accepted on a blockchain platform could be a valid arbitration agree-
+ment, provided that the consent of the parties can be proven.
+
+However, the unconventional nature of these agreements creates uncertainty. A self-
+executing smart contract differs from a traditional written contract. The smart contract is
+composed of code and sometimes lacks natural language understandable to traditional
+judges or arbitrators.”° The debate then arises as to whether all parties fully understand
+that they are agreeing to binding arbitration by interacting with the code. Party autonomy
+
+64 §. Brekoulakis & M. Devaney, ‘Public-Private Arbitration and the Public Interest under English Law’,
+The Modern Law Review, vol. 80, no 1, 2017, pp. 22-56.
+
+65 M. Chevalier, From smart contract litigation to blockchain arbitration, a new decentralized approach
+leading towards the blockchain arbitral order. Journal of International Dispute Settlement, vol. 12, n. 4, 2021,
+pp. 558-84.
+
+66 R, Cormier Anderson, ‘Enforcement of Contractual Terms in Clickwrap Agreements: Courts Refusing to
+Enforce Forum Selection and Binding Arbitration Clauses’, Washington Journal of Law, Technology & Arts,
+vol. 3, n. 3, 2007, p. 11; The validity of clickwrap contracts, as in the case of Fteja vs Facebook, Inc. (District
+Court $.D.N.Y., 2012) and Meyer vs Uber Technologies, Inc. (2nd Circuit, 2017) has been recognised by federal
+courts, highlighting the requirement of express user consent. Likewise, the limits of browsewrap were illustrated
+in Nguyen v Barnes & Noble Inc. (9th Circuit, 2014), where compliance was rejected due to lack of notice.
+Finally, cases such as Register.com, Inc. v Verio, Inc. (2nd Circuit, 2004) confirm that an informed user who
+continues to use a site is bound by its terms of use.
+
+67 J. Rogers, H. Jones- Fenleigh & A. Sanitt, Arbitrating Smart Contract Disputes in International,
+Arbitration Report, Norton Rose Fulbright, 2017; M. Lehmann, The New York Convention’s Borderline. The
+Blockchain Arbitration and Artificial Intelligence, in M. Piers & S. McCarthy, Transforming Arbitration:
+Exploring the Impact of AI, The Blockchain, Metaverse and Web3, Radboud University Press, 2025, pp. 72-90.
+
+68 UNCITRAL, Recommendation regarding the interpretation of article II(2) and article VII(1) of the
+Convention on the Recognition and Enforcement of Foreign Arbitral Awards (1958), adoptada el 7 julio 2006;
+M. G. Sarmiento, K. Fach g6mez, The United Nations Commission on International Trade Law (UNCITRAL),
+The International Law of Economic Integration, Oxford University Press, DRAFT PRE-PRINT,
+Forthcoming, 2023.
+
+69 P, Binder, International commercial arbitration and mediation in UNCITRAL Model Law jurisdictions,
+Kluwer Law International BV, 2019; H. M. Holtzmann & J. E. Neuhaus, A guide to the 2006 amendments to
+the uncitral model law on international commercial arbitration: legislative history and commentary: legislative
+history and Commentary. Kluwer Law International BV, 2015.
+
+70M. Buchwald, ‘Smart contract dispute resolution: The inescapable flaws of blockchain-based arbitration’,
+U. Pa. L. Rev., vol. 168, 2019, p. 1369.
+
+red
+3
+=
+Mh
+=
+xs
+Ss
+a
+Pes
+S8
+
+NE tbat!
+WEE
+WAS ne
+
+rts (tutes
+Pedy athe
+
+OEMIGTI ART)
+Lanes
+
+” v7
+OES CGE
+
+hep FE.
+12 Cayetana Santaolalla Montoya
+
+is the cornerstone of arbitration. Ensuring that consent is informed and free is essential.7!
+In this regard, decentralized arbitration platforms often emphasize the need for users to ex-
+plicitly agree to an arbitration clause (through an on-chain confirmation transaction) be-
+fore initiating proceedings.
+
+Another significant legal implication is the enforceability of arbitral awards issued on the
+blockchain. A traditional award is typically a document signed by the arbitrators, capable
+of being submitted to courts for approval or enforcement. In contrast, an on-chain award
+may consist of an automatically executed transaction (releasing funds into escrow in favour
+of the winning party) without a traditional signed document. While technically the obliga-
+tion is fulfilled on-chain, legal action may be required if the losing party does not cooperate
+on off-chain aspects. Here, issues of proof and recognition come together: how to prove in
+a traditional court the content and validity of an award recorded on the blockchain? Will
+an immutable electronic record, identified by its cryptographic hash, be accepted as proof
+of a valid award?
+
+The lack of clear boundaries on the blockchain also implies challenges in determining
+the law applicable to the arbitral proceedings (lex arbitri)’2 and the merits of the dispute.
+In conventional international arbitrations, the parties usually determine the substantive
+law applicable to their contract and, sometimes, rules or arbitral seat that determine the
+procedural law. In decentralized arbitrations, if the parties have not specified an applicable
+law, it may be difficult to discern which law governs the merits of the dispute, given the
+multiplicity of jurisdictions potentially involved. Also, many jurisdictions do not yet have
+specific legislation on blockchain, cryptocurrencies, or smart contracts.73 In the absence of
+ad hoc rules, the application of traditional laws can lead to misalignment and legal
+uncertainty.
+
+Finally, the protection of due process and minimum guarantees in a fully digital environ-
+ment is a major legal concern.”4 Any arbitration must respect the principle of equality of
+the parties and give them an opportunity to be heard. Ensuring this in an automated plat-
+form requires clear notice measures, reasonable time limits for the production of evidence,
+and mechanisms for the parties to present their arguments. Any blockchain arbitration de-
+sign that prevents a party from exercising its defence (by short deadlines or complicated
+technical requirements to present evidence) would jeopardize the validity of the award by
+violating procedural public policy. Similarly, the impartiality of the arbitrators must be
+guaranteed. Even if arbitrators are anonymous or pseudonymous, the system must prevent
+someone with a direct interest in the dispute from acting as arbitrator without disclosing
+it.7> This is an area where technology clashes with established legal principles, and it will
+be necessary to monitor doctrinal and jurisprudential developments as concrete cases arise.
+
+In sum, blockchain arbitration expands the autonomy of will’® and the efficiency of dis-
+pute resolution, but at the same time challenges the existing legal architecture. To further
+assess its legal feasibility, it is useful to analyse how it fits into existing international regula-
+tory frameworks.
+
+71 G. Cordero-Moss, ‘Foundation, limits and scope of party autonomy’, In Private International Law.
+Edward Elgar Publishing, 2019. pp. 71-100.
+
+72 N,. Shiddig, D. Budhijanto & M. Maulana, Blockchain Arbitration in Confidentiality and Impartiality
+Principles: Lex Digitalis Arbitri: Lex Digitalis Arbitri, Unram Law Review, vol. 8, n. 1, 2024.
+
+73 A, Ferreira, Regulating smart contracts: Legal revolution or simply evolution?, Telecommunications
+Policy, vol. 45, n. 2, 2021, p. 102081; M. Chevalier, From smart contract litigation to blockchain arbitration, a
+new decentralized approach leading towards the blockchain arbitral order, Journal of International Dispute
+Settlement, vol. 12, n. 4, 2021, pp. 558-84.
+
+74 M. S. Kurkela & S. Turunen, Due process in international commercial arbitration. Oxford University
+Press, 2010; J. D. Branson, The Abuse of Process Doctrine Extended: A Tool for Right Thinking People in
+International Arbitration, Journal of International Arbitration, vol. 38, n. 2, 2021.
+
+75 E. Volokh, The Law of Pseudonymous Litigation, Hastings LJ, vol. 73, 2022, p. 1353.
+
+76 J. Landbrecht, The Autonomy of Arbitration: Autonomy A Géométrie Variable, Contemp. Asia Arb. ].,
+vol. 14, 2021, p. 39; U. Ojiako, The finality principle in arbitration: A theoretical exploration, Journal of Legal
+Affairs and Dispute Resolution in Engineering and Construction, vol. 15, n. 1, 2023, p. 04522038.
+
+The Challenges of Blockchain Arbitration 13
+
+V. International regulatory framework
+
+Given the cross-border vocation of blockchain arbitration, it seems necessary to examine
+how it fits into the main international regulatory frameworks. The situation is analysed be-
+low from the perspective of EU law, US law, and the international regime established by
+the 1958 New York Convention.
+
+1. European Union
+
+In the EU, arbitration is mainly governed by the national laws of the Member States, given
+that the EU does not have unified rules on international commercial arbitration. In fact, the
+Brussels I bis Regulation (EU Regulation 1215/2012 on Jurisdiction and the Recognition of
+Enforcement of Judgments in Civil and Commercial Matters) expressly excludes arbitra-
+tion from its scope of application (Article 1.2(d)), referring the matter to national regimes.
+However, European national laws are often inspired by international standards such as the
+1985 UNCITRAL Model Law onm International Commercial Arbitration (amended in
+2006) and are, of course, conditioned by the New York Convention, to which all EU
+Member States are party.
+
+The feasibility of blockchain arbitration in the EU will depend, in the first instance, on
+whether the underlying arbitration agreement is valid under applicable law.’ If the parties
+have agreed on an arbitration clause in a smart contract, this agreement must comply with
+the validity requirements of the relevant national law (written form, capacity, arbitrability
+of the subject matter, and so on).”8 The trend is to recognize electronic agreements, and the
+Model Law itself (Article 7.4) confirms that an agreement may be in any recordable com-
+municable form, including electronic messages. Therefore, a priori, there is nothing to pre-
+vent a clause inserted in code or accepted online from being considered a valid arbitration
+agreement, provided that there is reliable evidence of consent.7?
+
+The next challenge in blockchain arbitration is the determination of the arbitral seat. In
+conventional arbitration practice, the seat is usually fixed by the parties in a city or coun-
+try, or otherwise decided by the institution or the arbitrators, and this seat legally anchors
+the arbitration to a legal system. A fully decentralized arbitration that does not declare a
+seat could be seen as delocalized or stateless.8° This is problematic in the EU because many
+legal effects, such as the possibility to apply for interim measures or to set aside an award,
+depend on the seat.
+
+If an award rendered on the blockchain were to be submitted for enforcement in an EU
+country, the reviewing court might ask: where does this award come from? Under the New
+York Convention, an award is foreign, and therefore enforceable under the Convention, if
+it has been rendered in another state party, or can be considered non-domestic under the
+law of the country where it is enforced. In the absence of venue, an award on the block-
+chain could be treated as non-domestic.®!
+
+77K. Werbach, Trust, but verify: Why blockchain needs the law, Berkeley Technology Law Journal, vol. 33,
+n. 2, 2018, p. 487-550; B. Koksal, A Trade-off in Smart Contract Arbitration; Sacrificing Arbitrators’
+Anonymity for Transparency?, Fordham Intell. Prop. Media & Ent. LJ, vol. 35, 2024, p. 131.
+
+78 C, Sharma, Blockchain Arbitral Award: Potential Challenges in Recognition and Enforcement under the
+New York Convention, Rom. Arb. J., vol. 16, 2022, p. 85.
+
+79 C.R. Leslie, The Arbitration Bootstrap, Tex. L. Rev., 2015, vol. 94, p. 265.
+
+80M. Chevalier, From smart contract litigation to blockchain arbitration, a new decentralized approach
+leading towards blockchain arbitral order, Journal of International Dispute Settlement, vol. 12, no 4, 2021, pp.
+558-84,
+
+81M. Lehmann, Digital assets and smart contracts, In Private International Law In An Era Of Change,
+Edward Elgar Publishing, 2024. pp. 78-122; P. Okezie, Resolving smart contract disputes blockchain arbitra-
+tion, Arbitration: The International Journal of Arbitration, Mediation and Dispute Management, vol. 90, no
+1, 2024,
+
+ree)
+Mh
+<
+3
+S
+a
+3
+
+NE tbat!
+aoe ah ra
+WAS ne
+
+rts (tutes
+Pedy athe
+
+IOVS AT
+AAG /
+
+” [4
+GELS COLE
+
+hep FE.
+14 Cayetana Santaolalla Montoya
+
+The New York Convention allows for the enforcement of non-domestic awards in many
+cases,82 but it is true that the lack of a seat creates uncertainty and possible objections. To
+mitigate this risk, it would be prudent for the parties, when agreeing to arbitrate on the
+blockchain, to contractually stipulate a legal seat. Thus, even if the procedure takes place
+on the blockchain, it could be legally assimilated to a ‘country’-based arbitration, subject
+to ‘country’ arbitration law in procedural terms.
+
+Another aspect to consider in the EU is compliance with public policy and due process
+standards. When applying for recognition or enforcement of an award, EU courts may re-
+fuse enforcement if fundamental guarantees were breached. Article V(1)(b) of the New
+York Convention empowers it to refuse enforcement of an award if a party was not given
+proper notice of the arbitration or was unable to present its case. Therefore, any block-
+chain arbitration protocol intended to be effective in the EU must ensure reliable notices to
+the parties (by reliable electronic means), and real opportunities to plead and prove
+their claims.
+
+If, for example, the platform only allows a few hours to respond to a claim or fails to
+confirm that the notice reached the defendant, a European court could consider the right of
+defence to be violated and refuse to recognize the award.®? Also, issues such as the ano-
+nymity of jurors or arbitrators raise tensions with national laws.*4 In many countries, arbi-
+trators are required to be independent and impartial, and a duty to disclose conflicts of
+interest is often required. If arbitrators are anonymous, how can their independence be ver-
+ified? Although there are no judicial precedents in the EU to date on blockchain awards,
+the doctrine underlines the need to safeguard due process for these awards to withstand ju-
+dicial scrutiny.
+
+In summary, within the EU framework, blockchain-based arbitration could be legally
+valid and recognizable, but only if it is carefully structured.®> It is essential to agree on an
+arbitral seat and perhaps also the applicable law, to document the parties’ express consent
+to the non-conventional procedure, and to ensure procedural fairness equivalent to that of
+traditional arbitration. In the meantime, it is up to national courts and legislators to adapt
+existing arbitration law to this new technological context. De lege ferenda, the EU could,
+in the future, consider guidelines or even a minimum regulation for digital arbitration, but
+for now the autonomy of will prevails while respecting public order.
+
+2. USA
+
+In the USA, commercial arbitration is regulated by the Federal Arbitration Act (FAA) of
+1925 (Title 9 of the US Code), supplemented by state arbitration laws. The FAA establishes
+the validity and binding force of written arbitration agreements and limits the grounds for
+setting aside an award (fraud, corruption, arbitrator misconduct, and so on). A blockchain
+arbitration is, in principle, not excluded from this framework. A clause submitting disputes
+to a decentralized platform would be considered as any other arbitration clause under the
+FAA, provided there is a written agreement between the parties.8¢
+
+82 G, A. Bermann, Recognition and Enforcement of Foreign Arbitral Awards: The Interpretation and
+Application of the New York Convention by National Courts. Springer International Publishing, 2017. p. 1-78.
+
+83 J, Amro, ‘The Refusal of Recognition and Enforcement of a Foreign Arbitral Award under the New York
+Convention of 1958: A Comparative Study in Common Law and Civil Law Countries’, V/, vol. 15, 2011,
+p. 365.
+
+84 A.J. Schmitz, ‘Untangling the privacy paradox in arbitration’, U. Kan. L. Rev., vol. 54, 2005, p. 1211.
+
+85 N. B. Oliveira, The role of international arbitration in resolving cross-border smart contract disputes: op-
+portunities and challenges, PODT-Global, 2023; F. Guillaume & S. Riva, Blockchain dispute resolution for
+decentralized autonomous organizations: the rise of decentralized autonomous justice, Blockchain and private
+international law. Brill Nijhoff, 2023. p. 549-641.
+
+86 P, Michaelson, Arbitrating disputes involving blockchains, smart contracts, and smart legal contracts,
+Dispute Resolution Journal, vol. 74, no 4, 2020, pp. 89-133; M. Buchwald, Smart contract dispute resolution:
+The inescapable flaws of blockchain-based arbitration, U. Pa. L. Rev., vol. 168, 2019, p. 1369.
+
+The Challenges of Blockchain Arbitration 15
+
+The main question is whether an agreement on the blockchain (a consent recorded by a
+digital signature or a click-through to terms of service) satisfies the FAA’s ‘in writing’ re-
+quirement. The USA has regulations that legally equate electronic media with paper. The
+Electronic Signatures in Global and National Commerce Act (E-SIGN, 2000) and the 1999
+Uniform Electronic Transactions Act (UETA), which has been adopted in many states,”
+recognize the validity of electronic signatures and records as long as they are accessible for
+future reference.
+
+US courts have confirmed that agreements formed online (clickwrap, browsewrap, and
+so on) can constitute valid written contracts.88 Thus, an arbitration agreement embodied
+in code or in a website interface could be valid as long as the consent of the parties is dem-
+onstrated. US arbitration practice, which is very much in favour of freedom of contract,
+would not object to innovative forms of arbitration agreement, in line with the principle of
+party autonomy.
+
+A more complex question is whether an award rendered on the blockchain can be con-
+firmed or set aside by US courts. Under the FAA, a prevailing party may petition a federal
+or state court for confirmation of the award, obtaining an equivalent court judgment, while
+the losing party may seek vacatur of the award on the grounds set forth in the statute. (9 U.
+S.C. §10). In a blockchain arbitration scenario, it may happen that the losing party refuses
+to voluntarily comply with the award. In this case, the winning party could go to court to
+enforce the award. The court will then have to assess whether the procedure followed on
+the platform meets the minimum standards to be considered a valid arbitration under the
+agreement and the FAA.
+
+In this particular case, the FAA could allow an award to be set aside for evident partiality
+of the arbitrators, as provided for by statute paragraph 10 (a)(2).8? In a system such as
+Kleros, where jurors are anonymous and self-selected randomly by the number of pina-
+kions (tokens) they possess, how does one determine whether there was bias? In traditional
+arbitration, arbitrators disclose their ties and can be challenged if there is a conflict of inter-
+est. In Kleros, a juror could be a partner or competitor of one of the parties without anyone
+knowing it. A disgruntled party could claim that the process lacked transparency about the
+independence of the arbitral tribunal. Another possible challenge is denial of due process.
+If the protocol did not provide a real opportunity to present evidence or argument, it could
+be argued that the arbitrators refused to hear relevant evidence, which is a ground for an-
+nulment under paragraph 10 (a)(3) of the FAA.
+
+Despite all this, it is notable that US courts tend to show a pro-arbitration and pro-
+enforcement bias similar to that of the New York Convention. In principle, they will not
+enter into a review of the merits of the dispute or set aside awards for mere divergences in
+the interpretation of facts or law. As long as the arbitration agreement is respected and fun-
+damental principles of justice are not violated, judges are likely to uphold even unorthodox
+procedures consented to by the parties. All this leads one to believe that a US court can
+
+87 L, Dahabiyeh & P. Constantinides, Legitimating digital technologies in industry exchange fields: The case
+of digital signatures, Information and Organization, vol. 32, no 1, 2022, p. 100392; V. Vijaya & B. Ravi, An
+Overview of Digital Signature Law and Practice Adopted in India, Blockchain and Cryptocurrency, 2025, pp.
+117-44.
+
+88 The principles established in the case Specht vs Netscape Communications Corp. (2nd Circuit, 2002) are
+frequently cited in subsequent case law. The validity of clickwrap contracts, as in the case of Fteja vs Facebook,
+Inc. (District Court $.D.N.Y., 2012) and Meyer vs Uber Technologies, Inc. (2nd Circuit, 2017) has been recog-
+nised by federal courts, highlighting the requirement of express user consent. Likewise, the limits of browsewrap
+were illustrated in Nguyen v Barnes & Noble Inc. (9th Circuit, 2014), where compliance was rejected due to
+lack of notice. Finally, cases such as Register.com, Inc. v Verio, Inc. (2nd Circuit, 2004) confirm that an in-
+formed user who continues to use a site is bound by its terms of use. These precedents demonstrate the judicial
+consensus: an online contract is valid and enforceable if the user had a clear opportunity to know the terms and
+expressed their acceptance explicitly or implicitly under conditions that reveal their informed consent.
+
+89 J. M. Rhodes, Judicial review of partial arbitral awards under section 10 (a)(4) of the Federal Arbitration
+Act, U. Chi. L. Rev., vol. 70, 2003, p. 663; W. W. Park, The specificity of international arbitration: the case for
+FAA reform, Vand. J. Transnat’l L., vol. 36, 2003, p. 1241; S. R. Cole, Revising the FAA to Permit Expanded
+Judicial Review of Arbitration Awards, Nev. LJ, vol. 8, 2007, p. 214.
+
+ree)
+Mh
+<
+3
+S
+a
+3
+
+NE tbat!
+aoe ah ra
+WAS ne
+
+rts (tutes
+Pedy athe
+
+IOVS AT
+AAG /
+
+” [4
+GELS COLE
+
+hep FE.
+16 Cayetana Santaolalla Montoya
+
+validate an award on the blockchain as long as it is satisfied that: there was a valid arbitra-
+tion agreement, the parties consented to the procedure, they were given an opportunity to
+present their case, and there was no manifest bias or fraud.
+
+One feature of blockchain arbitration is worth noting: its self-executing enforcement,
+promoted by smart contracts running on the blockchain, can pre-empt judicial interven-
+tion. That is, when the winning party automatically receives the funds or the disputed asset
+through the smart contract, by the time judicial confirmation is sought, the award has al-
+ready been de facto enforced. This would not prevent the losing party from seeking a subse-
+quent annulment. However, there is still no specific case law on blockchain arbitration in
+the USA, but there are recent cases that show the Supreme Court’s attitude towards arbitra-
+tions involving digital technologies. This is the case in Coinbase, Inc v Bielski,?° where the
+Supreme Court upheld Coinbase’s position to stay court litigation while deciding whether
+to proceed to arbitration, reinforcing the strength of arbitration agreements in cryptocur-
+rency contexts. In contrast, in Coinbase, Inc v Suski,?! the Court ruled against Coinbase in
+deciding which contract prevailed when some terms referred to arbitration and others to
+court. Neither of these rulings addresses the technical issue at stake in the blockchain, but
+they confirm the relevance of arbitration in cryptoasset disputes. One should not lose sight
+of the fact that all these decentralized justice platforms work with different cryptocurren-
+cies or tokens.
+
+In short, under US law, a well-designed blockchain arbitration can be effective. The
+clauses that establish it will presumably be valid, and the resulting awards could be upheld
+in court, provided that the process respects the fundamental principles of arbitration under
+the FAA (consent, neutrality, and basic procedural integrity). Parties opting for this mecha-
+nism should be prepared to demonstrate, in the face of potential judicial scrutiny, that be-
+ing decentralized did not sacrifice essential guarantees of fairness.
+
+3. The 1958 New York Convention
+
+At the international level, the main legal framework for the cross-border effectiveness of an
+arbitral award is the 1958 New York Convention. With 156 State parties, including all EU
+States and the USA, the Convention provides that domestic courts must recognize and en-
+force arbitral awards rendered in other State parties, subject to limited exceptions (incapac-
+ity or invalidity of the agreement, lack of due process, exceeding the arbitrators’ authority,
+non-arbitrable subject matter, or contrary to the public policy of the forum).
+
+For an award arising from blockchain arbitration to benefit from the protection of the
+Convention, it must qualify as an arbitral award based on an agreement in writing.?* As
+discussed above, there is some doctrinal debate as to whether decisions of decentralized
+platforms meet this definition. Some authors argue that if the parties agreed to submit the
+dispute to such a mechanism and make it binding, then the form in which the award is
+produced (through a self-executing smart contract, for example) should not deprive it of
+legal effect.?3
+
+90 Coinbase, Inc v Bielski, US Supreme Court (23 June 2023); K. M. Blankley, Coinbase v. Bielski—More
+than a Case About Stays for Arbitration Appeals?, Alternatives to the High Cost of Litigation, vol. 41, n. 8,
+2023, pp. 118-32; B. S. Morag & P. E. Carzis, Coinbase v. Bielski, 2023: Shift from Judicial Discretion to a
+Mandatory Stay of Proceedings Pending Resolution of an Interlocutory Appeal from the Denial of a Motion to
+Compel Arbitration, In US Supreme Court Precedents on Arbitration. Brill Nijhoff, 2025. pp. 426-40.
+
+91 Coinbase, Inc v Suski, US Supreme Court (23 May 2024); P. C. Sester, Coinbase, Inc. v. Suski et al. 2024:
+Delegation versus Forum Selection Clause, Contradictory Contracts, and Kompetenz-Kompetenz Doctrine, In
+US Supreme Court Precedents on Arbitration. Brill Nijhoff, 2025, pp. 454-68.
+
+92 M. B. Saldana solari, The Convention on the Recognition and Enforcement of Foreign Arbitral Awards,
+New York, 10 June 1958: Still Fit For Purpose?, PhD Universita degli Studi di Ferrara, 2022.
+
+93 A, Schmitz, C. Rule, Online dispute resolution for smart contracts, J. Disp. Resol., 2019, p. 103; T. Cutts,
+Smart contracts and consumers, W. Va. L. Rev., vol. 122, 2019, p. 389; J. M. Sklaroff, Smart contracts and the
+cost of inflexibility, U. Pa. L. Rev., vol. 166, 2017, p. 263.
+
+red
+3
+=
+Mh
+=
+xs
+Ss
+a
+Pes
+S8
+
+NE tbat!
+WEE
+WAS ne
+
+rts (tutes
+Pedy athe
+
+OEMIGTI ART)
+Lanes
+
+” v7
+OES CGE
+
+hep FE.
+The Challenges of Blockchain Arbitration 17
+
+The Convention does not require a specific form for the award. It does not specify that it
+must be physical paper or bear handwritten signatures. In fact, many national laws already
+allow for electronic awards and digital signatures. In line with this, the New York
+Convention is interpreted in a functional way; an award is an award because of its binding
+effect and substantive decision, not because of its format. Under this approach, nothing in
+the letter of the Convention prevents a digital award. An award on the blockchain could be
+submitted to a foreign court accompanied by evidence of its existence and content (the re-
+cord on the blockchain with its hash and a legible transcript). The authenticity and integ-
+rity of the award must be verifiable, but that is precisely one of the strengths of the
+blockchain; cryptographic techniques can prove that a document has not been altered.?4
+
+In addition, the 2006 UNCITRAL Model Law and various international arbitration
+rules already provide for electronic communications and awards. For example, the
+International Chamber of Commerce arbitration rules allow for the electronic signature of
+the award and its digital notification.?> Global practice, especially boosted by the COVID-
+19 pandemic, has standardized the conduct of arbitrations entirely online and the issuance
+of digital awards. However, despite this formal opening of the New York Convention, par-
+ticular challenges remain linked to the unique characteristics of blockchain arbitration.
+One problem is the identification of the arbitral tribunal making the award. The
+Convention was intended in a context where one or more individualised arbitrator(s) make
+the arbitral award. In a decentralized system, the award could be the result of a vote of doz-
+ens of anonymous jurors, without a document signed by them. This could clash with do-
+mestic requirements: for example, some countries require the award to bear the signatures
+of the majority of arbitrators or to indicate their names. A Kleros award only shows a re-
+sult and a case identifier—no names;?¢ will a judge accept that this is an authentic award?
+Some courts might require, in order to enforce it, some certificate or statement from the
+platform identifying the jurors or at least the process administrator, which does not fit well
+with the philosophy of decentralization.
+
+Another challenge is the absence of a seat mentioned above. The Convention applies to
+foreign awards. If an award were considered to be made nowhere (stateless), it could still
+be enforced under Article I (1) of the New York Convention, which allows for non-
+domestic awards, but this is a grey area.?” It may be the case that no State wants to recog-
+nize the legal parentage of the award, complicating its status. Nevertheless, the flexibility
+of the Convention has been proven; for decades, it has managed to cover different types of
+arbitration. There is a strong inclination to interpret it in a pro-enforcement way, accom-
+modating innovations. In practice, to maximize international enforceability, many block-
+chain arbitration platforms are adopting hybrid elements.?8 Some recommend that parties
+designate a legal seat and also produce a written award on a supplementary basis.?? Others
+seek the support of traditional arbitral institutions; for example, an appointing arbitrator
+could be appointed with the power to formalize the award on paper if required. These
+strategies aim to ensure that, when the time comes, there is a point of connection with con-
+ventional law, so that the New York Convention can operate unimpeded.
+
+94 0. 5S. Saleh, O. Ghazali & M. E. Rana, Blockchain based framework for educational certificates verifica-
+tion, Journal of critical reviews, 2020.
+
+95 R, Wolff, ‘E-Arbitration agreements and E-Awards—Arbitration agreements concluded in an electronic en-
+vironment and digital arbitral awards’, Arbitration in the Digital Age: The Brave New World of Arbitration
+Cambridge University Press 2018, 2017.
+
+96 G, Aleksei, ‘Crowd arbitration: Blockchain dispute resolution’, Legal Issues in the digital Age, n. 3, 2020,
+pp. 59-77.
+
+97 A. Frischknecht, Y. Lahlou & G. Walters, Enforcement of foreign arbitral awards and judgments in New
+York. Kluwer Law International BV, 2016.
+
+98 T, M. Evans, ‘Role of International Rules in Blockchain-Based Cross-Border Commercial Disputes’,
+Wayne L. Rev., vol. 65, 2019, p. 1; Y. E. Dincer, Arbitration in the age of blockchain, 2024.
+
+99 M. Scherer, L. Richman & R. Gerbay, Arbitrating under the 2020 LCIA rules: a user’s guide. Kluwer
+Law International BV, 2021.
+
+18 Cayetana Santaolalla Montoya
+
+Recent initiatives, such as the 2021 UK Jurisdiction Working Group’s Digital Dispute
+Resolution Rules,!®° are worth mentioning. These rules, created by British jurists, facilitate
+the arbitration of disputes over cryptoassets and smart contracts under English law, even
+allowing an arbitrator to act on the chain. Although they do not have the force of interna-
+tional law, they illustrate how arbitration rules could be adapted to integrate technology.
+Similarly, major arbitration centres such as the Hong Kong International Arbitration
+Centre have issued notes on cryptocurrency arbitration,!°! and the International Chamber
+of Commerce has explored the use of blockchain to record filing dates and other
+utilities. 12
+
+In conclusion, the New York Convention, with its broad language and pragmatic spirit,
+can come to cover arbitration awards on the blockchain as long as the basic guarantees of
+authenticity, valid agreement, and due process are met. However, it is advisable that those
+who design or use these systems incorporate bridges with traditional legality (such as the
+seat, or ancillary documents to the award) so that, before a foreign court, the sui generis
+character of blockchain arbitration does not prevent its recognition. Cooperation between
+technologists and lawyers will be vital to ensure that the next generation of decentralized
+disputes does not fall outside global legal protection.
+
+VI. Fundamental differences with traditional arbitration
+
+Arbitration procedures in blockchain differ from traditional arbitration in several key
+aspects. First, blockchain arbitration is fully digitized and automated: there are no physical
+hearings or meetings between parties and arbitrators; all interaction occurs online via user
+interfaces or directly through transactions in smart contracts. This contrasts with conven-
+tional arbitration, where, although electronic means are used, there are usually hearings
+(face-to-face or by videoconference) and face-to-face communication with the arbitral tri-
+bunal. Second—and perhaps the most paradigmatic difference—the decision and incentive
+mechanism of decentralized arbitration breaks with traditional logic. In systems like
+Kleros, jurors have a direct economic incentive to vote with the majority, since winning the
+majority earns them rewards and being in the minority leads to token losses. This design,
+based on game theory (or Schelling’s focal point),!°3 assumes that jurors will seek to cast
+the vote they believe the majority of their peers will cast, which ideally coincides with the
+correct or fair decision from a collective perspective. However, it implies that each arbitra-
+tor is not trying to convince the others or deliberating, but strategically anticipating them
+in order to maximize their economic utility. In other words, arbitrators may make their
+decisions based solely and exclusively on their economic profit.
+
+In traditional arbitration, by contrast, each arbitrator (whether sole arbitrator or part of
+a panel) is tasked with forming his or her own view of the case, applying law or equity as
+appropriate, irrespective of what the others think. If there are three arbitrators, they delib-
+erate among themselves to reach a consensus or majority decision, and although internal
+votes may arise, there are no rewards for aligning with others beyond achieving a consis-
+tent award. Professional arbitrators charge fixed, agreed fees, not contingent on the
+
+100 FE, P, Rusakova & E. E. Frolova, ‘Digital disputes in the new legal reality’, RUDN Journal of Law, vol.
+26, n. 3, 2022, pp. 695-704; M. Giacalone & S. Salehi, ‘Small claims and the pursuit of (digital) justice: a tiered
+online dispute resolution perspective’, Revista [talo-espanola de Derecho procesal, n. 1, 2022, pp. 181-213.
+
+101 J, W. Chen, Dispute Resolution in the New Digital Era-Exploring Arbitration as a Suitable Mechanism
+to Resolve Disputes over Crypto Assets, Contemp. Asia Arb. J., vol. 15, 2022, p. 255.
+
+102 C, Henly, Energizing the future with blockchain, Energy LJ, 2018, vol. 39, p. 197; C.A. Mcdaniel & H.
+C. Norberg, Can blockchain technology facilitate international trade?, Mercatus Research Paper, 2019.
+
+103. Kleros Whitepaper, pp. 2-8; C. Lesaege, Long Paper v1. 0.0 Clément Lesaege, William George, and
+Federico Ast, March 2020, p. 4; R. Sugden & I. E. Zamarr6n, Finding the key: the enigma of focal points,
+Journal of Economic Psychology, 27(5), 2006, pp. 609-21.
+
+The Challenges of Blockchain Arbitration 19
+
+outcome, and their reputation is based on the legal quality of their awards, not on the mar-
+gin of decisions they make that coincide with those of the majority.1!4
+
+Another substantive difference is the absence of deliberation and motivation of the
+award on the blockchain. In Kleros, jurors vote individually without discussing among
+themselves, and are not required to justify their vote with written arguments. The result is
+usually a numerical verdict. In classical arbitration, by contrast, the arbitrators deliberate
+collectively and exchange legal opinions, and the award is usually accompanied by a rea-
+soned statement of the facts and the law applied. This written statement of reasons serves
+several functions: it satisfies the parties that their arguments have been considered, it allows
+third parties (annulment or enforcement tribunals) to understand the reasoning, and it con-
+tributes to the development of arbitral jurisprudence. The lack of motivation in on-chain
+awards can make them opaque to the parties, who simply receive an outcome without un-
+derstanding or knowing why.!°
+
+From a philosophical perspective, one could say that blockchain arbitration replaces ra-
+tional deliberation with an algorithmic and statistical process, which relies on trust in the
+crowd.!9° Some authors question whether this fits with the very notion of arbitration.
+Matthias Lehmann suggests that ‘adjudication becomes a game of probabilities, relying on
+the aggregation of individual judgments to produce justice, but forgoing the dialectical ar-
+gumentation that characterises the search for a fair decision’.!°7 In classical arbitration,
+each arbitrator is a judge who weighs and applies the standard. In blockchain arbitration,
+each juror is a voter who participates in an economically incentivized social experiment.
+This leads some authors to question whether we should really call the outcome of such a
+process an arbitration award, or whether it is rather an alternative dispute resolution mech-
+anism that departs from the essence of arbitration as it was conceived. 198
+
+Regarding the way in which the parties participate, in a traditional arbitration, the par-
+ties usually have lawyers; submit statements of claim, defence, replies, and rejoinders; offer
+documentary, witness, and expert evidence; can cross-examine witnesses at the hearing;
+and so on. In Kleros, the procedures, so far, tend to be simpler: the plaintiff fills out an on-
+line form, uploads digitised evidence; the defendant does the same within a short period of
+time, and there are no live cross-examinations or oral hearings. This streamlines the pro-
+cess, but at the same time, can limit the depth with which complex issues are examined. By
+design, these platforms are geared towards relatively objective or small claims disputes
+where such an elaborate process may not be necessary.
+
+As to the identity of arbitrators, anonymity has already been mentioned. In traditional
+arbitration, the parties usually know who the arbitrators are (in fact, they participate in
+their selection or at least have the right to be consulted), and arbitrators maintain a duty to
+disclose conflicts of interest (International Bar Association guidelines).!9? In decentralized
+
+104 W. W. Park, ‘Arbitrator integrity: the transient and the permanente’, San Diego L. Rev., 46, 2009,
+p. 629.
+
+10s EF, G. Weyl, P. Ohlhaver & V. Buterin, Decentralized society: Finding web3’s soul, 2022. Available at
+SSRN, 4105763.
+
+106 §, McCarthy, Transforming Arbitration: Exploring the Impact of Al, Blockchain, Metaverse and
+Web3, 2025.
+
+107, M. Lehmann, The New York Convention’s Borderline. The Blockchain Arbitration and Artificial
+Intelligence, in M. Piers & S. McCarthy, Transforming Arbitration: Exploring the Impact of AI, The
+Blockchain, Metaverse and Web3, Radboud University Press, 2025, pp. 72-90; T. W. Merrill, Legitimate
+Interpretation-Or Legitimate Adjudication?, Cornell L. Rev., vol. 105, 2019, p. 1395; M. Chevalier, From smart
+contract litigation to blockchain arbitration, a new decentralized approach leading towards the blockchain arbi-
+tral order, Journal of International Dispute Settlement, vol. 12, n. 4, 2021, pp. 558-84.
+
+108 B, E, Howell & P. H. Potgieter, Uncertainty and dispute resolution for blockchain and smart contract
+institutions. Journal of Institutional Economics, vol. 17, n. 4, 2021, pp. 545-59; R. C. Reuben, Democracy and
+dispute resolution: the problem of arbitration, Law and contemporary problems, vol. 67, n. 1/2, 2004, pp.
+279-320.
+
+109 N. Voser & A. Petti, The revised IBA guidelines on conflicts of interest in international arbitration, ASA
+Bulletin, vol. 33, n. 1, 2015; O. De Witt Wijnen, O. Lo, N. Voser & N. Rao, Background information on the
+IBA guidelines on conflicts of interest in international arbitration, Bus. L. Int’l, vol. 5, 2004, p. 433.
+
+20 Cayetana Santaolalla Montoya
+
+models, the selection is random and anonymous and the parties relinquish control over
+who decides, relying on the algorithmic mechanism. This may be positive in terms of elimi-
+nating conscious bias (no-party arbitration), but it also eliminates the possibility of exclud-
+ing someone manifestly unsuitable.
+
+Finally, the enforcement of the award differs in its temporality. A traditional award,
+once rendered, is not enforced until the parties voluntarily comply or a court recognizes
+and coercively enforces it. In blockchain models, enforcement is usually instantaneous for
+on-chain assets, because they are based on self-executing smart contracts.!19 This function-
+ality, on the one hand, ensures compliance and, on the other hand, could leave a party with
+no practical remedy if the award was wrong, unless it manages to reverse it judicially after-
+wards (which can be tricky if the asset has already irreversibly changed hands).
+
+In summary, the fundamental differences between traditional arbitration and blockchain
+arbitration can be summarized as: full digitization versus hybrid physical/digital procedure;
+incentivized voting versus reasoned legal deliberation; absence of written motivation versus
+reasoned awards; anonymity of arbitrators versus identified and selected arbitrators; and
+immediate self-executing enforcement versus later voluntary or judicial enforcement. These
+differences explain many of the tensions and challenges that this study presents. They also
+raise the conceptual question of whether blockchain arbitration is truly comparable to con-
+ventional arbitration or is a new creature. It seems clear that the lawmakers of the New
+York Convention did not even imagine such a reality when they defined (which they also
+did not) the concept of arbitration.!!!
+
+Vil. Challenges of Blockchain Arbitration
+
+The implementation of blockchain arbitration faces legal and technical challenges that
+must be overcome for it to be a robust alternative to traditional arbitration. Key challenges
+include those related to jurisdiction and venue, the implications of anonymity versus due
+process, and the tension between decentralization and centralization.
+
+1. Jurisdiction and determination of venue
+
+The problem of jurisdiction in decentralized arbitration is perhaps the most pressing.
+Traditionally, the principle of Rompetenz-kompetenz allows the arbitral tribunal to decide
+on its own jurisdiction, but there is always a State behind it (that of the seat) whose law
+processes any challenges to or support for the arbitration.!!2 In an arbitration without a
+clear geographical seat, a vacuum arises as to which authority can intervene if something
+goes wrong.
+
+The absence of a defined seat means that no national court automatically has supervisory
+jurisdiction. If a party alleges that the arbitration is invalid or that an arbitrator is biased,
+to whom does it appeal while the arbitration is ongoing? In a traditional arbitration with a
+seat, one can go to the seat courts for procedural matters (challenging an arbitrator,
+extending a time limit, obtaining preliminary measures, and so on).!!3 In a decentralized
+arbitration, that door is obviously not open. This carries the risk of a process detached
+
+110 R, Unsworth, Smart contract this! An assessment of the contractual landscape and the Herculean chal-
+lenges it currently presents for Self-executing contracts, Legal tech, smart contracts and blockchain, 2019, pp.
+17-61; B. Turner, The smarts of ‘smart contracts’: Risk management capabilities and applications of self-
+executing agreements, ANU Journal of Law and Technology, vol. 2, n. 1, 2021, pp. 89-117.
+
+111. M. Lehmann, ‘The New York Convention’s Borderline. The Blockchain Arbitration and Artificial
+Intelligence’, in M. Piers & S. McCarthy, Transforming Arbitration: Exploring the Impact of AI, The
+Blockchain, Metaverse and Web3, Radboud University Press, 2025, pp. 72-90.
+
+112) N, Nweze & F. O. Ukwueze, ‘The Effect of Arbitral Jurisdictional Decision on National Courts’,
+Contemp. Asia Arb. J., 16, 2023, p. 187.
+
+113. G, Carbone, ‘The interference of the court of the seat with international arbitration’, ]. Disp. Resol.,
+2012, p. 217.
+
+The Challenges of Blockchain Arbitration 21
+
+from any national law, which for some is the ideal of transnational private justice, but for
+others may amount to a legal ‘Far West’ where there are no external safeguards.
+
+A clear example is the taking of evidence: if a third party needs to be compelled to hand
+over documentation or a witness to testify, in a seated arbitration, judicial relief can be
+sought in the local jurisdiction. In a blockchain arbitration, such a remedy is uncertain
+without a seat. This can limit the effectiveness of the process in complex disputes that re-
+quire evidence that is not readily available.
+
+One solution proposed by some authors is the idea of a Lex Cryptographia, an autono-
+mous legal order on the blockchain governing these arbitrations with its own procedural
+rules and enforcement mechanisms.!!4 In theory, if the parties fully rely on the code, they
+could say that they accept the jurisdiction of the blockchain and renounce any State inter-
+vention. The code would be the law and its enforcement the guarantee. This, however,
+does not solve the problem of enforceability in the physical world or the interaction with
+third parties not subject to the contract.
+
+More pragmatically, it is suggested that legislators consider legal reforms to accommo-
+date arbitration without a seat. For example, it could be legislated that if an arbitration
+agreement does not fix a specific seat, the seat should be understood by default to be X
+(perhaps the domicile of the claimant, or a place agreed a posteriori, and so on).!!5
+Another idea is for countries to pass rules expressly recognizing decentralized awards as en-
+forceable, clarifying requirements. While such reforms are coming, smart contract drafters
+should be proactive: include clauses specifying a nominal seat and an applicable law even if
+the arbitration is enforced on the network.!!¢ Self-determination allows for much, and to
+the extent that the parties agree on these details, uncertainty is reduced.
+
+Ultimately, the jurisdictional challenge underlies all the others: without a legal anchor,
+there is a risk of stateless arbitrations whose awards are not recognized.!!7 In the short
+term, the practical recommendation is not to dispense with the seat altogether: even if it is
+a decentralized arbitration, contractually designate a seat (and perhaps a back-up arbitral
+institution) as a safety net. This does not betray decentralization but complements it to en-
+sure legal effectiveness.
+
+2. Anonymity versus due process
+
+Anonymity in blockchain arbitration is a double-edged sword.!18 On the one hand, pseu-
+donymous participation (both of jurors and even of parties, which could be just addresses
+of a digital wallet) protects the privacy and even the security of participants. In global con-
+texts, many users may prefer not to reveal their identity for fear of retaliation or discrimi-
+nation, which blockchain allows. Moreover, as noted, the anonymity of arbitrators avoids
+
+114 A, Wright y P. De Filippi, ‘Decentralized Blockchain Technology and the Rise of Lex Cryptographia’,
+2015, p. 4; A. M. Lépez Rodriguez, ‘Applicable law to smart contracts and lex cryptographia’, Cuadernos
+Derecho Transnacional, vol. 13, 2021, pp. 458-59; A. M. Lépez Rodriguez, ‘Lex Mercatoria’, Rettid, 2002, p.
+47; D.A. Wallach, ‘Bitcoin for Rockstars: How Cryptocurrency Can Revolutionize the Music Industry’,
+Medium, 2014; M. Lehmann, ‘Who owns Bitcoin? Private Law Facing the Blockchain’, EBI Working Papers
+Series, n. 42, 2019; A. L. Calvo Caravaca & J. Carrascosa Gonzalez, ‘Los contratos internacionales y el mito de
+la nueva lex mercatoria’, Cadernos da Escola de Diretto, (12), 2010; A. Stone Sweet, ‘The new Lex Mercatoria
+and transnational governance’, Journal of European Public Policy, 13(5), 2006, pp. 627-46; A. L. Calvo
+Caravaca & J. Carrascosa Gonzalez, J, ‘Lex mercatoria y arbitraje privado internacional’, Cuadernos de
+Derecho Transnacional, 12(1), 2020, pp. 66-85; N. D. C. G. Proto, Da Lex Mercatoria a Lex Cryptographia:
+andalise juridica da regulamentacao global do blockchain e os seus impactos no comércio internacional, 2020.
+
+11s A. S. Rau, ‘Arbitral jurisdiction and the dimensions of consent’, Arbitration International, 24(2), 2008,
+pp. 199-264.
+
+116 J, Allen & P. Hunn (Eds.), Smart legal contracts: Computable law in theory and practice, 2022, Oxford
+University Press.
+
+117, P, Ortolani, “The three challenges of stateless justice’, Journal of International Dispute Settlement, 7(3),
+2016, pp. 596-627.
+
+118 B, E. Howell & P. H. Potgieter, ‘Uncertainty and dispute resolution for blockchain and smart contract
+institutions’, Journal of Institutional Economics, vol. 17, n. 4, 2021, pp. 545-59.
+
+22 Cayetana Santaolalla Montoya
+
+external pressures and minimizes risks of direct collusion with parties.!!? On the other
+hand, traditional legal processes require the identification of key actors. An arbitrator’s im-
+partiality is guaranteed, in part, because we know who he or she is, what his or her back-
+ground is, and the parties can investigate possible conflicts of interest. If juries are
+anonymous, a party will never know if perhaps one of the arbitrators was an employee of
+the opposing party, or had an indirect financial interest in the matter, and so on. Kleros’
+system relies on randomness to mitigate this, but the possibility is not zero.
+
+From a due process point of view,!2° questions also arise: arbitration is a private proce-
+dure, but its standards of internal justice often mirror those of the public process. For ex-
+ample, even if there is no public hearing, a robust right of defence is expected: if the parties
+are anonymous, how to ensure that the notice to initiate arbitration actually reached the
+right person? With only one address on the blockchain, it is technically possible to send a
+notice. But if the holder of that address loses access to their wallet or simply does not check
+certain platforms, they could claim that they never knew about the proceedings.!2! In a
+normal arbitration, one has at least an email, a physical address, or a defined communica-
+tion channel with the party. In blockchain, that connection to the real world is limited.
+
+Also, the anonymity of the arbitrators means that the award lacks signature and personal
+authorship. This complicates any subsequent control: how to challenge an arbitrator for
+bias after an award if you do not know who was biased? How does one ensure that the
+arbitrators did not change during the case? In long arbitrations, continuity of the tribunal
+is often expected. In anonymous jury systems, it is conceivable that one juror will lose his
+or her key and another will take it. To address some of these problems, the platforms limit
+their scope to disputes that can be resolved almost as objective questions of fact, reducing
+the need for extensive legal arguments. For example, Kleros has been used to determine
+whether a social media profile is in breach of community rules, or whether a submitted
+work meets specific specifications. Both are issues where perhaps less need for an identity
+judge or in-depth legal reasoning is required. However, as this decentralized justice
+approaches more complex cases (think of a multi-million-dollar contract dispute), the lack
+of identity and motivation may be perceived as an insurmountable legitimacy deficit.
+
+Another aspect of due process is the opportunity to be heard. It must be ensured that
+both parties can present their position.!22 A smart contract can automate notifications
+when A initiates arbitration against B, that B’s address receives an event or message; but
+party B must have an accessible means of responding and uploading its evidence. If interfa-
+ces are too technical, a party may be rendered helpless by technological barriers to entry.
+Platforms should provide user-friendly interfaces and possibly assistance!?3 (even if only
+through tutorials) so that anyone can exercise their advocacy, without requiring advanced
+knowledge of the blockchain.
+
+Finally, the notion of publicity and scrutiny is absent in blockchain arbitration. In classi-
+cal arbitration, although private, awards are sometimes published (scrubbing confidential
+details) or at least scrutinized in enforcement proceedings by judges. In blockchain, the
+results are visible (because they are public on the blockchain), but without context. There
+is no supervisory body. This could lead to potential invisible abuses: what if a platform de-
+cided a case arbitrarily? No one outside the parties would know in detail. Systemic
+
+119 B, Koksal, ‘A Trade-off in Smart Contract Arbitration; Sacrificing Arbitrators’ Anonymity for
+Transparency?’, Fordham Intell. Prop. Media & Ent. L], vol. 35, 2024, p. 131.
+
+120 M.S. Kurkela & S. Turunen, Due process in international commercial arbitration. Oxtord University
+Press, 2010; L. J. Pittman, ‘Mandatory Arbitration: Due Process and Other Constitutional Concerns’, Cap. UL
+Rev., vol. 39, 2011, p. 853.
+
+121. M, Green & I. Miers, ‘Bolt: Anonymous payment channels for decentralized currencies’, In Proceedings
+of the 2017 ACM SIGSAC conference on computer and communications security, 2017, pp. 473-89.
+
+122 H, Rochman, ‘Due Process: Accuracy or Opportunity’, S. Cal. L. Rev., 65, 1991, p. 2705.
+
+123, R. Gorur & J. Dey, ‘Making the user friendly: The ontological politics of digital data platforms’, Critical
+Studies in Education, 62(1), 2021, pp. 67-81.
+
+The Challenges of Blockchain Arbitration 23
+
+accountability is a challenge. Perhaps one solution is to create external auditors to ran-
+domly review cases for correctness, or to integrate user feedback mechanisms to detect
+problems. !24
+
+In conclusion, anonymity brings equality and protection, but clashes with principles of
+transparency and due diligence inherent to arbitration. Finding the balance between both
+values will be crucial. An intermediate idea is controlled pseudonymization.!2° For exam-
+ple, there should be an internal register (kept by a neutral entity) that can reveal arbitrators’
+identities only in case of corruption investigations, keeping them hidden otherwise.
+This obviously reduces decentralized purity but could be acceptable in some future
+hybrid design.
+
+3. Centralization versus decentralization
+
+Blockchain arbitration is born under the banner of decentralization,!2© but, in practice,
+pure decentralization is difficult to achieve. Many systems require one or more developers
+or operators to implement the protocol and, at least initially, make certain design decisions.
+This introduces potential points of centralization.
+
+For example, in the case of Kleros, although the jury process is decentralized, there is a
+cooperative (Kleros Coop)!27 that leads the development of the code, can issue smart con-
+tract updates, and manages the direction of the project. If this entity were to maliciously al-
+ter the rules, it could affect ongoing cases. Similarly, in Aragon there is a Swiss association
+behind it. This begs the question: what governance exists over the protocols? Ideally, they
+are implemented as DAOs where token holders vote on changes, but the reality is often
+that the founding teams retain significant influence at least in the early stages.
+
+Another vector of centralization is governance or participation tokens.!28 If the distribu-
+tion of the native token is very unequal, a large holder could manipulate jury draws (having
+more options) and influence governance decisions. This is analogous to a 51 per cent attack
+on the blockchain.!29 If someone accumulates a majority of PNK tokens, they could theo-
+retically flood Kleros with their jurors and, while they cannot always predict the majority,
+they could change the dynamics in several cases. So far, these systems have not faced such
+attacks, perhaps because the cases have not been as lucrative to corrupt, but it is a latent
+possibility. True decentralization requires a broad base of participants without concentra-
+tion of power.
+
+Furthermore, decentralization depends on the integrity of the underlying blockchain. If
+Ethereum (for example) were to suffer a 51 per cent vulnerability or attack, all instances of
+Kleros could be compromised (award transactions could be reversed, and so on). This is an
+inherent risk in any decentralized application because it rides on the security of the base
+chain. Platforms that operate on smaller chains than Ethereum are at greater risk if those
+chains are not as secure.
+
+On the other hand, some centralized coordination may seem desirable to improve effi-
+ciency or trust. For example, Jur proposed to have professional arbitrators at its top layer,
+
+124 N. Shiddig, D. Budhijanto & M. Maulana, ‘Blockchain Arbitration in Confidentiality and Impartiality
+Principles: Lex Digitalis Arbitri: Lex Digitalis Arbitri?, Unram Law Review, vol. 8, n. 1, 2024.
+
+125 FE, M, Villanueva Picos, A modern approach to confidentiality in international commercial arbitration:
+transparency v secrecy, PhD, University of Essex, 2019.
+
+126 R, Greene, Self-sovereign identity and the decentralized, consent-based model, 2022.
+
+127 §, Cossar, T. Merk, J. Kamalova & P. de Filippi, Proof of humanity: ethnographic research of a DAO,
+PhD., European University Institute, 2024.
+
+128 J, Lianos, ‘Blockchain competition’, Ph. Hacker, I. Lianos, G. Dimitropoulos & S. Eich, Regulating
+Blockchain: Political and Legal Challenges, OUP, 2019.
+
+129 F, Teichmann, S. R. Boticiu & B. Sergi, ‘The evolution of ransomware attacks in light of recent cyber
+threats. How can geopolitical conflicts influence the cyber climate?’, International Cybersecurity Law Review,
+vol. 4, n. 3, 2023, pp. 259-80; S. Ramos & J. Ellul, ‘Blockchain for Artificial Intelligence (AI): enhancing com-
+pliance with the EU AI Act through distributed ledger technology. A cybersecurity perspective’, International
+Cybersecurity Law Review, vol. 5, n. 1, 2024, pp. 1-20.
+
+24 Cayetana Santaolalla Montoya
+
+introducing a select panel of experts, which inescapably leads to centralization.!3° Some
+might argue that an institution to oversee flagrant cases of injustice is appropriate. But as
+soon as a central or human supervisory body is envisaged, the purity of the system is com-
+promised, and the door is opened to subjective biases.
+
+The balance could lie in hybrid models of governance.!3! This would occur when the ba-
+sic rules are immutable in the code, for example, to determine how juries are selected, but
+there are adjustable parameterizations by community vote or to determine the number of
+jurors per case or the amounts of tokens that have to be put in escrow. In this way, the user
+community maintains decentralized control over developments. Open source and full
+transparency of the protocol!?2 is also advocated, so that any attempt at manipulation
+would be detected by the technical community because it would be auditable and immedi-
+ately noticed by being indelibly on the blockchain. One challenge is that extreme decentral-
+ization may scare away business or institutional users. Many businesses will want to know
+who is in charge before relying on a dispute resolution system.!33 Therefore, projects like
+Jur aim for a middle ground, offering some recognizable structure. This can translate into
+faster adoption, but at the cost of sacrificing part of the original idea.
+
+In short, blockchain arbitration must navigate between being decentralized enough to
+deliver on its promise of neutrality and resistance to censorship, but not so uncontrolled
+that it leads to chaos or lack of trust. Each platform tests a different point on that spec-
+trum. The important thing will be to ensure that any necessary core elements are bounded
+by rules and subject to community oversight, to avoid abuse.
+
+Vill. Future trends and reform recommendations
+
+Blockchain-based arbitration is at an embryonic but dynamic stage, and all indications are
+that its presence will grow as global commerce and interactions become even more digi-
+tised. The proliferation of the metaverse,!34 non-fungible token (NFT) economies, and
+decentralized finance (DeFi) suggests that there will be more and more transactions and le-
+gal relationships native to the decentralized digital environment, for which traditional liti-
+gation or arbitration formulas may be slow, costly, or inapplicable. In these new scenarios,
+blockchain arbitration could become a natural dispute resolution tool.
+
+Hybrid models of dispute resolution are likely to grow. For example, in metaverse or on-
+line video game platforms, game-like systems could be implemented for minor disputes (re-
+solved quickly with voting mechanisms among users or virtual arbitrators), but with the
+option to appeal to more formal blockchain arbitration, and even from there to traditional
+arbitration administered by a recognized institution if the issue is large. This ladder of
+options provides users with an expeditious solution to most disputes, without forgoing
+more formal instances when it really matters. The decentralized spirit fits well with online
+communities that value self-management. At the same time, having the final say of a repu-
+table human arbiter in final instances could provide peace of mind.
+
+130 Y, Aouidef, F. Ast, and B. Deffains, ‘Decentralized justice: A comparative analysis of blockchain online
+dispute resolution projects’, Frontiers in Blockchain 4, 2021, p. 564551.
+
+131. T, K. Alhasan, ‘Integrating AI Into Arbitration: Balancing Efficiency With Fairness and Legal
+Compliance’, Conflict Resolution Quarterly, 2025.
+
+132 H, Hellani, L. Sliman, A. E. Samhat & E. Exposito, ‘On blockchain integration with supply chain:
+Overview on data transparency’, Logistics, vol. 5, n. 3, 2021, p. 46; C. Salger, ‘Decentralized dispute resolution:
+using blockchain technology and smart contracts in arbitration’, Pepp. Disp. Resol. L], 2024, vol. 24, p. 65.
+
+133, L, Singer, Settling disputes: Conflict resolution in business, families, and the legal system.
+Routledge, 2018.
+
+134 A, Lopez-Tarruella & T. rodriguez de las heras ballell, ‘A European Regulatory Framework for the
+Metaverse Metaverse’, UA Chair Research Paper# 1. 2024, pp. 1-62; T. R. Gadekallu, T. Huynh-The, W.
+Wang, G. Yenduri, P. Ranaweera, Q. V. Pham ... & M. Liyanage, ‘Blockchain for the metaverse: A review’,
+2022 arXw preprint arX1v:2203.09738.
+
+The Challenges of Blockchain Arbitration 25
+
+Far from positioning themselves as antagonists, alliances are likely to be created between
+blockchain platforms and traditional arbitration centres. Institutions such as the
+International Chamber of Commerce, the London Court of International Arbitration, and
+the American Arbitration Association could offer arbitration services on the blockchain,
+where they administer the case but use blockchain technology for certain functions: decen-
+tralized selection of arbitrators, handling of digital evidence, or automatic enforcement of
+awards in smart contracts. This would bring credibility and expertise to the institutions,
+while modernizing their processes. There are already proposals along these lines—for ex-
+ample, the idea of arbitral awards issued as NFTs digitally signed by arbitrators that, when
+entered on the blockchain, would automatically trigger agreed transfers. Such innovations
+would bridge the gap between off-chain and on-chain arbitration, taking advantage
+of both.
+
+So far, the legal adaptation of blockchain arbitration has been based on generous inter-
+pretations of existing rules. But if blockchain arbitration proliferates, it would be desirable
+to develop specific rules. One option is to update the New York Convention or create a
+supplementary protocol, known by authors as New York 2.0,!35 addressing non-
+traditional awards.!3¢ For example, it could be defined what conditions a blockchain-
+based award must fulfil in order to be recognizable (accessible on a digital register, proper
+identification of the arbitral authority even if pseudonymous, and so on). Similarly, mini-
+mum due process guarantees applicable to these arbitrations could be outlined, so that
+States could grant exequatur to their awards with confidence that they do not violate ba-
+sic rights.!37
+
+At the national level, legislators could introduce provisions in arbitration laws recogniz-
+ing the validity of agreements and awards by decentralized electronic means. For example,
+some jurisdictions are already discussing amendments to their arbitration laws to allow for
+the possibility of non-human arbitrators or automated processes, always under final hu-
+man supervision. The UK, with the Digital Disputes Rules (2021),!38 takes a step in that di-
+rection under English law. Hong Kong, in its arbitration reform for crypto assets, also
+shows openness to innovate.!39 These initiatives could serve as a model.
+
+In the meantime, in the absence of immediate comprehensive reforms, there are contrac-
+tual solutions that parties and system designers can adopt to circumvent current problems.
+These include expressly establishing clear arbitration clauses in smart contracts, defining
+the arbitral seat, the applicable law, and the competent jurisdiction for support or chal-
+lenge, even if the process is on the network. This gives certainty to both the parties and an
+eventual judge as to which framework to apply. Another possibility is the use of hybrid
+
+135° M. Lehmann, ‘The New York Convention’s Borderline. The Blockchain Arbitration and Artificial
+Intelligence’, in M. Piers & S, McCarthy, Transforming Arbitration: Exploring the Impact of AI, The
+Blockchain, Metaverse and Web3, Radboud University Press, 2025, pp. 72-90.
+
+136 ~F, Ghaeminasab, ‘Challenges of International Arbitral Awards’, CIFILE Journal of International Law,
+vol. 5, n. 10, 2024, pp. 65-85; R. Wolff, ‘E-Arbitration agreements and E-Awards—Arbitration agreements con-
+cluded in an electronic environment and digital arbitral awards’, Arbitration in the Digital Age: The Brave New
+World of Arbitration, Cambridge University Press, 2017; M. Lehmann, ‘The New York Convention’s
+Borderline, The Blockchain Arbitration and Artificial Intelligence’, in M. Piers & S. McCarthy, Transforming
+Arbitration: Exploring the Impact of AI, The Blockchain, Metaverse and Web3, Radboud University Press,
+2025, pp. 72-90.
+
+137 A, Sanyal, ‘Can The New York Convention Stand the Test of Technology Posed by Metaverse Awards?’,
+Kluwer Arbitration Blog, 2022; P, Wilinski, ‘Should the Miami Draft Be Given a Second Chance? The New
+York Convention 2.0’, Spain Arbitration Review, 34,2019, pp. 55-75.
+
+138 FE, P, Rusakova & E. E. Frolova, ‘Digital disputes in the new legal reality’, RUDN Journal of Law, vol.
+26, n. 3, 2022, pp. 695-704; M. Giacalone & S. Salehi, ‘Small claims and the pursuit of (digital) justice: a tiered
+online dispute resolution perspective’, Revista Italo-espanola de Derecho procesal, n. 1, 2022, pp. 181-213.
+
+139 Hong Kong aims to become an international hub for cryptocurrencies and blockchain. As of June 2023,
+it has a New Exchanges Licensing Regime; N. P. K. Lo & T. H. Y. Lau, ‘The JPEX scandal: a test case for Hong
+Kong’s new cryptocurrency regulatory regime or is it still the wild west?’, Frontiers in Blockchain, vol. 7, 2025,
+p. 1492739; J. W. Seok, ‘Standardizing a Global Regulatory Framework: Lessons Learned from a Comparative
+Study of the US, the EU, and South Korea’s Regulation of Crypto Assets’, Bus. & Fin. L. Rev., vol. 7, 2024, p. 1.
+
+ree)
+Mh
+<
+3
+S
+a
+3
+
+NE tbat!
+aoe ah ra
+WAS ne
+
+rts (tutes
+Pedy athe
+
+IOVS AT
+AAG /
+
+” [4
+GELS COLE
+
+hep FE.
+26 Cayetana Santaolalla Montoya
+
+arbitration platforms, combining blockchain technology with traditional legal structures to
+facilitate enforcement: set up tiered dispute resolution arrangements, with blockchain arbi-
+tration as a mandatory pre-arbitration phase, but with the possibility of going to classic in-
+stitutional arbitration if on-chain enforcement fails or if nullity is alleged. In this way, the
+parties commit to fast-tracking first, but do not entirely renounce traditional arbitration.
+And, finally, given that some jurisdictions may be more inclined to recognise innovations,
+the parties could agree that any related court action (annulment of the award) be brought
+in a country that has already shown openness to digital evidence or smart contracts.
+
+Another future trend will be to address the interaction between blockchain evidence and
+conventional court or arbitration proceedings. The doctrine points out that blockchain im-
+plementation in judicial processing could be used for routine tasks (filing records, fee pay-
+ments, and so on), but emphasizes that the final resolution of disputes will always require
+human review.!4° In line with this, even if blockchain arbitration automates a lot, it will
+probably maintain the need for a human (arbitrator or judge) to be able to verify at the end
+that everything was correct. Regarding evidence, at present, records on the blockchain are
+not considered per se as reliable public documents in many countries (Spain, for example),
+which generates legal uncertainty about their probative value.'!*!
+
+It will be important for procedural laws to update definitions to recognize, for example,
+that a blockchain transaction certified by experts is equivalent to a document with a date
+certain. Some authors!42 advocate accepting blockchain information as valid evidence, pro-
+vided it is accompanied by computer expert reports that corroborate its authenticity and
+integrity. This is relevant for arbitrations on the blockchain, as their awards and proceed-
+ings are precisely records on a blockchain, and such records will need to be accepted as
+proof of the proceedings if they come before a court.
+
+In short, although blockchain arbitration will not displace traditional arbitration in the
+short term, its potential as a complementary method for digital disputes is undeniable.
+Regulatory and jurisprudential developments will play a key role in its consolidation. With
+an adequate legal framework and judicial decisions that gradually recognize these awards
+(establishing trustworthy precedents), blockchain arbitration can go from being an experi-
+mental curiosity to a valuable and legitimate tool in the arsenal for resolving cross-border
+disputes in the global digital economy.
+
+IX. Conclusions
+
+Blockchain arbitration represents one of the most innovative manifestations of how block-
+chain technology can transform traditional legal fields such as dispute resolution. It can be
+seen that autonomy of will finds its maximum expression in the blockchain, allowing par-
+ties to design self-executing and global mechanisms to settle their disputes without direct
+state intermediation. This progress, however, comes with challenges that cannot be ig-
+nored: the lack of territoriality and a clear seat, the anonymity of arbitrators and parties,
+the absence of deliberation and motivation in decisions, and the need to bring these proce-
+dures into line with internationally recognized minimum standards of procedural justice.
+At present, an award rendered exclusively through a decentralized Kleros-type protocol
+does not enjoy the same legal force as a traditional arbitral award under the New York
+Convention. As long as the Convention is not reformed or interpreted evolutionarily in the
+courts, such sui generis awards will lack the guarantees of universal recognition and
+
+140 J, Villar Fuentes, ‘Proceso Civil y los Smart Contracts en La cadena de bloques’, Revista de la Asociacion
+de profesores de Derecho Procesal, n. 7, 2023.
+
+141 L, Pérez Campillo, ‘Implementation of blockchain in the public justice system and ADR’, IDP, Internet,
+Law and Policy Journal, n. 42, 2025.
+
+142, A, Martin Meneses, ‘La cadena de bloques e implicaciones procesales en materia probatoria’, Ius Et
+Scientia, vol. 9, n. 2, 2023, pp. 136-56; L. Pérez Campillo, ‘Implementacién de la cadena de bloques en el sis-
+tema judicial ptiblico y en los ADR’, IDP. Internet, Law and Policy Journal, n. 42, 2025.
+
+The Challenges of Blockchain Arbitration 27
+
+enforcement. In other words, a decision by Kleros or a hypothetical robot-arbitrator is
+binding primarily because of the voluntary agreement of the parties and automatic techni-
+cal enforcement, but it could hardly be coercively enforced against the will of a party, un-
+less it is somehow integrated into a traditional human-supervised arbitral process. This
+reality establishes a practical limit. However efficient the technology may be, global legal
+recognition is still in the hands of regulatory frameworks designed for classic arbitration.
+
+This does not mean that technology has no place; on the contrary, the use of these tools
+to modernize and streamline arbitration should be encouraged, provided that the human el-
+ement retains ultimate control and final discernment in favour of substantive justice. Purely
+decentralized or fully Al-driven models, as things stand, are incompatible with the New
+York Convention in its current form, and thus their results do not enjoy the privileges of
+international recognition that the Convention grants. This is not a verdict of permanent
+non-viability but, rather, a wake-up call. The international legal ecosystem is not yet
+adapted to give public faith to decisions made without a face or signature.
+
+If the international community really wants to accommodate these new modes of dispute
+settlement, a deliberate normative evolution will be necessary. States might consider, in the
+future, reforming the New York Convention or adopting a new treaty specifically regulat-
+ing non-traditional awards, provided that certain basic standards of fairness are guaranteed
+(identifying the deciding authority in some way, ensuring notice and defence, and so on).
+Also at the domestic level, arbitration and civil procedure laws will need to be updated to
+recognize the validity of decentralized electronic agreements and awards, as well as the evi-
+dentiary force of blockchain records.
+
+While such changes are coming, there are immediate steps that can be taken. Agreeing
+on an express legal venue for blockchain arbitrations in smart contracts is one of them, as
+it anchors the procedure to a known legal system and gives certainty to the parties and to
+the courts that will eventually review or recognize the award. Another is to combine tech-
+nological power with institutional support (hybrid arbitration), so that decentralized plat-
+forms rely on traditional arbitrators or institutions to formalize their awards. Also, the
+development of best practices in platforms, reasonable periods for pleadings, and, option-
+ally, the issuance of an explanatory report of the case along with the outcome will help en-
+sure that, when it comes to a judge’s scrutiny, the essence of due process is respected.
+
+Ultimately, blockchain arbitration is not a fad but a natural adaptation to the globalized
+digital economy. It will not displace conventional arbitration in the short term, especially
+in high-value or highly complex disputes where parties will continue to rely on identifiable
+experts and the possibility of full interactivity. But in the medium to long-term horizon,
+with the emergence of generations accustomed to decentralization and with a progressively
+more receptive legal framework, it is plausible that blockchain will establish itself as a valu-
+able complementary tool. In a world where million-dollar transactions occur in seconds
+through smart contracts and where entire contractual relationships reside in cyberspace,
+having a similarly agile, global, and codified dispute resolution mechanism could bring
+enormous efficiencies. The key will be to integrate technological innovation with legal safe-
+guards. Legal immobility should not hold back innovation, nor should technological fasci-
+nation sacrifice the principles of justice. Finding that meeting point will allow the
+autonomy of will, exalted by Dante Alighieri as a divine gift, to be exercised in the digital
+era with full guarantees, thus ensuring that the inevitable evolution of arbitration towards
+blockchain is a virtuous and beneficial evolution for global society.
+
+© The Author(s) (2025). Published by Oxford University Press on behalf of Untprorr. All rights reserved.
+
+For commercial re-use, please contact reprints@oup.com for reprints and translation rights for reprints. All other
+permissions can be obtained through our RightsLink service via the Permissions link on the article page on our site—for
+further information please contact journals.permissions@oup.com.
+
+Uniform Law Review, 2025, 00, 1-27
+
+https://doi.org/10.1093/ulr/unaf035
+
+Article
+

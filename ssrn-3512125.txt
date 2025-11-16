@@ -1,0 +1,822 @@
+Diplom-Jurist (Univ.) Mathias Fromberger
+Lars Haffke, M.Sc., LL.M.
+
+Munich | December 31, 2019
+
+Table of Contents
+
+EXECUTIVE SUIMIMAL).........ccccceececsseeccceeeeesseeeeseaeeesaaceeesseesaaeeetaueeeseeeeessneessaes 3
+Fa \V/(=18 000 (0) (00 \\ eee ee 4
+Il. Descriptive ANalySIS..........:ccccccssceeseceeeeceseseeseseeseeeeseeeeeaeeeeeeeeeaeeeeeeenseeeneess 8
+Ill. Performance AnalySIS..........cccccccsecesseceseseeseseeneeeeseeeseeeeseeeseeeseeeeseeeenes 14
+IV. CONCIUSION. ........cceceeeeeeeeeeeeeeeeeaeeeeeeeaaeeeeneaeeeeeeeaeeeesaaaeeeesaaaeeessaaeesssaaaees 22
+ANU) 90) 6; ee eee 24
+
+2 | Table of Contents ICO Market Report 2018/2019
+Executive Summary
+
+In this market report, we analyze 2430 ICOs which took place in 2018. In particular, we focus
+on how token prices performed after the tokens were listed at a crypto exchange between
+2018 and mid 2019.
+
+Amongst others, we found that:
+
+e The USA, Singapore and the British Virgin Islands were central hubs for ICOs in 2018.
+
+e |n2018, more than 14 Billion USD were collected via ICOs
+(Largest ICO: $ 1.700.000.000, Telegram Open Network, British Virgin Islands).
+
+e More than 90% of 2018's ICOs were based upon the Ethereum Blockchain.
+
+e The collapse of the total market capitalization of all crypto assets in April 2018 had a
+significant influence on the ICO market.
+
+e Most of the tokens that were issued in 2018’s ICOs were not traded on secondary
+markets (any more).
+
+e 30 days after their ICO, 23,64% of tokens traded on a crypto exchange were traded
+above their initial |CO price (= profit zone).
+
+e 180 days after their ICO, 7,57% of tokens traded on a crypto exchange were in the profit
+zone.
+
+e By July 2019, 92,46% of tokens are in the red (compared to their ICO price) and only
+7,54% were in the profit zone; more than 70% of tokens have lost substantially all their
+value.
+
+3 | Executive Summary ICO Market Report 2018/2019
+eke eM ay ~~
+
+|. Methodology
+
+Approach and Research Question
+
+General Methodology of the Report
+
+We analyzed 2430 Initial Coin Offerings (ICOs) and their performance
+on secondary markets. All ICOs took place in 2018. The following
+report seeks to illustrate the |CO-market in 2018 and its develooments
+until mid 2019. We are aware that the list of analyzed ICOs is not
+complete. No claim for completeness is made. However, for the
+remaining ICOs of 2018 no reliable data sources were available that
+would have provided the basis for an analysis.
+
+The data for the report stems from the following sources:
+
+2430 ICOs
+analyzed
+
+- btc-echo.de icomarks.com
+- bitgur.com icorating.com
+- bitscreener.com icosbull.com
+
+- coincodex.com
+
+- coingecko.com
+
+- coinlib.com
+
+- coinmarketcap.com
+- coinmarketplus.com
+- coinpaprika.com
+
+- coinschedule.com
+
+- cryptocompare.com
+- icobench.com
+
+icowatchlist.com
+kexcoin.com
+kryptowaehrungen-
+kurse.de
+
+neironix.io
+tokens24.com
+trackico.io
+worldindex.com
+
+lf applicable, websites of
+
+- icodrops.com relevant firms and/or
+- icoholder.com tokens
+- If applicable, the ICO’s
+whitepaper
+
+General information regarding the ICO was taken from ICOBench.
+CoinMarketCap was used as the primary source to record chart data
+(prices) for the performance analysis. If no performenace data was
+available thereon, it was collected from the other sources with a
+consistent order of preference. Since a large number of tokens were
+only listed after a considerable time from the ICO (or even never) or
+have been delisted, missing data could not be avoided. The amount
+of missing data is indicated throughout the report.
+
+For a large number of ICOs we could not gather information regarding
+the volume of raised capital. Yet, that does not mean that all these
+ICOs did not reach the soft cap treshhold. Unfortunately, there is no
+method to research with reasonable effort to determine for which
+ICOs this is the case.
+
+5 | Methodology
+
+ICO Market Report 2018/2019
+Methodology to Measure Performance
+
+This report will analyze the performance of tokens issued in |COs during
+2018. In doing so, the methodology to measure the price
+performance has remained unchanged since our first report’ in 2017.
+
+The analysis takes the perspective of an investor that bought the tokens
+on the primary market — that means, directly from the issuer. For these
+early stage investors it is crucial whether the token price develops
+well on the secondary markets. Therefore, our performance analysis
+compares the ICO issue price of a token with the price development
+on the secondary market.
+
+That means unlike other reports’, we do not consider the token price
+at the first day of trading on a crypto exchange as the reference point
+for the performance analysis. Rather, we refer to the point in time when
+the token was issued (the ICO date) and the respective issue price on
+that day as the relevant reference point. This approach is necessary to
+assess whether ICOs will establish themselves as a method to raise
+capital.
+
+However, a token might not be listed on a crypto exchange right after
+its ICO. It may take weeks and months until it is listed (as there is no
+official proceeding or anything of that kind that leads to a “listing”) —
+or a token might not be listed at all. Likewise, a token that had been
+listed at one point may have been delisted at a later point in time.
+Without wishing to anticipate, it should be noted that this was the case
+for the vast majority of ICOs in 2018.
+
+Unlike other reports’, we do not consider the cases of |COs where no
+data could be recorded as having lost all their value: The tokens might
+be listed at a later point in time — or might be traded without crypto
+exchanges. Even if it is likely that their value is substantially lower than
+the ICO token price, this cannot be proven without any data. However,
+these cases must be kept in mind when interpreting the results of the
+remaining ICOs.
+
+For the same reasons, a token might not be listed 30 days after its ICO,
+might be listed 180 days after its ICO — or is already delisted by July
+2019. This explains why the following analyses differ with regards to
+the analyzed population of ICOs.
+
+‘See Haffke/Fromberger, ICO Report 2017, available on https://ssrn.com/abstract=330927 1.
+
+“EY, Initial Coin Offerings (ICOs) — The Class of 2017 — one year later (October 19, 2018), available on
+https://perma.cc/C9QC-93GN (last visited December 29, 2019).
+
+°EY, Initial Coin Offerings (ICOs) — The Class of 2017 — one year later (October 19, 2018), available on
+https://perma.cc/C9QC-93GN (last visited December 29, 2019).
+
+6 | Methodology ICO Market Report 2018/2019
+Research Question
+
+The idea for conducting a performance analysis was first implemented
+in 2017. Back then, we analyzed the ICOs that took place in 2017 (450
+in number) and published the ICO Market Report 2017.*
+
+The performance analysis in this report is meant to continue this series
+of research. Just like the ICO Report 2017, this paper is diveded into two
+sections. The first section aims to provide an overview over the ICO
+market in 2018. Therefore, various descriptive analyses will be provided.
+Inter alia, the number and volume of ICOs are examined by country, by
+date and by the Blockchain the ICO was based upon. In the second
+section, we analyze the prices for all tokens issued in 2018 30 days
+after their ICO, 180 days after their ICO and as of July 1, 2019. This
+makes it possible to check the performance of tokens on secondary
+markets.
+
+“See Haffke/Fromberger, ICO Report 2017, available on https://ssrn.com/abstract=3309271.
+
+Overview: ICO
+Market in 2018
+
+Price
+Performance
+on secondary
+markets
+
+7 | Methodology ICO Market Report 2018/2019
+Number of ICOs per Volume
+
+400
+366
+350
+300
+250
+”
+O
+2 200
+° 167
+=
+Ss 150
+°
+£ 112
+<
+100 2 76
+89 45 49
+50 33 36 36
+itse cae
+ww LY LN SK KK MH HN LN LY .
+KP SP Zo a CF ph gh oh sh oh
+CY VK SC KT LY LF PP S74
+Volume of ICOs (in USD)
+Descriptive Statistics es
+e Total number of ICOs in 2018: 2430
+e Number of |COs for which no volume could be collected: 1.318 Volume of ICOs
+¢ Total volume of ICOs (for which data was available): $ 14.087.602.199,92 in 2018:
+e Average volume per ICO: $ 12.668.707,01
+e
+
+Largest ICO analyzed: $ 1.700.000.000,00 one
+(Telegram Open Network, British Virgin Islands) > 14 Billion USD
+e Smallest ICO analyzed: $ 1.793,00 (Xent Chain, Russia)
+
+Comparison with 201 7°
+
+Total number of ICOs: + 440%
+e Total volume of ICOs: + 114%
+e Average volume per ICO: - 60%
+
+“See Haffke/Fromberger, ICO Report 2017, p. 8, available on https://ssrn.com/abstract=330927 1.
+
+9 | Descriptive Analysis ICO Market Report 2018/2019
+Top 10 Countries...
+
+...by Number of ICOs
+
+United States [i 2S |
+Singapore i 273
+United Kingdom [rr 223
+Estonia De 135
+Switzerland SP 1238
+Russia i 123
+Hong Kong TS 83
+Germany 3 59
+Cayman Islands 3 56
+Canada SN «52
+
+0 50 100 150 200 250 300
+
+Number of ICOs per Country
+Limitation
+Number of |COs for which no data could be collected: 31
+
+...by Total Volume of ICOs
+
+British Virgin|slands PTT 7s § 2330,05 Mio*
+Singapore i § 1643,61 Mic
+United States I $ 1409.9 Mio
+United Kingdom [NS § 1115.4 Mio
+Switzerland I § 993,56 Mio
+Cayman Islands i $ 961,11 Mio
+Estonia EN § 636,22 Mio
+Hong Kong 9 $ 469,69 Mio
+Gibraltar EN $ 311,04 Mio
+Lithuania ME $ 258,81 Mio
+
+$ 0 Mio $ 500 Mio $ 1000 Mio $ 1500 Mio $ 2000 Mio $ 2500 Mio
+
+Total Volume of ICOs per Country
+
+Limitation
+Number of |COs for which no data could be collected regarding either volume or country: 1.326
+
+*Note: This figure also includes the largest analyzed ICO ($ 1.700.000.000, Telegram), see page 9.
+
+10 | Descriptive Analysis ICO Market Report 2018/2019
+Top 10 Countries...
+
+...by Average Volume of ICOs
+
+British Virgin Islands
+
+$ 105,9 Mio (22)*
+Malaysid TT 3 39,8 Mio (4)
+Slovakia EE $ 37,4 Mio (1)
+Cayman lsilandSs Ns $30, Mio (32)
+New Zealand NE $ 23,7 Mio (4)
+Lithuania SN $ 23,5 Mio (11)
+Bahamas — $ 22,2 Mio (2)
+Afghanistan 9 $ 21 Mio (1)
+Colombia EN $20 Mio (1)
+Romania SN $ 18,2 Mio (7)
+$ OMio $ 20 Mio $ 40 Mio $ 60 Mio $ 80 Mio $100Mio $120Mio
+Average Volume of ICOs per Country
+
+(in brackets: Number of ICOs for which a Volume was available)
+
+Limitation
+Number of |COs for which no data could be collected regarding either volume or country: 1.326
+
+*Note: This figure also includes the largest analyzed ICO ($ 1.700.000.000, Telegram), see page 9.
+
+11 | Descriptive Analysis ICO Market Report 2018/2019
+Number and Volume of ICOs from 2017-2018
+
+300
+250
+200
+150
+100
+
+50
+
+Jan FebMarApr Mai Jun Jul Aug Sep Okt NovDez Jan FebMarApr Mai Jun Jul Aug Sep Okt NovDez
+17 17 17 17 17 17 17 17 17 17 17 17 18 18 18 18 18 18 18 18 18 18 18 18
+
+MEE Number of ICOs per Month ——=Volume of |COs per Month
+
+Descriptive Statistics
+
+All in all, the number of |COs per month increased during 2017. The
+volume of ICOs per month rose as well. Yet, the development was not
+strictly in sync. The peak in volume and number of |COs was reached
+in December 2017. Shortly after, in January 2018, the total market
+capitalization of all cryptocurrencies reached its all-time high.
+
+After this climax, the total market capitalization dropped in January
+2018 and the volume of ICOs per month fell, as well. In contrast, the
+number of ICOs grew. An explanation might be that issuers plan their
+ICOs quite a time before the token sale officially starts. Especially, the
+date of the ICO is set months before. So ICOs cannot be postponed
+only because the current market climate is not investment-friendly.
+In February and March 2018 numbers of ICOs and the volume of ICOs
+rose again and reached a new all-time high in March. When in April
+2018 the total market capitalization of all crypto assets collapsed, this
+was not without impact on the ICO market. The amount of money
+collected via ICOs dropped sharply to the level of November 2017.
+The number of ICOs fell beneath the level of March 2018, as well.
+However, the decline was only marginal in this regard.
+By June, the figures regained ground — the number of ICOs and their
+volume rose paralelly. The number of ICOs per month even reached
+their all-time high in June. After that, figures fell constantly until
+October/November. In December, the number of ICOs per month
+rose sharply once again, whereas the amount of capital that could be
+collected almost consistently dropped.
+
+S 4000 Mio
+$ 3500 Mio
+$ 3000 Mio
+$ 2500 Mio
+$ 2000 Mio
+S 1500 Mio
+S 1000 Mio
+S 500 Mio
+
+S$ OMio
+
+Market collapse of
+April 2018 had
+significant influence
+on ICO market
+
+12 | Descriptive Analysis ICO Market Report 2018/2019
+Number and Volume of 2018’s ICOs by
+Blockchain
+
+Top 10 Blockchains by Total Times Employed
+
+Ethereum 2186
+Waves m 51
+Stellar # 24
+Scrypt 1 18
+NEO «8 16
+Bitcoin 1 12
+NEM 1 9
+EOS 18
+Separate Blockchain 1 7
+X11 15
+0 500 1000 1500 2000 2500
+
+Number of ICOs per Blockchain
+
+Limitation
+Number of |COs for which no data could be collected regarding the underlying Blockchain: 5
+
+Top 10 Blockchains by Raised Volume
+
+Ether UT) kk FS 130533 Mio
+Stellar BH $221,8 Mio
+NEO & $158 Mio
+SpectroCoin # $150,9 Mio
+NEM 1 $51 Mio
+QRC | $33 Mio
+Waves | $29,2 Mio
+QTUM | $27 Mio
+Neurochain | $25 Mio
+Separate Blockchain 1 $ 22,9 Mio
+
+$ OMio $ 5000 Mio $ 10000 Mio $ 15000 Mio
+Total Volume of ICOs per Blockchain
+
+Limitation
+Number of |COs for which no data could be collected regarding either volume or the
+underlying Blockchain: 1322
+
+Before they create and distribute tokens, issuers have to decide whether they develop their
+own Blockchain or whether they use an existing one for the ICO and the trade of the newly
+issued tokens. As the development of a new Blockchain environment from scratch is costly
+and difficult, most issuers decide to base their token upon an existing Blockchain. Among
+those, the Ethereum Blockchain was by far the most prominent one in 2018 — by both number
+and volume of ICOs. This is in line with the findings regarding |COs from 2017.°
+
+°See Haffke/Fromberger, ICO Report 2017, p. 12, available on https://ssrn.com/abstract=330927 1.
+
+13 | Descriptive Analysis ICO Market Report 2018/2019
+Ill. Performance Analysis
+
+How Do Tokens Perform Over Time?
+
+120
+
+Number of ICOs .
+Is Oo) CO OQ
+(@) Oo Oo Oo
+
+N
+[)
+
+Performance Analysis - 30 days
+
+Performance 30 Days after the ICO
+
+100
+
+i
+z=: mz io
+
+[-100%, (-80%; (-60%; (-40%; (-20%; (0%; (+20%; (+40%; (+60%;
+
+12
+9
+4 6 6
+
+-. ep Bea |
+(+80%: (+100%: (+200%: (+300%: >400%
+
+-80%] 0% Mio -20%] on +20%] +40%] +60%] +80%] +100%] +200%] +300%] +400%]
+Performance of Tokens in Relation to their ICO Price - 30 Days After the ICO
+
+Limitations & Number of |COs analyzed
+
+e Total number of |COs regarded for the performance analysis: 2399
+e Number of ICOs for which no price data could be collected 30 days after the ICO
+
+(percentage): 2124 (88,5%)
+e Total number of |COs analyzed (percentage): 275 (11,5%)
+
+23,64% of Tokens
+in Profit Zone
+
+15 | Performance Analysis
+
+ICO Market Report 2018/2019
+Performance Analysis - 180 days
+
+Performance 180 Days after the ICO
+
+500 -472
+450
+400
+350
+
+”
+
+9 300
+
+o
+
+5 250
+
+o
+
+2200
+
+=
+
+5 150
+
+z
+
+100 86
+
+50 31
+
+| 22 12 9 5 4 3 3 7 5 4 11
+[-100%, (-80%: (-60%: (-40%: (-20%: (0%: (+20%: (+40%: (+60%: (+80%: (+100%:(+200%: (+300%: >400%
+-80%] -60%] -40%] -20%] 0%]  +20%] +40%] +60%] +80%] +100%] +200%] +300%] +400%]
+
+Performance of Tokens in Relation to their ICO Price - 180 Days After the ICO
+
+Limitations & Number of ICOs analyzed
+
+e Total number of ICOs regarded for the performance analysis: 2399
+
+e Number of ICOs for which no price data could be collected 180 days after the ICO
+(percentage): 1725 (71,9%)
+
+e Total number of |COs analyzed (percentage): 674 (28,1%)
+
+7,5/% of Tokens
+in Profit Zone
+
+16 | Performance Analysis ICO Market Report 2018/2019
+450
+
+400
+350
+
+Number of ICOs
+— — NO NO
+on (oe) on (oe) on
+Oo Oo Oo Oo Oo
+
+oO
+
+Performance Analysis - July 2019
+
+Performance by July 1, 2019
+
+419
+
+61
+
+26 17
+
+4 3 4 7 3 0 8 1 4 13
+
+[-100%, (-80%: (-60%; (-40%: (-20%; (0%; (+20%; (+40%: (+60%; (+80%: (+100%; (+200%; (+300%; >400%
+-80%] 60%] -40%] -20%] 0%] +20%] +40%] +60%] +80%] +100%] +200%] +300%] +400%]
+
+Performance of Tokens in Relation to their ICO Price - as of July 1, 2019
+
+Limitations & Number of ICOs analyzed
+
+e Total Number of |COs regarded for the performance analysis: 2399
+
+e Number of ICOs for which no price data could be collected as of July 1, 2019
+(percentage): 1829 (76,2%)
+
+e Total number of |COs analyzed (percentage): 570 (23,8%)
+
+Pl Pl Pl
+92,46% of Tokens 10% ot Tokens have 7,04% of Tokens
+, lost substantially all , ,
+in the Red Their Value in Profit Zone
+Pl Pl Pl
+
+17 |Performance Analysis ICO Market Report 2018/2019
+Comparison of Performance in the Intervals
+
+Comparison of Performance in the Intervals
+80%
+
+10%
+60%
+50%
+40%
+30%
+20%
+
+10%
+
+Share of tokens within the respective
+category of performance
+
+O%
+
+L, Ll. i. i. =. = = =_ yo | = |
+NS
+
+> ~ ~ ~ N le ai ai ai i> ols ols ols S ole
+Sh sh sh SE SP OS SF
+olo - .” o\e* skh cr we we ole ole ole ole
+S ole ole ole is) \ x S 6) S ©
+S S S v xb x ne) g S S S
+® S X NG Ne Ne Ne x es Ri we
+
+Performance of Tokens in Relation to their ICO Price
+
+m30 days after ICO 180 days after ICO mJuly 1, 2019
+
+Descriptive Statistics
+
+The share of the most poorly performing ICOs is sharply increasing between 30 and 180 days
+and only increases slightly until July 2019. The number of outperforming |COs is relatively
+stable for all intervals. The group of outperforming ICOs (price gain >400%) is not the
+smallest group. Therefore, some ICOs have led to large investor returns.
+
+However, it has to be kept in mind that after 30 days, only every tenth token was listed. This
+number increased only to nearly 3 out of 10 by July 2019. This means that for more than 70%
+of the tokens, investors would not be able to capitalize on their returns by selling their tokens
+on exchanges. The only way to sell these tokens would be to conduct a private transaction.
+
+Sharp Drop in Token
+Performance 180
+Days after the ICO
+
+18 | Performance Analysis ICO Market Report 2018/2019
+Cumulative share of tokens
+below the respective performance
+
+Accumulated Statistics — Overview
+
+100%
+
+90%
+
+80%
+
+10%
+
+60%
+
+50%
+
+40%
+
+30%
+
+20%
+
+10%
+
+O%
+-100% O% 100% 200% 300% 400% 500% 600% 100% 800% 900%
+
+Performance of Tokens in Relation to their ICO Price
+
+m30 days after ICO 180 days after ICO mJuly 1, 2019
+
+Descriptive Statistics
+
+Examples on how to read the chart above:
+
+e 30 days after their |CO, 87 % of tokens had a market price of +100 % or less compared
+to their ICO price.
+
+e 180 days after the ICO, 97 % of tokens had a market price of +300 % or less compared
+to their ICO price.
+
+19| Performance Analysis ICO Market Report 2018/2019
+Cumulative share of tokens
+below the respective performance
+
+100%
+
+90%
+
+80%
+
+10%
+
+60%
+
+50%
+
+40%
+
+30%
+
+20%
+
+10%
+
+O%
+
+Accumulated Statistics — Zoom-In
+
+Loss Profit
+
+A
+Vv
+|
+
+Vv
+
+ial iieieieicieieted el \pheieieiohels ieieioiole
+
+a
+
+-100% -15% -50% -25% O% 25% 50% 15% 100%
+
+Performance of Tokens in Relation to their ICO Price
+
+m30 days after ICO 180 days after ICO mJuly 1, 2019
+
+Descriptive Statistics
+
+More than 75% of tokens traded are worth less than a quarter of their ICO Price.
+e 92% of tokens are traded below their ICO price.
+e No significant changes in prices between 180 days after the ICO and July 2019.
+
+20 | Performance Analysis ICO Market Report 2018/2019
+Summary Chart — Performance
+
+Based on their performance, all tokens were categorized into one of the categories listed
+below. The categorization is done as of 30 and 180 days after their ICO as well as of
+July 1, 2019. The following graph shows the share of tokens in each category at these three
+points in time.
+
+100%
+2%
+90%
+80%
+70%
+
+60%
+
+50%
+
+Sahre of ICOs
+
+40%
+
+30%
+
+20%
+
+10%
+
+0%
+30 days after the ICO 180 daysafter the |CO As of July 1, 2019
+m Cat.5: Largegain => 75%
+@ Cat. 4: Gain = between +25% and + 75%
+@ Cat. 3: Small loss/small gain = between -25%and +25%
+@ Cat. 2: Loss = between -75%and -25%
+
+@ Cat. 1: (Almost) total loss =< -75%
+
+21 | Performance Analysis ICO Market Report 2018/2019
+IV. Conclusion
+What We Expect (and Do) Next
+
+Conclusion
+
+The most significant finding of this year’s market report is that the vast
+majority of the tokens of the ICO class of 2018 have never been traded
+on secondary markets or have already been delisted. We found that
+the prices of token that are traded were extremely volatile. Investors
+who bought tokens in ICOs during 2018 had a chance of 23,64% that
+their investment was in the profit zone after 30 days. After 180 days
+and as of July 2019 - if their token was then traded on a crypto
+exchange — the chance was less than 8%.
+
+Although this perspective might deter potential investors, one shall
+keep in mind that there are |COs whose token prices are skyrocketing.
+An investment in such tokens can compensate the loss of several ICOs
+that are performing poorly.
+
+In our view the ICO market is not dead — despite some sobering figures
+from 2018. It is likely that the number of ICOs will decrease in the future.
+That means that the market gets rid of the those ICOs which are
+initiated by companies without a proper product or without a serious
+intention to develop a sustainable business. This could help the ICO
+market as a whole to become mature. International legislators might
+help the market on that way. The poor price performance of the ICO
+class of 2018 on the one hand and the considerable amount of money
+that was contributed to these ICOs on the other hand are an indicator
+that there is an information gap between initiators and investors of ICOs
+that should be closed.
+
+It will be interesting to scrutinize whether the anticipated development
+really takes place and, if so, what the influence on the performance of
+token prices will be. We will keep on analyzing ICOs and the
+development of the respective token prices also in 2020 and will publish
+the results in an ICO Market Report 2019.
+
+23 | Conclusion ICO Market Report 2018/2019
+Authors
+
+Mathias Fromberger, Dipl. Jur. (Univ.)
+mathias.fromberger@tum.de
+
+Lars Hafftke, M.Sc., LL.M.
+lars.haffke@tum.de
+
+Assistant Professorship of Corporate Governance
+and Capital Markets Law
+
+TUM School of Management
+
+Technical University of Munich
+
+Arcisstr. 21
+80333 Munich
+Germany
+
+We would like to thank our students
+Michael Gruber, Ruben Moller, Oliver Passler and Tobias Weber
+who helped us to collect and organize the data for the report.
+
+We also want to express our gratitude to our colleague
+Alexander Betz for his contribution to this report.
+
+Citation:
+Mathias Fromberger & Lars Haffke, |CO Market Report
+2018/2019, Dec. 31, 2019, available on SSRN.com.
+
+24 | Authors ICO Market Report 2018/2019

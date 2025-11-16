@@ -1,0 +1,1058 @@
+Blockchain and Smart Contracts and the Role of
+Arbitration
+
+. *
+Dirk WIEGANDT
+
+Blockchain technology is considered one of the most disruptive technologies of our times. At the
+same time, by means of smart contracts stored on a blockchain, all or parts of an agreement can be
+executed automatically upon certain triggering events. Some consider that with smart contracts
+becoming more and more complete and self-executing, we will enter into an era of dispute resolution
+without the involvement of a neutral third party (conciliator, mediator, arbitrator) or even an
+entirely dispute-free environment. By contrast, it is submitted that disputes are inevitable. The
+question is not whether disputes arise, but which means of dispute resolution are best suited to
+resolve disputes arising in the context of blockchains and smart contracts. While not the only
+mechanism, it is submitted that arbitration is particularly well-suited for many types of disputes
+and, if adapted to the specific expectations and needs of (enterprise) users of blockchains and smart
+contracts, may play a central role in a blockchain and smart contract environment.
+
+Keywords: blockchain technology, smart contracts, distributed ledger technology, decentralization,
+disintermediation, oracles, automation, artificial intelligence, cryptocurrencies, NFTs, Kleros, digital
+dispute resolution
+
+‘The power of technology to resolve disputes is exceeded by the power of technology to
+generate disputes’.!
+
+1 INTRODUCTION
+
+Blockchain technology is often heralded as one of the most disruptive technologies
+of our times. It is said that blockchain technology could be the most consequential
+development in information technology since the Internet,” that it is ‘[t]he tech-
+nology most likely to change the next decades of business.” Reaching far beyond
+the world of cryptocurrencies, blockchain technology is, inter alia, said to have the
+
+Senior Associate, HANEFELD. Email: wiegandt@hanefeld-legal.com.
+
+World Economic Forum, Bridging the Governance Gap: Dispute Resolution for Blockchain-Based
+Transactions, White Paper, 1 (Dec. 2020), www.weforum.org/whitepapers/bridging-the-govern
+ance-gap-dispute-resolution-for-blockchain-based-transactions (accessed 16 Aug. 2022) with reference
+to Ethan Katsh & Ora Rainovich-Einy, Digital Justice: Technology and the Internet of Disputes
+(Introduction) (Oxford University Press 2017), https://papers.ssrn.com/sol3/papers.cfim?abstract_id=
+3508311 (accessed 16 Aug. 2022).
+
+2 Kevin Werbach, Trust, But Verify: Why the Blockchain Needs the Law, 33 Berkeley Tech. LJ. 489 (2018).
+Don Tapscott & Alex Tapscott, The Impact of the Blockchain Goes Beyond Financial Services, Harv. Bus.
+Rev. (10 May 2016), https://hbr.org/2016/05/the-impact-of-the-blockchain-goes-beyond-financial-
+
+Wiegandt, Dirk. “Blockchain and Smart Contracts and the Role of Arbitration’. Journal of International
+Arbitration 39, no, 5 (2022): 671-690.
+© 2022 Kluwer Law International BV, The Netherlands
+672 JOURNAL OF INTERNATIONAL ARBITRATION
+
+potential to revolutionize international trade by making processes, which involve
+multiple actors, more efficient and helping to move towards paperless trade.* At
+the same time, by means of smart contracts, 1.e., agreements embedded in com-
+puter code that can be stored on a blockchain, all or parts of an agreement can be
+executed automatically upon certain triggering events.
+
+Some consider that with progress in blockchain technology and with smart
+contracts becoming more and more complete and self-executing, a new era of
+‘dispute resolution by contract without a neutral third party’ dawns, which will
+take the idea of ‘privatization of dispute resolution’ to its extreme by dispensing with
+the involvement of a neutral third party (conciliator, mediator, arbitrator).
+However, scepticism 1s warranted regarding such promise or even the promise of
+an entirely dispute-free environment. Disputes are in fact inevitable.® As blockchains
+and smart contracts become increasingly part of economic reality, the question is not
+whether disputes arise, but rather which means of dispute resolution are best suited for
+them. While not the only mechanism, it is submitted that arbitration is particularly
+well-suited for many types of disputes and, if adapted to the specific expectations and
+needs of (enterprise) users of blockchains and smart contracts, it may play a central
+role in a blockchain and smart contract environment.
+
+In this article, the basic functioning and fields of application of blockchains (2) and
+smart contracts (3) are first introduced, before turning to the issue of dispute resolution
+in a blockchain and smart contract environment (4). In doing so, a broad distinction is
+drawn between, on the one hand, disputes arising directly out of on-chain transactions
+(4.1) and, on the other hand, disputes arising off-chain but still related to smart contracts
+or blockchain technology (4.2). The article concludes with final thoughts (5).
+
+2 BLOCKCHAIN
+
+At its core, a blockchain 1s a decentralized database, maintained by a distributed
+network of computers.’ To create such a database, a blockchain makes use of
+
+services (accessed 16 Aug. 2022); see also Don Tapscott & Alex Tapscott, Blockchain Revolution: How the
+Technology Behind Bitcoin Is Changing Money, Business, and the World (Penguin 2016).
+
+* Emmanuelle Ganne, Can Blockchain Revolutionize International Trade? (WTO Publication 2018), see
+e.g., at ix: ‘If the projects that are under development succeed, Blockchain could well become the
+future of trade infrastructure and the biggest disruptor to the shipping industry and to international
+trade since the invention of the container’.
+
+° See Gerhard Wagner & Horst Eidenmiiller, Digital Dispute Resolution 43 (22 Jun. 2021), https://ssrn.
+com/abstract=3871612 (accessed 16 Aug. 2022).
+
+° See also Orna Rabinovich-Einy & Ethan Katsh, Blockchain and the Inevitability of Disputes: The Role for
+Online Dispute Resolution, 2 J. Disp. Resol. 47, 48 et seq. (2019); Werbach, supra n. 2, at 515; Amy J.
+Schmitz & Colin Rule, Online Dispute Resolution for Smart Contracts, 2 J. Disp. Resol. 103, 104 (2019);
+Martin Fries, Smart Contracts: Brauchen schlaue Vertrige noch Anwiéilte?, Anwbl, 86 (2018).
+
+7 Primavera De Filippi & Aaron Wright, Blockchain and the Law: The Rule of Code 13 (Harvard University
+Press 2018).
+BLOCKCHAIN AND SMART CONTRACT 673
+
+different technologies, including distributed ledger technologies, public-private
+key cryptography as well as consensus mechanisms.
+
+While such general description 1s helpful as a first step, it is challenging, at least
+for most arbitration lawyers, to fully grasp the details behind blockchain technol-
+ogy. And, indeed, one could spend much time exploring and discussing the
+blockchain technology’s finer points.” But a deep technical understanding of the
+blockchain technology is actually not required in order to comprehend how it
+essentially works, what its key characteristics are and in which fields it may be
+applied.” The present article therefore limits itself to explaining that blockchain is a
+form of so-called distributed ledger technology, to describing certain key char-
+acteristics, and outlining some of its fields of applications.
+
+2.1. A DISTRIBUTED LEDGER TECHNOLOGY (DLT)
+
+Blockchain 1s a form of distributed ledger technology (DLT). Distributed ledger tech-
+nologies are database systems that allow for synchronized verification and storage of data
+in a peer-to-peer network. There is no central data store and, in principle, no central
+administrator. Instead, the computers of the peer-to-peer network communicate with
+each other by verifying new incoming transactions based on consensus mechanisms,
+confirming them, cryptographically chaining them together in an immutable manner,
+and then storing them in a distributed and transparent way.'? Blockchain thus creates a
+shared, trusted ledger that every participant of the network can access and check at any
+time, but that no single participant controls.'!
+
+There is not one type of blockchain. There are different types that vary in
+terms of access and the degree of decentralization. First of all, depending on
+whether access to a blockchain is restricted, blockchains are commonly divided
+into permissionless blockchains, which are open to everyone with a computer
+(such as Bitcoin or Ethereum), and permissioned blockchains, for which access 1s
+restricted. Blockchains are also commonly classified into public and private
+
+* Paul Cohen & Sophie Nappert, ROBOTS REDUX: Blockchain, AR and Quantum Computing Explained
+to Lawyers, Their Impact on the Arbitral Process, and Why the Time to Act Is Now 2 (2019), www.
+researchgate.net/publication/335776761_ROBOTS_REDUX_Blockchain_AR_and_Quantum_
+Computing_Explained_to_Lawyers_Their_Impact_on_the_Arbitral_Process_and_Why_The_Time_
+To_Act_Is_Now (accessed 16 Aug. 2022).
+
+° Falco Kreis & Markus Kaulartz, Smart Contracts and Dispute Resolution — A Chance to Raise Efficiency?, 37
+
+ASA Bull. 336, 337 (2019); cf. also Michael Buchwald, Smart Contract Dispute Resolution: The
+
+Inescapable Flaws of Blockchain-Based Arbitration, 168 U. Pa. L. Rev. 1369, 1374 et seq. (2020).
+
+For an introduction to the blockchain technology, see Federal Network Agency (Bundesnetzagentur),
+
+Die Blockchain- Technologie — Grundlagen, Potenziale und Herausforderungen (Jul. 2021), www.bundesnet
+
+zagentur.de/SharedDocs/Downloads/DE/Allgemeines/Bundesnetzagentur/Publikationen/Berichte/
+
+2019/DiskussionspapierBlockchain.pdf?__blob=publicationFile&v=1 (accessed 16 Aug. 2022). For a
+
+further explanation of the blockchain technology, see De Filippi & Wright, supra n. 7.
+
+Ganne, supra n. 4, at 1.
+674 JOURNAL OF INTERNATIONAL ARBITRATION
+
+blockchains, a distinction relating to the issue of who manages the platform (no
+specific entity for a public blockchain, or a single entity in case of a fully private
+blockchain). In addition, there are hybrid forms, such as blockchains governed by a
+consortium. The classification into public and private as well as permissionless and
+permissioned is often conflated. Public blockchains are generally associated with
+permissionless blockchains and private/consortium blockchains with permissioned
+blockchains. But some public blockchains are permissioned.'* While the most
+widely used and best known blockchains are public and permissionless (such as
+Bitcoin or Ethereum), enterprise users are generally more likely to adopt private/
+consortium permissioned blockchains for their purposes.
+
+2.2. KEY CHARACTERISTICS
+
+Blockchains exhibit certain key characteristics, which follow from their reliance on
+a peer-to-peer network architecture, public-private key cryptography as well as
+consensus mechanisms.'* Perhaps most importantly, blockchains are decentralized,
+
+. 15
+immutable, and allow for anonymous or pseudonymous exchanges.
+
+2.2[a] Decentralization
+
+Unlike ordinary databases, blockchains do not store data centrally. Instead, data is
+stored on numerous computers linked to each other in a peer-to-peer network and,
+thus, in a distributed manner. The tasks and functions otherwise performed by a single
+entity, such as a bank, are distributed among multiple actors (e.g., users, nodes,
+miners). This allows the removal of traditional intermediaries (‘disintermediation’).'°
+As relevant data is stored on the blockchain redundantly at each node and the
+individual nodes can each perform the same functions, the failure of an individual
+node does not result in the complete or partial failure of the network, meaning that
+single points of failure are avoided.'’
+
+The degree of decentralization varies depending on the type of blockchain.
+While public blockchains are of a highly decentralized nature and generally considered
+
+2 Ibid., at 8 et seq.; Vitalik Buterin, On Public and Private Blockchains, Ethereum blog (6 Aug. 2015),
+https://blog.ethereum.org/2015/08/07/on-public-and-private-blockchains/ (accessed 16 Aug. 2022).
+World Economic Forum, supra n. 1, at 6 et seq.
+
+De Filippi & Wright, supra n. 7, at 33.
+
+Rabinovich-Einy & Katsh, supra n. 6, at 52; see also Buchwald, supra n. 9, at 1375 et seq.
+
+'© De Filippi & Wright, supra n. 7, at 34; Rabinovich-Einy & Katsh, supra n. 6, at 47, 49, 52 et seq.
+Federal Network Agency, supra n. 10, at 7.
+BLOCKCHAIN AND SMART CONTRACT 675
+
+‘fully decentralized’, consortium blockchains are considered ‘partially decentralized’
+and a fully private blockchain can even be considered ‘highly centralized’.'®
+
+2.2[b] Immutability
+
+Once data has been stored and timestamped on a blockchain, it is exceptionally hard to
+change or remove it. This follows from the distributed nature of a blockchain along
+with consensus mechanisms (such as proof of work'’) and so-called hashing.”°
+Through hashing, each block contains a ‘fingerprint’ of the previous block. The
+relevant data is thereby stored in form of a chain of blocks, each of which is linked
+to the respective previous block (hence “blockchain’). Changes in the previous block
+would invalidate the fingerprint. This ensures that, in principle, data cannot be
+changed or removed from a blockchain, 1.e., is immutable.7!
+
+2.2[c] Anonymity/Pseudonymity
+
+Blockchains allow for anonymous or pseudonymous exchanges.~” By relying on
+digital signatures and public-private key cryptography to ensure the security and
+integrity of the data, blockchains make it possible for participants to store informa-
+tion and engage in transactions without revealing their true identity.
+
+The ability to interact anonymously or pseudonymously is deemed a key feature
+of public permissionless blockchains. In contrast, in private/consortium permissioned
+blockchains, which are generally more likely to be adapted by enterprise users, the
+identities of the counterparts will be known.”
+
+2.3. FIELDS OF APPLICATION
+
+The most widely known field of application for blockchains are cryptocurrencies
+such as Bitcoin and Ether and, more recently, non-fungible tokens (NFTs). The
+potential fields of application for blockchains, however, reach far beyond the world
+of cryptocurrencies and NFTs. They are manifold and diverse. Apart from
+
+It is for this reason that the use of the term ‘blockchain’ in the context of fully private ledgers is
+controversial, as such highly centralized ledgers have little in common with the original idea behind
+blockchain, Ganne, supra n. 4, at 1; for the distinction between ‘fully decentralized’ and ‘partially
+decentralized’ blockchains see Buterin, supra n. 12.
+
+For an explanation of consensus mechanisms such as proof of work, see Federal Network Agency, supra
+n. 10, at 11 et seq.
+
+De Filippi & Wright, supra n. 7, at 35 et seq.
+
+Kreis & Kaulartz, supra n. 9, at 337; Buchwald, supra n. 9, at 1377 et seq.
+
+De Filippi & Wright, supra n. 7, at 38 et seq.; Rabinovich-Einy & Katsh, supra n. 6, at 54.
+
+See World Economic Forum, supra n. 1, at 7 et seq.; Ganne, supra n. 4, at 8 et seq.
+
+20
+21
+22
+23
+676 JOURNAL OF INTERNATIONAL ARBITRATION
+
+decentralized finance, they range from transport, logistics and supply chain man-
+agement, through insurance, health records, real estate and construction, to the
+administration of (intellectual) property rights.** Blockchain is, inter alia, said to
+have the potential to revolutionize international trade by making many processes
+involving multiple actors, such as trade finance, customs clearance, transport or
+logistics, more efficient and move towards paperless trade.” In all of the men-
+tioned areas, the use of blockchain technology promises huge efficiency gains. For
+instance, cost reduction estimates in the financial sector and the shipping industry
+reportedly range from 15 to 30% of total costs.~°
+
+One very important further development of blockchain technology is block-
+chain-based smart contracts, which will be addressed in more detail below.
+
+3 SMART CONTRACTS
+3.1 AUTOMATED CONTRACT EXECUTION AND ENFORCEMENT
+
+In the words of Nick Szabo, who developed the concept and coined the term
+‘smart contract’, ‘[a] smart contract is a set of promises, specified in digital form,
+including protocols within which the parties perform on these promises’.*’ Put
+differently, a smart contract is computer code that automatically executes or
+enforces all or parts of an agreement.*® For blockchain-based smart contracts,”’
+the terms for the self-execution or self-enforcement of an agreement are embedded
+in computer code on a blockchain-based platform such as Ethereum.*” Because of
+their self-executing nature, once a smart contract is running, there is no need nor
+
+24
+
+Ernest Edward Badway & Kristen Howell, Arbitrating in the Cyber World of Cryptocurrency and Blockchain
+Regimes, 74 Disp. Res. J. 77, 86 et seq. (2019); Rabinovich-Einy & Katsh, supra n. 6, at 47; Klaus
+Eschenbruch & Robert Gerstberger, Smart Contracts, NZBau, 3, 4 et seq. (2018); Don Tapscott &
+Ricardo Viana Vargas, How Blockchain Will Change Construction, Harv. Bus. Rev. (26 Jul. 2019),
+https://hbr.org/2019/07/how-blockchain-will-change-construction (accessed 16 Aug. 2022).
+Ganne, supra n. 4.
+
+Ibid., at xi—xii.
+
+*7 Nick Szabo, Smart Contracts: Building Blocks for Digital Markets, www.fon.hum.uva.nl/rob/Courses/
+InformationInSpeech/CDROM /Literature/LOT winterschool2006/szabo. best. vwh.net/smart_contracts_
+2.html (accessed 16 Aug. 2022); see further Nick Szabo, Formalizing and Securing Relationships on Public
+Networks, 2(9) First Monday (1997), https://doi.org/10.5210/fm.v2i9.548 (accessed 16 Aug. 2022).
+
+See e.g., Stuart D Levi & Alex B. Lipton, An Introduction to Smart Contracts and Their Potential and
+Inherent Limitations, Harvard Law School Forum on Corporate Governance (26 May 2018), https://
+corpgov. law. harvard.edu/2018/05/26/an-introduction-to-smart-contracts-and-their-potential-and-
+inherent-limitations/ (accessed 16 Aug. 2022); see Wagner & Eidenmiiller, supra n. 5, at 10.
+
+While the term ‘smart contract’ is more specifically applied to automated contract execution and
+enforcement taking place on a blockchain network, it is also used in the context of more traditional,
+e.g., mechanical technology. In this vein the vending machine is referred to as the ‘primitive ancestor
+of smart contracts’, Nick Szabo, supra n. 27; Florian Méslein, Smart Contracts im Zivil- und Handelsrecht,
+183 ZHR 254, 260 et seq. (2019); Joachim Schrey & Thomas Thalhofer, Rechtliche Aspekte der
+Blockchain, NJW 1431 (2017).
+
+Compare Wagner & Eidenmiiller, supra n. 5, at 10; Cohen & Nappert, supra n. 8, at 6 et seq.
+
+25
+26
+
+28
+
+29
+
+30
+BLOCKCHAIN AND SMART CONTRACT 677
+
+even the possibility of either party to interfere with the performance and/or
+
+enforcement of the relevant obligations.*!
+
+As catchy as the term ‘smart contract’ is, it is in fact somewhat of a misnomer.*”
+Depending on the applicable law in a given jurisdiction, smart contracts are not
+necessarily a contract in the legal sense (but may operate with a contract in the legal
+sense in the background or, rather, ancillary to the smart contract as computer code*”).
+Smart contracts are also not that ‘smart’, but rather simple. As Nick Szabo noted
+already in the context of his above-cited definition, the use of artificial intelligence 1s
+not implied. Smart contracts are transactions built on an ‘if- then’ structure and, thus,
+simply execute pre-programmed steps, in particular payments, upon certain triggering
+events. Smart contracts are primarily used to automatically execute contractual per-
+formance, but they may also serve to automatically enforce sanctions for non-
+performance.**
+
+If a condition relates to the world outside of the blockchain (e.g., the receipt
+of a parcel), a smart contract needs to interface with the real world. Specifically, the
+smart contract needs to be fed with the relevant information through an external
+source, be it an automated data source or a human intermediary. Such external
+sources are called ‘oracles’.°° As will be outlined below, oracles can also extend to
+the field of dispute resolution.
+
+3.2 USE CASES AND CURRENT LIMITATIONS
+
+Smart contracts are currently considered best suited to automatically execute pay-
+ments, including payments of penalties if certain objective criteria are met.*°
+Examples for the use of smart contracts include simple consumer transactions (e.g.,
+‘pay out purchase price X to seller once the customer received the parcel’), com-
+pensation claims in the event of cancelled or delayed trains or flights’’ (e.g., ‘pay out a
+penalty X to the customer in case the flight is delayed by more than 2 hours’),
+transactions involving cryptocurrencies or NFTs, as well as insurance and logistics
+
+*1 Werbach, supra n. 2, at 545 et seq.; Kreis & Kaulartz, supra n. 9, at 338, 344.
+
+*2 Moslein, supra n. 29, at 259; Ed Felten, Smart Contracts: Neither Smart Nor Contracts?, Freedom to
+Tinker (20 Feb. 2017), https://freedom-to-tinker.com/2017/02/20/smart-contracts-neither-smart-
+not-contracts/ (‘nothing more or less than mindless mechanisms’) (accessed 16 Aug. 2022); see Kreis
+& Kaulartz, supra n. 9, at 337.
+
+Wagner & Eidenmiiller, supra n. 5, at 10 et seq.; for more details, from the perspective of German
+contract law, Méslein, supra n. 29.
+
+Compare Wagner & Eidenmiiller, supra n. 5, at 13.
+
+Levi & Lipton, supra n. 28; Kreis & Kaulartz, supra n. 9, at 338.
+
+Wagener & Eidenmiiller, supra n. 5, at 11 et seq.; Levi & Lipton, supra n. 28.
+
+°” See on this topic, Martin Fries, Schadensersatz ex machina, NJW 901 (2019).
+
+33
+
+34
+35
+36
+678 JOURNAL OF INTERNATIONAL ARBITRATION
+
+transactions, to name just a few.°® The use of smart contracts in areas such as the ones
+just mentioned promises huge efficiency gains, inter alia, by reducing dependence on
+physical documents, cutting internal administrative costs, and removing the need for
+external verifications and intermediaries.””
+
+At the same time, looking at such cases, it seems clear that, at least for the
+foreseeable future, smart contracts are not a suitable tool for very complex commer-
+cial transactions. In particular, in case contractual rights or remedies depend on the
+interpretation of rather general and ambiguous concepts such as ‘reasonable efforts’,
+‘due care’ or ‘good faith’, or if'a certain degree of discretion is granted, e.g., in long-
+term agreements,”” smart contracts currently appear to be hardly an option.*!
+
+3.3. LEGAL ISSUES
+
+There are numerous legal issues surrounding the use of smart contracts.** They
+range from their status under contract law, in particular, their interplay and possible
+
+frictions with a contract in the legal sense (existing as a second layer ancillary to a
+smart contract), data protection,” consumer protection,” to issues of private
+international law.*°
+
+As regards the latter, in view of the decentralized nature of blockchain technol-
+ogy and smart contracts, and the fact that participants can be located all over the
+
+world, it can be difficult to identify the applicable law and, in case of disputes, to
+
+°8 See with further references, Wagner & Eidenmiiller, supra n. 5, at 11 et seq.; Méslein, supra n. 29, at
+
+262 et seq.; for the potential use of smart contracts even for (complex) construction contracts, see
+Eschenbruch & Gerstberger, supra n. 24, at 5 et seq.; see also Tapscott & Viana Vargas, supra n. 24.
+Méslein, supra n. 29, at 263; Wagner & Eidenmiiller, supra n. 5, at 12; Gauthier Vannieuwenhuyse,
+Arbitration and New Technologies: Mutual Benefits, 35 J. Int'l Arb. 119, 127 (2018).
+
+Regarding long term contracts, see Méslein, supra n. 29, at 288.
+
+Levi & Lipton, supra n. 28; Wagner & Eidenmiiller, supra n. 5, at 12.
+
+An assembly of contributions on various legal (and technical) issues surrounding the use of smart
+
+contracts can be found in Rechtshandbuch Smart Contracts (Tom Braegelmann & Markus Kaulartz eds,
+
+C. H. Beck 2019).
+
+See from the perspective of German contract law, Moslein, supra n. 29; see also Wagner & Eidenmiiller,
+
+supra n. 5, at 11.
+
+See e.g., Paulina Jo Pesch, Blockchain, Smart Contracts und Datenschutz, in Smart Contracts 13 (Martin
+
+Fries & Boris P. Paal eds, Mohr Siebeck 2019); Schrey & Thalhofer, supra n. 29, at 1433 et seq.
+
+See e.g., Gerald Spindler & Maren Wobbeking, Kapitel 11: Smart Contracts und Verbraucherschutz, in
+
+Rechtshandbuch Smart Contracts, supra n. 42, at 135; Sarah Legner, Smart Consumer Contracts — Die
+
+automatisierte Abwicklung von Verbrauchervertrigen, VaR, 10 (2021).
+
+“© See e.g., Gisela Riihl, Kapitel 12: Smart Contracts und anwendbares Recht, in Rechtshandbuch Smart
+Contracts, supra n. 42, at 147; Florence Guillaume, L’effet disruptif des smart contracts et des DAOs sur le
+droit international privé, in Droit et économie numérique 35 (Alexandre Richa & Damiano Canapa eds,
+Stampfli 2021); Anton S. Zimmermann, Blockchain und Internationales Privatrecht — oder: der Sitz
+dezentraler Rechtsverhaltnisse, [PRax, 566 (2018); see also Anton S, Zimmermann, Blockchain Networks
+and European Private International Law, Conflictoflaws.net (26 Nov. 2018), http://conflictoflaws.net/
+2018/blockchain-networks-and-european-private-internationale-law/ (accessed 16 Aug. 2022).
+
+39
+
+40
+
+41
+
+42
+
+43
+
+44
+
+45
+BLOCKCHAIN AND SMART CONTRACT 679
+
+determine where such disputes should be resolved.*’ It is therefore sensible for
+parties to agree 1n advance on the applicable law and on the forum in which disputes
+should be resolved.*® This brings us to the issue of dispute resolution.
+
+4 DISPUTE RESOLUTION
+
+As the above overview has shown, blockchains and smart contracts can be applied in a
+wide variety of areas. At the same time, it is clear that various types of disputes may
+arise out of or in connection with blockchains and the transactions performed
+thereon. While this renders general statements on disputes involving blockchains
+and smart contracts more difficult, it is helpful to broadly distinguish between disputes
+arising directly out of on-chain transactions (4.1) and disputes arising off-chain but still
+related to smart contracts or blockchain technology (4.2).
+
+It will become clear that disputes that arise out of on-chain transactions gen-
+erally call for different solutions than disputes that arise off-chain and merely relate
+to smart contracts or blockchain technology. It will also become clear that users of
+public permissionless blockchains will generally ask for different solutions than
+users of private/consortium permissioned blockchain networks.*”
+
+4.1 ON-CHAIN DISPUTES
+
+The term on-chain dispute refers to disputes directly arising out of on-chain transac-
+tions, that is, transactions that are wholly or at least partially performed on a
+blockchain network. Some think that with the progress in blockchain technology
+and with smart contracts becoming more and more complete and self-executing, a
+new era of ‘dispute resolution by contract without a neutral third party’ dawns,
+which will take the idea of ‘privatization of dispute resolution’ to its extreme by
+dispensing with the involvement of a neutral third party (conciliator, mediator,
+arbitrator).°” Others are sceptical about such promise or even the promise of an
+entirely ‘dispute-free environment’”! in a blockchain and smart contract context.
+They consider that disputes arising out of blockchains and smart contracts are
+
+“” UK Jurisdiction Taskforce (UKJT), Digital Dispute Resolution Rules 11 (Lawtech UK 2021): ‘When
+services are decentralised and participants can be located all over the world, it can be very difficult to
+work out which country’s laws apply when there is a dispute, and in which country the dispute should
+be resolved’; see also Badway & Howell, supra n. 24, at 78; Mateja Durovic, How to Resolve Smart
+Contract Disputes — Smart Arbitration as a Solution, Oxford Business Law Blog (1 Jun. 2018), www.law.
+ox.ac.uk/business-law-blog/blog/2018/06/law-and-autonomous-systems-series-how-resolve-smart-
+contract-disputes. (accessed 16 Aug. 2022).
+
+See also World Economic Forum, supra n. 1, at 10.
+
+Ibid., at 6 et seq.
+
+Wagener & Eidenmiiller, supra n. 5, at 43.
+
+°!  Rabinovich-Einy & Katsh, supra n. 6, at 59.
+
+48
+49
+50
+680 JOURNAL OF INTERNATIONAL ARBITRATION
+
+inevitable.°” Some deem frictions between smart contracts as computer code and
+the governing contract law to even be very probable.”°
+
+It is submitted that smart contracts cannot fully avoid disputes. Comprehensively
+and clearly specified, self-executing and enforcing contracts are an ideal model.** But
+contracts remain unavoidably incomplete. And the disputes that may arise under
+smart contracts remain manifold. There may be disputes concerning software bugs of
+the smart contract or the underlying blockchain and on issues surrounding the use of
+oracles, e.g., whether a smart contract was fed with correct information from one or
+several oracles. Other disputes may concern legal questions such as frictions between a
+smart contract as computer code and the ancillary contract in the legal sense. This
+may relate to the wider implicit motives of the parties to the smart contract or the
+interpretation of a flexible contract term, which currently cannot be properly mapped
+in a smart contract and thus requires input by way of an oracle.””
+
+Disputes under smart contracts will differ in some ways from disputes arising
+under ordinary contracts. This relates not only to the fact that disputes may involve
+complex issues pertaining to the blockchain technology or blockchain-specific sub-
+ject matters such as cryptocurrencies. Given the self-executing and self-enforcing
+nature of smart contracts, it may also relate to the issue of who will typically have to
+initiate proceedings. If, for example, a smart contract automatically withdraws a
+disputed amount from a blockchain wallet or escrow, a creditor no longer needs to
+worry about collecting it. Instead, the debtor has to claim the amount back.°°
+
+That disputes arising out of blockchains and smart contracts are inevitable, is
+reflected in the fact that blockchain and smart contract developers concern them-
+selves with the issue of dispute resolution. The market is actively exploring new and
+efficient dispute resolution mechanisms.’ Innovative forms of blockchain-based,
+i.e., on-chain dispute resolution mechanisms, are emerging, which are fundamentally
+different, and radically cheaper and faster, than arbitration as we know it.?®
+
+2 ‘Ibid., at 48 et seq.; Werbach, supra n. 2, at 515 (‘There are significant practical limitations in replacing
+
+human enforcement of agreements with software running on the blockchain. Things simply do not
+always go according to plan’.); Schmitz & Rule, supra n. 6, at 104; Fries, supra n. 6, at 86.
+
+See Méslein, supra n. 29, at 269: ‘Widerspriiche zwischen beiden Regimen [smart contracts and
+contract law] sind nicht nur méglich, sondern auf Grund der ungleich stiérkeren Formalisierung
+technikbasierter Regeln tiberaus wahrscheinlich’.
+
+See also Wagner & Eidenmiiller, supra n. 5, at 8.
+
+Kreis & Kaulartz, supra n. 9, at 339; cf. also Schmitz & Rule, supra n. 6, at 104.
+
+°° ‘Fries, supra n. 6, at 88; Martin Fries, Smart Consumer Contracts — The End of Civil Procedure?, Oxford
+Business Law Blog (29 Mar. 2018), www.law.ox.ac.uk/business-law-blog/blog/2018/03/smart-con
+suimer-contracts-end-civil-procedure (accessed 16 Aug. 2022); Méslein, supra n. 29, at 283 et seq.
+Kreis & Kaulartz, supra n. 9, at 348; for the observation that dispute resolution innovations originate
+primarily in the private sector, Wagner & Eidenmiiller, supra n. 5, at 1.
+
+Cohen & Nappert, supra n. 8, at 6 et seq.; Sophie Nappert & Federico Ast, Decentralised Justice:
+Reinventing Arbitration for the Digital Age?, Global Arbitration Review (1 May 2020), https://
+globalarbitrationreview.com/decentralised-justice-reinventing-arbitration-the-digital-age (accessed
+16 Aug. 2022).
+
+53
+
+54
+55
+
+57
+
+58
+BLOCKCHAIN AND SMART CONTRACT 681
+
+In the following, we will take a look at such innovative forms of on-chain
+dispute resolution. In a second step, it will be discussed what role more traditional
+means of dispute resolution, in particular arbitration, may play in the context of
+blockchain technology and smart contracts.
+
+4.1[a]  Blockchain-Based Dispute Resolution Mechanisms
+
+In principle, disputes arising under smart contracts can be resolved, just as any
+other type of IT-related dispute, by traditional means of dispute resolution.”
+However, reverting to traditional means of dispute resolution, such as litigation
+and arbitration as we know it, is not considered a viable option by many users of
+blockchains and smart contracts. First of all, subjecting oneself to a centralized
+jurisdiction would run counter to key features of blockchain technology, such as
+decentralization and anonymity/pseudonymity,°° which participants of public
+permissionless blockchains typically greatly value. Moreover, parties to a smart
+contract seek to make their transaction more efficient. By reverting to traditional
+means of dispute resolution, much of the efficiency gained through the use of
+smart contracts risks being lost.°' In the eyes of users of blockchains and smart
+contracts, traditional means of dispute resolution ‘have little to offer that matches
+the immediacy, the speed and the peer-to-peer ethos’ of blockchain technology.®”
+The question 1s thus to find an appropriate forum for handling disputes arising out
+of blockchains and smart contracts. Using an on-chain dispute resolution system for
+resolving disputes arising from on-chain transactions is thereby deemed ‘natural and
+more efficient’.°°
+
+It is against this background that developers have begun to introduce inno-
+vative dispute resolution systems that incorporate a blockchain and its features.
+While the various systems that emerged in recent times differ in certain key
+respects,” they all seek to carry a blockchain’s features and efficiencies through
+to the dispute resolution process.
+
+°° Kreis & Kaulartz, supra n. 9, at 339.
+
+°° Buchwald, supra n. 9, at 1372; see also Schmitz & Rule, supra n. 6, at 105; Peter Markl & Anja von
+Rosenstiel, Blockchain Arbitration und dezentralisierte Streitbeilegung, 120 ZVglR Wiss 257, 259 (2021).
+Kreis & Kaulartz, supra n. 9, at 339.
+
+Nappert & Ast, supra n. 58.
+
+Wagner & Eidenmiiller, supra n. 5, at 12.
+
+For an overview of the numerous platforms that emerged — besides Kleros, which is discussed in this
+article — such as Aragon, Jur, Juris, Sagewise, Mattereum, RHUbarb, Jury Online, ECAF, see
+Rabinovich-Einy & Katsh, supra n. 6, at 59 et seq.; Schmitz & Rule, supra n. 6, at 116 et seq.; see
+also Buchwald, supra n. 9, at 1384 et seq.
+
+61
+62
+63
+64
+682 JOURNAL OF INTERNATIONAL ARBITRATION
+
+The probably most widely known and discussed® such system is Kleros.®
+
+Kleros is a protocol for resolving disputes arising under smart contracts, which has
+been built on Ethereum. It uses game-theoretic economic incentives to have
+crowdsourced jurors analyse and rule on cases. The resolution of a dispute as such
+is reached through jury voting. Being premised on crowdsourcing and game theory,
+drawing on the work of game theorist Thomas Schelling and his concept of so-called
+Focal Points, jurors are economically incentivized to vote together with the major-
+ity. As jurors do not know how the majority will vote, the basic idea is that each of
+them will independently endeavour to vote in line with what they consider the
+other jurors will think is the (subjective) ‘truth’ about the dispute. This way, Kleros
+promises to provide rulings ‘in an inexpensive, reliable, typically fast, and decen-
+tralized way’ and to create a form of ‘decentralized justice’.°”
+
+But how exactly does it work?
+
+When smart contract creators preselect Kleros as dispute resolution provider,
+they choose how many jurors and which ‘court’ will rule on their contract in case
+a dispute arises.°* When jurors register, they start in the ‘General Court’ and are
+then assigned to a specific sub-court based on their skills. Jurors have an economic
+incentive to serve as jurors by collecting fees in exchange for their work. To vote,
+jurors need to deposit a crypto-token called Pinakion (PNK). Each token holder
+can register at most in one sub-court in which they have an activated token.°” The
+more tokens a juror stakes, the more likely it is that she will be drawn as juror.
+After candidate jurors have expressed their availability by staking tokens, the
+ultimate selection of jurors (who remain anonymous) for a given case 1s done
+randomly. If a dispute is raised with Kleros, the parties can provide evidence and
+arguments on their case during a certain period.’° Jurors then assess the arguments
+and evidence that has been submitted and commit a vote. After the voting period
+ends, the votes are revealed by the jurors.’' Jurors who voted coherently with the
+final ruling are paid a fee. The parties to the smart contract determine which party
+
+65
+
+See Cohen & Nappert, supra n. 8, at 7 et seq.; Nappert & Ast, supra n. 58; Rabinovich-Einy & Katsh,
+
+supra n. 6, at 59 et seq.; Schmitz & Rule, supra n. 6, at 118 et seq.; Wagner & Eidenmiiller, supra n. 5,
+
+at 12 et seq.; Markl & von Rosenstiel, supra n. 60, at 264.
+
+°° See https://kleros.io/ (accessed 16 Aug. 2022).
+
+°” Clément Lesaege, William George & Federico Ast, Kleros: Long Paper v2.0.2 1 (Jul. 2021), https://
+
+as kleros.io/static/yellowpaper_en-8ac96b063 9f1 9262281 06cf624e3342. pdf (accessed 16 Aug. 2022).
+Ibid., at 5.
+
+°° Ibid., at 8, explaining that asking jurors to choose between courts is aimed at incentivizing them to
+choose the courts they are the most skilled at. Because if they were able to choose every court, some
+might choose all of them to get the maximum amount of arbitration fees from their tokens.
+
+70 ‘Ibid., at 9.
+
+71 Ibid., at 14.
+BLOCKCHAIN AND SMART CONTRACT 683
+
+bears the juror fees.’ In addition to the potential to gain fees, jurors can also win
+some PNK deposited by other jurors who did not vote in line with the final ruling.
+Part of the incentive scheme to encourage jurors to vote honestly implies that
+some of the deposited PNK lost by jurors who voted incoherently are redistributed
+to the coherent jurors.’* Parties can appeal a ruling (even several times). With each
+new appeal, the number of jurors is doubled plus one. As the fees increase
+exponentially with the growing number of jurors, this is expected to disincentivize
+parties from appealing over and over again.’* The final ruling should then be
+automatically enforced as part of the smart contract.”
+
+Proponents, including representatives of Kleros, praise the speed, low cost and
+security by which such system offers to resolve disputes ‘though the wisdom of
+crowds’’° and, thereby, are said to deliver ‘decentralised justice’.’’ They argue that
+the method may ‘efficiently produce inexpensive and almost immediate decisions
+consonant with, and expected by, the new commercial reality’.’* And, indeed, it
+must be acknowledged that such system offers extremely cheap and fast dispute
+resolution, in fact, much cheaper and faster than arbitration as we know it.
+
+Others raise serious concerns about what, some say, could be labelled’? ‘mob
+justice’.®’ Alleged ‘inescapable flaws’®' identified by scholars relate to the very
+simplified fact-gathering process, or rather relative lack thereof,®* concerns regard-
+ing juror voting incentives including the lack of structure and guidance,®” and
+platform scalability including the worry that such system will not maintain some
+sort of ‘adversarial process in which parties can respond to claims or attack the
+validity of selfproduced evidence’.®* Worries also exist about the quality of
+decisions reached through jury voting and, as a result, the issue of whether such
+decisions will be accepted by disputing parties as fair and just.
+
+7 Ibid., at 13. For example, the smart contract may require the party raising the dispute to pay the fee.
+
+But it could also require each party to deposit an amount equal to the juror fee. If both parties deposit
+the funds, the winning party will be reimbursed after the dispute ends. If one party fails to deposit the
+fee, the smart contract will consider that Kleros ruled in favour of the party who deposited the fee.
+Ibid., at 19 et seq.
+
+74 Tbid., at 28.
+
+7 Ibid., at 6; Rabinovich-Einy & Katsh, supra n. 6, at 61.
+
+76 See Cohen & Nappert, supra n. 8, at 7; Nappert & Ast, supra n. 58.
+
+” Ibid.
+
+7° Nappert & Ast, supra n. 58.
+
+” Schmitz & Rule, supra n. 6, at 117.
+
+®° Buchwald, supra n. 9; Markl & von Rosenstiel, supra n. 60, at 264 et seq.; Wagner & Eidenmiiller,
+supra n. 5, at 13.
+
+See the title of the article by Buchwald, supra n. 9.
+
+Markl & von Rosenstiel, supra n. 60, at 264; see also regarding the inability to compel discovery, ibid.,
+at 1394 et seq.
+
+Buchwald, supra n. 9, at 1403 et seq.
+
+*4 Ibid., at 1403 et seq.
+
+5 Markl & von Rosenstiel, supra n. 60, at 264 et seq.
+
+73
+
+81
+82
+
+83
+684 JOURNAL OF INTERNATIONAL ARBITRATION
+
+Proponents of Kleros in fact acknowledge that their model of ‘decentralized
+justice’ is at odds with certain basic tenets of procedural justice or due process, on
+which, inter alia, the legitimacy of international arbitration is built (and which
+ensure the enforceability of arbitral awards under the 1958 Convention on the
+Recognition and Enforcement of Foreign Arbitral Awards, the New York
+Convention). Within Kleros, jurors do not have to disclose their identity or
+prove that they have any expertise, nor do they have to declare that they have
+no conflict of interest. What is more, jurors have in fact a direct financial interest in
+the outcome of the disputes as they make or lose money based on their voting
+behaviour and their ability to vote with the majority. This arguably contradicts
+main assumptions about independence and impartiality and due process.*° It could
+be added that the rather limited possibility to submit arguments and evidence, as
+well as the lack of a hearing, is also not in line with basic tenets of the right to be
+heard.
+
+This being said, it should be clear that the model 1s primarily catering to small,
+low-value, cross-border transactions arising on public permissionless blockchains.
+While it is maintained that there is nothing that would technically prevent much
+more intricate decision trees from being adjudicated, including the range of
+decisions that arbitrators have to make in major international disputes, the typical
+disputes that systems such as Kleros handle are straightforward and binary.®” It is to
+be acknowledged that in many, if not most small cross-border claims arising on
+public permissionless blockchains and in the digital economy at large, parties will
+be satisfied with a fast and acceptable result, that is, a form of rough justice. The
+swift resolution is key, not a comprehensive assessment of the facts and an accurate
+application of the law. And parties may also not care whether the process will
+actually lead to an enforceable decision.*® Internal complaint mechanisms of
+companies like Amazon or eBay demonstrate that dispute resolution processes
+which do not lead to an enforceable decision can work successfully 1n practice.
+Reportedly, the vast majority of cases are settled though such internal complaint
+mechanisms and only a small fraction of cases goes to court.®”
+
+Accordingly, the model of ‘decentralized justice’ or, in view of the increasing
+level of automation of many processes, even (partly) automated dispute resolution
+processes through the employment of artificial intelligence will be a viable option
+for many users of public permissionless blockchain networks and smart contracts,
+in particular for small, low-value, cross-border transactions which are rather
+
+86
+
+See Nappert & Ast, supra n. 58.
+
+Cohen & Nappert, supra n. 8, at 7.
+
+Kreis & Kaulartz, supra n. 9, at 339.
+
+See on internal complaint mechanisms, Wagner & Eidenmtiller, supra n. 5, at 16 et seq.
+
+87
+88
+89
+BLOCKCHAIN AND SMART CONTRACT 685
+
+straightforward.”’ By contrast, as smart contracts become more and more complex
+and sophisticated, it is less likely that a model of “decentralized justice’ or (partly)
+automated dispute resolution will be a viable option for participants of a block-
+chain network.”!
+
+4.1[b] More Traditional Means of Dispute Resolution
+
+Besides the growing number of small, low-value claims arising on the blockchain,
+as smart contracts become more and more complex and sophisticated, more
+complex disputes will also arise where the financial stakes are high. This will
+include transactions among enterprise users of private/consortium permissioned
+blockchain networks. For more complex and sophisticated transactions, parties
+typically want any disputes to be resolved in rights-based proceedings governed
+by legal rules designed to afford the disputing parties the protection of fundamental
+due process guarantees, leading to a final and enforceable decision. In this case,
+parties should consider providing for corresponding means of dispute resolution.””
+
+The chosen mechanism should, at the same time, still cater to the expectations
+and needs of users of blockchain technology and smart contracts. These will
+include the integration of the process into the blockchain and smart contract
+environment, the possibility to entrust decision-makers who possess the requisite
+expertise and technical understanding, a degree of flexibility so that the procedure
+can be adapted to the interests of the parties and the dispute in question, and the
+possibility of a relatively swift and cost-efficient process.’ Furthermore, parties
+want to be confident that a decision will be final and enforceable regardless of
+where the disputing parties are located. Finally, anonymity/pseudonymity for users
+of public permissionless blockchains, or at least confidentiality of the process for
+(enterprise) users of private/consortium permissioned blockchains, will also be a
+primary concern to many parties.
+
+While not the only mechanism, arbitration as a private (and, arguably, also
+decentralized) form of binding dispute resolution seems particularly well-suited to
+respond to almost all of the above requirements.” Parties are free to select the
+
+90
+
+Compare also Nappert & Ast, supra n. 58; Kreis & Kaulartz, supra n. 9, at 350 et seq.; for an insightful
+assessment of the potential effects AI will have on international arbitration, see Maxi Scherer,
+International Arbitration 3.0: How Artificial Intelligence Will Change Dispute Resolution, Austrian Y.B.
+Int’] Arb. 503 (2019); Maxi Scherer, Artificial Intelligence and Legal Decision-Making: The Wide Open?, 36
+J. Int’l Arb. 539 (2019).
+
+See also World Economic Forum, supra n. 1, at 7, 13.
+
+See also Kreis & Kaulartz, supra n. 9, at 348; ibid., at 13 et seq.
+
+Kreis & Kaulartz, supra n. 9, at 344 et seq.
+
+Ibid., at 344 et seq.; Vannieuwenhuyse, supra n. 39, at 127 et seq.; Peter L. Michaelson & Sandra A.
+Jeskie, Arbitrating Disputes Involving Blockchains, Smart Contracts, and Smart Legal Contracts, Disp. Res. J.
+89, 123 et seq. (2020).
+
+91
+92
+93
+94
+686 JOURNAL OF INTERNATIONAL ARBITRATION
+
+decision-makers and can thus make sure that somebody possessing the requisite
+expertise and technical understanding will decide on their dispute, the proceedings
+can be tailored to the parties’ specific needs, and the proceedings can be conducted
+in a relatively swift and cost-efficient manner. Parties can also be confident that an
+arbitral award will generally be enforceable in contracting states of the New York
+Convention. Finally, arbitrations can be conducted confidentially.
+
+There is also nothing (technically or legally) that would prevent the integration
+of the arbitral process into the blockchain and smart contract environment. By way
+of a dedicated interface, parties could provide that the process may be commenced
+(or in other words ‘activated’, thereby temporarily ‘freezing’ the execution of a smart
+contract) and could be conducted entirely digitally, relying on electronic means of
+communication for the exchange of submissions and the conduct of an oral hearing,
+if any. Such dedicated interface could extend to the enforcement stage, by allowing
+arbitrators to implement decisions directly on-chain into the smart contract’s code.”
+
+Other features of a public permissionless blockchain, such as anonymity/
+pseudonymity, are more difficult to be integrated. But even in this respect,
+arbitration seems flexible enough to adapt. For instance,”® the Digital Dispute
+Resolution Rules published by the UK Jurisdiction Taskforce (UKJT) in April
+2021°’ aim to facilitate rapid and cost-effective resolution of disputes arising out of
+novel digital technology such as cryptocurrencies, smart contracts and distributed
+ledger technology.”® When incorporated into a smart contract or another on-chain
+digital relationship, disputes arising thereunder will be submitted to arbitration.””
+Besides providing for very short time periods,'°° the most remarkable features of
+the rules are, first, the power of arbitrators to implement decisions directly on-
+chain'°' and, second, optional anonymity of the parties.'°* Optional anonymity
+means that the parties, if so incorporated or agreed, may provide their identity
+details confidentially to the tribunal alone, and thus need not reveal it to the other
+party. The rules also expressly address blockchain-based dispute resolution
+
+95
+96
+
+Kreis & Kaulartz, supra n. 9, at 345 et seq.
+
+Besides the Digital Dispute Resolution Rules discussed in this paragraph, a draft set of rules published
+by JAMS in 2018 is worth mentioning: The so-called JAMS Smart Contract Clause and Rules draft,
+www jamsadr.com/rules-smart-contracts (accessed 16 Aug. 2022). The draft set of rules is specifically
+dedicated to disputes arising out of smart contracts and provide for a very swift process, inter alia, by
+requiring an arbitrator to issue the award within thirty days after her appointment.
+
+The Digital Dispute Resolution Rules are, https://35z8e83m1ih83drye28009d1-wpengine.netdna-ssl.
+com/wp-content/uploads/2021/04/Lawtech_DDRR_Final.pdf (accessed 16 Aug. 2022).
+
+Digital Dispute Resolution Rules, Art. 1.
+
+See ibid., Arts 3 and 5, providing further that any (particular) expert issues may be submitted to expert
+determination.
+
+See ibid., Art. 12, providing that a tribunal shall use its best efforts to decide on a dispute within thirty
+days from its appointment.
+
+101 See ibid., Art. 11.
+
+102 See ibid., Art. 13.
+
+97
+
+98
+99
+
+100
+BLOCKCHAIN AND SMART CONTRACT 687
+
+mechanisms by peer-to-peer or other voting by a community, referred to as
+‘automatic dispute resolution process’ in the rules, and state that such process
+shall be legally binding.'°* The rules are thus designed to apply only to disputes
+that have not already been settled by means of a blockchain-based dispute resolu-
+tion mechanism. At the same time, the accompanying guidance to the rules
+envisages that parties may agree that the rules work alongside such mechanism. '”*
+One could envisage, for example, the rules to apply as a potential (further) route of
+
+appeal.
+
+4.2 OFF-CHAIN DISPUTES
+
+Besides disputes arising directly from on-chain transactions, there are also off-chain
+disputes that more or less directly relate to transactions performed on-chain or to the
+blockchain technology more generally.
+
+For example, mergers and acquisitions involving companies active in the field
+of blockchain technology will generate disputes which only rather indirectly relate
+to blockchain technology as such. Further, disputes have reportedly regularly arisen
+out of financing contracts relating to new cryptocurrency ventures, such as simple
+agreements for future tokens (SAFTs). Finally, regulatory measures taken by
+governments in response to the expansion of blockchain technology and crypto-
+currencies may, as some predict, trigger investment arbitration claims.!°°
+
+In addition, disputes between traders and cryptocurrency exchanges or
+between users of marketplaces for the exchange of NFTs, such as OpenSea, and
+marketplace platforms occur. Cryptocurrency exchanges and marketplace plat-
+106 and some
+high-profile cases have already arisen under such clauses. A notable example is a
+latent class action-style Hong Kong International Arbitration Centre (HKIAC)
+arbitration reportedly involving numerous individual traders against Binance, the
+
+forms often include arbitration clauses in their terms and conditions,
+
+world’s largest crypto exchange. The dispute arose out of an hour-long outage of
+many parts of the Binance online trading platform on 19 May 2021. That day, one
+of the largest historical drops in the value of Bitcoin occurred after Chinese
+regulators had announced that they would ban banks and payment firms from
+using cryptocurrencies. The outage is said to have caused significant losses to
+
+103 See ibid., Arts 2(c), 4 and 5.
+
+14 See Digital Dispute Resolution Rules, Further Guidance, at 12.
+
+' On this topic, see Armand Terrien & Alexandra Kerjean, Blockchain and Cryptocurrencies: The New
+Frontier of Investment Arbitration?, Kluwer Arbitration Blog (18 Oct. 2018), http://arbitrationblog.
+kluwerarbitration.com/2018/10/18/blockchain-and-cryptocurrencies-the-new-frontier-of-invest
+ment-arbitration/ (accessed 16 Aug. 2022).
+
+106 See Tamar Meshel & Moin A. Yahya, Crypto Dispute Resolution: An Empirical Study, J.L. Tech. & Pol’y
+187, 220 et seq. (2021).
+688 JOURNAL OF INTERNATIONAL ARBITRATION
+
+traders unable to access their accounts and trade.'°’ In another International
+Chamber of Commerce (ICC) arbitration against Binance, a European investor
+is reportedly seeking USD 140 million in damages on the basis that his funds were
+allegedly unjustly liquidated by the exchange’s automated liquidation system.'°°
+
+As the above examples show, the types of off-chain disputes vary. Overall, these
+disputes will not differ fundamentally from other disputes that are regularly settled
+by way of international arbitration. Certain facets of off-chain disputes will make
+them particularly well-suited to be settled by international arbitration. The tech-
+nical aspects that may arise in off-chain disputes may call for decision-makers with
+specific expertise and technical understanding. The international nature of many of
+off-chain disputes may also typically call for a dispute resolution process which leads
+to a decision that is generally enforceable regardless of where the disputing parties
+are located.
+
+The fact that such disputes will not be so fundamentally different from other
+disputes regularly settled by way of international arbitration does not mean that
+they may not display unique aspects and particular challenges: In certain cases,
+because some actors in the world of cryptocurrencies frequently change corpo-
+rate seats or restructure, identifying the proper party or parties to the dispute may
+already prove problematic. In case of disputes related to (the trading of) crypto-
+currencies, depending on the seat of arbitration and the governing law, issues of
+illegality and arbitrability may arise. Finally, an arbitral award resulting from an
+off-chain dispute may potentially still lead to the requirement of on-chain
+enforcement.'°’ The intangible nature of cryptocurrencies and other crypto
+assets, the potential anonymity or pseudonymity of counterparties, and the fact
+that blockchain networks are, in principle, immutable raise particular challenges
+for the enforcement of decisions on-chain. As the technology itself is still evolving,
+many ensuing legal issues in the field of blockchain and smart contracts thus still
+also require innovative solutions.
+
+7 See Sean McCarthy & Sophie Nappert, The Impending Binance Arbitration: A Primer on the World of
+Cryptocurrencies, Derivatives Trading and Decentralised Finance on the Blockchain, Kluwer Arbitration Blog
+(13 Oct. 2021), http://arbitrationblog.kluwerarbitration.com/2021/10/13/the-impending-binance-
+arbitration-a-primer-on-the-world-of-cryptocurrencies-derivatives-trading-and-decentralised-
+finance-on-the-blockchain/ (accessed 16 Aug. 2022); Cosmo Sanderson, Swiss Funder Backs HKIAC
+Claim Against Crypto Exchange, Global Arbitration Review (9 Aug. 2021), https://globalarbitrationre
+view.com/swiss-funder-backs-hkiac-claim-against-crypto-exchange#:~:text=A%20recently%
+20launched%20Swiss%20disputes,incurred™%20when%20its%20platform%20crashed (accessed 16 Aug.
+2022),
+
+108 See Toby Fisher, Crypto Investor Brings ICC Claim Against Binance, Global Arbitration Review (29
+
+Oct.. 2021), https://globalarbitrationreview.com/crypto-investor-brings-icc-claim-against-binance
+
+(accessed 16 Aug. 2022).
+
+McCarthy & Nappert, supra n. 107.
+
+109
+BLOCE-CHAEN AND SMART CONTRACT 689
+
+5 CONCLUSION
+
+As blockchains and smart contracts become increasingly part of our economic
+reality, disputes inevitably arise. There is not one single form of dispute resolution
+best suited to resolve disputes. With different types of blockchains, and with a wide
+variety of fields of application, not every blockchain and smart contract developer
+will select the same dispute resolution mechanism. For the growing mumber of
+small, low-value, cross-border claims arising on public permissionless blockchains,
+emerging forms of innovative blockchain-based dispute resolution mechanisms
+will be a viable option for many users of such blockchains. At the same time, as
+more enterprise users adopt private/consortium permusstoned blockchain net-
+works, and as smart contracts become more cormplex and sophisticated, the more
+likely it is that arbitration will play a central role. Arbitration is a sufficiently
+flexible mechanism that can be adapted to the specific expectations and needs of
+(enterprise) users of blockchains and smart contracts.
+

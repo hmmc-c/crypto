@@ -1,0 +1,1887 @@
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Summary
+
+The cryptoasset universe has grown exponentially since the introduction of platform networks. In 2013, the
+market was made of just 14 cryptoassets that were largely spin-offs of Bitcoin with similar applications. Now, there
+are over 1,500 cryptoassets with over half being tokens created on top of other networks.
+
+This is part two of a five-piece series initiating coverage on the cryptoasset market. Our initial note published on
+June 28, 2018 focused on the Technical Underpinnings of cryptoasset networks and associated distributed ledger
+technologies.
+
+Continuing our coverage initiation, in this note we will explore Network Creation through the following topics:
+
+e Networks Created by Genesis Blocks versus on a Platform
+e Ethereum, Smart Contracts, and Scaling
+
+e Platform Network Landscape
+
+e Network Structure and Cryptoasset Distribution
+
+e ICO Market: Process, Insights, Quality, and Use of Funds
+
+Key figures:
+
+e Although half of all cryptoassets are classified as tokens (built on other platform networks), nearly 90% of the
+value resides in coins.
+
+e Further, the velocity of tokens is “4x that of coins.
+
+e The median platform network trades at ~4x the total value of the overlying tokens built on it.
+
+e ~12% (~S5.4B) of the circulating supply of ETH is held by the top 115 ICO's, and ~3% (~$1.3B) is held by the
+top 20.
+
+e The current ETH balances of the top 10% of ICO's is equivalent to ~50% of the total funds raised to-date,
+while the top 2% holds “10%.
+
+e Over 70% of ICO funding (by $ volume) to-date went to higher quality projects, although over 80% of
+projects (by # share) were identified as scams.
+
+Future reports will be released in sequence, covering the following topics:
+Market Composition — Network statistics, applications and performance by sector and an overview of the major
+
+jurisdictions’ approaches.
+
+Valuation — Fundamental and technical/trend-based.
+Custody & Trading — Custodial offerings and trading venues.
+
+Market Cap (SMM) Launch Days % from
+2050 Implied* Year Price ATH Since ATH ATH
+BIC 2009 205
+
+$109,513 $134,052 $6,388 $20,089 (68.2%)
+ETH $44,417 $64,886 2015 $441 $1,432 178 (69.2%)
+XRP $17,620 $44,878 2013 $0.45 $3.84 187 (88.3%)
+BCH $12,051 $14,676 2017 $699 $4,330 202 (83.9%)
+EOS $6,668 $10,863 2018 $7.44 $22.89 72 (67.5%)
+LTC $4,435 $6,487 2011 $77 $375 203 (79.4%)
+
+* Refers to Market Capitalization estimate, calculated using 2050 estimated supply using respective network inflation schedules.
+
+Satis Group Crypto Research will eventually move to a password protected subscription model. To be sure you can continue to
+access our research and inquire about pricing please contact: sales@analysthub.com. This report was prepared by the Satis Group
+research team led by Sherwin Dowlat assisted by Michael Hodapp. Please note, Satis Group Crypto Research is powered by
+Analyst Hub and their robust institutional compliance program. Please contact them for more details.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 1 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Introduction
+
+In our last note, we covered the basics of the technical underpinnings of cryptoassets and the distributed ledger
+networks they power. This included an understanding of the architecture of the networks, consensus algorithms,
+hashing algorithms, and network attack vector considerations.
+
+Expanding on the foundation built previously, we will now dive into the creation of cryptoasset networks and
+markets built around them. This includes the launch of networks from scratch, networks built on top of other
+networks, network coin distribution methods, and an overview of the process and performance of the Initial Coin
+Offering (ICO) market.
+
+Network Creation
+
+Genesis Block Distribution
+
+There are multiple methods to launch a new blockchain, with the most traditional (though now less common)
+method being through the creation of an entirely new, independent chain, which starts with a Genesis Block. The
+Genesis Block, as the first block in the chain, is unlike every other block in the chain because it does not reference a
+previous block and there are no outstanding coins in circulation at the time of creation. Instead, it is hard coded
+within the software and all future blocks will be tied to the Genesis Block. Within a Proof-of-Work (PoW) network,
+the Genesis Block is “discovered” by someone adding computational power to the network in the form of mining.
+On a Proof-of-Stake (PoS) network, the Genesis Block is often discovered using PoW mining before switching to
+PoS (since in PoS, there must be coins already in circulation to create the next block).
+
+Networks that were launched via a Genesis Block include Bitcoin, Litecoin, Siacoin, and Zcash. This method allows
+the creator of the network a high level of flexibility in designing the network as they intend, since they have full
+control of the code. However, along with the flexibility comes the responsibility of distributing the network
+properly during the launch; if the validator/miner network is either too thin or concentrated, users may be wary of
+using the platform since this implies that the network may not be secure and may be susceptible to
+influence/manipulation. One major consideration with this type of network launch is that it does not accrue any
+immediate value to the developers as all tokens can only be earned through mining on the underlying platform.
+
+Built on Platform
+
+As the cryptoasset market has become more mainstream, there has been a significant shift from Genesis Block
+network creation towards launching tokens on a previously built network. There are many benefits to developing
+on an established platform, such as Ethereum, because of the network effects created by sharing a common
+platform. These benefits include, but are not limited to:
+
+e Ease of Development: due to the flexibility of programming, availability of built-in standards and wide
+developer talent pool
+
+e High Levels of Liquidity (Scaling): builders benefit from not only exchange liquidity but overall platform
+use, in addition to potential interoperability with other token networks built on the same platform
+
+e Higher Levels of Network Security: the validator network is already matured and less vulnerable to early-
+stage attacks
+
+Though terminology may differ, for the purpose of our research we will refer to “tokens” as cryptoassets built on
+top of another network (such as Ethereum) and “coins” as cryptoassets that are unique to their own chain and
+do not rely on another chain.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 2 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Built on Platform, Then Mainnet Swap
+
+In order to simplify a network launch, and raise funds to complete their platform, some developers choose to
+launch initially with a “placeholder” token built upon a platform (commonly Ethereum), before swapping those
+tokens for a coin on their own platform at a later date (leaving the placeholder tokens worthless). These swaps
+most often occur at a 1:1 ratio. Notable examples of placeholder tokens include EOS, TRX, and ADA (which have
+recently launched their respective mainnets and informed the community of placeholder token swapping
+procedures) and VEN (which is currently undergoing procedures to swap their Ethereum-based token for coins on
+their mainnet). The projects will often: 1) issue the placeholder token, 2) launch a “testnet”, or beta version of the
+network (potentially allowing placeholder conversions here, but usually not), and 3) launch the “mainnet”, a live
+version of the network where placeholder tokens are converted for the mainnet’s coins.
+
+The decision of which creation method to take revolves around several key characteristics of the potential
+platforms that can be built on top of. The methods of transactions and codebase systems, smart contract
+functionality and feasibility, and scaling potential all play important roles in the underlying platforms that lay the
+foundations for token networks built on top of them.
+
+Ease of Development
+
+Prior to 2015, the market consisted of Bitcoin and a small number of alternative coins that were spun-off of Bitcoin
+code. The makeup and applications of these coins were very similar, since the functionality and ability for Bitcoin
+to be used as a creation platform was limited. Currently, Bitcoin uses a rudimentary scripting language (called
+Script). Also due in part to Bitcoin’s method of recording transactions, advanced scripting that involves exchanges
+of value, especially between more than two parties, becomes difficult.
+
+The most common approach to recording transaction information within a blockchain was introduced by Bitcoin,
+which uses a system of Unspent Transaction Outputs (UTXO) for transaction recording and can be thought of akin
+to cash. If a user wants to spend bitcoin, their balance is unlocked and three separate transactions occur:
+
+1. Amount requested is sent to the corresponding address
+2. Transaction fee is deducted and sent to miners as incentive to place it in a block
+3. Remainder of the balance is sent back to the spender’s wallet
+
+Figure 1: UTXO Dynamic
+
+Spending Consumes UTXOs and Creates New Ones
+
+sending 0.15 BTC
+to Bob destroys
+output of
+amount
+0.2 BTC
+
+... and creates
+
+Balance 0.05 BTC Balance
+3.21 BTC 3.06 BTC
+
+Source: Venzen Khaosan
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 3 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+In Figure 1 (above), suppose Bob holds a Bitcoin wallet account balance 0.2BTC, 0.01BTC, and 3.0BTC for a total of
+3.21BTC. If Bob wants to send 0.15BTC, he will:
+
+1. Destroy an output amount of 0.20BTC
+2. Create a new output of 0.05BTC
+
+0.2BTC - 0.05BTC will result in a net loss of his spent 0.15BTC.
+
+However, in 2015 Ethereum launched with further-evolved scripting abilities (with its Solidity programming
+language), allowing for different types of applications with a wider variety of features to be built on top of it, aided
+by a different method of recording transactions on the blockchain. The Account/Balance model, as used in
+Ethereum, simply checks the user’s balance to make sure they have enough currency to complete the transaction,
+deducts the spent amount, and adds the spent amount to the receiver’s balance - akin to a debit card transaction.
+Overall, these modifications helped Ethereum integrate advanced Smart Contracts.
+
+Figure 2: Transaction Documentation Comparison
+
+Bitcoin
+Previous State Transaction Next State
+1BTC =p pe 5.5 BTC
+a3fa29ce: a3fa29ce:
+920 btc 925.5 btc
+4BIC =>
+bd2ba9b1: bd2ba9b1:
+30 btc 25.5 btc
+0.5 BTC p>
+Ethereum
+Previous State Next State
+>
+a3fa29ce: a3fa29ce:
+920 eth . 930 eth
+Transaction
+bd2ba9b1: bd2ba9b1:
+30 eth to: 20 eth
+a3fa29ce
+from:
+bd2ba9b1
+value:
+10 eth
+
+Source: Alyssa Hertig
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 4 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Smart Contracts are a feature of Ethereum, along with many other platforms, designed to facilitate digital
+commerce by providing both the structure and the enforcement of an agreement while preventing either of the
+parties from reneging on or changing the terms of the agreement. Essentially, it allows the exchange of
+information (some form of agreement) that executes autonomously once the predetermined conditions are met.
+In order to use them: users run the network software, action requests are broadcasted and compiled by the
+network of users, a new state is created, and users pay computation fees (called “gas”, a small denomination of
+the network-native cryptoasset) to execute actions.
+
+Figure 3: Ethereum Network Dynamic
+
+Ethereum listens to other Ethereum programs are called Sman
+Contracts and are usually written in
+Solidity, Viper and LLL Smart Contracts
+
+Ethereum Virtual Machine can be accessed via the web thanks to
+
+Users run an Ethereum Every 14 seconds the results
+
+nodes and executes
+
+program that compie to
+
+Smart Contract execution and
+
+client, usually geth (the storage costs. The costis
+
+official client writian in Go)
+
+of the programs execution are
+Called gas and can be
+purchased for Ether the native
+
+shared and verified across all
+the nodes of the network. The
+
+new state is written in the currency of the network
+diockchain.
+
+Source: Greece JS
+
+In Figure 4 (below), a digitized record of ownership of a home is transferred from the seller to the buyer upon
+automatically executed clearing and settlement. The ownership should remain undisputed as a record of each
+transaction was created, with few third parties/intermediaries involved.
+
+Figure 4: Smart Contracts, Example
+
+EEE EE EE
+
+Match Buyer with Seller ]
+
+Exchange l
+—______
+
+Contract receives assets
+
+Contract distributes assets
+
+ie
+
+Sell House
+
+I Buy House
+
+(EQ>
+
+Clearing and
+settlement is
+
+automated
+ON
+
+Ownership is
+
+undisputed ON
+BY
+
+Digitise Currency
+
+Digitise the Land Deed
+
+Source: Blockgeeks
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 5 of 30
+
+GrouP
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Another example of smart contract use is within ICOs, where a smart contract may automatically refund an
+investor’s contribution if the offering did not raise a minimum threshold of capital needed to finance the project.
+While very basic contracts - the ability to send or receive money if certain conditions are met - are possible on
+Bitcoin, Ethereum created a framework allowing broader use cases and has brought the capability to mainstream
+audiences.
+
+Ethereum has become the standard platform for most network launches. The core differentiator between Bitcoin
+and Ethereum is Ethereum’s use of a Turing Complete scripting language, which means the language is capable of
+solving any computational problem and can run through computations in a loop indefinitely. This ultimately allows
+developers to have significant flexibility to implement Smart Contracts and Decentralized Applications (dApps,
+which can be consumer or enterprise facing applications) that are built and operate on top of the platform
+blockchain (like Ethereum).
+
+Many token projects use an Ethereum standard called ERC20, which allows for the standardized construction of
+tokens. Although ERC20 has been the most popular standard thus far, others are emerging with distinct new
+features, notably ERC721, which features the ability to create non-fungible assets (individual assets with unique
+characteristics, where each unit is not the same as others). We believe this will enable large markets like
+collectibles and more unique digital assets to be tokenized and we will expand on its potential in a future report.
+Prior to Ethereum, nearly the entire market consisted of coins with code spun-off from Bitcoin. To date, over 700
+tokens (of varying utility and quality) are trading and are built on the Ethereum network with a combined market
+capitalization of $35B+. We set out a comparison between tokens and coins total trading and market cap below.
+To recap, though terminology may differ, for the purpose of our research we will refer to “tokens” as cryptoassets
+built on top of another network (such as Ethereum) and “coins” as cryptoassets that are unique to their own chain
+and do not rely on another chain. "
+
+Figure 5: Cryptoasset Market Share
+
+Total Trading Market Cap Annualized
+Velocity
+
+stn
+
+Tokens 828 52% $35.7 13% 39.4x
+Coins 764 48% $231.3 87% 11.6x
+Total 1,592 100% $267.0 100% 15.3x
+
+Note: Based on all Tokens and Coins currently trading
+
+Source: Satis Research, Coinmarketcap
+
+Higher Levels of Liquidity (Trading and Usage)
+
+In addition to technical features like scripting, the ability to scale applications built using those tools for
+widespread use is incredibly important. Within cryptoasset networks, higher liquidity doesn’t only describe the
+traditional sense of the term (related to trading and markets) but also regular use of the platform. For example, in
+the case of ETH, the coin is used not only to move between, and trade on, exchanges but also to facilitate
+decentralized applications (dApps) built on it. Each time code is executed on the Ethereum network, a small unit of
+ETH is sent by the requestor to pay for a transaction fee (“gas”) to incentivize miners to facilitate the activity. Code
+is not only executed when a dApp is run, but also when users send the overlaying tokens (also built on Ethereum’s
+network) or ETH itself. Any increase in fees (due to congestion) and corresponding slowing of transaction time not
+only affects tokens being used to trade or transfer value, but also the performance of the dApps built on the
+network.
+
+As the popularity of cryptoassets grew in early 2017, a compelling use case within Ethereum was found: ICOs (See
+pg. 18), which initially often took the form of a company building new tokens on top of the Ethereum network and
+selling an initial allotment to kickstart the platform. Since the network is required to record the transaction volume
+load of all of the overlying tokens, overall use of the network slowed and transaction fees increased as certain
+tokens required large capacity to facilitate transactions from their |CO’s.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 6 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+An example of this was when the Bancor Foundation (BNT) launched its ICO on the Ethereum network in June
+2017, and buyers rushed to pay higher transaction fees to prioritize their contribution confirmation times. Because
+the Ethereum network requires both normal payment transactions (like ICO contributions) and companies running
+their own code on top of Ethereum to pay transaction fees (or “gas”), the lengthy confirmation times and
+increasing cost of fees impacted the entire network, including the ability of dApps built on it to function. Total
+network share of transactions has generally continued to grow as more networks launch on top of Ethereum
+(below, in Figure 6).
+
+Figure 6: Ethereum Network Transaction Share by Top 42 Tokens
+
+$1,600 45%
+$1,400 40% 7
+x
+=
+35% &
+$1,200 F:
+Oo
+30% =
+$1,000 S
+a 25% =
+= $800 nf
+aT 20% ©
+oO
+$600 <.
+15% ©
+A.
+$400 N
+10% S
+~
+ia)
+$200 5% 2
+
+So —_ 0%
+
+O° no & ©
+o xo ye Y
+
+Source: Satis Research, CoinMetrics
+Tracing down the bottlenecks within the network, two convincing solutions have been focused on:
+
+1. Off-Chain: not settling all transactions of the network on the blockchain itself upon each transaction, and
+outsourcing activity to off-chain payment channels that periodically settle on the main chain.
+
+2. On-Chain: Ridding the network of its slower Proof-of-Work (PoW) consensus protocol (currently limited to
+15 transactions per second (tps)) and opting for a higher throughput and lower latency through another
+consensus mechanism, as well as more efficient organization of data.
+
+There are currently several large Ethereum scaling developments underway to address some of these issues:
+
+Raiden Network (RDN) is an off-chain scaling solution that is the furthest along in development though not
+deployed. The Raiden Network functions in a similar way to the Bitcoin Lightning Network, users move coins
+through channels off of the main blockchain, and periodically settle on the main chain. Since coins aren’t settled in
+real-time on the main chain and global consensus isn’t needed for each transfer, transactions are nearly instant
+and very cheap. However, since the network relies upon outsourced channels, the possibility for corruption and
+centralization of control by bad actors within those channels cannot be discounted. Unlike other proposed
+solutions, which typically continue to use the main-chain’s native cryptoasset (for example, Ethereum’s ETH) the
+Raiden Network supports its own token, RDN (which streamlines fees), ERC20 tokens built upon Ethereum, as well
+as ETH itself.
+
+Architecture: Layer-2/Off-Chain, (Supplemental)
+Throughput: 100,000,000 tps (est)
+Launch: EOY 2018 (est)
+
+|
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 7 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+
+JULY 11, 2018
+
+Below in Figure 7 (below), Alice and Bob want to move their transactions off of the Ethereum chain and on to a
+payment channel (perhaps they transact frequently, or the network is a bit congested at the moment and they
+wish for instant transfer of value). They lock up respective amounts of ETH off of the main Ethereum network.
+
+Alice on Ethereum
+Blockchain
+
+Account Balance: 5 Ether
+
+SS
+
+Ss
+S
+Ge,
+
+Figure 7: Opening a Payment Channel
+
+Off-Chain
+Alice: 5 Ether
+Bob: 2 Ether
+
+Bob on Ethereum
+Blockchain
+
+Account Balance: 18 Ether
+
+Next, in Figure 8, Bob receives an amount of Alice’s locked up balance that she wishes to send him. Bob isn’t able
+to spend this value on the main Ethereum chain for now, since this is off-chain. In Figure 9, Bob owes Alice a net
+balance, so he transfers the amount he owes her.
+
+Alice on Ethereum
+Blockchain
+
+Account Balance: S Ether
+
+Figure 8: Alice Pays Bob
+
+Off-Chain
+Alice: 3 Ether
+Bob: 4 Ether
+
+Bob on Ethereum
+Blockchain
+
+Account Balance: 18 Ether
+
+Alice on Ethereum
+Blockchain
+
+Account Balance: 5 Ether
+
+Figure 9: Bob Pays Alice
+
+Off-Chain
+Alice: 3.5 Ether
+Bob: 3.5 Ether
+
+Bob on Ethereum
+Blockchain
+
+Account Balance: 18 Ether
+
+Finally, in Figure 10, Alice has decided to close the channel (perhaps she needs the money at the moment), and she
+receives the remainder of the amount she locked in the smart contract off-chain.
+
+SATIS
+
+Alice on Ethereum
+Blockchain
+
+Account Balance: 8.5 Ether
+
+Off-Chain
+
+Source: Justin C.
+
+Sherwin. Dowlat@satisgroup.io
+
+Figure 10: Closing the Payment Channel
+
+Bob on Ethereum
+Blockchain
+
+Account Balance: 21.5 Ether
+
+Page 8 of 30
+
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Plasma is a proposed off-chain solution for scaling on the Ethereum platform. Plasma works by allowing “child
+chains”, which are separate chains that allow interchangeability of network-native cryptoassets, that branch off
+the main blockchain. These child chains can utilize different methods for consensus (allowing higher transaction
+throughput). When a user wishes to exit the high throughput child chain and return to the main chain, they can
+submit a request to return to the main chain. Along with the request they must post a bounty, which is designed to
+incentivize others to confirm that all blocks on the child chain are valid. Assuming the exit request is not challenged
+by a member of the community, the child chain will be confirmed on the main Ethereum blockchain. There are
+currently several projects working on Plasma development, though none deployed yet.
+
+Architecture: Layer-2/Off-Chain, (Supplemental)
+Throughput: +100,000 tps (est)
+Launch: 2020 (est)
+
+Figure 11: Plasma, Child Chains
+
+CHILD
+— CHAINS wy
+4 ‘
+Permits chains within chains, allowing for
+exponential increase in scalability
+Proof of a child chain’s validity is submitted and www wy
+stored on the chain below, not the entire Ny Vv ~
+
+computation
+
+Significant interaction with the root chain is
+only necessary in the event of a dispute
+
+ny PARENT
+CHAINS
+ROOT CHAIN
+(ETHEREUM)
+Source: Coinpupil
+SATIS Sherwin. Dowlat@satisgroup.io Page 9 of 30
+|
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Sharding is a proposed scaling solution that works to split workloads among network nodes (miners/validators).
+Recall, in a traditional blockchain structure each user is required to carry certain data attributes that are
+sequentially kept in a ledger (called the blockchain). Sharding proposes that these same data sets be split into
+“shards”, or essentially micro-chains, with nodes carrying only a fraction of transaction data. Since nodes no longer
+need to process each transaction, the burden should be cut down and throughput increased. As a result, sharding
+can theoretically increase the throughput of the network as more miners/validators join and scale horizontally.
+Rather than vertical scaling, which would entail making each of the blocks in the blockchain larger and able to fit
+more transactions, sharding allows for horizontal scaling by splitting chains into smaller ones.
+
+Architecture: Layer-1/On-Chain
+Throughput: +45,000 tps (est)
+Launch: 2019 - 2020 (est)
+
+Figure 12: Sharding, Dynamic
+
+a, Database “User”
+Ne,
+
+{
+\
+
+atabase “User”
+User Table
+
+$s_no Ss_name S_age
+1 kim 10
+User Table DB Sharding lee 12
+s_no |s_name] s_age Ne gil
+1 kim 10
+2 lee 12 | »
+3 park 13 | a, _, = %
+4 nam 14 Database “User”
+
+f
+\
+
+‘eaeecanetl
+
+User Table
+s_no s_name s_age
+park
+
+nam
+
+(it
+\s
+
+Source: Blockgeeks
+
+In Figure 12 (above), a database is sharded into two separate databases, with both containing trace roots of the
+data but still far less overall amounts than the original database. Sharding on a blockchain would work in a similar
+way, with users carrying smaller amounts of data that are spread out in aggregate.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 10 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Casper is Ethereum’s attempt to move the network from PoW to Proof-of-Stake (PoS, mentioned in the Technical
+Underpinnings report). Casper will come in two stages; Casper FFG (Friendly Finality Gadget) and Casper CBC
+(Correct by Construction). FFG will be a transition phase, where 1 out every 100 blocks will use the PoS mechanism
+(creating a hybrid PoW/PoS model), and CBC will be the full PoS implementation. However, recently Ethereum
+developers have explored the possibility of skipping FFG, going straight to full PoS, combining it with Sharding
+(which would be implemented in phases, throughout several years, dubbed “Ethereum 2.0”). For more
+information on PoS, please see the Technical Underpinnings report, pg. 16.
+
+Architecture: Layer-1/On-Chain
+Throughput: +50 tps (est)
+Launch: EOY 2018 (est, for FFG - the hybrid), Mid-2019 (est, for CBC - full PoS)
+
+Figure 13: Platform Transactions per Second
+
+S
+°S [| Ethereum
+ci
+8
+©
+o © i)
+S oO oO
+oO ~ oO
+a S wn ro) un
+- ~ +t - Ww —
+| = = = — = = =
+
+Raiden Sharding Plasma Visa Sharding Paypal SWIFT Casper ETH
+(ETH) +Plasma_ (ETH) (ETH) (ETH) (current)
+
+Source: Satis Research
+
+While previous estimates have placed Ethereum’s theoretical throughput, after implementations such as sharding
+and plasma being deployed, at 1,000 tps, recently Vitalik Buterin (Ethereum co-founder and lead researcher)
+stated that the compounding effects of these solutions could scale network throughput to 1,000,000 tps
+(compared to ~15 tps at peak capacity currently).
+
+Higher Levels of Network Security
+
+Projects looking to build on top of platform networks like Ethereum also benefit from a mature validator/miner
+network. Recall that in PoW networks, miners are required to deploy computational power to compete for the
+ability to receive a reward and a share of network transaction fees in return for their verification of transactions.
+Similarly, in PoS networks, validators are required to stake/deposit network-native cryptoassets to receive a share
+of network transaction fees as compensation for verifying the integrity of transactions.
+
+The larger and more dispersed a network’s miner/validator base is, the costlier it is to attack and undermine.
+Recall in the Technical Underpinnings report the cost to attack a POW network on pg. 14, while the cost to attack a
+PoS network would be similar to owning a majority of the outstanding cryptoassets. Often when networks are
+young (and not built upon an established platform), the relative cost to attack may be significantly less.
+
+When tokens launch on top of platform networks, they pay gas fees (either to execute their own dApp’s code or
+move a token) denominated in the underlying cryptoasset of that network, allowing them to tag along the already
+established verification layer.
+
+|
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 11 of 30
+]
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+The security and reliability of launching on a more established chain is appealing to many projects, especially when
+launching dApps or networks that rely upon the uptime and functionality provided by their underlying validator
+network.
+
+There are also downsides to relying on a platform network, typically around the potential for network congestion
+from increasing fees and slow transaction times (recall BNT, on pg. 7).
+
+Aside from Ethereum, a number of competing platforms have launched in recent years. These platforms, though
+currently lacking the network effects enjoyed by Ethereum, offer alternative features to the underlying
+technologies of Ethereum that make them worth exploring. Below are key statistics behind notable platforms:
+
+Figure 14: Key Statistics on Competing Platforms
+
+Share Complete Built-On Mainnet Language payment
+ETH 86.5% PoW 15 1,000,000 Y 716 A) Solidity ETH
+
+WAVES 2.9% PoS 100 1,000 N 24 2 Scala WAVES
+NEO 2.3% dBFT 400 10,000 Y 19 2 Gc GAS
+BTS 2.2% dPoS 18 100,000 N 18 - N/A BTS
+
+QTUM 1.3% PoS 70 1,000 Y 11 1 Solidity QTUM
+
+XLM 0.6% scp 1,000 10,000 N 5 = CH XLM
+XEM 0.5% Pol 2 1,000 N 4 3 JAVA XEM
+NXT 0.5% PoS 12 100 N = 5 N/A NXT
+ETC 0.2% PoW 1 1,000 Y 2 2 Solidity ETC
+ADA 0.0% PoS 10 250 Y 0 1 Haskell ADA
+EOS 0.0% dPoS 600 50,000 Y 0 oO CH N/A
+xTZ 0.0% PoS 40 N/A Y fe) N/A Michelson XTZ
+IcxX 0.0% dPosS 1,000 9,000 Y 0 0.5 SCORE Icx
+
+Note: Selected networks listed by market share of all tokens currently trading
+Source: Satis Research
+
+It is worth nothing that several of these platforms are using 20- to 30-year-old languages, such as C#, C++ and
+JAVA, compared to for example Solidity, which was developed by Ethereum in 2014.
+
+Figure 15: Market Share by Platform
+
+Stellar, 0.6%
+
+Qtum: 1.3%
+
+Waves: 3%
+
+BitShares:
+Ethereum: 86% 2%
+
+* Tokens currently trading
+
+Ethereum
+Omni: 1.1% Classic: 0.2%
+
+Achain: 0.1%
+NuBits: 0.1%
+
+Source: Satis Research
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 12 of 30
+
+GrouP
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+It remains to be seen whether any platform will be able to surpass Ethereum’s adoption, which has a high degree
+of first mover advantage (nearly a three-year head start, plus the entire market share of the ICO discovery phase
+through 2017) in addition to high levels of community support, liquidity, and developer buy in. Emerging platforms
+have been able to differentiate themselves with higher levels of transaction throughput (transactions per second),
+which generally comes at the cost of higher levels of centralization.
+
+The most important technical differentiator amongst ICO platforms is the method of consensus (pg. 10). At a high
+level, the more centralized (fewer people in control) the control, the higher level of transaction throughput
+possible. Ethereum’s Proof-of-Work model ensures a high level of security (similar to Bitcoin), though at the cost of
+longer transaction times, lower throughput, and high energy consumption.
+
+Alternatives to Proof-of-Work, such as Proof-of-Stake and further variations like Delegated Proof-of-Stake, allow
+significantly higher transaction throughput, even before off-chain scaling solutions are implemented.
+
+Consider EOS, a platform that raised $4b in their ICO, and is capable of scaling significantly due to its dPoS method
+of consensus. Block production and verification is controlled by only 21 block producers (who are elected by
+community members who “stake” their coins in exchange for a vote). It remains unclear whether this trade off will
+be acceptable to the community.
+
+We now want to turn to an interesting comparison which shows the relative adoption of these platforms. how
+much value is on the backs of which networks and what is the multiple the underlying trades to how much it
+carries. A bit like comparing Atlas and sky he held up as punishment by Zeus in the Greek legend. The figures
+outlined in the chart below are:
+
+1. The underlying value, namely the entire market of the main platform token e.g. for Ethereum the market
+capitalization of ETH
+
+2. The overlying value, e.g. the sum of the market capitalizations of all ERC20 tokens utilizing the Ethereum
+platform; and
+
+3. The multiple the underlying platform token trades to how much it “carries” e.g. the overlying value.
+
+Figure 16: Underlying Premium to Overlying Network Value
+
+Note: Tokens currently trading
+
+| Platform = | Mikes Cop _ Premium
+
+Platform : : .
+
+Multiple
+Counterparty Tokens (XCP) $20,036,178 $48,647,525 0.4x
+Ethereum Tokens (ETH) $47,244 367,312 $31,285,698,011 1.5x
+NEO Tokens (NEO) $2,419,482,000 $1,112,475,442 2.2x
+Ubiq Tokens (UBQ) $38,613,157 $14,464,061 2.7%
+NuBits Tokens (USNBT) $2,576,759 $908,987 2.8x
+Ardor Tokens (ARDR) $161,115,642 $53,165,036 3.0x
+Waves Tokens (WAVES) $292,945,000 $73,389,306 4.0x
+BitShares Tokens (BTS) $445 793,817 $103,896,651 4.3x
+Qtum Tokens (QTUM) $788,749,781 $102,380,113 77x
+Omni Tokens (BTC) $113,326,636,877 $2,829,259,915 40.1x
+NEM Tokens (XEM) $1,635,903,000 $39,874,593 41.0x
+Stellar Tokens (XLM) $3,783,566,299 $60,623,377 62.4x
+Ethereum Classic Tokens (ETC) $1,829,875,560 $564,943 3,239.0x
+Achain Tokens (ACT) $59,734,714 so --
+Total $172,049,396,096 $35,725,347,960
+
+Source: Satis Research
+
+Sherwin. Dowlat@satisgroup.io
+
+Page 13 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+
+JULY 11, 2018
+
+Figure 17: Velocity of Tokens by Share of Underlying Tokens Market Cap
+
+Token Market Statistics
+
+Ethereum
+(1)
+
+Omni
+NEO
+BitShares
+
+Qtum
+
+Waves
+
+Stellar
+
+Ardor
+Counterparty
+NEM
+
+Ubiq
+
+NuBits
+
+Nxt
+
+Ethereum Classic
+Achain
+
+Total
+
+Note: Tokens currently trading
+
+{1) Omni's overlying token USDT Tether (a price-stable coin) skews velocity
+
+Source: Satis Research
+
+Figure 18: Platform Share by Total Market
+
+Total Platform Share %
+
+Ethereum
+NEO
+Proprietary
+Oicon
+Stellar
+
+NEM
+
+Qtum
+Others
+Total
+
+Note: Total tokens - trading and non-trading
+
+77.2% Ethereum
+4.6% Waves
+3.8% NEO
+0.6% BitShares
+0.5% Qtum
+0.2% Omni
+0.2% Counterparty
+13% Stellar
+100% Ubigq
+NEM
+Nxt
+Ardor
+Ethereum Classic
+Achain
+NuBits
+Total
+
+Note: Tokens currently trading
+
+Source: Satis Research
+
+Sherwin. Dowlat@satisgroup.io
+
+Market Cap
+$31,285,698,011 87.6% 22x
+$2,829,259,915 7.9% 238x
+$1,112,475,442 3.1% 27x
+$103,896,651 0.3% 44x
+$102,380,113 0.3% 33x
+$73,389,306 0.2% 7x
+$60,623,377 0.2% 9x
+$53,165,036 0.1% 13x
+$48,647,525 0.1% 19x
+$39,874,593 0.1% 2x
+$14,464,061 0.0% Ox
+$908,987 0.0% Ox
+$881,547 0.0% 6x
+$564,943 0.0% 2x
+$o 0.0% --
+$35,726,229,507 100.0% -
+
+Trading Platform Share %
+
+86.5%
+2.9%
+2.3%
+2.2%
+1.3%
+1.1%
+0.8%
+0.6%
+
+0.6%
+0.5%
+0.5%
+0.2%
+0.2%
+0.1%
+0.1%
+100%
+
+Page 14 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Legality
+
+Before diving further into the structure and distribution methods of cryptoasset, it is worth first highlighting that
+cryptoasset are arguably caught by complex regulation in most jurisdictions and are also subject to subject matter
+specific developing regulation. Thus far in the US, SEC Chairman Jay Clayton has stated:
+
+e “Tokens and offerings that incorporate features and marketing efforts that emphasize the potential for
+profits based on the entrepreneurial or managerial efforts of others continue to contain the hallmarks of a
+security under U.S. law.”*
+
+e “| believe every ICO I’ve seen is a security...|\COs that are securities offerings, we should regulate them like
+we regulate securities offerings.”
+
+Certain ICO’s in the US now characterize themselves as “security tokens” and rely on exemptions from registration
+such as Regulation D and Regulation S of the Securities Act of 1933, as amended. Other major jurisdictions have
+taken a wide variety of approaches and we will address this in a subsequent note.
+
+Fundamental Classifications of Cryptoassets Sold
+
+Fundamentally, ICO tokens are normally categorized as one of the following types (although to be clear in the US
+this distinction has not been adopted by the SEC):
+
+e Use/Utility - These are consumptive tokens that can be used within the ecosystem of the network. In
+return for financial contributions, investors obtain the rights to a product, service or other utility as part of
+the network. Though commonly attributed to “tokens” built on other platforms (such as Ethereum), a
+protocol project (which deploys its own chain) may qualify in this category as well.
+
+e Investment/Security - These are tokens that promote or aim to achieve some sort of financial return for
+the investor, through exposure possibly to a fund or asset backing.
+
+When viewing opportunities associated with ICO contribution, it is important to consider the distinction between
+the two types of offerings (which may not be clear, upon reading diligence material) and the elements that
+influence their value.
+
+When viewing a utility token, a contributor may purchase this to use on the network. Ultimately their value will be
+dictated by demand for the token needed to access functionality within that network and the scarcity by which
+they are issued, potentially altered by incorporated mechanisms such as staking (collateral/deposits needed to use
+the network) and burning (redemption and retirement of tokens from existing supply), which alter value-impacting
+elements such as velocity and supply.
+
+Security tokens are slightly more straightforward, as contributors purchase the token because of conveyed
+financial incentive; the tokens could be tied to the performance of an investment fund or a crypto-return yielding
+asset.
+
+Structure
+
+When launching a network, one of the most important aspects to consider is the economic model of the tokens
+that the platform utilizes. There are a few approaches to token mechanics and design, which can generally be split
+between 1-token and 2-token structures.
+
+In a 1-token system, tokens generally have “utility” on the platform. By staking a token, users gain access to the
+services offered on or by the issuer. Some token issuers also burn (buy back tokens from the free market, and
+destroy them), similar to a stock buyback scheme.
+
+1 statement on Cryptocurrencies and Initial Coin Offerings, SEC Chairman Jay Clayton Dec. 11, 2017
+2 Reported quote of SEC Chairman Jay Clayton testifying before the Senate on February 6, 2018
+
+|
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 15 of 30
+
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+1-Token Model Examples:
+
+e  Binance - centralized crypto-to-crypto exchange, using the BNB token.
+oO Used - to pay for trading fees at a heavy discount
+© Bought back and burned - using 20% of the exchange’s quarterly trading profits (until half of the
+fully diluted supply is burned). In the most recent quarter, Binance burned 2.2M BNB (~1.1% of
+max supply) with ~S30MM.
+e KuCoin - centralized crypto/crypto exchange, using the KCS token.
+© Used - to pay for trading fees, with a 1% discount per 1000 KCS (~$3,000 at current prices) up to
+a maximum of 30%
+Oo Dividend/repayment - of 50% of daily trading fees paid (in the form that the coin was traded that
+day, many different types). At current prices and depressed daily volume of ~$33MM (1/8th of
+its peak six months ago), holding 1 KCS ($2.9) currently yields ~$0.0003.
+
+2-Token Model Examples:
+
+e  IDEX - hybrid-decentralized crypto/crypto exchange.
+o AURA - staked - to run a node and receive a portion of trading fees (paid in ETH) from the IDEX
+exchange.
+oO  IDXM- staked - to receive membership and eliminated/discounted trading fees on the IDEX
+exchange.
+e NEO- contract and decentralized application platform (similar to ETH).
+oO  NEO- staked - to receive governance rights and GAS dividends.
+oO GAS - used - to pay for computation on the network.
+e Sia - decentralized cloud storage network.
+oO  SiaFund - staked - to receive a percentage of fees on the network (paid in SC).
+©  SiaCoin - used - to pay for storage/network fees.
+e Factom - data storage layer on top of Bitcoin.
+o FCT - staked - burned as more users purchased Entry Credits (EC)
+o  EC- used - to pay for data storage
+
+Asset-Backed Token Examples:
+
+e Digix - DGX tokens are backed by 1 gram of physical gold, held in custody by an independent third-party
+custody provider, with regular independent audits.
+Oo Redeemed - exchanged for physical gold at the custodial vault located in Singapore
+© Held - for potential of appreciation of the underlying asset
+e Property Coin - PCX tokens are backed by fractionalized ownership (equity) of an asset within the
+company’s real estate portfolio.
+Oo Not redeemed
+© Held - for potential of appreciation of the underlying portfolio
+
+Token Distribution
+
+With networks that decide to distribute their own coin through a Genesis Block, a sale is not needed. However,
+many companies opt to distribute their coins/tokens to get them into the users, who will hopefully use the
+network and theoretically drive value to the underlying token. Under the intent to sell, companies can either 1)
+give away their network cryptoassets for free through airdrops, or 2) sell the cryptoassets to fund the development
+of the network. Below, we will explore both.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 16 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Airdrops: Giving Cryptoassets Away for Free
+
+While ICOs have traditionally sold tokens (in both private and public sales) to fund the development of their
+platforms, an increasingly popular trend relies on airdrops - that is, giving tokens away for free. These airdrops can
+vary in amount and purpose - occasionally they are used as advertising, where a limited number of tokens are
+given away to encourage users to learn about or otherwise promote the project. For other projects, airdrops have
+replaced the traditional ICO sale model altogether, with developers giving away a portion of all tokens from the
+start and using the rest to sell or pay team members and developers. This model means less risk for token-holders,
+who have invested none of their own funds. Developers, likewise, are incentivized to improve their platform in
+order to increase token value (and thus the value of their own stake).
+
+Projects looking to airdrop a token will typically take one of two approaches - either airdropping to a curated
+selection of addresses (such as those users who have indicated their interest) or airdropping indiscriminately to all
+users who hold other tokens. Increasingly, projects in tightly-regulated environments are aware of the complex
+legal environment, with many requiring AML/KYC in order to receive free tokens. For users, an unanswered
+question is how to handle tax liabilities for airdrops received (which can be sent to users with or without their
+permission).
+
+ICO’s: Selling Cryptoassets
+
+Out of the distributed ledger tokenization movement, a new crowdfunding method has emerged through the use
+of ICO’s. An ICO can be initiated by any company that wishes to receive funding for a project, whether it is for-
+profit or non-profit (like many open sourced projects). Functionally, a company builds its own cryptoasset that it
+exchanges for other cryptoassets (or fiat, in some cases) from the public. In terms of risk and maturity, |CO’s can be
+thought of as high-yield debt.
+
+Typically, the company seeking to raise funds will publish several of the following elements on their website:
+
+An overview of the project
+
+The project strategy
+
+The project time table, and duration of time to key accomplishments
+
+A whitepaper, or technical writing of how the project works
+
+A distribution table, showing what portion of the coins will be allocated to which entities (the investors,
+the team, the ecosystem, amongst others)
+
+e Anoverview of the team and advisors’ backgrounds
+
+Upon viewing the prospects of the project, contributors send funds to the company/organization. Subject to legal
+restrictions enforced by company/organization, contributors can be anyone from an uneducated retail investor, to
+a large entity. They typically send funds through cryptocurrencies, since these are easier to send through the
+internet. Some projects also allow contributions of fiat currencies such as USD, by use of crowdfunding platforms
+(such as CoinList, Indiegogo or Republic). Once the funds have been confirmed as received, the contributor is
+issued a receipt/ticket for the project’s new token (or coin) they are offering, which are typically distributed soon
+after the end of the sale.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 17 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+ICO Process
+
+The ICO process contains several key elements, which includes: the sale process, platforms that are used to sell the
+tokens, the classifications of the various tokens that are sold, and the legality of the tokens.
+
+Sale Process
+
+Within the ICO sale process, a series of investment rounds are typically opened with more exclusivity and higher
+discounts earlier and tapering out to public trading. In each ICO, there may be discounts offered, based on: sale
+phase and timing, investment amount, and “proof of care” (or, demonstrative enthusiasm for the underlying
+technology, such as a video or blog post reviewing the project). There have been fluctuations in offered investment
+rounds and discounts within the past year; initially companies offered heavy discounts through each pre-sale stage
+and ultimately a public ICO stage (with little or no discount), whereas now discounts have become lighter in earlier
+stages and many projects skipping a public sale entirely due to regulatory uncertainty. Though not every ICO
+follows the same fundraising process, below are common phases and approximate magnitudes of discounts and
+returns through each.
+
+Figure 19: Approximate ICO Discounts & Returns
+
+Average Discount Return (Approx.)
+
+Private Pre-Seed 90% 15.0x - 25.0x
+Private Seed 85% 10.0x - 15.0x
+Seed 80% 5.0x -  10.0x
+Venture Firms
+Hedge Funds
+Friends & Family 60% 3.0x - 5.0x Crypto Whales
+UHNW Individuals
+Syndicate Pre-ICO 50% 2.0x - 3.0x Large Family Offices
+Private Pre-ICO 40% 2x
+Pre-ICO 30% 1.0 - 1.3x
+Public ICO 0% 0.7K - 10x | |
+~ Public, Retail Investors
+Exchange Trading 0% 0.4 - 0.9x |
+
+Source: Satis Research
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 18 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Sale Platforms
+
+Companies requesting funding for their projects through an ICO will either build their own methods of token
+issuance into their website, or use a token issuance platform, where fund gathering and token distribution from
+and to the buyers will occur. Below are the most notable platforms:
+
+Figure 20: Major Token Issuance Platforms
+
+CoinList Republic TokenSoft Indiegogo
+Age (Years) 1 2 <1 10
+Origins AngelList AngelList BitGo Legacy
+Fiat v v v v
+os
+2 2 BTC v x v x
+£ 8 ETH v x v x
+of
+XLM x x v x
+8 Ss raised $400M $3M $54M S5M
+°
+—  #Completed 20 3 3 1
+A+ x v v v
+23
+2 = CF a A x a
+3s 2
+wo £ D v v v v
+Cy
+« §
+Ss v v v 4
+Countri
+su od Most Most 50 Most
+AML/KYC? Yes Yes Yes Yes
+
+Source: Satis Research
+
+ICO Market Overview & Quality
+
+ICO fundraising for token-operated networks has continued strongly, despite waning market performance and
+regulatory uncertainty. We estimate $7B+ in global fundraising YTD, nearly 50% of the amount raised in all of 2017
+despite a significant reduction of price of BTC/ETH typically used to fund ICOs. The global ICO market now stands
+at ~20% of the US IPO market YTD, which has also had a strong first half (with the highest volume since 2014).
+
+ICO Market Statistics
+
+SATIS
+
+Fundraising (in millions)
+
+Figure 21: ICO Market Fundraising, 2016 — 2018
+
+$1,600
+
+$1,430
+$1,400
+
+$1,291
+$1,250
+
+$1,200
+
+$1,110 $1,139
+$1,000
+$800 $743 $768
+$663
+$575
+$600 sass $516
+$400 $354
+$232
+7200 $104
+$0 $0 $17 §1 $18 $18 ¢2 §1 $23 $13 $20 g5 ¢2 $17 an |
+so — ee eee eo
+
+% © © 2 © © S
+SO
+
+we <
+FF KF FPF HK KH KF TK KS a “¢ es y *Y a se ‘e ‘s ‘e & a "é ‘ s
+
+Ns
+5
+XS
+
+Source: Satis Research
+
+Sherwin. Dowlat@satisgroup.io
+
+$1,150
+
+Page 19 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Figure 22: YoY Fundraising
+
+Growth has slowed YoY, which we attribute primarily to: 1) regulatory uncertainty (primarily in the US), 2)
+concerns about upcoming technical changes on major networks that most ICO’s are built on (such as Ethereum),
+with hesitance around using the few and nascent alternative networks, and 3) lower enthusiasm by retail buyers
+among others, during the recent six-month broad crypto market decline.
+
+$1,600
+
+$1,430
+
+$1,400
+
+$1,250
+$1,291
+
+$1,110
+$1,139
+
+$1,200
+
+$1,000
+
+Funding (in millions)
+WY WY
+a co
+8 8
+$768
+$462
+$575
+$354
+$663
+$516
+$743
+
+8
+
+$232
+
+$200
+
+$104
+
+$17
+$19
+
+so
+Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+
+2017 g 2018
+Source: Satis Research
+
+Figure 23: US IPO vs Global ICO Market (S$ in millions)
+
+The ICO market has raised ~20% of the total US IPO market YTD, compared to being nearly non-existent a few
+years ago.
+
+So
+So
+N
+w
+usd
+“>
+So
+So
+ae]
+°
+ed
+“>
+S
+So
+coe]
+oo °
+a o
+vw Z
+wo
+a
+o
+o
+ms
+Ss
+wu
+on
+o ot
+- So
+wy w
+2015 2016 2017 2018 (YTD)
+
+IPO Market m ICO Market
+Note: [PO's with $50+M Market Cap
+
+Source: Satis Research
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 20 of 30
+
+GrouP
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Figure 24: ICO’s by Fundraising Goal Achievement
+
+soo + Be 6 e. ©- Oro O--0 Qendrn ere | - <Q.
+
+90% . *s e:
+
+50% - e e . °° @.«
+
+30% 4 ee.
+20% +
+
+10% +
+
+6/1/2017 7/21/2017 9/9/2017 10/29/2017 12/18/2017 2/6/2018 3/28/2018 5/17/2018
+
+Source: Satis Research, |CODrops
+
+Figure 25: Countries by ICO Fundraising Share
+
+Projects have migrated outside of the U.S to launch ICO's in response to the existing application of the US
+regulatory regime, with market share loss shifting to countries like Switzerland, Singapore, and the Cayman Islands.
+
+2017 2018
+Cayman Islands Hong Kong
+Japan Canada 3% Lithuania _Israel 2% USA
+UK \ aw Estonia__ f Switzerland
+5% __ 3% 4%
+> USA
+
+Virgin Islands, \ Singapore
+21% \ ‘11%
+
+—_] _UK
+5%
+Singapore _/
+
+12%
+
+Switzerland
+27%
+
+Cayman Islands
+40%
+
+Source: Satis Research
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 21 of 30
+
+Groue
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Figure 26: Average ICO Size, in Premium ($6M-+) and Total Baskets
+
+Although aggregate fundraising has continued to grow, deal quality (measured by average deal size) in both our
+
+premium (projects raising S6M-+) and total deal baskets has declined.
+
+$1,291
+$1,250
+
+Aggregate Fundraising (in millions)
+
+Source: Satis Research
+
+Figure 27 & 28: Performance of Most Popular Sectors
+
+Infrastructure
+
+$37
+$26 $25
+: $23
+$14
+/ $11
+
+Sep, 17 Ocal? Novwl? Dec-17 Jan 18 Feb 18 Maris Apri May 18
+
+$25 $23
+
+Source: Satis Research
+
+SATIS Sherwin. Dowlat@satisgroup.io
+
+GrouP
+
+LL
+$1,110
+§ $768
+= $743
+1
+~ j $663
+f \
+4 $575 f \
+j $516
+$a $354
+$232
+~ Lo
+ees Premium Avg (S6M+) ommmmes T Ct al A vit.
+
+“
+
+&
+
+(SUOI||ILU Ul) azIS jeag Bay
+
+100%
+
+80%
+
+40%
+
+20%
+
+0%
+
+Page 22 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Trading & Investing
+
+50%
+
+$30
+
+50%
+
+$20
+
+£O%
+
+SS
+
+it]
+Sep: 17 Odtl? Novel? Dec-17 Jam 1s Feb 18 Maris Apri May 15 Jun18
+
+Source: Satis Research
+Quality
+
+In recent studies, we attempted to classify ICO’s from 2017 by quality. In the first study (summarized below) we
+analyzed ICOs on a percentage basis derived from the number of ICOs. We have now progressed that research and
+produced the same analysis on the basis of all |COs both from the perspective of the number of ICOs and on the
+basis of US dollars raised and the difference between those two lenses is startling.
+
+Both studies encompass the lifecycle of an ICO, from the original proposal of a sale availability through to the most
+mature phase of trading on a cryptocurrency exchange (also known as “online trading platforms”) (“exchange”).
+For the purposes of the studies we break down ICO’s into groups, with the following definitions;
+
+Identified Scam (pre-trading): Any project that expressed availability of ICO investment (through a website
+publishing, ANN thread, or social media posting with a contribution address), did not have/had no intention of
+fulfilling project development duties with the funds, and/or was deemed by the community (message boards,
+website or other online information) to be a scam.
+
+Failed (pre-trading): Succeeded to raise funding but did not complete the entire process and was abandoned,
+and/or refunded investors as a result of insufficient funding (missed soft cap).
+
+Gone Dead (pre-trading): Succeeded to raise funding and completed the process, however was not listed on
+exchanges for trading and has not had a code contribution in Github on a rolling three-month basis from that point
+in time.
+
+Successful (trading): Succeeded to raise funding and completed the process and was listed on an exchange and
+began trading and has all three of the following success criteria.
+
+o Deployment (in test/beta, at minimum) of a chain/distributed ledger (in the case of a base-layer protocol)
+or product/platform (in the case of an app/utility token),
+
+o Had a transparent project roadmap posted on their website, and
+
+o Had Github code contribution activity in a surrounding three-month period (“Success Criteria” )
+
+Promising (trading): Same as Successful but has only two, not all three of the above Success Criteria.
+
+Dwindling (trading): Same as Successful but however has one or less of the above Success Criteria.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 23 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+By the Numbers
+
+On the basis of the above classification, as a percentage of the total number of ICOs, we found that approximately
+78% of ICO’s were Identified Scams, ~4% Failed, ~3% had Gone Dead, and ~15% went on to trade on an
+exchange.
+
+Figure 29: Listed Coins/Tokens (in $M USD), $SOM+ Market Cap
+
+Failed: 4%
+
+Gone Dead: 3%
+
+Successful: 7%
+
+Continued to get
+
+Promising:
+listed/traded: 15% e
+
+Scams: 78% 3%
+
+Prior to Trading Currently Trading
+
+Source: Satis Research
+
+Within the 8%, in coins/tokens with an MCap of SSOM+: ~51% were Successful, ~20% were Promising, and ~29%
+were Dwindling. In coins/tokens with an MCap of $50M - $100M (the lowest tier tracked): ~38% were Successful,
+~21% were Promising, and “41% were Dwindling.
+
+Figure 30: Absolute Number of ICO’s, Grades by Market Cap
+
+85%
+
+m@ Successful
+
+™@ Promising
+67% Dwindling
+56%
+54%
+41%
+38% 38%
+26%
+22% 21% 21%
+15%
+11%
+6%
+$500M-$1B $150M-$500M $100M-$150M $50M-$100M
+Source: Satis Research
+SATIS Sherwin. Dowlat@satisgroup.io Page 24 of 30
+|
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+By Dollar Value
+
+In relatively direct contrast, looking at our classifications as a percentage of the US dollars raised to-date (~$12B)
+we found that only ~$1.3B (~11%) of ICO funding went to Identified Scams, and that number becomes even
+smaller when you exclude three very large scams (see discussion below) ~$1.7B (~14%) went to the Failed (which
+does include The DAO, which raised ~$150M that was returned to investors through a hard fork and thus we
+consider gone Dead), ~$624M (~5%) went to those that had Gone Dead, and $8B+ (*70% of all time ICO
+fundraising) went to those that moved on to trade on an exchange.
+
+Within the $8B, in coins/tokens with an MCap of $SOM+: $6.6B+ went to those that are Successful, ~S700M to
+those that are Promising, and nearly $1B to those that are Dwindling. In coins/tokens with an MCap of S5OM -
+$100M (the lowest tier tracked): ~S535M went to those that are Successful, ~$184M went to those that are
+Promising, and ~$458M to those that are Dwindling.
+
+Although ~1/10" of all ICO fundraising went to Identified Scams, the vast majority of the $1.3B was from just
+three projects, which were all relatively old school frauds by no means unique to ICOs (Pincoin (S660M),
+Arisebank (S600M), and Savedroid (~S50M)). These projects each did raise those amounts we believe but are
+subject to extensive regulatory action. In particular, Arisebank was brought to a halt on January 25, 2018 by an the
+SEC obtaining an emergency temporary restraining order, asset freeze, and other expedited relief to halt the ICO?
+and is subject to extensive ongoing proceedings with the SEC. Savedroid, a Frankfurt, Germany based ICO, as of
+April was said to be subject to a preliminary investigation by the public prosecutor in Frankfurt’. Pincoin, also as of
+April, was said to be subject to an investigation by Vietnamese authorities’. Outside these three projects, Identified
+Scams got away with just $30M in fundraising (or ~0.3% of all time ICO fundraising). We hypothesize this is
+because the community is relatively adept at discovering scams and adding them to lists. By contrast, the majority
+of ICO fundraising to date (~54%) has gone to projects that we would classify as Successful and this is a very
+positive story and a direct contrast to the outcome when you look at the percentage of Successful and Scam
+projects on a per numbers basis (4% and 81% respectively — see chart above).
+
+Figure 31: Funding of Listed Coins/Tokens (in SM USD), $50M+ Market Cap
+
+Gone Dead: $624
+
+7 Successful: $6,620
+Failed: $1,666 Continued to get listed/traded
+$8,270
+
+Promising:
+
+$695 eel
+
+Currently Trading
+
+Prior to Trading
+
+Source: Satis Research
+
+3 https://www.sec.gov/litigation/litreleases/2018/Ir24088.htm
+4 https://www.wiwo.de/finanzen/geldanlage/nach-pr-stunt-staatsanwaltschaft-prueft-verfahren-gegen-savedroid/21191180.html
+5 https://www.coindesk.com/vietnam-investigates-ico-fraud-660-million-losses-reported/
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 25 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+
+JULY 11, 2018
+
+Figure 32: Grades by Market Cap
+
+Total $1B+
+Successful 51% 69 $6,620 80% Successful 85% 11 $5,021 98%
+Promising 20% 27 $695 8% Promising 15% 2 $88 2%
+Dwindling 29% 39 $956 12% Dwindling 0% 0 10) 0%
+$500M-$1B $150M-$500M
+Total 100% 9 $381 100% Total 100% 39 $1,206 100%
+Successful 67% 6 $221 58% Successful 54% 21 $601 50%
+Promising 22% 2 $155 41% Promising 26% 10 $265 22%
+Dwindling 11% 1 $5 1% Dwindling 21% 8 $340 28%
+$100M-$150M $50M-$100M
+Successful 56% 9 $242 61% Successful 38% 22 $535 45%
+Promising 6% 1 $3 1% Promising 21% 12 $184 16%
+Dwindling 38% 6 $153 38% Dwindling 41% 24 $458 39%
+Source: Satis Research
+Figure 33: ICO Completions and Funding Grades, by Market Capitalization:
+$5,021 @ Successful
+= Promising
+Dwindling
+601
+$88 ¢ $221 455 6s $265 $242 5 $153 L $184
+— i om LJ a
+$1B $500M-$1B $150M-S500M $100M-$150M $50M-$100M
+
+SATIS
+
+Groue
+
+Source: Satis Research
+
+Sherwin. Dowlat@satisgroup.io
+
+Page 26 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+While we generally don’t name specific projects, we feel we need to identify that for the purpose of this analysis
+we have not included Ripple (XRP), because XRP was never sold in a public sale resembling an ICO with a specific
+duration of sale. Instead XRP has only been sold on exchanges and in individual over the counter transactions.
+However, we note that it would otherwise arguably be the longest and largest ICO on record, on the basis of
+having pre-mined (fully generated) nearly 100B XRP in 2013, with a current market cap of ~$18B and
+approximately 70% still believed to be held by Ripple Labs, Inc.
+
+Use of ICO Funds
+
+In the latest drawdown, correlation among most cryptoassets has been tight. We believe a potential catalyst to the
+recent selloff has been the liquidation of ICO market fundraising. In an ICO, purchasers send funds (often through
+cryptoassets) to the company. The company then defines (typically in their offering memorandum/whitepaper) the
+amounts that will be kept by the company in Treasury, the amounts to be sold to investors, the amounts used for
+marketing, and the amounts possibly used as incentives to use the network. In many projects, certain parameters
+are applied to enforce the company’s ability to remove the funds, as displayed below in Figure 34 by the use of a
+smart contract.
+
+Figure 34: Smart Contract Use in an ICO
+
+SMART CONTRACT
+
+PROJECT
+
+——» SUCCESS
+
+Source: 3iQ Research Group
+
+Since many ICO’s are tokens built upon Ethereum, they create Ethereum network addresses to be used as their
+Treasury address (which are completely transparent). Unlike a normal company, which may be required to display
+some transparency of funds spent on operations periodically, |CO funds can be tracked in real-time. Whether or
+not the movements and expenditures of the funds from smart contracts leads to success (as the image implies),
+the amount of funds held and moved can be substantial compared to the entire market.
+
+Although not necessarily guaranteed to mean movement to an exchange, most transactions sent out of the ICO’s
+original treasury address have led to liquidation through exchanges to pay for operational expenses.
+
+We estimate that approximately 12% of the circulating supply (~$5.4B) of ETH is held by the top 115 tokens, and
+~3% (~$1.3B) is held by the top 20. The top 115 holds just under half of cumulative ICO market fundraising to-
+date, while the top 20 holds “10%.
+
+Below we’ve tracked historic flows of ICO fundraising, and their correlation to ETH (the fundraising medium that
+most projects receive funding in).
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 27 of 30
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Figure 35: ETH Price vs. ICO Funds Moved
+
+1,200,000 gums ETH Moved $1,200
+—— ETH Moved (Qtrly Trailing Avg)
+—— ETH Price ($)
+1,000,000 $1,000
+
+a
+vu
+“
+o
+5 800,000 $800
+a2)
+<
+E 600,000 $600 &
+2) w”
+rs o
+oO
+vu
+>
+Ss 400,000 $400
+ols
+:
+
+200,000 vi | | | $200
+
+= wWvY
+0 a a \ — v $0
+
+Jun-16 Sep-16 Dec-16 Mar-17 Jun-17 Sep-17 Dec-17 Mar-18 Jun-18
+
+Source: Satis Research, Santiment
+Figure 36: ICO Funds Held and Moved, as a % of Circulating ETH Supply and Days in Volume
+% of Total Days in Trading
+Circulation Volume
+Total ETH Network 100,522,578 3,746,093
+
+-_ Top 20 2.7% 0.74
+
+So) Top 115 11.9% 3.20
+‘Top 20 0.7% 0.18
+al | Top 115 0.8% 0.21
+
+Note: Tokens Held/Spent represent data from [COs on the Ethereum platform.
+ICOs ranked by current ETH holding balance based on data from Santiment.
+(1) Tokens spent by ICOs in the last 30 days
+
+Source: Satis Research, Santiment
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 28 of 30
+
+GrouP
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Figure 37: Trading Multiples, Market Cap to Treasury Balance (Top 18 Addresses)
+
+1000x
+167x
+100x
+10x
+3.6x 3.5x 3.4x 3.3x
+2.3x 17x
+; 1.4x 1.3x 1.3x 1.3x Median: 1.4x
+1x —
+0.9x |
+0.6x 6x 0.5x
+0.3x 9.2
+Ox ‘
+Se ¢ & s Ss es sy £& & SF SF SL oe & SF SS
+“’ S <3 aX oe > & s & sh oS NS < es &
+é « é @ S < S O i. >
+S x 8 vy FY 9g @  y
+RS x Sy °
+a + eo
+
+Source: Satis Research, Santiment
+
+Figure 38: Trading Multiples (Ex-EOS & Ox), Market Cap to Treasury Balance (Top 16 Addresses)
+
+3.6x  3.5x
+
+3.4x 3 3x
+
+. 1.3x 1.3x Median: 1.4x
+0.9x
+0.6x 0.6x 0.5x
+& Sy < Ry < & ot & R <>
+Ke ov & we oe oe © < r s Ss e — ; e s ws
+NZ « we we se RS 3 ys K xs
+SS é & J)
+\ \ >
+uo + ss
+
+Source: Satis Research, Santiment
+
+Conclusion
+
+The expansion of the cryptoasset universe has been led by a number of factors, namely technical developments on
+major platform networks. In this report, we have gone over methods of network creation such as genesis block
+origins and platform-launch, the distribution and structure of networks, and an overview of the ICO market.
+
+In our next note, we will explore the outcome of this network expansion, specifically the composition of this new
+market that has been created. This will include analysis of network applications, network statistics, and
+performance of the many networks that have been created.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 29 of 30
+
+GrouP
+CRYPTOASSET MARKET COVERAGE INITIATION: NETWORK CREATION
+JULY 11, 2018
+
+Disclosures and Disclaimers
+
+The data used in the preview table is from 7/10, the market capitalization of tokens and coins within the report is from 7/8,
+Ethereum address balances holdings from 7/6, platform share statistics from 7/6, ETH supply and volume from 7/6, ICO funding
+figures from 7/1, ICO quality figures from 7/1 (grade group rankings from the end of 1Q18).
+
+Analyst Certification
+
+The analyst, Sherwin Dowlat, primarily responsible for the preparation of this research report attests to the following: (1) that
+the views and opinions rendered in this research report reflect his personal views about the subject companies or issuers; and
+(2) that no part of the research analyst’s compensation was, is, or will be directly related to the specific recommendations or
+views in this research report.
+
+Analyst Certifications and Independence of Research.
+
+Each of the Satis Group analysts whose names appear on the front page of this report hereby certify that all the views
+expressed in this Report accurately reflect our personal views about any and all of the subject securities or issuers and that no
+part of our compensation was, is, or will be, directly or indirectly, related to the specific recommendations or views of in this
+Report.
+
+Satis Group (the “Company”) is an independent equity research provider. The Company is not a member of the FINRA or the
+SIPC and is not a registered broker dealer or investment adviser. Satis Group has no other regulated or unregulated business
+activities which conflict with its provision of independent research.
+
+Limitations of Research and Information.
+
+This Report has been prepared for distribution to only qualified institutional or professional clients of Satis Group. The contents
+of this Report represent the views, opinions, and analyses of its authors. The information contained herein does not constitute
+financial, legal, tax or any other advice. All third-party data presented herein were obtained from publicly available sources
+which are believed to be reliable; however, the Company makes no warranty, express or implied, concerning the accuracy or
+completeness of such information. In no event shall the Company be responsible or liable for the correctness of, or update to,
+any such material or for any damage or lost opportunities resulting from use of this data.
+
+Nothing contained in this Report or any distribution by the Company should be construed as any offer to sell, or any solicitation
+of an offer to buy, any security or investment. Any research or other material received should not be construed as
+individualized investment advice. Investment decisions should be made as part of an overall portfolio strategy and you should
+consult with a professional financial advisor, legal and tax advisor prior to making any investment decision. Satis Group shall not
+be liable for any direct or indirect, incidental or consequential loss or damage (including loss of profits, revenue or goodwill)
+arising from any investment decisions based on information or research obtained from Satis Group.
+
+Reproduction and Distribution Strictly Prohibited.
+
+No user of this Report may reproduce, modify, copy, distribute, sell, resell, transmit, transfer, license, assign or publish the
+Report itself or any information contained therein. Notwithstanding the foregoing, clients with access to working models are
+permitted to alter or modify the information contained therein, provided that it is solely for such client’s own use. This Report is
+not intended to be available or distributed for any purpose that would be deemed unlawful or otherwise prohibited by any
+local, state, national or international laws or regulations or would otherwise subject the Company to registration or regulation
+of any kind within such jurisdiction.
+
+Copyrights, Trademarks, Intellectual Property.
+
+Satis Group, and any logos or marks included in this Report are proprietary materials. The use of such terms and logos and
+marks without the express written consent of Satis Group is strictly prohibited. The copyright in the pages or in the screens of
+the Report, and in the information and material therein, is proprietary material owned by Satis Group unless otherwise
+indicated. The unauthorized use of any material on this Report may violate numerous statutes, regulations and laws, including,
+but not limited to, copyright, trademark, trade secret or patent laws.
+
+SATIS Sherwin. Dowlat@satisgroup.io Page 30 of 30

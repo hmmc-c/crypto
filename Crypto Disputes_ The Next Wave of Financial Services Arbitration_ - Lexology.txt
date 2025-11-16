@@ -1,0 +1,207 @@
+3 LEXOLOGY
+
+Crypto Disputes: The Next Wave of Financial Services
+Arbitration?
+
+Chartered Institute of Arbitrators
+
+USA March 5 2024
+
+With key district court decisions on predicate motions currently pending in S.E.C. v. Coinbase et al.,[i] and
+S.E.C. v. Binance Holdings Ltd. et al.,|ii| a brief look at U.S. caselaw assessing federal regulators’ claimed
+authority over the cryptocurrency landscape shows a lack of uniformity. To date, courts appear to be leaning
+toward finding that this landscape is governed by U.S. securities laws depending, of course, on the nature of the
+underlying product. However, on February 21, 2024, the Crypto Freedom Alliance of Texas and Lejilex, a digital
+asset company, filed suit against the Securities and Exchange Commission (SEC) in the Northern District of
+Texas asking the court to declare that secondary market digital assets are not sales of securities as defined by the
+Exchange Act and the Securities Act (“Lejilex’).[iii] Plaintiffs assert, in part, that the SEC has overstepped its
+regulatory authority over the industry without a clear statutory mandate. This article reviews representative cases
+addressing whether cryptocurrency falls within the U.S. securities framework under current analysis.
+
+Claims in the cryptocurrency context arise not only from securities law but often involve multiple common law
+and statutory claims. By way of example, claims have been asserted against cryptocurrencies and exchanges
+under the Sherman Act, Commodities Exchange Act (CEA), Racketeer Influenced and Corrupt Organizations Act
+(RICO), as well as for common law fraud, conspiracy, conversion, and various tort claims.
+
+As we'll see shortly, courts typically apply the U.S. Supreme Court’s Howey test to determine whether an
+underlying cryptocurrency qualifies as a “security” under U.S. securities laws. Courts also come to different
+conclusions with some simply sidestepping the issue to dismiss on alternative grounds. In a 2023 proposed rule
+regarding “Safeguarding Advisory Client Assets,” the SEC acknowledged the “significant developments with
+respect to crypto assets” as well as digital assets such as “virtual currencies,” “coins,” and “tokens”. The SEC
+acknowledged that digital assets “may or may not meet the definition of a “security” under the Federal securities
+laws.” liv]
+
+The Howey Test
+
+Whether an offering is an “investment contract” under the Securities Act is determined by the test set forth in
+S.E.C. v. WJ. Howey Co.[v] (“Howey”). Howey held that “a contract, transaction or scheme whereby a person
+invests his money in a common enterprise and is led to expect profits solely from the efforts of the promoter or a
+third party” is an investment contract subject to regulation. The Howey test is intended to be “a flexible rather
+than a static principle, one that is capable of adaptation to meet the countless and variable schemes devised by
+those who seek the use of the money of others on the promise of profits.” [vi|
+
+Cases dismissing claims involving digital assets
+
+In Teed v. Chen[viif, the plaintiff sued for mismanagement of his Bitcoin, after transferring funds to Chen to
+invest and trade in Bitcoin via the Silverstream Opportunity Fund, LLC. The parties entered into an Investment
+Management Agreement (IMA) which allowed the plaintiff to withdraw assets within one day and provided that
+the plaintiff’s Bitcoin would not be transferred to any other account. Chen failed to pay the Bitcoin to the
+plaintiff after the IMA expired. The plaintiff sued, alleging violation of the Securities Act, among other causes of
+action. The court dismissed this count with leave to amend finding the plaintiff failed to plead the common
+enterprise element of the Howey test, as construed by the Ninth Circuit (i.e., the pooling of investments or that
+the parties’ fortunes were linked). The plaintiff amended the complaint and the court granted Chen’s motion to
+dismiss without leave to amend for failure to allege this same element.[viii|
+
+In Underwood vy. Coinbase Global Inc.,{ix| the court dismissed a putative class action filed by purchasers of
+various tokens against a centralized digital trading platform and its chief executive officer. The plaintiffs alleged
+violations of the Securities Act of 1933 (for the solicitation or sale of unregistered securities), the Securities
+Exchange Act of 1934 (for violation of registration requirements) and state law claims. There, the court bypassed
+the disputed issue as to whether the tokens constituted securities and assumed, for purposes of the motion, to
+dismiss that they did. But, it held the User Agreement terms specifically stated that title of the tokens would
+remain with the owner and did not transfer to Coinbase, thereby precluding any claim under the Securities Act.
+[x] The court also held the plaintiffs failed to plead any direct solicitation beyond collateral assistance necessary
+to support the registration claims.[xi] Further, because the Exchange Act claims were premised on the dismissed
+Securities Act claim, the control person allegations similarly failed. The court declined to exercise supplemental
+jurisdiction over the state law claims and dismissed the case with prejudice. The plaintiffs filed an appeal with
+the Second Circuit.[xu]
+
+Though the cases we are about to look at demonstrate greater tendencies to finding the security element satisfied
+(at least preliminarily), the burden remains with the challenging party to prove it. For example, in United States
+v. Hampton[xiu], the defendants were indicted for allegedly manipulating the price of Hydrogen’s digital asset,
+“HY DRO.” The court granted the Government’s motion to exclude a professor’s expert testimony opining that
+‘‘a reasonable person could not know whether HY DRO ...constituted a security.” [xiv] The court found that a
+subjective belief as to the nature of the instrument would be irrelevant and, instead, the Government must prove
+that HY DRO was in fact a security.
+
+Courts finding the Howey test satisfied
+
+Other courts have determined the Howey test was sufficiently met to progress beyond the dismissal stage in a
+variety of contexts. See, for example:
+
+e Friel v. Dapper Labs, Inc.[xv]
+
+Non-fungible tokens (NFIs) of professional basketball game moments recorded on private blockchain were
+investment contracts, noting “not all NFIs offered or sold by any company will constitute a security, and each
+scheme must be assessed on a case-by-case basis.”
+
+e Securities Exch. Comm’n vy. Terraform Labs Pte Ltd.[xvi] (“Terraform Labs’)
+
+Particularized allegations in multi-billion-dollar fraud claims alleged in the development, marketing and sale of
+cryptocurrency stablecoin tied to the U.S. dollar and companion exchange coin withstood motion to dismiss.
+
+e De Ford v. Koutoulas[xvi]
+Cryptocurrency coin deemed “plausible” security on motion to dismiss.
+e Balestra v. ATBCOIN LLC[xviti]
+
+Denying motion to dismiss class action against initial coin offering (ICO) to raise funds to create and launch new
+blockchain upon analysis of Howey factors.
+
+¢ Commodity Futures Trading Comm’n v. McDonnell[xix]
+Denying motion to dismiss and finding virtual currency was a commodity subject to Commodity Futures Trading
+Commission (CFTC) regulations.
+
+On summary judgment, another court split on the issue after analysing the nature of the underlying transactions.
+The case in question was Securities Exch. Comm’n v. Ripple[xx] (“Ripple”). There, the court granted summary
+judgment in favour of the SEC as to sales to institutional investors of XRP tokens that were determined to be
+investment contracts. But, it also granted summary judgment to the defendants on programmatic sales of XRP
+through “blind bid/ask transactions” and as to other distributions for employee compensation or to third parties
+for development of new applications for the company’s ledgers.[xxi] The distinction focused on the third Howey
+factor, where the investment opportunity was highlighted to institutional investors versus the mere consumption
+by programmatic recipients. The court in Zerraform Labs (see above), rejected the rationale adopted in Ripple
+that applied the Howey test differently to separate classes of purchasers [xxii]
+
+Generally, courts have been willing to find the elements of Howey met at least preliminarily with respect to a
+wide variety of digital assets. For example, see:
+
+e Zakinov v. Ripple Labs [xxiii]
+
+The court granted the plaintiffs’ motion for class certification, positing that cryptocurrency issued by the
+defendant was a “security” leaving ultimate determination for merits.
+
+e & Exch. Comm'n v. NAC Found .[xxiv]
+
+The court denied the blockchain development company’s motion to dismiss, finding the SEC sufficiently pled the
+common enterprise and expectation of profits elements based, in part, on the Supreme Court’s rejection of a
+narrow reading of the definition of securities.
+
+e & Exch. Comm'n v. Blockvest[xxv]
+
+The Howey test was met as the defendants’ website and Whitepaper’s invitation to purchase digital assets (BLV
+tokens) in return for digital currency satisfied the “investment money” prong (i.e. money pooled with a profit-
+sharing formula, and profits obtained from the managerial efforts of others), thereby granting the SEC’s request
+to preliminarily enjoin defendants from violating the Securities Act.
+
+Finally, the Howey issue was essentially bypassed in Barron v. Helbiz, Inc. Here, the district court initially held
+the ICO satisfied Howey to meet the definition of “security” but the claims were nonetheless dismissed under the
+Supreme Court’s pronouncement in Morrison against the extraterritorial application of securities laws (i.e.
+“foreign cubed action’”).[xxvi] Barron was reversed by the Second Circuit Court of Appeal.[xxvii] On remand,
+the district court reviewed some nineteen common law, state and federal statutory claims, finding some stated
+claims, including for Securities Exchange Act and Commodities Exchange Act violations, while others were
+subject to dismissal.[xxviii] Following its ruling and due to the “almost unmanageably complex” nature of the
+case, the district court certified the case to the Circuit Court on the following dispositive issue: whether the
+complaint alleged sufficient domesticity to avoid the bar that the matter is “so predominantly foreign as to be
+impermissibly extraterritorial.” [xxix |
+
+The impact and consequences for arbitration
+
+As cryptocurrency companies quickly pivot to include arbitration provisions in their agreements, these
+highlighted decisions, the pending Coinbase and Binance decisions, and, potentially the newly filed Lejilex
+challenge to the SEC’s authority, will inform the greater dispute resolution community.
+The enforcement of arbitration agreements between private parties will be resolved at the outset of the case due
+to the Supreme Court’s recent resolution of the inter-circuit split, holding courts must stay litigation pending
+resolution of an appeal from a denial of a motion to compel arbitration.[xxx| That case happened to involve
+Coinbase, an online currency platform, but is relevant to denial of any motion to compel arbitration, each of
+which ultimately turn on the particular facts. For example, in Rensel v. Centra Tech, Inc.[xxxi], the court denied
+a motion to compel arbitration where an issue of fact remained as to whether the plaintiff had transacted via a
+smart contract (where there would be no consent to arbitrate) or through a clickwrap agreement (which would
+constitute consent to arbitrate).
+
+An arbitral award involving cryptocurrency has already been confirmed in GBM Global Hold. Co., Ltd. v. 91
+Individuals Attached to Schedule A[xxxii]. There, the tribunal awarded more than $5 million against 91
+defaulting respondents arising from an alleged cyberattack orchestrated to obtain tokens through sham
+transactions and traded for other cryptocurrency, some frozen midstream by the suspecting cryptocurrency
+exchange.
+
+Finally, confidentiality in cryptocurrency arbitration cannot be presumed. One notable institution was compelled
+to provide records of any pending arbitrations involving certain cryptocurrency platforms or certain defendants
+where they were determined to be relevant to a misappropriation claim arising from an attempt to broker a
+Bitcoin purchase.[xxxiii|
+
+Perhaps the forthcoming Binance and Coinbase decisions will lend additional insight to these issues, but, no
+doubt, Circuit Courts must weigh in to achieve greater clarity to define the contours of when cryptocurrency is
+subject to U.S. securities laws.
+
+Chartered Institute of Arbitrators - Ava Borrasso and Katherine Smith Dedrick
+
+Resources
+
+Daily newsfeed | Panoramic | Research hubs | Learn | In-depth | Lexy: Al search | Scanner |
+
+Contracts & clauses
+
+Lexology Index
+
+Find an expert | Reports | Research methodology | Submissions | FAQ | Instruct Counsel |
+
+Client Choice 2025
+
+More
+
+About us | Legal Influencers | Firms | Blog | Events | Popular | Lexology Academic
+
+Legal
+
+Terms of use | Cookies | Disclaimer | Privacy policy
+
+Contact
+Contact | RSS feeds | Submissions
+
+Login | Register
+
+Search Lexology
+
+Follow on X | Ff) Follow on LinkedIn
+
+Business MO Copyright 2006 - 2025 Law Business Research
+
+Research

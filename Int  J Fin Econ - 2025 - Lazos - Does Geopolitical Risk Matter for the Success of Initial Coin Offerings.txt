@@ -1,0 +1,3033 @@
+International Journal of Finance & Economics
+
+|| RESEARCH ARTICLE
+
+® Check for updates
+
+WILEY
+
+Does Geopolitical Risk Matter for the Success of Initial Coin
+
+Offerings?
+
+Aristogenis Lazos! | Laurent Pataillot?
+
+1Audencia Business School, Nantes, France | 2IESEG School of Management, Paris, France
+
+Correspondence: Aristogenis Lazos (alazos@audencia.com)
+
+Received: 4 November 2024 | Revised: 15 August 2025 | Accepted: 22 September 2025
+
+Keywords: distributed ledger technology | geopolitical risk | initial coin offering | know your customer
+
+ABSTRACT
+
+This study investigates the effect of country-specific geopolitical risk (GPR) on initial coin offering (ICO) success. The findings
+
+of this study reveal a positive relation. A plausible explanation may lie in prospect theory. When losses are more likely to take
+
+place, investors are risk-seeking and may overweight the low probability of hitting a big win in their pursuit of high returns. As
+
+a result, they may invest in high GPR ICOs that, in turn, may have a positive effect on their success. High GPR ICOs that employ
+
+the know your customer scheme, however, exhibit a lower likelihood of success.
+
+JEL Classification: G24, M13, 030
+
+1 | Introduction
+
+Distributed ledger technology (DLT hereafter) is a type of data-
+base technology that enables the decentralised and secure stor-
+age and management of digital records. Instead of relying on a
+central authority, DLT distributes data across a network of com-
+puters (nodes) and uses consensus mechanisms to validate and
+record transactions. DLT offers several advantages that include
+decentralisation, security, transparency and efficiency (Fisch
+et al. 2022). The most popular DLT type is blockchain.
+
+DLT startups have experienced impressive growth in the last
+decade across the globe (Bellavitis et al. 2021). Although bil-
+lions of US dollars have been invested by professional investors
+(Dombrowski et al. 2023), many of these ventures seek finance
+through initial coin offerings (ICOs henceforth). It is a market
+that entails high risk and uncertainty. In an ICO, a project or
+company offers its native cryptocurrency—also known as a
+token—to investors in exchange for established cryptocurren-
+cies like Bitcoin or Ethereum (Momtaz 2020). These tokens
+typically represent a stake in the project or provide access to its
+products or services.
+
+ICOs are supposed to be decentralised. Therefore, one may argue
+that country-specific factors may not matter for investors that in
+turn may affect ICO success. Recent evidence supports the op-
+posite; however (Bellavitis et al. 2022; Huang et al. 2020). This
+study investigates whether country-specific geopolitical risk
+(GPR hereafter)—developed by Caldara and Iacoviello (2022)—
+affects ICO success. It is the type of risk that includes several
+regional and political elements associated with war, terrorism
+and tension between countries.
+
+Another factor for ICO success—that received notable attention—
+is the KYC scheme. Existing research yields mixed results; how-
+ever, while Davydiuk et al. (2023) document a positive relation
+between KYC and ICO success, results in Lee et al. (2021) support
+the presence of weak evidence. This study may help clarify these
+discrepancies by focusing on the interplay between country-
+specific factors—such as GPR—and the KYC scheme.
+
+Results of this article support the presence of a positive relation
+between country-specific GPR and ICO success proxied by total
+amount raised and duration (Fisch and Momtaz 2020). ICOs
+conducted by ventures located in countries with high GPR are
+
+© 2025 John Wiley & Sons Ltd.
+
+International Journal of Finance & Economics, 2025; 0:1-26
+https://doi.org/10.1002/ijfe.70070
+more likely to be successful. This positive relation weakens,
+however, for those that deploy the know your custormer CC YC
+hereafter) scheme. The likelihood of success for high GPR ICOs
+is reduced compared to those that opt out of the EYC scheme.
+
+In a search of a plausible explanation, we resort to prospect the-
+ory developed by Kahneman and Tversky (979). It alms to un-
+derstand decision-making under risk and uncertainty through
+a behavioural Jens. [t posits that individuals evaluate potential
+outcomes relative to a reference point rather than in absolute
+terms, exhibit loss aversion and as a result, may overweight un-
+likely events. These principles are highly relevant to the ICO
+market, where high uncertainty, information asymmetry, and
+speculative behaviour are present (Fisch et al. 2021
+
+The ICO environment is inherently risky. Startups often present
+ambitious, unproven projects and investors typically receive to-
+Kens with unclear future value or liquidity CHornuf et al. 2622
+Under such uncertainty, prospect theory suggests that potential
+backers do not behave like rational agents maximizing expected
+utility. They may exhibit psychological biases instead. They may
+perceive the ICO market as a potential for outsized gain, and as
+a result, they may overweight the small chance of hitting a big
+win and invest more. High GPR [COs are very likely toa possess
+these characteristics. Therefore, they may be the focus of inves-
+tors that, ia turn, may increase their likelihood of success.
+
+Gur article makes several contributions to different strands in
+the existing ICO Mterature. The first is about the role of ICO
+geography. Existing research focuses mostly on geographical
+effects on ICO growth (Huang et al. 2020; Ahmad et al. 2023;
+Bellavitis et al. 2022). There is very little we know about their ef-
+fects on campaign success. This article contributes to that strand
+in two ways. First, it investigates gcographical effects on ICO
+fundraising success. Second, regional effects are not studied in
+isolation but in relation to risk preference.
+
+The second contribution relates to the effect disclosure may
+have on fundraising success in the ICO market. Its results sug-
+gest that more disclosure may positively affect [CO fundraising
+success (Roosenboom et al. 2026; Hornuf et al. 2022). Our study
+contributes to this strand in two ways. First, it focuses on disclo-
+sure on the investor side. Existing research investigates the ef
+fect of disclosure on the entrepreneur side. Second, it allows for
+heterogeneity in the effect of disclosure. It relanes the inyplicit
+assuroption made by existing studies that the effect may be uni-
+form and allows for heterogeneity when it interacts with GPE.
+
+Another contribution Hes in the [CO investor behaviour.
+Existing evidence suggests that there is significant heterogene-
+ity between retail and professional and serial and one-time in-
+vestors (Boreiko and Risteski 2021. Another strand investigates
+signal interpretation (Fisch 2619}. Our approach is different
+from the one followed by existing research since we focus on
+investor risk-based preference.
+
+Finally, this article contributes to the GPR Hterature. The ma-
+jority of existing studies focus on publicly traded firms and doc-
+ument a negative effect on investments Caldara and facovella
+2022; Zaremba et al. 2
+held firms. The only paper that investigates the effect of GPR in
+
+2). Our study turns its focus to privately
+
+the private market is Alsagr et al. (2623). Their focus is on the
+crowdfunding market, whereas ours is on the ICO market.
+
+The rernainder of the paper is organised as follows. Section 2
+reviews existing literature and forrmulates hypotheses, whereas
+Section 3 presents the data and methodology of this paper.
+Section 4 discusses the results of uni and multivariate analysis,
+whereas Section 5 discusses our findings with the ones froro ex-
+isting research. Section 6 conducts a series of robustness tests,
+and Section 7 concludes.
+
+2 | Literature Review and Hypothesis Formulation
+2.1 | Literature Review
+24.2 | ICO Success
+
+Given the exponential growth of the ICO market and its capacity
+for providing capital to ventures that may not be likely to receive
+it from professional investors, researchers investigate what may
+affect ICO fundraising success. They motivate their studies frora
+entrepreneurial finance literature and their results suggest that,
+although there may be several factors that affect ICO success,
+team, disclosure, investor sentiment and social media received
+much attention.
+
+Itis widely accepted in entrepreneurial finance that venture per-
+formance is a function of its founder team. It is not surprising
+ihat early studies focus on whether team characteristics affect
+[CO success. Results in Giudici and Adharai (2019) suggest that
+the expertise and reputation of the project team are important
+in establishing investor trust. ICO projects with experienced
+team members, particularly, those with prior blockchain and
+industry experience, may have a higher likelihood of success.
+Momtaz (20216) argues that the CEO's age and gender matter
+in the investment decision, which in turn may affect ICO suc-
+cess, Another study by Huang ct al. 2022) documents an effect
+between physical and personality traits of CEOs on ICO inves-
+ior participation. Fisch et al. (2022) study the democratising
+role of [COs and their findings reveal that ICO markets exhibit
+significant involvement and a greater likelihood of successful
+campaigns for ethnic minorities compared to other financing
+methads.
+
+Another strand focuses on information disclosure. Roosenboom
+et al. (2026) argue that ICQs that disclose more information to
+investors are more likely to be successful. Arnong the factors
+that are highlighted for success include a GitHub repository and
+a high rating from experts. The whitepaper, which outlines the
+project's goals, technology and roadmap, plays a pivotal role in
+investor decision-making. High-quality whitepapers that pro-
+vide clear and cornprehensive information about the project in-
+crease investor confidence and contribute to 1CO success Chang
+et al. 2019), Similar evidence is presented in Momtaz (2020). The
+more transparent the whitepaper is, the higher the likelihoad
+of success, Mcoli and Vismara (2022) extend these findings and
+argue that machine learning methods in analyzing the white-
+paper may have a higher forecasting accuracy on ICO success.
+Adhami et al. (2018) work in an information disclosure frame-
+work; they focus on source code, however. They argue that code
+
+international Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+availability increases the likelihood of success. Similar evidence
+is presented in Blaseg 018) as well.
+
+Amsden and Schweizer (2018) depart from existing studies and
+look for possible explanations on ICO success in behavioural fi-
+nance. Given the high capacity of investor sentiment at explain-
+ing returns for publicly traded firms, they turn their focus on
+this. Their findings reveal that, in the presence of a bull mar-
+kei, investor sentiment is high and as a result they may be more
+likely to take more risk. This may positively affect ICO success.
+
+The investor coramunily in the ICO market is highly hetercge-
+neous and consists of same mernbers who may hold pricr invesi-
+ment experience, whereas others may not. This may benefit the
+market overall due to the wisdom of the crowd. Lee et al. (2021)
+work in this framework and test the wisdom of the crowd in the
+1CO market. Their results present evidence that the wisdom of
+the crowd may benefit the market. A highly diversified group
+of anatvsts that provides a high rating for an ICO increases the
+likelihood of its success.
+
+Finally, another strand highlights the role of social media in ICO
+success. The general consensus is that social media can provide
+valuable information that may have an effect on investor deci-
+sions (More et al. 2024). This in turn may affect fundraising suc-
+cess (Howell ef al. 2020; Lyandres et al. 2922).
+
+2.4.2 | GPR
+
+There are several studies that study the effect of GPR on stack
+market growth. The general consensus is a negative effect on
+stock market growth. Among the first studies that shed light on
+the GPR effect is Caldara and lacoviello (2022) whe document
+
+a negative effect on investrnents. In another study, Zarernba
+
+.
+
+etal. (2022) study GPR changes and whether they have any effect
+on investors. They argue that a change in country-specific GPR.
+leads to investor overreaction that induces capital flows from
+tiskier to safer markets. Hao et al. (2022) investigate whether
+GPR affects mergers and acquisitions and corroborate its nega-
+tive effect. They document a negative relation that is more pro-
+nounced when acquirers have foreign activities.
+
+Another strand sheds light an the effect GPR may have in the
+banking sector. They also present evidence that high GPR may
+negatively affect the banking sector. Results in Phan et al. (2022)
+support the presence of a negative relation between GPR and
+bank stability, Nguyen and Thuy (2023) work in a similar frame-
+work and document a
+
+negative as ssociation between GPR and
+bank loan cost.
+
+The importance of GPR is highlighted in other stucies that test
+its predictive capacity, Evidence suggests that it can predict oil
+price volatility (Liu et al. 2019) and oi] futures price volatility
+
+?
+
+se
+ray
+
+(Mei et al. 2020). In a more recent study, Zhang et al. (2023)
+employ data from 32 countries and argue that GPR affects
+stock market volatility that is more pronounced for emerging
+economies,
+
+Finally, the only paper that focuses on GPR in alternative fi-
+nance-—to the best of our knowledge-—is Alsagr et al. (2023).
+
+They argue that GPR decreases the likelihood of carmpaign suc-
+cess in crowdfunding. This is mitigated, however, by entrepre-
+neur characteristics and more disclosure.
+
+22 | Hypothesis Formulation
+2.2.4 | GPR and ICO Success
+
+Although many factors may affect the choice of where to invest,
+risk preference explanations are among the ones that prevail in
+ihe finance literature. A possible reason is that risk preferences
+play a crucial role in determining an individual's or entity's in-
+vestment choices. Different investors have varying levels of risk
+tolerance, which influences the types of investments they are
+comfortable with. There are three types of investors in relation
+ig risk.
+
+The first includes risk-averse investors. They prefer lower-risk
+investments with relatively stable returns. They prioritise cap-
+ital preservation over high returns. They might opt for conser-
+vative investment options ike government bonds, blue-chip
+Stocks, or savings accounts. The second type is these with a
+neutral stance on risk known as risk-neutral investors. They are
+indifferent between various risk leveis. They focus on maximis-
+
+ing returns without necessarily being swayed by the degree of
+
+risk. They might choose a balanced portfolio that includes a mix
+of stocks, bonds and other assets. The last type is risk-seeking.
+These investors are comfortable with higher risk in exchange
+for the potential of higher returns. They might invest in volatile
+stocks, emerging markets, or alternative investments like cryp-
+tocurrencies, startups, or high-yield bonds.
+
+A very early theory on investments based on risk is Markowitz
+Portfolio Theory (Markowitz 1952). It is a framework used in
+modern portfolio management to optimise investment portfo-
+Hos based on risk and return. The core idea is diversification.
+Investors hold a mix of assets that are not perfectly correlated
+with each other; an investor can reduce the overall risk of the
+portfolio without sacrificing potential returns. A key assump-
+tion in this theory is that all investors are risk-averse.
+
+A few decades later, Kahnernan and Tversky (979) develop the
+prospect theory--for which Rahneman won the Nobel prize
+in which investors may be either risk-seeking or risk-averse. The
+main finding is that risk preference may be detined by whether
+someone is realising gains or losses. They argue that investors
+are more likely ic be risk-secking when losses are more likely to
+take place in the market. The opposite may be valid in a period
+of gains, meaning that investors may be risk averse. Empirical
+studies for publicly traded companies present evidence in sup-
+port of this (Wang et al. 2G17}.
+
+tnvesitments in ICOs are considered to be of high risk. Existing
+research documents a relatively high number of fraudulent
+cases in this market. Hornuf et al. (2022) report that around 40%
+of [COs may be fraudulent and 20% of them are confirmed to be
+fraud. Reselts in Lyandres and Rahbetti 023) support this, and
+they argue that [CO investors may have lost around $1.9b due
+to fraud. In a more recent study that deploys a relatively large
+
+sample, Phua et al. (2025) estimate that around half of ICOs may
+
+Internationat Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+be scams that possibly amount to $6 billion in losses. As a re-
+sult, 1COs are more likely to attract risk-sceking investors Fisch
+
+Tavestors may be more motivated to participate in ICOs to off-
+set their losses by gaining access to gicbal investment opportu-
+nities that are otherwise restricted by national policies. Yu and
+Zhang (2022) argue, for exarnple, that investors may turn to the
+crypto market when political and regulatory uncertainty in-
+creases. Uncertainty increases when geopolitical tensions arise
+and this may make investors turn to the crypto market (Alexakis
+et al. 2024).
+
+The risk-seeking behaviour of investors may result in what pros-
+pect theory calls overweighting of low probabilities. That is,
+individuals tend to give disproportionately high weight to un-
+likely events. For example, individuals may overvalue a small
+chance to win a large lottery prize, leading them to buy tickets
+even when it may be unlikely to happen and the expected value
+is negative. As a result, rare outcomes can have a stronger influ-
+ence on choices than rational models would predict. High GPR
+1COs may exhibit these lottery-like features. As a result, inves-
+tors may therefore turn their focus on these [COs with the hope
+of unlikely high returns.
+
+tn surnmary, evidence suggesis that losses are very likely to take
+place in the [CO market. Prospect theory argues that there is a
+positive relation between losses and the presence of risk-seeking
+investors. More importantly, risk-seeking investors may over-
+weight the srnall chance of hitting a big win in their pursuit
+of high returns. As a result, their focus may turn to [COs con-
+ducted by startups registered in high GPR countries. This yields
+the following hypothesis,
+
+Hi. (COs conducted hy ventures located in countries with high
+geopolitical risk are more likely to be successful.
+
+Success is measured across total amount raised and duration as
+in Fisch and Marataz (2020).
+
+2.2.2 | BYC and GPR on ICO Success
+
+The EYC scheme refers to the process of verifying the identity
+of investors as well as assessing their suitability and potential
+risks involved in the investment process. This procedure is
+commonty used in various industries, particularly, in bank-
+ing, finance, and other sectors where there is a need to prevent
+money laundering, fraud, terrorist financing, and other illicit
+activities.
+
+The KYC process typically involves gathering information
+about custorners to ensure they are who they claim to be. This
+includes verifying personal details such as name, address, date
+of birth and government-issued identification. Additionally, it
+may involve assessing the customer's risk profile, understand-
+ing their financial activities, and determining the source of
+their funds.
+
+Conducting thorough KYC procedures throughout the token
+fundraising event simplifies dealings with financial institutions
+
+and ensures adherence to AMI regulations. Token sales that
+adhere to mandatory KYC regulations during their procedures
+may be more likely to gain greater trust from investors. As a re-
+sult, opting for the KYC scheme in a icken sale signals a less
+risky project because it supports transparency and goes against
+anonymity.
+
+The development ofthe 1CO market is significantly influenced by
+the goal of facilitating anonymous transactions, as highlighted
+in Nakamoto (2008). Consequently, there is a strong inclination
+towards anonymity. The majority of [COs operate under pseud-
+onymity, allowing tracking of transaction origins while keep-
+ing the account holder's identity undisclosed (Kastelein 2017).
+Although several ventures have recently adopted the KYC
+scheme, a significant part of the ICO community seems to be
+against this approach due to their heightened emphasis on anc-
+nyrmity and privacy (Poutintsev 2018; Fisch 2019),
+
+Fisch et al. (2021) conduct an interesting study in this direction
+and aim to shed light on what may be the motives for ICO in-
+vestors. They survey ICO investors, and two motives seem to
+prevail. They include ideclogical-—such as the desire for anon-
+ymous transactions—and technological. Thus, high GPR ICOs
+that opt for the KYC scheme may be less attractive to a com-
+munity of investors in which the majority exhibits a risk-taking
+behaviour. The KYC scheme-——that kilis anonymity--may deter
+investors drawn to high-upside, low-probahbility outcomes. As a
+result, these [COs may attract fewer risk-secking investors that,
+in turn, may reduce their likelihoad of success. This yields the
+icliowing hypothesis,
+
+H2. High geopolitical risk ICOs that employ the know your cus-
+tomer scheme are less likely to be successful.
+
+3 | Sample Description
+3.1 | Data
+
+We merge three datasets to perform our analysis. These data-
+sets are publicly available. We employ ICO data from the Tord v3
+
+database (Momtaz 2021a, 202 49). GPR data are extracted from
+Caldara and facovielle (2022),* GPR data are matched with ICO
+data according to morith, year and country of ICO. The third
+data source is WDI ta extract macroeconomic data. This results
+in a dataset that contains information from 668 ICOs conducted
+by ventures registered in 38 countries. It also spans the period
+fromm January 2017 to Decernber 2020. Table Al reports the
+countries included in our sample.
+
+3.2 | Variables
+
+ICO success is proxied using two variables as in Fisch and
+Momtaz (2020). The first is the total amount raised in USS and
+the second is duration—in days-——between launch and end date
+of ICO. The ne variable is the country- Speci ific GPR as
+
+reported at hitps://w Heoiaceviel ‘gor.him. Finally,
+the KYC is a dummy variable € that t takes the value, { tif an ICO
+adopts the EYC scheme, zero otherwise. KYC data are available
+
+ng
+
+Witace/ wrmosrioiarmior corn friate /
+att TBs? JNA, DR MOMiaAZ. corm, qaray.
+
+international Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+A set of control variables is chosen relying on existing evidence
+that they affect ICO success. They include rating, KYC, and
+team size, ERC20, platform, and Facebook ban (Momtaz 2020),
+GitHub (Hornuf et al. 2022), google trend ICO, number of cur-
+rencies accepting and bonus (Roosenboom et al. 2020), gross
+domestic income and population (Huang et al. 2020). Token
+and time fixed effects are included in the multivariate analysis
+as well.”
+
+3.3 | Methodology
+
+The objective is to investigate whether GPR—and its interaction
+with KYC—affects ICO total amount raised and duration. Thus,
+we deploy the OLS method. Methodology can be summarised by
+the following equations”
+
+Ln(Amount) = a, + 6, X GPR+y, x Controlst+eé, (1)
+
+Ln(Duration) = a, + 6, x GPR + y, x Controls + €,
+
+(2)
+
+Ln(Amount) = a; + fp; xX GPR+ k,; x GPR x KYC + 7; x Controls + €;
+(3)
+
+Ln(Duration) = a, + B, x GPR+k, x GPR x KYC + y, x Controls + €,4
+
+(4)
+
+where Controls include variables that have been shown to affect
+ICO outcomes.’ Coefficients £, and f, are expected to be positive
+and negative, respectively, according to H1, whereas coefficients
+k, and k, are expected to be negative and positive respectively
+according to H2 prediction. Errors are clustered at the restricted
+access area variable that includes a list of countries where token
+sale is prohibited. We do this to account for regulatory ban spill-
+over effects (Bellavitis et al. 2022).*
+
+4 | Empirical Results
+
+This section starts with a discussion related to univariate anal-
+ysis results that include scatterplot, summary statistics and cor-
+relation analysis and then proceeds at summarising the results
+of multivariate analysis.
+
+4.1 | Univariate Analysis
+
+Figure 1 provides a scatter plot with a fitted line on the relation-
+ship between GPR and ICO success.
+
+Results present initial evidence for the baseline findings of
+this study. That is a positive relation between country-specific
+GPR and ICO success. The slope is slightly upward when one
+studies the relation between GPR and the logarithm of the
+amount raised, whereas the slope is downward when one fo-
+cuses on GPR and the logarithm of Duration. Next, Table 1
+reports the summary statistics of the variables employed in
+this study.
+
+Scatterplot of Ln (Amount) and Geopolitical risk
+
+a
+N * e
+4 e 2
+. 3¢ ik: ried, % 3
+i t 3°t- +8? 2°
+e 4
+
+°o | &
+iit FY e e Cd Sd
+
+¢
+w 4 Fad
+od
+
++
+
+0 1 2 . 3 4
+Geopolitical risk
+| Fittedvalues @ Ln (Amount) |
+Scatterplot of Ln (Duration) and Geopolitical risk
+wm 4
+¢
+
+© 4
+—=—T 4
+N 4
+oO 4 * ° oe ee ¢ ¢ ¢ °
+
+Geopolitical risk
+
+Fittedvalues @ Ln (Duration)
+
+FIGURE 1 | Geopolitical risk against amount raised and duration.
+A scatterplot on the relation between geopolitical risk and IO success
+proxied by the logarithm of Amount and Duration. The sample includes
+initial coin offerings conducted in 38 countries from January 2017 to
+December 2020. [Colour figure can be viewed at wileyonlinelibrary.
+com]
+
+On average, an ICO raises 11m when the average GPR is 0.9.
+Teams consist of 11 people, and around half of them have a
+Github website. Two tokens are offered per ICO, whereas very
+few of them give bonuses. The next test checks for the pres-
+ence of correlation in our study and reports correlation values
+among variables used in this study. Results are summarised
+in Table 2.
+
+Table 2 results suggest that correlation may not be present. The
+highest correlation value is between population and GPR at 0.44.
+The robustness section conducts an extra test in this direction by
+removing those variables with high variance inflation factors.
+Results are robust in this case too. The next section discusses the
+baseline findings of this study.
+
+4.2 | Multivariate Analysis
+Tables 3a and 3b report the coefficients on the relation between
+
+GPR and ICO success from Equations (1) and (2). Tables 3a and
+3b report the coefficients when amount (duration) is used as the
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE1 | Summary statistics.
+
+Obs Mean SD Min Max
+Amount (in $m) 668 10.4 17.8 0 195
+Duration 666 64.6 72.3 1 732
+Geopolitical risk 668 0.98 1.02 0 3.55
+Rating 606 3.31 0.63 1.3 4.7
+Know your customer 668 0.45 0.49 0 1
+Team size 667 12.2 7.6 1 52
+ERC 605 0.88 0.32 0 1
+Platform 667 0.50 0.50 0 1
+Facebook ban 668 0.74 0.44 0 1
+Github 668 0.56 0.49 0 1
+Google trend 668 29.1 23.5 3 100
+Number of tokens 668 2.19 1.99 0 30
+Bonus 668 0.01 0.09 0 1
+GDI (in $1000b) 668 142,000 1,140,000 195 10,700,000
+Population (in 10m) 668 14.9 20.8 0.53 138.3
+Tax haven 668 0.19 0.39 0 1
+
+Note: Number of observations, average, minimum, maximum and standard deviation of the variables employed in this study. The sample includes initial coin offerings
+
+conducted in 38 countries from January 2017 to December 2020.
+
+dependent variable. Model (1) uses the variable of interest only,
+whereas Model (2) adds control variables. Models (3) and (4) ac-
+count for token and time fixed effects, respectively.
+
+Table 3a results suggest that high GPR ICOs are more likely to
+be successful. All models report a GPR coefficient that is positive
+and significant at the 1% level. In other words, high GPR ICOs
+raise more capital. Similar findings are documented in Table 3b
+for duration. All models report a GPR coefficient that is negative
+and significant at the 1% level. Put differently, ICOs conducted
+by ventures located in high GPR countries exhibit lower dura-
+tion for their ICOs. All results lend support to H1 suggesting that
+prospect theory may help explain the positive relation between
+GPR and ICO success.
+
+The next test sheds light on the effect the interaction between
+GPR and KYC may have on ICO success. Results are sum-
+marised in Table 4a for total amount raised and Table 4b for
+duration.
+
+Allresults suggest that high GPR ICOS in which the KYC scheme
+is employed are less likely to be successful. The coefficient for
+the interaction term GPRXKYC is negative and significant at
+the 5% level when the total amount is the dependent variable. By
+contrast, the respective coefficient in Table 4b is positive and sig-
+nificant at the 5% level or lower. This is robust across all models
+in Tables 4a and 4b. In other words, findings lend support to H2.
+
+Caldara and Iacoviello (2022) decompose their GPR proxy
+into threats and actions. The former includes tensions, diplo-
+matic strains, or warnings that indicate a possibility of conflict
+
+or instability, whereas the latter includes actual materialised
+events. Their findings reveal that threats matter more. The next
+test investigates whether threats or actions matter more for ICO
+investors. Results are summarised in Table 5.
+
+Results suggest that—although both geopolitical threats and ac-
+tions positively affect success—the latter has a larger effect. Its
+size of coefficient is roughly two times larger. Interestingly, the
+interaction term with KYC is insignificant for both the threat
+and the action component. This suggests that ICO investors
+place more emphasis on country-specific GPK along with KYC
+rather than a combination between global GPR and KYC.
+
+5 | Discussion
+
+The unique feature for the ICO market is decentralisation
+through its DLT nature. This implies that country-specific
+factors may not matter for ICO outcomes. It also implies that
+country-specific factors should not affect the ICO market at all.
+Ventures can easily be located anywhere in the world. Results in
+Bellavitis et al. (2022) suggest the opposite; country-specific reg-
+ulation affects ICO growth through regulatory spillover effects.
+Our findings lend support to theirs and argue that country-
+specific GPR may matter and affect campaign success.
+
+Existing ICO studies produce mixed results on the effect of KYC
+on fundraising success. Davydiuk et al. (2023) document a posi-
+tive relation between K YC and ICO success, whereas evidence is
+weak in another study (Lee et al. 2021). Our findings may offer
+a better understanding of why these results may be mixed. A
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+10991158, 0, Downloaded from https://onlinelibrary .wiley.com/doi/10.1002/ijfe.70070 by Leiden University Libraries, Wiley Online Library on [14/11/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+"IBMOT IO [BAZ] YS 1B JULITJIUBIS JUSTOTJJE00 UOTe]aII09 sat[durt ,
+“OZOT JaquIss.aq 01 ZTOT ATENULL WOT SalIJUNOD gE UT payonpuod ssULIIJJO UlOS [RII sapnyoutr afdures ayy “Apnjs sty} Ul peAo[dure sa[qelIeA ay} SUOUIe SaN[RA UOT}RIaIIO|D :ajoN
+
+OOOO T x«v067TO0- I11900- TZ00°0- T18t0'O0 6ZLh0'0- 66720'0-  08S0°0 IT7O'0— 6800°0 «VOTT'O «VETTO 9¢L0'0 «V86E0-— Uaary Xe (rT)
+uoryerndog
+
+0000°T *LLL00 CcLOO;O- EISOO0- ccIOO- L7c00 6900°0- «8h80;0- O0S0;O- LS90;O0- xS9L0';0- +9060°0- «C8 bV'0 (€1)
+dUIOSUI
+
+o1JsowWOp
+
+0000 T cIIOO- 6s900- s9S0;0-  97T0'0 6S90°0 v6S0'0 9Lb0'0- Ss * TevO'O-——s—s HHTO'O— ——- L690°0-—_—s x VOT 0— SSOID (ZT)
+
+0000°T pssoo0 8 8=6ersoo- —._: 9TS0'0——s S9TO'O— ~—s—s PODD'O-——s: 99TO'O— LL00°0 66£0°0 €6S0°0 S000°0 snuog (TT)
+
+SoTDUSIAIND JO
+
+O000T PZrO';0- 9670'0 x88IT0 91c00-  x0CCTO-  xt0CT'O #SESL'O x9SLTO =x €80°0— JoquinN (OT)
+
+QDI pue.}
+
+0000 T £600°0- 67r0'0- 9190'°0—- 69¢0°0 eZ70'0 = x88ETO-— — x6960'0- ss C8E0'O— 9[800 (6)
+
+0000°T $690°0 *c9ZT'0 el00;0- — x SOS TO *«L6TL'O *x0V6C'0 L8S0°0— qnyi (8)
+
+ueq
+
+0000°T cvoo0- = POEO'O— —_ x LB9T0 *«ct6b'0 *L0Z7°0 ~— xL T60°0— yoogsse,y (2)
+
+0000'T THLO'O =— Sa S00 TESO'O =~ a 8ZT'0 ~~ eI 80°0- WIOF}e[d (9)
+
+0000°T «¢V60'0 vIZ0'0 SSTO"0 peco'o— OZOH (5)
+
+0000°T *«6SET 0 «IS6€°0 = xbLL0°0— aZIS Wea, (Pr)
+
+Jowojysnd
+
+0000°T «6LVE'0 IT80°0- imo mouy (€)
+
+OOOOT  «8IZT'0- suryey (Z)
+JS
+[estj1]odoen
+0000°T (1)
+(rT) (€1) (ZT) (11) (OT) (6) (8) (2) (9) (s) (r) (€) (Z) (1)
+
+“xLyeul uonepuoy) | Ca TaVL
+
+International Journal of Finance & Economics, 2025
+TABLE 3a | Geopolitical risk and ICO success (Amount).
+
+() (2) (3) (4)
+Ln (Amount) Ln (Amount)
+Geopolitical risk 0.12*** 0.23*** 0.22*** 0.20***
+(2.93) (6.71) (6.35) (5.02)
+Rating 0.56*** 0.59*** 0.61***
+(6.83) (6.28) (4.84)
+Know your customer —0.057 —0.025 —0.036
+(—0.27) (—0.12) (—0.18)
+Team size 0.042*** 0.041*** 0.043***
+(8.24) (8.23) (9.30)
+ERC20 0.065 0.040 —0.0094
+(0.21) (0.13) (—0.02)
+Platform —0.054 —0.046 —0.013
+(—0.73) (—0.59) (—0.15)
+Facebook ban —0.84*** —0.81*** —0.89
+(-7.55) (—6.73) (—0.73)
+Github —0.39*** —0.42*** —0.47***
+(—3.08) (—3.06) (—3.34)
+Google trend ICO 0.015*** 0.014*** —0.034
+(3.93) (3.68) (—0.42)
+Number of currencies —0.044 —0.051 —0.037
+(-0.99) (-1.17) (—0.71)
+Bonus 0.010 —0.058 —0.17
+(0.02) (-0.11) (—0.22)
+Ln (gross domestic income) —0.0025 0.0074 0.018
+(—0.06) (0.21) (0.50)
+Population —0.0025 —0.0026 —0.0044**
+(-1.39) (-1.52) (—2.17)
+Tax haven 0.22 0.22 0.28
+(1.05) (1.04) (1.43)
+Token fixed effects No No Yes Yes
+Time fixed effects No No No Yes
+Observations 644 605 605 605
+R? 0.003 0.119 0.125 0.171
+
+Note: Coefficients on the relation between geopolitical risk and the total amount raised in initial coin offerings. T-statistics are in brackets, and the logarithm of the
+total amount raised is the dependent variable in all models that employ the OLS method. The sample includes initial coin offerings conducted in 38 countries from
+
+January 2017 to December 2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+plausible explanation may be that existing research does not ac-
+count for heterogeneity in KYC effects across regions. When one
+accounts for country-specific factors such as GPR, its effect may
+be negative. In other words, risk preference and location mat-
+ter for the investment decision process in the ICO market that
+may affect the association between KYC and ICO fundraising
+SUCCESS.
+
+Our findings may also help explain various phenomena in the
+entrepreneurial finance literature through a prospect theory
+lens. To the best of our knowledge, there is not a study that in-
+vestigates its capacity at explaining phenomena in entrepreneur-
+ship. Thus, we may lack a theoretical understanding of whether
+risk-based theories may help explain entrepreneurial finance
+phenomena. ICOs share similar characteristics to IPOs, and IPO
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE 3b | Geopolitical risk and ICO success (Duration).
+
+(1) (2) (3) (4)
+Ln (Duration) Ln (Duration)
+Geopolitical risk —0.12*** —0.12*** —0.13*** —0.15***
+(—8.66) (—4.36) (—4.18) (—5.64)
+Rating 0.15*** 0.18*** 0.15***
+(2.99) (3.75) (2.74)
+Know your customer 0.15 0.18 0.12
+(1.19) (1.37) (0.85)
+Team size —0.011*** —0.012*** —0.014***
+(—2.96) (—3.29) (—4.49)
+ERC20 —0.032 —0.057 0.047
+(—0.30) (—0.50) (0.34)
+Platform —0.090* —0.082 —0.14**
+(-1.72) (-1.40) (—2.29)
+Facebook ban 0.23** 0.26*** 2.17***
+(2.29) (3.15) (3.29)
+GitHub —0.093 —0.12 —0.12
+(—0.81) (—1.09) (—1.09)
+Google trend ICO —0.0018 —0.0033*** 0.096**
+(-1.37) (—2.95) (2.24)
+Number of currencies 0.10* 0.094* 0.10*
+(1.69) (1.66) (1.93)
+Bonus —0.38 —0.45 —0.28
+(—0.50) (—0.59) (—0.38)
+Ln (gross domestic income) —0.013 —0.0029 —0.0077
+(—0.49) (—0.10) (—0.22)
+Population —0.00067 —0.00084 —0.0010
+(—0.67) (—0.86) (—0.89)
+Tax haven —0.083 —0.081 —0.20**
+(—1.00) (0.97) (—2.15)
+Token fixed effects No No Yes Yes
+Time fixed effects No No No Yes
+Observations 666 605 605 605
+R? 0.012 0.087 0.105 0.228
+
+Note: Coefficients on the relation between geopolitical risk and duration in initial coin offerings. t Statistics are in brackets, and the logarithm of duration is the
+dependent variable in all models that employ the OLS method. The sample includes initial coin offerings conducted in 38 countries from January 2017 to December
+
+2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+findings may help explain ICO phenomena (Masiak et al. 2020).
+Evidence suggests that prospect theory may help explain IPO
+phenomena (Wang et al. 2018). Prospect theory could be ap-
+plied to the crypto and the secondary market in ECF. It may
+offer novel insights into investor behaviour from a risk-based
+
+perspective. There is already evidence for its capacity at explain-
+ing returns for publicly traded firms (Wang et al. 2017).
+
+Results of this article may have practical implications for en-
+trepreneurs. Before conducting their ICO, they may want to
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE 4a | Geopolitical risk and know your customer in ICO success (Amount).
+
+(1) (2) (3) (4)
+Ln (Amount) Ln (Amount)
+Geopolitical risk 0.21*** 0.31*** 0.31*** 0.31***
+(4.29) (10.29) (9.13) (8.89)
+Geopolitical risk x KYC —0.23** —0.20** —0.22** —0.26***
+(—2.60) (—2.04) (—2.40) (—3.16)
+Know your customer —0.052 0.12 0.18 0.20
+(—0.38) (0.59) (0.84) (1.03)
+Rating 0.57*** 0.61*** 0.63***
+(7.16) (6.62) (5.13)
+Team size 0.041*** 0.040*** 0.042***
+(8.09) (8.17) (8.85)
+ERC20 0.065 0.038 —0.012
+(0.22) (0.12) (—0.03)
+Platform —0.052 —0.043 —0.011
+(—0.70) (—0.55) (—0.13)
+Facebook ban —0.82*** —0.79*** —0.97
+(-7.91) (-7.11) (0.77)
+GitHub —0.41*** —0.44*** —0.50***
+(—3.27) (—3.23) (—3.56)
+Google trend ICO 0.015*** 0.014*** —0.039
+(4.09) (3.85) (—0.46)
+Number of currencies —0.045 —0.052 —0.038
+(-1.01) (-1.19) (—0.74)
+Bonus —0.0028 —0.075 —0.19
+(—0.01) (—0.15) (—0.25)
+Ln (gross domestic income) —0.0053 0.0047 0.016
+(—0.14) (0.14) (0.43)
+Population —0.0024 —0.0026 —0.0045**
+(—1.38) (—1.53) (—2.40)
+Tax haven 0.19 0.19 0.25
+(0.95) (0.92) (1.28)
+Token fixed effects No No Yes Yes
+Time fixed effects No No No Yes
+Observations 644 605 605 605
+R? 0.011 0.121 0.127 0.175
+
+Note: Coefficients on the relation between geopolitical risk and know your customer for the total amount raised in initial coin offerings. t Statistics are in brackets, and
+the logarithm of the total amount raised is the dependent variable in all models that employ the OLS method. The sample includes initial coin offerings conducted in 38
+
+countries from January 2017 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+10
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE 4b | Geopolitical risk and know your customer in ICO success (Duration).
+
+(1) (2)
+
+Ln (Duration)
+
+Geopolitical risk —0.17*** —0.18***
+(—6.87) (—6.73)
+Geopolitical risk x KYC 0.14*** 0.15**
+(2.94) (2.33)
+Know your customer 0.13 0.018
+(1.51) (0.12)
+Rating 0.14***
+(2.80)
+Team size —0.01***
+(—2.86)
+ERC20 —0.032
+(—0.31)
+Platform —0.091*
+(-1.76)
+Facebook ban 0.22**
+(2.41)
+GitHub —0.080
+(—0.68)
+Google trend ICO —0.0020
+(-1.49)
+Number of currencies 0.10*
+(1.70)
+Bonus —0.37
+(—0.48)
+Ln (gross domestic income) —0.011
+(—0.42)
+Population —0.0007
+(—0.76)
+Tax haven —0.068
+(—0.84)
+Token fixed effects No No
+Time fixed effects No No
+Observations 666 605
+R? 0.028 0.091
+
+(3) (4)
+Ln (Duration)
+
+—0.18*** —0.19***
+(—6.90) (—9.13)
+0.12** 0.10***
+(2.22) (2.75)
+
+0.068 0.032
+(0.44) (0.22)
+0.17*** 0.15**
+(3.58) (2.58)
+
+—0.011*** —0.014***
+(-3.18) (—4.39)
+—0.057 0.048
+(—0.50) (0.36)
+—0.083 —0.14**
+(-1.44) (—2.34)
+0.25*** 2.20***
+
+(3.35) (3.27)
+—0.11 —0.11
+(—0.96) (-1.00)
+—0.0034*** 0.097**
+(—3.06) (2.24)
+0.094* 0.10*
+(1.68) (1.93)
+—0.44 —0.27
+(—0.57) (—0.36)
+
+—0.0014 —0.0067
+(—0.05) (—0.20)
+
+—0.0008 —0.001
+(0.92) (—0.83)
+—0.068 —0.19**
+(—0.83) (—2.06)
+
+Yes Yes
+
+No Yes
+
+605 605
+0.108 0.229
+
+Note: Coefficients on the relation between geopolitical risk and Know Your Customer for the total amount raised in initial coin offerings. T-statistics are in brackets,
+and the logarithm of the total amount raised is the dependent variable in all models that employ the OLS method. The sample includes initial coin offerings conducted
+
+in 38 countries from January 2017 to December 2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+International Journal of Finance & Economics, 2025
+
+11
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE5 | Geopolitical risk actions and threats on ICO success (Duration and Amount).
+
+() (2) (3) (4)
+Ln (Amount) Ln (Amount) Ln (Duration) Ln (Duration)
+GPRT 0.023*** —0.010***
+(3.28) (—2.74)
+GPRTXKYC 0.0054 0.0020
+(0.64) (0.95)
+GPRA 0.045*** —0.020**
+(3.08) (—2.61)
+GPRAXKYC 0.0079 0.0011
+(0.47) (0.23)
+Rating 0.60*** 0.60*** 0.15*** 0.15***
+(4.92) (4.85) (2.69) (2.73)
+Know your customer —0.67 —0.53 —0.13 0.042
+(—0.73) (—0.57) (—0.57) (0.10)
+Team size 0.043*** 0.044*** —0.015*** —0.015***
+(9.89) (9.66) (—4.19) (—4.02)
+ERC20 —0.018 —0.018 0.049 0.050
+(—0.05) (—0.05) (0.37) (0.38)
+Platform —0.031 —0.033 —0.12* —0.12*
+(-0.40) (-0.43) (-1.87) (-1.94)
+Facebook ban 0.55 1.19 1.81*** 1.43***
+(0.55) (1.49) (3.51) (3.49)
+Github —0.49*** —0.48*** —0.12 —0.12
+(—3.23) (—3.33) (—1.01) (—1.00)
+Google trend ICO 0.029 0.055 0.078** 0.064**
+(0.40) (0.81) (2.15) (2.01)
+Number of currencies —0.037 —0.040 0.11* 0.11*
+(—0.76) (—0.78) (1.94) (1.95)
+Bonus —0.17 —0.21 —0.27 —0.28
+(—0.22) (-0.27) (-0.37) (0.37)
+Ln (gross domestic income) 0.045 0.044 —0.031 —0.031
+(1.01) (0.99) (-1.02) (—0.99)
+Population —0.0024 —0.0026 —0.0019 —0.0020
+(—0.96) (-1.14) (—1.28) (-1.40)
+Tax haven 0.16 0.15 —0.10 —0.10
+(0.88) (0.78) (1.12) (—1.18)
+Token fixed effects Yes Yes Yes Yes
+Time fixed effects Yes Yes Yes Yes
+Observations 605 605 605 605
+R? 0.166 0.166 0.218 0.218
+
+Table 5 reports the coefficients on the relation between geopolitical risk threats (GPRT) and actions (GPRA) and know your customer for initial coin offering success.
+T-statistics are in brackets, and the logarithm of the total amount raised is the dependent variable in all models that employ the OLS method. The sample includes
+initial coin offerings conducted in 38 countries from January 2017 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+12 International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+choose wisely the country of registration by taking into account
+country-specific GPR. They could place much emphasis on
+which platform to choose—whether it requires KYC or not—for
+their offering. This study argues that the relation between GPR
+and KYC may affect ICO success.
+
+Our results may offer valuable insights for policymakers as well.
+The current debate is whether the ICO market should be regulated
+or not. This may have an effect on the compulsory adoption of the
+KYC scheme for reasons of transparency. Given that startups face
+financial constraints and ICOs may alleviate this, policymakers
+could develop a regulation that takes into account the trade-off
+between risk and information disclosure and does not negatively
+affect the likelihood of ventures raising capital via ICOs.
+
+6 | Robustness
+
+Appendix B conducts a series of robustness tests. They investi-
+gate how sensitive results are when one accounts for KYC selec-
+tion and the choice of high GPR ICOs when investor attention is
+high. They also confront other potential endogeneity issues that
+could result from omitted variables, such as country-specific
+macro factors and investor sentiment. Finally, they account for
+multicollinearity and various forms of error clustering.
+
+7 | Conclusion and Future Research
+
+This study investigates whether country-specific GPR affects
+ICO success. To do this, it sheds light on the potential exis-
+tence of a positive relation between GPR and the total amount
+raised and duration. Results support the presence of a positive
+relation. High GPR countries raise more capital and close their
+offerings early. This may not be the case, however, for those
+that employ the KYC scheme. Their likelihood of success is
+reduced.
+
+In search of a theoretical explanation, we argue that prospect the-
+ory may shed light on this positive relation. It postulates that in-
+vestors are risk-seeking when they are more likely to face losses
+and may overweight low probabilities of large success. Thus, they
+may resort to high GPR ICOS with the expectation of a high re-
+turn. This may yield a positive relation between GPR and ICO suc-
+cess. Ina similar vein, the KYC scheme may attract fewer investors
+when risk-seeking investors dominate the community. As a result,
+ICOs that use this scheme may stand a lower chance of success.
+
+As is the case of any other study, ours may suffer from limita-
+tions as well. These limitations may serve as a foundation for
+future research. Our focus is on the effect of GPR in the ICO
+market only. Future studies could shed light on differences in
+the effect of GPR among different types of finance for young ven-
+tures. They could study, for example, if the equity crowdfunding
+market exhibits a similar effect. They could also investigate how
+these markets react to GPR.
+
+Another limitation of this article is that it does not investigate
+whether regulatory ban in one country affects the relation be-
+tween GPR and ICO success. Bellavitis et al. (2022) argue that
+
+this type of regulatory ban has long and short-term effects on
+ICOs in other countries. Future research could shed light on
+the long and short-term effect of regulatory ban to high and
+low GPR ICOs.
+
+Finally, it may be worth studying in the future what may be the
+risk-return relation in the cryptocurrency market from a pros-
+pect theory perspective. Wang et al. (2017) shed light on this for
+the public stock market. Their findings lend support to prospect
+theory and reveal a positive (negative) association after a period
+of gains (losses). Future research may shed light on this.
+
+Acknowledgements
+
+We would like to thank two anonymous referees for their constructive
+and insightful comments that helped us improve the paper.
+
+Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+Data Availability Statement
+
+The data that support the findings of this study are available in the
+TORD database. The data that support the findings of the study were
+derived from the following resources available in the public do-
+main:TORD database, _https://www.paulmomtaz.com/data/tord.
+Geopolitical risk database, https://www.matteoiacoviello.com/gpr.
+htm. Macro data, https://databank.worldbank.org/source/world-devel
+opment-indicators.
+
+Endnotes
+
+'We would like to thank all authors who made the data publicly
+available.
+
+?Country fixed effects are not included initially because variance infla-
+tion factors increase significantly when they are added in regressions.
+Table B4 adds country dummies and removes variables with high vari-
+ance inflation factors to account for multicollinearity. Results are ro-
+bust in this case too.
+
+3Variable definitions are given in Momtaz (2021a, 2021b).
+
+4Table B4 conducts a robustness test in which errors are clustered at
+country level and results are qualitatively similar.
+
+References
+
+Abadie, A., S. Athey, G. W. Imbens, and J. M. Wooldrige. 2023. “When
+Should You Adjust Standard Errors for Clustering?” Quarterly Journal
+of Economics 138: 1-35.
+
+Adhami, S., G. Giudici, and S. Martinazzi. 2018. “Why Do Businesses
+Go Crypto? An Empirical Analysis of Initial Coin Offerings.” Journal of
+Economics and Business 100: 64-75.
+
+Alexakis, C., G. Anselmi, and G. Petrella. 2024. “Flight to Cryptos:
+Evidence on the Use of Cryptocurrencies in Times of Geopolitical
+Tensions.” International Review of Economics and Finance 89:
+498-523.
+
+Alsagr, N., D.J. Cumming, J. G. Davis, and A. Sewaid. 2023. “Geopolitical
+Risk and Crowdfunding Performance Journal of International Financial
+Markets.” Institutions and Money 85: 101-766.
+
+Amsden, R., and D. Schweizer. 2018. “Are Blockchain Crowdsales the
+New ‘Gold Rush’? Success Determinants of Initial Coin Offerings.”
+SSRN eLibrary.
+
+International Journal of Finance & Economics, 2025
+
+13
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+Bellavitis, C., D. E Cumming, and T. Vanacker. 2022. “Ban, Boom, and
+Echo! Entrepreneurship and Initial Coin Offerings.” Entrepreneurship
+Theory and Practice 46: 1136-1169,
+
+BeHllavitis, C.,C. Fisch, and Wiklund. 2021. “A Comprehensive Review
+of the Global Development of Initial Coin Offerings (COs) and Their
+Regulation.” Journal of Business Venturing Insights 15: e00-213.
+
+Blaseg, D. 2018. “Dynamics of Voluntary Disclosure in the Unreguiated
+Market for Initial Coin Offerings.” SSRN eLibrary.
+
+Boreiko, D., and D. Risteski. 2021. “Serial and Large Investors in Initial
+Coin Offerings.” Small Business Economics 57: 1053-1071.
+
+Caldara, D., and M. facoviello, 2022, “Measuring Geopolitical Risk.”
+American Economic Review LL2: 1194-1225.
+
+Chao, J. C., and N. B. Swanson. 2005. “Consistent Estimation With a
+Large Number of Weak Instruments.” Econometrica 73: 1673-1692.
+
+Cheng, P., M. Wang, K. Li, B. Chai, and W. Chen. 2025. “The Impacpt
+Mechanism of Geopolitical Risks on ESG Performance: The Maderating
+7ffdaects of Investor Attention and Government Subsidies.” PLoS One
+20: 2031165
+
+Davydiuk, T., D. Gupta, and §& Rosen. 2023. “De-Crypte-Ing Signals
+in Initial Coin Offerings: Bvidence of Rational Taken Retention.”
+Management Science 69: 6584-6624.
+
+Delis, M. D., BE. V. Disikitapoulos, and S. Ongena. 2023. “Papulation
+Diversity and Financial] Risk-Taking.” Journal of Banking & Finance
+13h: 106-852.
+
+Dombrowski, N., W. Drobetz, and 2 BP. Momtaz. 2023. “Performance
+Measurement of Crypta Funds.” Economics Letters 228: 111-118.
+
+Fisch, C. 2019. “Initial Coin Offerings (COs) to Finance New Ventures
+Journal of Business Venturing 34: 1-22.
+
+Fisch, €., and P. P, Momtaz. 2020, “MInstitutional investors and post-
+{ICO performance: an empirical analysis of investor returns in initial
+coin offerings 1COs).” Journal of Corporate Finance 64: 101-679.
+
+Fisch, €., C. Masiak, S. Vismara, and J. Block. 2021. “Motives and
+Profiles of ICO Investors.” fournal of Business Research 125: 564-576.
+
+Fisch, C., M. Meoli, and S. Vismara. 2022. “Does Blockchain Technolagy
+Demacratize Entrepreneurial Finance? An Empirical Comparison of
+ICOs, Venture Capital, and REITs.” Economics of Innovation and New
+Technology 31: 70-89,
+
+Ghuidici, G., and S. Adhamil. 2019. “The Impact of Governance Signals
+on ICO Fundraising Success.” Journal of industrial and Business
+Economics 46: 283-312.
+
+Hao, Z., A. A. Prapan, K. Gavrillidis, D. Petmezas, and E. Vagenas-
+Nanos. 2622. “Does Geopolitical Risk Affect Acguisitions?” SSRN
+eLibrary,
+
+Hornuf, L., T. Ktick, and A. Schwienbacher. 2022. “Initial Coin
+Offerings, Information Disclosure, and Fraud.” Smail Business
+Economics 38: L744-1759.
+
+Howell, 8. T., M. Niessner, D. Yermack. and J. Wei. 2020. “Initial Coin
+Offerings: Financing Growth With Cryptecurrency Token Sales.”
+Review of Financial Studies 33: 3925-3974.
+
+Hu, ¥., D. Shen, and A. Urquhart. 2623. “Attention Allocation and
+Cryptocurrency Return Co-Movement: Evidence From the Stock
+Market.” International Review of Economics and Finance 88: 1173-1185.
+Huang, W., M. Meoli, and 8. Visrnara, 2020. “The Geography of Initial
+Coin Offerings.” Small Business Economics 55: 77-102.
+
+Huang, W., S. Visrnara, and X. Wel. 2022. “Confidence and Capital
+Raising.” Journal of Carporate Finance 77: 101-900.
+
+Kahneman, D., and A. Tversky. 1979. “Prospect Theory: An Analvsis of
+
+Decision Under Risk.” Econometrica 47: 263-291.
+
+3
+
+Kastelein, R. 2017, March 24, “What initial Coin Of PFlerings Are, and
+
+Why VC Firms Care.’
+
+greg yal Tove fives. pare
+Tgs- aPo- a o-wny- VOTIYIMS- Care,
+
+Lee, 1, 7. Li, and BD. Shin. 2021. “The Wisdom of Crowds in Fintech:
+Evidence From Initial Coin Offerings.” Review of Corporate Finance
+Studies 11: 1-46.
+
+Lee, L. 2007. “GMM and 2SLS Estimation of Mixed Regressive, Spatial
+Antoregressive Models.” Journal of Econometrics 137: 489-514.
+
+Liu, #., F. Ma, Y. Tang, and Y. Zhang. 2019. “Geopolitical Risk and Ol
+Volatility: A New Insight.” Energy Economics 84: 104-548.
+
+6oaN
+
+Lauckarinen, A.. and A. Schwienbacher. 2023. “Secondary Market
+Listings in Equity Crowdfunding: The Missing Link?” Research Policy
+52: 104-648.
+
+Lyandres, E., B. Palazzo, and BD. Rabetti, 2022. “Initial Coin Offerings
+(ico) Success and Post-Ieo Performance.” Management Science 62:
+8515-8218.
+
+Lyandres, F., and D. Rabetti, 2023. “Initial Coin Offerings: A Review.”
+SORM eLibrary.
+
+Markowitz, H. 1952. “Portfolio Selection.” Journal of Finance 7: 77-91.
+
+Masiak, C., J. Block, T. Masiak, M. Neuenkirch, and K. N. Pielen.
+2020. “Enitial Coin Offerings (COs): Market Cycles and Relationship
+
+With Bitcoin and Ether.” Smiall Business Economics 55: 1413-1130.
+Mei, D.. F. Ma, Y. Liao, and L. Wang. 2020. “Geopolitical Risk
+Uncertainty and Ol Puture Volatility: Evidence From MIDAS Models.”
+brergy Economics 86: 14624,
+
+Meoli, M., and 8. Vismara, 2022. “Machine-Learning Forecasting of
+Successful ICOs.” Journal of Economics and Business 121: 106-171.
+
+Momtaz, P. P. 220. “Initial Coin Oiter! ings.” PLoS _One 15, no, 3:
+e0233018. http: ‘ ; §
+
+O2ha, October 2. “Token Offer ings Research Database
+
+3
+sidaty |
+m/dataft ord,
+
+Momtaz, BP. P. 2
+(TORD).” hi
+
+tres fierce meaibiing
+tp BB) WOR W Dai
+
+Momitaz, P. P. 2021b. “CEG Emotions and Firm Valuation in Initial Coin
+Offerings: An Artificial Emotional Intelligence Approach.” Strategic
+Management Journal 42: 358-578.
+
+Moro, A., N. Randic, and V. Truong. 2024. “To Tweet or Not to Tweet?
+The Determinants of Tweeting Activity in Initial Coin Offerings.”
+British Journal of Management 35: 243-258.
+
+Nguyen, T. €., and T. H. Thuy. 2023. “Geopolitical Risk and Cust of
+
+Bark Loans.” Finance Research Letters 54: 103-812.
+Phan, D. H. 8, Vv. T. Tran, and 8. N. lyke, 2022. “Geopolitical Risk and
+Bank Stability.” Finance Research Letters 46: 102-453.
+
+Phua, K., B. Sang, C. Wel, and G. ¥. Yu. 2025. “The Economics of Financial
+
+9
+
+Scams: Evidence From Initial Coin Offerings.” SSRN eLibrary.
+
+Poutintsey, BF 2018, June 6. “How iCOs Have © Changed Over the Past
+
+Wo myyro thea
+« fpes- OVverone
+
+Roosenboom, P., T. Van der Kolk, and A. De Jong. 2026. “What Determines
+Success in Initial Coin Offerings?” Venture Capital 22: 161-183.
+
+Wang, H., J. Yan, and 1. Yu. 2017. “Reference-Dependent Preferences
+and the Risk-Returm Trade-Otf” Journal of Financial Economics 123:
+395-414,
+
+Wang, J.N.. H.C. Lin, and Y. T. Hsu. 2024. “A U-Shaped Relationship
+Between the Crypto Fear-Greed Index and the Price Synchronicity of
+Cryptocurrencies.” Finance Research Letters 59: 104-763.
+
+Wang, Z., B. Su, F. Coakley, and Z. Shen. 2618. “Prospect Theory and
+{PO Returns in China.” Journal of Corporate Finance 48: 726-751.
+
+Yu, G. ¥.,and J. Zhang. 2022. “Fight to Bitcoin.” SSRN eLibrary.
+
+14
+
+international Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+Zaremba, A., N. Cakici, E. Demir, and H. Long. 2022. “When Bad News
+Is Good News: Geopolitical Risk and the Cross-Section of Emerging
+Market Stock Returns.” Journal of Financial Stability 58: 100-964.
+
+Zhang, S., W. Aerts, L. Lu, and H. Pan. 2019. “Readability of Token
+Whitepaper and ICO First-Day Return.” Economics Letters 180: 58-61.
+
+Zhang, Y., J. He, M. He, and S. Li. 2023. “Geopolitical Risk and Stock
+Market Volatility: A Global Perspective.” Finance Research Letters 53:
+103-620.
+
+Appendix A
+
+TABLE Al | List of countries.
+
+Argentina
+Austria
+Belgium
+Brazil
+Canada
+China
+Colombia
+Denmark
+Egypt
+Finland
+France
+Germany
+Hong Kong
+Hungary
+India
+Indonesia
+Israel
+
+Italy
+
+Japan
+Malaysia
+Mexico
+Netherlands
+Norway
+Peru
+Philippines
+Poland
+Portugal
+Russia
+South africa
+Spain
+Sweden
+Switzerland
+Taiwan
+Thailand
+Turkey
+
+UK
+Ukraine
+
+USA
+
+Appendix B
+Robustness Tests
+
+This section conducts a series of robustness tests to check the sensitivity
+of our results. They account for the endogenous choice of KYC and en-
+dogeneity that may arise due to omitted variable bias. They also account
+for multicollinearity and different types of error clustering. Robustness
+results corroborate the initial findings of this study.
+
+Selection Bias—KYC
+
+The choice of KYC scheme may be endogenous. Entrepreneurs may
+choose this scheme for two reasons. First, they may want to signal a
+low likelihood of fraud for their ICOs through thorough due diligence.
+Second, they may observe the success of other KYC schemes and may
+opt for this to increase the likelihood of success for their ICOs.
+
+The next test accounts for this type of endogeneity and employs the two-
+stage regression method. The first stage uses the KYC dummy as a de-
+pendent variable and aims to account for the effect of factors that affect
+the choice of KYC scheme. The second stage is similar to our baseline
+regressions; it simply uses the KYC estimated from the first stage. Our
+choice of instrument relies on a similar approach as in Cumming et al.
+(2021), and we deploy a mimicking variable to satisfy the exogeneity and
+association criteria. It is calculated as the average value of successful
+ICOs that deployed the KYC scheme before each observation.
+
+The two-stage least squares is widely adopted in the literature to con-
+front endogeneity (Lukkarinen and Schwienbacher 2023). Other esti-
+mators have been proposed as well. The limited information maximum
+likelihood (LIML hereafter) estimator may be more robust if the instru-
+ment is weak (Chao and Swanson 2005). Another popular estimator is
+the generalised method of moments. Its advantage is that it may be as-
+ymptotically more efficient than the two-stage least squares coefficient
+(Lee 2007). This test calculates all three estimators to reduce the like-
+lihood that our results are driven by the choice of a specific estimator.
+Results are summarised in Tables Bla, B1lb and Blc that report least
+squares, LIML and GMM results, respectively. The first three models
+use the logarithm of amount as the dependent variable, whereas the rest
+deploy the logarithm of duration.
+
+Results support the initial findings of this study. There is a positive re-
+lation between GPR and ICO success. Almost all GPR coefficients are
+significant at the 10% level or lower except for one case. That is Model
+(1) in Table B1b.
+
+Selection Bias—High GPR ICOs
+
+Investors may be selecting ICOs in high-GPR countries because prior
+offerings may have already offered high returns due to high investor at-
+tention. Evidence suggests that attention may affect crypto returns (Hu
+et al. 2023) and attention may be affected by geopolitical risk (Cheng
+et al. 2025). In other words, ICO investors may observe the success of
+prior ICOs and select high GPR ICOs. This may hinder our results since
+tests conducted so far do not account for this type of selection bias. The
+next test employs the two-stage model to confront this type of endoge-
+neity. The first model regresses the mimicking variable of high GPR on
+GPR, whereas the second model is similar to regressions in Tables Bla,
+B1b and Bic. The only difference is that GPR estimates are used in the
+second step. Results are summarised in Table B2.
+
+The implication of this study does not change in this case either. GPR
+coefficients are positive and significant at the 5% level or lower in four
+out of six models.
+
+Matching Method
+
+ICOs registered in developed economies are more likely to choose the
+ICO scheme. As a result, our econometric results may suffer from en-
+dogeneity. They may not capture directly the effect of GPRxKYC or
+GPR itself—on ICO success but the effect of other macro-economic
+factors that are not included in the analysis. The next test checks the
+
+International Journal of Finance & Economics, 2025
+
+15
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE Bla | Robustness: two-stage model—least square estimator.
+
+(1) (2)
+Ln (Amount)
+Geopolitical risk 0.088*** 0.23***
+(2.82) (6.02)
+Know your customer —0.77*** —0.84
+(—4.45) (-1.35)
+Rating 0.65***
+(5.45)
+Team size 0.047***
+(7.04)
+ERC20 0.11
+(0.35)
+Platform —0.044
+(—0.60)
+Facebook ban —0.43
+(-1.24)
+GitHub —0.39%**
+(—3.01)
+Google trend ICO 0.012***
+(3.95)
+Number of currencies —0.036
+(—0.81)
+Bonus 0.11
+(0.23)
+Ln (gross domestic income) —0.00083
+(—0.02)
+Population —0.0036**
+(—2.04)
+Tax haven 0.25
+(1.34)
+Token fixed effects No No
+Observations 644 605
+R? . 0.097
+
+(3) (4) (5) (6)
+Ln (Duration)
+0.22*** —0.11*** —0.11*** —0.12***
+(5.99) (—6.19) (—4.19) (—4.46)
+—0.62 0.45*** —0.28 —0.052
+(-1.03) (6.32) (—0.76) (-0.14)
+0.65*** 0.20** 0.20***
+(4.99) (2.45) (3.08)
+0.045*** —0.0077** 0.010***
+(7.21) (—2.23) (2.69)
+0.074 —0.0099 —0.044
+(0.24) (—0.10) (—0.42)
+—0.039 —0.085* —0.079
+(—0.52) (—1.72) (-1.39)
+—0.50 0.45*** 0.38**
+(—1.53) (3.15) (2.41)
+—0.42*** —0.094 —0.12
+(—3.06) (—0.83) (-1.11)
+0.011*** —0.0037** 0.0043***
+(3.83) (—2.14) (—2.61)
+—0.044 0.10* 0.096
+(—1.03) (1.65) (1.61)
+0.024 —0.33 —0.41
+(0.05) (-0.44) (—0.56)
+0.0075 —0.012 —0.0028
+(0.21) (—0.46) (—0.11)
+—0.0035** —0.0013 —0.0012
+(-1.98) (-1.28) (-1.10)
+0.25 —0.062 —0.070
+(1.28) (0.72) (—0.80)
+Yes No Yes Yes
+605 666 605 605
+0.112 0.018 0.067 0.100
+
+Note: Coefficients on the relation between geopolitical risk and the total amount raised in initial coin offerings when one employs the two-stage least squares model.
+Models (1)-(3) report the coefficients when the logarithm of the amount is the dependent variable, whereas the logarithm of the duration is the dependent variable in
+the remaining models. t Statistics are in brackets, and the logarithm of the total amount raised is the dependent variable in all models that employ the OLS method.
+The sample includes initial coin offerings conducted in 38 countries from January 2017 to December 2020.
+
+*, ** and *** indicate the significance level at 10%, 5% and 1%, respectively.
+
+sensitivity of our results regarding this endogeneity and employs the
+propensity score matching method. Its objective is to construct a sub-
+sample in which KYC ICOs exhibit similar macro-economic factors
+with their counterparts. The matching criteria include gross domestic
+income, population, and whether they are registered in a tax haven
+country or not. Results are summarised in Tables B3a and B3b.
+
+The findings of this robustness test corroborate the baseline results.
+That is, high GPR ICOs are more likely to be successful, and those
+
+that employ the KYC scheme have a lower likelihood of success. All
+GPR—and its interaction with KYC—coefficients are significant at the
+1% level.
+
+Error Clustering and Multicollinearity
+
+The multivariate analysis so far has not accounted for country effects.
+The reason is that when country dummies are added, variance infla-
+tion factors increase significantly. The analysis has also clustered errors
+
+16
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE Blb | Robustness: Two stage-stage model—LIML estimator.
+
+(1) (2)
+Ln (Amount)
+Geopolitical risk 0.088*** 0.23***
+(2.82) (6.02)
+Know your customer —0.77*** —0.84
+(—4.45) (-1.35)
+Rating 0.65***
+(5.45)
+Team size 0.047***
+(7.04)
+ERC20 0.11
+(0.35)
+Platform —0.044
+(—0.60)
+Facebook ban —0.43
+(—1.24)
+GitHub —0.39%**
+(-3.01)
+Google trend ICO 0.012***
+(3.95)
+Number of currencies —0.036
+(—0.81)
+Bonus 0.11
+(0.23)
+Ln (gross domestic income) —0.00083
+(—0.02)
+Population —0.0036**
+(—2.04)
+Tax haven 0.25
+(1.34)
+Token fixed effects No No
+Observations 644 605
+R? . 0.097
+
+(3) (4) (5) (6)
+Ln (Duration)
+0.22*** —0.11*** —0.11*** —0.12***
+(5.99) (—6.19) (—4.19) (—4.46)
+—0.62 0.45*** —0.28 —0.052
+(-1.03) (6.32) (—0.76) (-0.14)
+0.65*** 0.20** 0.20***
+(4.99) (2.45) (3.08)
+0.045*** —0.0077** —0.010***
+(7.21) (—2.23) (—2.69)
+0.074 —0.0099 —0.044
+(0.24) (—0.10) (—0.42)
+—0.039 —0.085* —0.079
+(—0.52) (-1.72) (-1.39)
+—0.50 0.45*** 0.38**
+(—1.53) (3.15) (2.41)
+—0.42*** —0.094 —0.12
+(—3.06) (—0.83) (-1.11)
+0.011*** —0.0037* —0.0043***
+(3.83) (—2.14) (—2.61)
+—0.044 0.10* 0.096
+(—1.03) (1.65) (1.61)
+0.024 —0.33 —0.41
+(0.05) (-0.44) (—0.56)
+0.0075 —0.012 —0.0028
+(0.21) (—0.46) (—0.11)
+—0.0035** —0.0013 —0.0012
+(-1.98) (-1.28) (-1.10)
+0.25 —0.062 —0.070
+(1.28) (-0.72) (—0.80)
+Yes No No Yes
+605 666 605 605
+0.112 0.018 0.067 0.100
+
+Note: Coefficients on the relation between geopolitical risk and total amount raised in initial coin offerings when one employs the two-stage least LIML model. Models
+(1)-@) report the coefficients when the logarithm of amount is the dependent variable, whereas the logarithm of duration is the dependent variable in the remaining
+models. ¢ Statistics are in brackets, and the logarithm of total amount raised is the dependent variable in all models that employ the OLS method. The sample includes
+
+initial coin offerings conducted in 38 countries from January 2017 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+at the restricted access area to account for regulatory ban spillover ef-
+fects. Table Al suggests that the list of countries used in this study is a
+sample of the population. Abadie et al. (2023) argue that errors should
+be clustered at the country level in this case. The next test checks the
+sensitivity of our results when one accounts for a different type of clus-
+tered errors and multicollinearity. Results are summarised in Table B4.
+Models (1) and (2) cluster errors by country. Models (3) and (4) remove
+variables with high variance inflation, whereas the rest account for
+country fixed effects.
+
+Results are robust in this case too. Almost all coefficients are significant
+at the 5% level or lower except for the one in Model (6).
+
+Omitted Variable Bias
+
+Huang et al. (2020) study the geography of ICOs and argue that mar-
+ket capitalization to GDP may affect ICO success. The next test adds this
+variable in the multivariate analysis. Tables B5a and B5b summarise the
+results.
+
+International Journal of Finance & Economics, 2025
+
+17
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE Ble | Robustness: two-stage model—GMM estimator.
+
+(1) (2)
+
+Ln (Amount)
+
+Geopolitical risk 0.088 0.23**
+(0.98) (2.32)
+Know your customer —0.77%** —0.84
+(—2.92) (-1.24)
+Rating 0.65***
+(3.93)
+Team size 0.047***
+(4.11)
+ERC20 0.11
+(0.39)
+Platform —0.044
+(—0.26)
+Facebook ban —0.43
+(-1.05)
+GitHub —0.39**
+(—2.16)
+Google trend ICO 0.012***
+(2.87)
+Number of currencies —0.036
+(—0.81)
+Bonus 0.11
+(0.23)
+Ln (gross domestic income) —0.00083
+(—0.01)
+Population —0.0036
+(—0.71)
+Tax haven 0.25
+(1.15)
+Token fixed effects No No
+Observations 644 605
+R? . 0.097
+
+(3) (4) (5) (6)
+Ln (Duration)
+0.22** —0.11** —0.11* —0.12**
+(2.22) (—2.25) (—1.95) (—2.25)
+—0.62 0.45*** —0.28 —0.052
+(—0.91) (2.94) (—0.69) (0.13)
+0.65*** 0.20* 0.20*
+(4.01) (1.81) (1.89)
+0.045*** —0.0077 —0.010
+(3.89) (-1.04) (-1.41)
+0.074 —0.0099 —0.044
+(0.27) (—0.07) (—0.30)
+—0.039 —0.085 —0.079
+(—0.24) (—0.90) (—0.86)
+—0.50 0.45* 0.38
+(1.22) (1.86) (1.61)
+—0.42** —0.094 —0.12
+(—2.31) (—0.83) (—1.07)
+0.011*** —0.0037 —0.0043
+(2.79) (-1.25) (—1.50)
+—0.044 0.10*** 0.096**
+(—1.00) (2.67) (2.52)
+0.024 —0.33 —0.41
+(0.05) (—0.43) (—0.53)
+0.0075 —0.012 —0.0028
+(0.11) (—0.35) (—0.09)
+—0.0035 —0.0013 —0.0012
+(—0.68) (—0.49) (—0.51)
+0.25 —0.062 —0.070
+(1.13) (—0.51) (—0.59)
+Yes No No Yes
+605 666 605 605
+0.112 0.018 0.067 0.100
+
+Note: Coefficients on the relation between geopolitical risk and total amount raised in initial coin offerings when one employs the two-stage GMM model. Models
+(1)-@) report the coefficients when the logarithm of amount is the dependent variable, whereas the logarithm of duration is the dependent variable in the remaining
+models. ¢ Statistics are in brackets, and the logarithm of total amount raised is the dependent variable in all models that employ the OLS method. The sample includes
+
+initial coin offerings conducted in 38 countries from January 2017 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+The implication of this study does not change even when one accounts
+for the effect of market capitalization-to-GDP along with its interaction
+with GPR. There is still a positive relation between GPR and ICO success.
+
+Regional Risk Attitude
+
+Existing evidence suggests that risk attitude exhibits heterogeneity
+across regions that, in turn, may affect investment behaviour (Delis
+
+et al. 2023). The next test accounts for this by taking into account
+whether ICO is registered in an OECD country or not. Results are sum-
+marised in Table B6.
+
+The implication of this study does not change in this case either. There
+is a positive relation between GPR and ICO success. Those ICOs reg-
+istered in high GPR countries but employing the KYC scheme are less
+likely to be successful.
+
+18
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B2 | Robustness: two-stage model—high geopolitical risk ICO selection.
+
+(1) (2)
+Ln (Amount) Ln (Duration)
+Geopolitical risk 0.067** —0.089**
+(2.14) (—2.36)
+Rating 0.58*** 0.20***
+(5.78) (4.86)
+Team size 0.041*** —0.011***
+(8.04) (—3.18)
+ERC20 0.030 —0.045
+(0.10) (—0.41)
+Platform —0.061 —0.076
+(—0.82) (-1.39)
+Facebook ban —0.85*** 0.36***
+(12.49) (7.46)
+GitHub —0.42*** —0.12
+(—3.15) (-1.09)
+Google trend ICO 0.013*** —0.0040***
+(4.10) (—4.88)
+Number of currencies —0.054 0.096*
+(—1.32) (1.69)
+Bonus —0.061 —0.42
+(—0.12) (—0.57)
+Ln (gross domestic income) 0.027 —0.0075
+(0.68) (—0.29)
+Population —0.0013 —0.0014
+(—0.62) (-1.39)
+Tax haven 0.12 —0.051
+(0.64) (—0.60)
+Token fixed effects Yes Yes
+Time fixed effects Yes Yes
+Observations 605 605
+R? 0.121 0.101
+
+(3) (4) (5) (6)
+Ln (Amount) Ln (Duration) Ln (Amount) Ln (Duration)
+0.067** —0.089** 0.068 —0.082
+(2.14) (—2.34) (0.54) (—1.19)
+0.58*** 0.20*** 0.58*** 0.19*
+(5.78) (4.86) (4.00) (1.90)
+0.041*** —0.011*** 0.041*** —0.010
+(8.04) (—3.18) (4.05) (1.57)
+0.030 —0.045 0.029 —0.043
+
+(0.10) (—0.41) (0.11) (—0.29)
+—0.061 —0.076 —0.064 —0.078
+(—0.82) (-1.39) (—0.40) (—0.85)
+
+—0.85*** 0.36*** —0.85*** 0.37***
+(-12.49) (7.45) (—4.73) (3.38)
+—0.42*** —0.12 —0.42** —0.13
+(—3.15) (-1.09) (—2.35) (—1.15)
+0.013*** —0.0040*** 0.013*** —0.0044**
+
+(4.10) (—4.88) (4.39) (—2.13)
+—0.054 0.096* —0.055 0.097**
+(—1.32) (1.69) (-1.33) (2.54)
+—0.061 —0.42 —0.060 —0.33
+(—0.12) (—0.57) (—0.12) (—0.43)
+
+0.027 —0.0075 0.028 —0.011
+
+(0.68) (—0.29) (0.43) (—0.34)
+—0.0013 —0.0014 —0.0013 —0.0015
+(—0.62) (-1.39) (—0.27) (—0.70)
+
+0.12 —0.051 0.12 —0.072
+(0.64) (—0.60) (0.54) (—0.59)
+Yes Yes Yes Yes
+Yes Yes Yes Yes
+605 605 605 605
+0.121 0.101 0.121 0.101
+
+Note: Second-stage coefficients on the relation between geopolitical risk and initial coin offering success when one employs the two-stage model. Models (1), (3) and
+
+(5) report the coefficients when the logarithm of amount is the dependent variable, whereas the logarithm of duration is the dependent variable in the remaining
+models. Models (1) and (2) [(3) and (4) report coefficients from the two-stage OLS [LIML] model, whereas models (5) and (6) report coefficients from the GMM model. t
+Statistics are in brackets, and the logarithm of total amount raised is the dependent variable in all models that employ the OLS method. The sample includes initial coin
+
+offerings conducted in 38 countries from January 2017 to December 2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+High Versus Low GPR ICOs
+
+The next test splits the sample between high and low GPR ICOs to shed
+more light on the potential presence of heterogeneity between GPR and
+ICO success. High (low) GPR ICOs may attract more (less) risk-seeking
+investors. Table B7 summarises the results.
+
+Results corroborate the initial findings of this study. This test presents
+evidence—weaker though—that high GPR ICOs are more likely to be
+
+successful. High GPR ICOs that deploy the KYC scheme exhibit a lower
+likelihood of success. It is evident from the results, though, that high
+GPR ICOs raise more, whereas low GPR ICOs close earlier.
+
+Investor Sentiment
+
+It is widely accepted that investor sentiment matters in their investment
+decision process. Similar evidence is presented in the crypto market as
+
+International Journal of Finance & Economics, 2025
+
+19
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B3a | Matched sample: geopolitical risk and know your
+
+customer in ICO success (Amount).
+
+TABLE B3b | Matched sample: geopolitical risk and know your
+
+customer in ICO success (Duration).
+
+(1)
+
+(2)
+
+Ln (Amount)
+
+Geopolitical risk
+
+Geopolitical
+riskx KYC
+
+Know your
+customer
+
+Rating
+
+Team size
+
+ERC20
+
+Platform
+
+Facebook ban
+
+GitHub
+
+Google trend ICO
+
+Number of
+currencies
+
+Bonus
+
+Ln (gross domestic
+income)
+
+Population
+
+Tax haven
+
+Token fixed effects
+
+Time fixed effects
+
+Observations
+
+R?2
+
+0.96***
+(5.31)
+
+—0.98***
+
+(—4.65)
+
+0.96**
+
+(2.47)
+
+612
+
+0.102
+
+LAL
+(6.57)
+
+—1.47***
+
+(—5.06)
+
+1.99***
+
+(2.97)
+0.78***
+(3.27)
+0.033
+(1.28)
+-0.53
+(-1.53)
+—0.28
+(—0.70)
+—1.79***
+(—3.93)
+—0.44
+(-1.13)
+0.022***
+(2.70)
+
+—0.16
+
+(-1.39)
+—0.45
+(—0.41)
+
+0.043
+
+(0.54)
+—0.0067*
+(-1.91)
+—0.50
+(-1.45)
+No
+No
+582
+
+0.269
+
+(3) (4)
+Ln (Amount)
+1.40*** 1.38***
+(6.59) (5.16)
+—1.48*** -1.53***
+(—5.33) (—4.46)
+2.07*** 1.43***
+(3.15) (3.86)
+0.83*** 0.85***
+(3.33) (2.74)
+0.032 0.057***
+(1.23) (3.67)
+—0.57* —0.77**
+(-1.72) (—2.60)
+—0.27 0.10
+(—0.68) (0.50)
+
+—1.76*** —1.92
+(3.94) (—0.96)
+—0.50 —0.60*
+(-1.23) (—1.68)
+0.021** —0.0063
+(2.53) (—0.05)
+—0.16 —0.11*
+(-1.43) (—1.90)
+—0.55 —0.19
+(—0.51) (-0.11)
+0.057 0.095
+(0.73) (1.51)
+—0.0067* —0.0070*
+(-1.95) (—1.67)
+—0.47 —0.042
+(1.34) (—0.16)
+Yes Yes
+No Yes
+582 582
+0.279 0.464
+
+Note: Coefficients on the relation between geopolitical risk and know your
+
+customer (K YC) for the total amount raised in initial coin offerings when KYC
+
+ICOs are conducted in countries that share similar characteristics with their
+counterparts regarding macro-economic factors. They are matched according
+to gross domestic income, population and whether they are tax havens or not.
+t Statistics are in brackets and the logarithm of the total amount raised is the
+dependent variable in all models that employ the OLS method. The sample
+includes initial coin offerings conducted in 38 countries from January 2017 to
+
+December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+(1) (2)
+Ln (Duration)
+Geopolitical —1.08*** —1.07***
+risk
+(—24.07) (-13.11)
+Geopolitical 1.05*** 1.06***
+riskkxKYC
+(15.82) (8.73)
+Know your —0.051 —0.29
+customer
+(—0.25) (-1.36)
+Rating —0.028
+(—0.31)
+Team size —0.0027
+(—0.17)
+ERC20 —0.0076
+(—0.05)
+Platform 0.11
+(0.91)
+Facebook ban 0.13*
+(1.69)
+GitHub —0.27
+(-1.24)
+Google trend —0.0067*
+ICO
+(-1.90)
+Number of 0.081
+currencies
+(1.57)
+Bonus —1.35***
+(—5.80)
+Ln (gross —0.050**
+domestic
+income)
+(2.45)
+Population —0.0028***
+(—4.48)
+Tax haven —0.18**
+(—2.14)
+Token fixed No No
+effects
+Time fixed No No
+effects
+Observations 611 582
+R? 0.469 0.558
+
+(3) (4)
+Ln (Duration)
+—1.07*** —1.05***
+(-14.35) (18.63)
+1.05*** 0.95***
+(9.47) (12.90)
+—0.25 —0.061
+(1.15) (—0.49)
+
+0.0033 0.10
+(0.04) (0.85)
+—0.0031 —0.018***
+(—0.19) (3.15)
+—0.034 0.066
+(—0.22) (0.35)
+
+0.12 —0.18**
+(0.96) (—2.60)
+0.15** 0.20
+(2.33) (0.28)
+—0.31 —0.085
+(—1.46) (—0.62)
+—0.0074** 0.006
+(—2.24) (0.14)
+0.077 0.096*
+(1.56) (1.98)
+—1.41*** —1.86***
+(—6.31) (—7.00)
+—0.041* —0.023
+(-1.76) (—0.59)
+—0.0029*** —0.0027**
+(—4.11) (—2.50)
+—0.16* —0.32***
+(-1.77) (3.35)
+Yes Yes
+No Yes
+582 582
+0.569 0.668
+
+Note: Coefficients on the relation between geopolitical risk and know your
+customer for total amount raised in initial coin offerings when KYC ICOs are
+conducted in countries that share similar characteristics with their counterparts
+regarding macro-economic factors. They are matched according to gross
+domestic income, population, and whether they are tax havens or not. ¢ Statistics
+are in brackets and the logarithm of total amount raised is the dependent
+variable in all models that employ the OLS method. The sample includes initial
+coin offerings conducted in 38 countries from January 2017 to December 2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+20
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B4 | Robustness: errors clustered by country and multicollinearity.
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+Ln (Amount)
+
+Ln (Duration)
+
+Ln (Amount)
+
+Ln (Duration)
+
+Ln (Amount)
+
+Ln (Duration)
+
+Geopolitical risk
+
+Rating
+
+Know your customer
+
+Team size
+
+ERC20
+
+Platform
+
+Facebook ban
+
+GitHub
+
+Google trend ICO
+
+Number of currencies
+
+Bonus
+
+Ln (gross domestic income)
+
+Population
+
+Tax haven
+
+Token fixed effects
+
+Time fixed effects
+
+Country fixed effects
+
+Observations
+
+R2
+
+Average VIF
+
+0.20***
+(3.34)
+0.61***
+(3.44)
+—0.036
+(—0.13)
+0.043***
+(4.53)
+—0.0094
+(—0.03)
+—0.013
+(—0.10)
+—0.89
+(—0.53)
+—0.47**
+(—2.70)
+—0.034
+(—0.31)
+—0.037
+(—0.90)
+—0.17
+(—0.23)
+0.018
+(0.36)
+—0.0044*
+(—2.02)
+0.28
+(1.55)
+Yes
+Yes
+No
+605
+
+0.171
+
+0.15"
+(—4.02)
+0.15"
+
+(3.32)
+0.12
+(0.87)
+
+—0.014***
+
+(-3.12)
+0.047
+(0.39)
+-0.14
+
+(-1.62)
+2.17**
+(2.39)
+
+—0.12*
+
+(-1.87)
+0.096*
+(1.72)
+
+0.10***
+(3.97)
+~0.28
+
+(-0.65)
+
+~0.0077
+
+(-0.27)
+
+—0.0010
+
+(-1.11)
+~0.20
+
+(-1.23)
+
+Yes
+
+0.20***
+(5.02)
+0.61***
+(4.84)
+~0.036
+(—0.18)
+0.043***
+(9.30)
+—0.0094
+(—0.02)
+—0.013
+
+(—0.15)
+
+—0.47***
+
+(—3.34)
+
+—0.037
+(—0.71)
+—0.17
+(—0.22)
+0.018
+(0.50)
+—0.0044**
+(—2.17)
+0.28
+(1.43)
+Yes
+Yes
+No
+605
+0.171
+
+1.57
+
+_o1s***
+(—5.64)
+0.15***
+
+(2.74)
+0.12
+(0.85)
+
+—0.014"*
+
+(—4.49)
+0.047
+(0.34)
+
+—0.14**
+
+(—2.29)
+
+—0.12
+
+(-1.09)
+
+0.10*
+(1.93)
+—0.28
+(—0.38)
+—0.0077
+(—0.22)
+—0.0010
+(—0.89)
+—0.20**
+(—2.15)
+Yes
+
+Yes
+
+605
+0.228
+
+1.57
+
+0.31**
+(2.29)
+0.57
+(4.57)
+0.069
+(0.29)
+0.045***
+(8.04)
+—0.080
+(—0.22)
+—0.0083
+
+(—0.06)
+
+—0.37**
+
+(-2.51)
+
+—0.043
+(0.76)
+—0.068
+(0.10)
+
+0.62
+(1.35)
+Yes
+Yes
+Yes
+605
+0.222
+
+1.78
+
+—0.080
+(-1.47)
+0.16***
+
+(2.82)
+0.15
+(0.99)
+
+0.013***
+
+(-4.75)
+0.054
+(0.39)
+—0.10
+
+(-1.65)
+
+—0.15
+
+(-1.41)
+
+0.095*
+(1.81)
+—0.41
+
+(—0.50)
+
+0.068
+(—0.45)
+Yes
+Yes
+Yes
+605
+0.257
+
+1.78
+
+Note: Coefficients on the relation between geopolitical risk and initial coin offering success when one takes into account multicollinearity—Models (3)-(6)—and
+different specifications for clustered errors—Models (1) and (2). t Statistics are in brackets and all models employ the OLS method. The sample includes initial coin
+offerings conducted in 38 countries from January 2017 to December 2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+International Journal of Finance & Economics, 2025
+
+21
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B5a | Robustness. Omitted variable bias and success (Amount).
+
+(1) (2) (3) (4) (5)
+Ln (Amount) Ln (Amount) Ln (Amount) Ln (Amount) Ln (Amount)
+Geopolitical risk 0.10** 0.21** 0.20** 0.20* 0.036
+(2.11) (2.28) (2.13) (1.76) (0.07)
+Rating 0.70*** 0.72*** 0.72*** 0.72***
+(7.16) (6.63) (6.42) (6.19)
+Know your customer —0.10 —0.083 —0.11 —0.11
+(—0.34) (—0.27) (—0.40) (—0.40)
+Team size 0.030*** 0.030*** 0.031*** 0.031***
+(4.49) (4.69) (5.93) (5.92)
+ERC20 0.13 0.098 0.094 0.093
+(0.38) (0.27) (0.22) (0.22)
+Platform —0.034 —0.037 0.014 0.015
+(—0.34) (—0.37) (0.15) (0.16)
+Facebook ban —0.74*** —0.71*** —0.020 —0.0021
+(—3.15) (—2.90) (—0.01) (—0.00)
+GitHub —0.45* —0.48* —0.51** —0.51**
+(-1.79) (1.86) (—2.41) (—2.37)
+Google trend ICO 0.014** 0.013** 0.0054 0.0061
+(2.37) (2.15) (0.05) (0.06)
+Number of currencies —0.021 —0.027 —0.0016 —0.0015
+(—0.27) (—0.36) (—0.03) (—0.03)
+Bonus —0.46 —0.51 —0.95 —0.95
+(—1.52) (-1.59) (-1.47) (1.45)
+Ln (gross domestic income) 0.0093 0.020 0.055 0.054
+(0.14) (0.33) (1.08) (1.04)
+Population —0.0022 —0.0024 —0.0059*** —0.0059***
+(—0.96) (-1.07) (—3.42) (-3.41)
+Tax haven 0.20 0.21 0.35 0.36
+(0.71) (0.72) (0.93) (0.92)
+MktCap-to-GDP 0.0011 0.0012 0.0017 0.0015
+(0.34) (0.35) (0.46) (0.37)
+Geopolitical risk x MktCap-to-GDP 0.0011
+(0.28)
+Token fixed effects No No Yes Yes Yes
+Time fixed effects No No No Yes Yes
+Observations 453 424 424 424 424
+R? 0.003 0.105 0.109 0.199 0.199
+
+Note: Coefficients on the relation between geopolitical risk and the total amount raised in initial coin offerings when one takes into account omitted variable bias and
+adds market capitalization to GDP—along with its interaction with geopolitical risk—in the multivariate analysis. ¢ Statistics are in brackets and the logarithm of the
+total amount raised is the dependent variable in all models that employ the OLS method. The sample includes initial coin offerings conducted in 38 countries from
+January 2017 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+22 International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B5b | Robustness. Omitted variable bias and success (Duration).
+
+(1) (2)
+
+(3)
+
+(4)
+
+(5)
+
+Ln (Duration) Ln (Duration)
+
+Ln (Duration)
+
+Ln (Duration)
+
+Ln (Duration)
+
+Geopolitical risk
+
+Rating
+
+Know your customer
+
+Team size
+
+ERC20
+
+Platform
+
+Facebook ban
+
+GitHub
+
+Google trend ICO
+
+Number of currencies
+
+Bonus
+
+Ln (gross domestic income)
+
+Population
+
+Tax haven
+
+MktCap-to-GDP
+
+Geopolitical risk x MktCap-to-GDP
+
+Token fixed effects
+
+Time fixed effects
+
+Observations
+
+R2
+
+—0.13*** —0.084***
+(-7.16) (-3.34)
+0.12**
+(2.09)
+0.28"
+(3.28)
+—0.017***
+(—4.04)
+—0.10
+(-1.35)
+—0.19***
+(—2.96)
+0.013
+(0.14)
+—0.074
+(—0.91)
+—0.0022
+(-1.56)
+0.15***
+(3.48)
+~0.67
+(—0.86)
+0.014
+(0.50)
+0.00021
+(0.22)
+0.21
+(1.45)
+—0.0021***
+
+(—3.93)
+
+No No
+
+No No
+
+467 424
+0.016 0.130
+
+—0.096***
+(-3.09)
+0.15%
+
+(3.17)
+0.32***
+(4.01)
+
+—0.017***
+(-3.87)
+—0.17**
+(-2.07)
+
+—0.20***
+(—2.76)
+0.062
+(0.95)
+~0.12
+(-1.39)
+—0.0047***
+(-3.84)
+0.13***
+(3.83)
+~0.76
+(—0.96)
+0.033
+(1.13)
+—0.00011
+(—0.10)
+0.23*
+(1.72)
+—0.0020***
+
+(—3.43)
+
+Yes
+No
+424
+
+0.171
+
+0.12"
+(-3.46)
+0.13**
+(2.29)
+0.29%
+(4.19)
+~0.018***
+(—4.16)
+~0.094
+(-1.13)
+—0.26***
+(-3.38)
+3.04***
+(4.79)
+~0.18**
+(-2.12)
+0.16***
+(3.60)
+0.12***
+(3.17)
+~0.73
+(-1.22)
+0.0062
+(0.15)
+—0.00010
+(—0.07)
+~0.011
+(—0.07)
+—0.0014*
+
+(1.90)
+
+Yes
+Yes
+424
+
+0.323
+
+—0.84**
+(—2.20)
+0.14**
+(2.44)
+0.29%**
+(4.31)
+—0.018***
+(—4.17)
+—0.097
+(-1.13)
+—0.25***
+(—3.13)
+3.11***
+(5.03)
+—0.19**
+(—2.24)
+0.16***
+(3.80)
+0.12***
+(3.14)
+—0.76
+(1.22)
+0.0021
+(0.05)
+—0.00012
+(—0.08)
+0.031
+(0.20)
+—0.0022***
+(—3.23)
+0.0047**
+(2.00)
+Yes
+Yes
+424
+
+0.325
+
+Note: Coefficients on the relation between geopolitical risk and duration raised in initial coin offerings when one takes into account omitted variable bias and adds
+market capitalization to GDP—along with its interaction with geopolitical risk—in the multivariate analysis. T-statistics are in brackets and the logarithm of duration
+raised is the dependent variable in all models that employ the OLS method. The sample includes initial coin offerings conducted in 38 countries from January 2017 to
+
+December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+International Journal of Finance & Economics, 2025
+
+23
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B6 | Robustness: OECD country effect.
+() (2) (3) (4)
+Ln (Amount) Ln (Duration) Ln (Amount) Ln (Duration)
+Geopolitical risk 4.34** —1.97*** 0.40*** —0.18***
+(2.01) (—3.06) (6.87) (—5.37)
+Geopolitical risk x KYC —0.27*** 0.10*** —0.27*** 0.100***
+(—3.23) (2.81) (3.54) (2.78)
+Know your customer 0.21 0.034 0.23 0.035
+(1.11) (0.23) (1.18) (0.24)
+Rating 0.63*** 0.15*** 0.63*** 0.15**
+(5.10) (2.67) (5.00) (2.58)
+Team size 0.042*** —0.014*** 0.042*** —0.014***
+(8.94) (—4.40) (8.93) (—4.31)
+ERC20 —0.028 0.060 —0.011 0.048
+(—0.07) (0.44) (—0.03) (0.36)
+Platform —0.013 —0.13** 0.0066 —0.13**
+(—0.14) (—2.29) (0.08) (—2.27)
+Facebook ban —0.96 2.19*** —1.04 2.20***
+(—0.76) (3.28) (—0.82) (3.27)
+GitHub —0.49*** —0.12 —0.50*** —0.11
+(3.67) (-1.08) (—3.42) (—1.00)
+Google trend ICO —0.039 0.097** —0.044 0.097**
+(—0.46) (2.23) (—0.52) (2.23)
+Number of currencies —0.042 0.10* —0.042 0.10*
+(—0.81) (1.96) (—0.80) (1.94)
+Bonus —0.17 —0.27 —0.17 —0.27
+(—0.23) (—0.36) (—0.23) (—0.36)
+Ln (gross domestic income) 0.032 —0.025 —0.016 —0.010
+(0.79) (—0.70) (—0.41) (—0.29)
+Population —0.0091*** 0.00048 —0.0054*** —0.0011
+(—3.63) (0.38) (-2.71) (—0.95)
+Tax haven 0.29 —0.19** 0.30 —0.18*
+(1.39) (2.00) (1.46) (-1.91)
+Geopolitical risk x OECD —3.97* 1.79***
+(-1.84) (2.85)
+OECD 0.13 —0.22*
+(0.45) (-1.93)
+Emerging 0.36* 0.036
+(1.80) (0.37)
+Token fixed effects Yes Yes Yes Yes
+Time fixed effects Yes Yes Yes Yes
+Observations 605 605 605 605
+R? 0.176 0.231 0.176 0.230
+
+Note: Coefficients on the relation between geopolitical risk and know your customer for success in initial coin offerings when one accounts for country-specific factors
+that include OECD and emerging economy type. t Statistics are in brackets, and the logarithm of total amount raised is the dependent variable in all models that
+
+employ the OLS method. The sample includes initial coin offerings conducted in 38 countries from January 2017 to December 2020.
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+24
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B7 | Robustness: split sample between high and low geopolitical risk countries.
+
+(1) (2) (3) (4)
+Ln (Amount) Ln (Duration) Ln (Amout) Ln (Duration)
+Geopolitical risk 0.89%** —0.30 0.59 —0.85***
+(2.76) (—0.84) (1.26) (—4.10)
+Geopolitical risk x KYC —0.45*** 0.10 0.036 1.10**
+(—4.04) (0.54) (0.03) (2.29)
+Know your customer 0.64** 0.033 0.22 —0.11
+(2.08) (0.06) (0.70) (—0.91)
+Rating 0.37*** 0.17* 0.93*** 0.12**
+(3.47) (2.00) (4.72) (2.08)
+Team size 0.056*** —0.010 0.031*** —0.017***
+(6.41) (-1.28) (4.40) (—3.86)
+ERC20 0.11 0.16 —0.28 —0.034
+(0.35) (1.21) (—0.91) (—0.17)
+Platform —0.042 0.027 —0.057 —0.18***
+(—0.23) (0.17) (—0.50) (—2.73)
+Facebook ban —3.86*** 2.51*** 2.86** 1.63
+(-5.61) (3.02) (2.20) (1.59)
+Github —0.19* —0.21* —0.74*** —0.0045
+(-1.73) (-1.79) (-3.71) (—0.03)
+Google trend ICO —0.23"** 0.14*** 0.24*** 0.043
+(—6.16) (3.28) (3.38) (0.60)
+Number of currencies —0.040 0.090 —0.019 0.12***
+(—0.60) (1.35) (—0.38) (4.41)
+Bonus 1.11** —0.15 —1.82*** 0.15
+(2.13) (—0.13) (-6.12) (0.81)
+Ln (gross domestic income) 9.99** —8.04*** 0.072 0.0089
+(2.53) (2.81) (1.40) (0.24)
+Population —0.91** 0.70*** —0.0059*** —0.0014
+(—2.57) (2.74) (—2.79) (—1.03)
+Tax haven —2.50* 2.39** 0.30 —0.10
+(—2.00) (2.34) (1.58) (-1.01)
+Token fixed effects Yes Yes Yes Yes
+Time fixed effects Yes Yes Yes Yes
+Observations 303 303 302 302
+R? 0.216 0.265 0.277 0.326
+
+Note: Coefficients on the relation between geopolitical risk and know your customer for success in initial coin offerings when one splits the sample between high and
+low geopolitical risk countries. Models (1) and (2) use data from high geopolitical risk countries, while the rest employ data from low geopolitical risk countries. t
+Statistics are in brackets, and the logarithm of the total amount raised is the dependent variable in all models that employ the OLS method. The sample includes initial
+coin offerings conducted in 38 countries from January 2017 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+well (Wang et al. 2024). The next test checks the sensitivity of our results Results are robust in this case too. The geopolitical risk coefficient is
+when one adds the greed and fear index in the multivariate analysis. positive and significant at the 1% level, whereas the interaction term
+Results are presented in Table B8. with KYC is negative and significant at the 5% level or lower.
+
+International Journal of Finance & Economics, 2025 25
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601
+TABLE B8 | Robustness: account for sentiment.
+
+(1)
+
+(2)
+
+Ln (Amount)
+
+Ln (Duration)
+
+Geopolitical risk
+
+Geopolitical risk x KYC
+
+Know your customer
+
+Rating
+
+Team size
+
+ERC20
+
+Platform
+
+Github
+
+Google trend ICO
+
+Number of currencies
+
+Bonus
+
+Ln (gross domestic income)
+
+Population
+
+Tax haven
+
+Sentiment index
+
+Token fixed effects
+
+Time fixed effects
+
+Observations
+
+R2
+
+0.46***
+(4.32)
+—0.43**
+(—2.51)
+0.36
+(1.36)
+0.50**
+(2.21)
+0.051***
+(7.01)
+—0.18
+(—0.40)
+—0.22**
+(—2.07)
+—0.54***
+(—3.29)
+—0.10
+(-1.34)
+—0.046
+(—0.81)
+—0.10
+(—0.09)
+0.0011
+(0.02)
+—0.0035*
+(-1.73)
+0.29
+(1.09)
+0.012**
+(2.01)
+Yes
+Yes
+403
+
+0.172
+
+—0.33***
+(—7.39)
+0.24***
+
+(4.58)
+—0.14
+(—0.97)
+0.21**
+(2.34)
+
+—0.013**
+
+(—2.51)
+0.26**
+(2.01)
+—0.092
+
+(—0.69)
+—0.16
+
+(—0.87)
+0.047
+(1.62)
+0.097
+(1.58)
+—0.60
+
+(—0.60)
+
+—0.0047
+(—0.10)
+—0.0019
+(-1.41)
+
+—0.19
+(—1.46)
+0.0071***
+(3.33)
+Yes
+Yes
+403
+0.234
+
+Note: Coefficients on the relation between geopolitical risk and know your
+customer on success in initial coin offerings when one accounts for investor
+sentiment. t Statistics are in brackets, and the logarithm of the total amount
+raised is the dependent variable in all models that employ the OLS method. The
+sample includes initial coin offerings conducted in 38 countries from January
+
+2018 to December 2020.
+
+*, ** and *** indicate significance levels at 10%, 5% and 1%, respectively.
+
+26
+
+International Journal of Finance & Economics, 2025
+
+asuasrT SUOUTUIOD aatieary atqeotdde ayy Aq pousaao’ are saotue Wo ‘asn jo say Joy Arerqry autug AaTi AA Uo (suOTTpUos-pue-suLaytuo0s hatin’ Arerqipautpuo//:sdyy) suonipuo|d pue surtay, ayy sag “[6ZOZ/T L/P] wo Areiqry aurug Aaqi Ay ‘satrerqr] Ayssaatuy uapta’T Aq 0/0044! Z001 0 [op/wios hata Aresqraurpuoyy:sdyy wor papeo[uMmoc ‘GO “8S 116601

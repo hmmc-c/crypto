@@ -1,0 +1,885 @@
+py ON
+HEINONLINE
+
+heinonline.org | holsupport@wshein.com
+
+CITATIONS:
+
+Bluebook 21st ed.
+
+Emily LaRovere, Contract Law - Superseding Agreements: The Application of Arbitration
+Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v. Coinbase, Inc., 55
+F.4th 1227 (9th Cir. 2022), 29 SUFFOLK J. TRIAL & APP. ADVOC. 349 (2024).
+
+ALWD 7th ed.
+
+Emily LaRovere, Contract Law - Superseding Agreements: The Application of Arbitration
+Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v. Coinbase, Inc., 55
+F.4th 1227 (9th Cir. 2022), 29 Suffolk J. Trial & App. Advoc. 349 (2024).
+
+APA 7th ed.
+
+LaRovere, Emily. (2024). Contract law superseding agreements: the application of
+arbitration clauses in cryptocurrency consumer clickwrap agreements suski v.
+coinbase, inc., 55 f.4th 1227 (9th cir. 2022). Suffolk Journal of Trial & Appellate
+Advocacy, 29(2), 349-362.
+
+Chicago 17th ed.
+
+Emily LaRovere, "Contract Law - Superseding Agreements: The Application of
+Arbitration Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v.
+Coinbase, Inc., 55 F.4th 1227 (9th Cir. 2022)," Suffolk Journal of Trial & Appellate
+Advocacy 29, no. 2 (2024): 349-362
+
+McGill Guide 10th ed.
+
+Emily LaRovere, "Contract Law - Superseding Agreements: The Application of
+Arbitration Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v.
+Coinbase, Inc., 55 F.4th 1227 (9th Cir. 2022)" (2024) 29:2 Suffolk J Trial & App
+Advoc 349.
+
+AGLC 4th ed.
+
+Emily LaRovere, ‘Contract Law - Superseding Agreements: The Application of
+Arbitration Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v.
+Coinbase, Inc., 55 F.4th 1227 (9th Cir. 2022)' (2024) 29(2) Suffolk Journal of Trial
+& Appellate Advocacy 349
+
+MLA 9th ed.
+
+LaRovere, Emily. "Contract Law - Superseding Agreements: The Application of
+Arbitration Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v.
+Coinbase, Inc., 55 F.4th 1227 (9th Cir. 2022)." Suffolk Journal of Trial & Appellate
+Advocacy, vol. 29, no. 2, 2024, pp. 349-362. HeinOnline.
+
+OSCOLA 4th ed.
+
+Date Downloaded: Sat Nov 15 09:24:06 2025
+Source: _https://heinonline.org/HOL/Page ?handle=hein journals/sujoriapv29&id=371
+
+Terms, Conditions & Use of PDF Document:
+
+Please note, citations are provided as a general guideline. Users should consult their preferred citation format's style manual
+for proper formatting. Your use of this HeinOnline PDF indicates your acceptance of HeinOnline's Terms and Conditions of the
+license agreement available at: https://heinonline.org/HOL/License. The search text of this PDF is generated from uncorrected
+OCR text. To obtain permission to use this article beyond the scope of your license, please use: https://www.copyright.com.
+
+HeinOnline is a product of William S. Hein & Co., Inc. | 2350 North Forest Road, Getzville, NY 14068
+Las heinonline.org | holsupport@wshein.com
+
+HEINONLINE
+
+CITATIONS:
+
+Emily LaRovere, ‘Contract Law - Superseding Agreements: The Application of
+Arbitration Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v.
+Coinbase, Inc., 55 F.4th 1227 (9th Cir. 2022)' (2024) 29 Suffolk J Trial & App Advoc
+349
+
+Date Downloaded: Sat Nov 15 09:24:06 2025
+Source: _https://heinonline.org/HOL/Page ?handle=hein journals/sujoriapv29&id=371
+
+Terms, Conditions & Use of PDF Document:
+
+Please note, citations are provided as a general guideline. Users should consult their preferred citation format's style manual
+for proper formatting. Your use of this HeinOnline PDF indicates your acceptance of HeinOnline's Terms and Conditions of the
+license agreement available at: https://heinonline.org/HOL/License. The search text of this PDF is generated from uncorrected
+OCR text. To obtain permission to use this article beyond the scope of your license, please use: https://www.copyright.com.
+
+HeinOnline is a product of William S. Hein & Co., Inc. | 2350 North Forest Road, Getzville, NY 14068
+py ON
+HEINONLINE
+
+heinonline.org | holsupport@wshein.com
+
+Al SUMMARY:
+
+Contract Law - Superseding Agreements: The Application of Arbitration
+
+Clauses in Cryptocurrency Consumer Clickwrap Agreements - Suski v. Coinbase,
+Inc., 55 F.4th 1227 (9th Cir. 2022)
+
+Suffolk Journal of Trial & Appellate Advocacy, Vol. 29, Issue 2 (2024), pp.
+
+349-362
+
+LaRovere, Emily
+
+29 Suffolk J. Trial & App. Advoc. 349 (2024)
+
+Central Thesis:
+
+The case of Suski v. Coinbase, Inc. examines the conflict between arbitration clauses
+in clickwrap agreements and subsequent forum selection clauses, with the Ninth
+Circuit ruling that the latter supersedes the former. This decision underscores the
+tension between state contract law and the Federal Arbitration Act's (FAA)
+pro-arbitration stance, highlighting implications for consumer rights and the
+enforceability of such clauses in the cryptocurrency sector.
+
+Legal/Academic Issues Addressed:
+
+- The enforceability of arbitration clauses in clickwrap agreements.
+
+- The conflict between state contract law and federal arbitration policy.
+
+- The interpretation of forum selection clauses versus arbitration clauses.
+
+- Consumer rights in digital contracts, particularly in the cryptocurrency market.
+- The circuit split on whether state or federal law defines arbitration terms.
+
+Methodologies/Data Sources:
+
+- Analysis of the Ninth Circuit's decision in Suski v. Coinbase, Inc..
+
+- Review of the Federal Arbitration Act (FAA) and relevant case law.
+
+- Examination of state contract law principles, particularly California law.
+
+- Consideration of the Supreme Court's granting of certiorari and potential
+implications.
+
+Findings/Analysis:
+
+- The Ninth Circuit applied state contract law to determine that the Official Rules
+superseded the User Agreement.
+
+- The court found that the arbitration clause’s enforceability was questionable due
+to conflicting terms in subsequent agreements.
+
+- The decision reflects a prioritization of contract interpretation over the FAA's
+arbitration-friendly policy.
+
+- The case highlights the growing importance of addressing arbitration in the
+cryptocurrency sector.
+
+Recommendations/Implications:
+
+- The Supreme Court's decision could set a precedent for handling arbitration clauses
+in digital agreements.
+
+- Courts may need to balance state contract law with federal arbitration policy more
+effectively.
+
+- Greater transparency and consumer awareness of arbitration clauses in clickwrap
+agreements are necessary.
+
+Disclaimer: This summary was automatically generated on September 21, 2025, using HeinOnline's proprietary Al technology. It is
+intended to provide a general overview of the article's content and may not fully reflect its nuances or arguments. We
+welcome your feedback to help us continue improving this feature.
+PON
+HEINONLINE
+
+heinonline.org | holsupport@wshein.com
+
+- The case may influence future regulations on arbitration in the tech and
+cryptocurrency industries.
+
+Disclaimer: This summary was automatically generated on September 21, 2025, using HeinOnline's proprietary Al technology. It is
+intended to provide a general overview of the article's content and may not fully reflect its nuances or arguments. We
+welcome your feedback to help us continue improving this feature.
+CONTRACT LAW—SUPERSEDING
+AGREEMENTS: THE APPLICATION OF
+ARBITRATION CLAUSES IN CRYPTOCURRENCY
+CONSUMER CLICKWRAP AGREEMENTS-—-SUSKI
+V. COINBASE, INC., 55 F.4TH 1227 (9TH CIR. 2022).'
+
+Emily LaRovere
+
+Congress enacted the United States Arbitration Act, commonly
+known as the Federal Arbitration Act (“FAA”), to facilitate private dispute
+resolution through arbitration.* Online “clickwrap agreements” typically
+contain hidden mandatory arbitration clauses, leading consumers to
+
+' As this comment was in the process of publication, the Supreme Court of the United States
+granted certiorari to determine whether an arbitrator or a court should decide whether an arbitration
+agreement is narrowed by a later contract that is silent as to arbitration and delegation. See Reply
+Brief for Petitioner at 1, Suski v. Coinbase, Inc., No. 23-3 (U.S. Feb. 16, 2024),
+[https://perma.cc/893U-HR6G]. Despite the potential outcome of this ruling, the legality of arbi-
+tration clauses and clickwrap agreements are a pervasive issue. See Wayne Lonstein, The Digital
+Oppression of Clickwrap and Browserwrap Arbitration Clauses, FORBES (Jul. 24, 2023, 9:15 AM),
+[https://perma.cc/TJS9-S22C] (“[T]here is a significant and concerning issue with the use of click-
+wrap and browserwrap as a de facto method of ensnaring users into accepting [Terms of Service]
+and [Privacy Policies] without thoroughly reading them or being sufficiently informed as to the
+significant rights and obligations, including waivers of rights they agree to.”). This case comment’s
+historical exposition of arbitration and clickwrap agreements and its impact on the ever-changing
+technological world will be informative for similar future cases.
+
+* See 9 U.S.C. §§ 1-16 (providing statutory language). During arbitration, “disputing parties
+choose one or more neutral third parties to make a final and binding decision resolving the dispute.”
+Arbitration, BLACK’S LAW DICTIONARY (11th ed. 2019). Contract arbitration is “[a]rbitration that
+is mandated in an agreement between the parties for all disputes related to the agreement.” Jd. The
+FAA allows “a party aggrieved by the failure to arbitrate under a written agreement . . . [to] bring
+a proceeding in federal district court to compel arbitration.” See 1 MOORE’S ANSWERGUIDE:
+FEDERAL CIVIL MOTION PRACTICE § 1.21 (outlining FAA rules for arbitration (citing 9 U.S.C. §§
+-14)),
+350 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+
+unknowingly give up their constitutional rights.? In Suski v. Coinbase, Inc.,"
+the Ninth Circuit Court of Appeals considered whether the “Official Rules”
+of the Dogecoin Sweepstakes superseded the “User Agreement” of the Coin-
+base account activation before determining if the parties’ dispute would be
+resolved through arbitration or by the court.” The Ninth Circuit held that the
+forum selection clause in the “Official Rules” superseded the arbitration
+clause in the “User Agreement” and denied Coinbase, Inc.’s (“Coinbase”’)
+motion to compel arbitration.®
+
+David Suski and three other Coinbase users (“Plaintiffs”) filed a
+class action suit against Coinbase and Marden-Kane, Inc., alleging unlawful
+and unfair conduct and false advertising of the Dogecoin Sweepstakes.’ Be-
+fore creating their Coinbase accounts, each Plaintiff agreed to the Coinbase
+User Agreement, which contained an arbitration provision.’ Plaintiffs opted
+
+3 See Emily Canis, Comment, One “Like” Away: Mandatory Arbitration for Consumers, 26
+GEO, MASON U. CIv. RTS. L.J. 127, 127-28 (2015) (discussing arbitration clauses in online agree-
+ments); Kerby Kniss, Comment, Uber’s Arbitration Trickery: Mohamed’s Holding, The New Era
+of Limiting the Scope of Administrative Protection and the Vindication of Rights Doctrine, 51 J.
+MARSHALL L. REV. 439, 466 (2018) (summarizing discussion of constitutional rights implicated
+by using clickwrap from clickwrap agreements enforceability). Clickwrap agreements require
+“website users to click ‘on an “I agree” box after being presented with a list of terms and conditions
+of use[.]’” Kniss, supra, at 465 (quoting Nguyen v. Barnes & Noble Inc., 763 F.3d 1171, 1175-76
+(9th Cir. 2014)). Arbitration clauses are contractual provisions agreed upon in hopes of avoiding
+potential litigation over disputes of parties’ rights, duties, and liabilities. See ARBITRATION
+CLAUSE, BLACK’S LAW DICTIONARY (1 Ith ed. 2019) (defining contractual arbitration). The FAA
+“provides that a party that is aggrieved by the alleged failure, neglect, or refusal of another to arbi- -
+trate under a written agreement for arbitration may petition a district court for an order directing
+that such arbitration proceed in the manner provided for in such agreement.” 1 MOORE’S
+ANSWERGUIDE: FEDERAL CIVIL MOTION PRACTICE § 1.21 (providing aggrieved party chance to
+petition court to proceed with arbitration agreement).
+
+4 55 F.4th 1227 (9th Cir. 2022).
+
+5 See id. at 1231 (addressing two agreements between parties and issue of which contract con-
+trols arbitration process).
+
+6 See id. (holding Official Rules superseded User Agreement and denying motion to compel
+arbitration).
+
+7 See Suski v. Marden-Kane, Inc., No. 21-cv-04539-SK, 2022 U.S. Dist. Lexis 5528, at *10
+(N.D. Cal. Jan. 11, 2022) (describing Plaintiffs’ procedural posture and grounds for claims). Coin-
+base is an online cryptocurrency exchange. Suski, 55 F.4th at 1228. Cryptocurrency exchanges are
+platforms that facilitate the trading of cryptocurrencies for other assets. Cryptocurrency Ex-
+changes, CORPORATE FINANCE INSTITUTE, [https://perma.cc/RE2B-7CZF] (last visited Apr. 4,
+2023) (outlining various types of cryptocurrency exchanges). Coinbase hired Marden-Kane, Inc.
+to design, market, and execute the Dogecoin Sweepstakes. See Suski, 55 F.4th at 1229 (describing
+advertising company Coinbase hired for Sweepstakes); Sweepstakes, COINBASE,
+[https://perma.cc/RFR7-T8JU] (last visited Apr. 4, 2023) (explaining how consumers entered
+Dogecoin Sweepstakes on coinbase.com).
+
+8 See Suski, 2022 U.S. Dist. Lexis 5528, at *2 (illustrating User Agreements). In the User
+Agreement Suski agreed to, the arbitration provision stated:
+2024] CLICKWRAP CRYPTOCURRENCY ARBITRATION 351
+
+into Coinbase’s $1.2 million Dogecoin Sweepstakes in June 2021, and pur-
+chased and sold Dogecoins on Coinbase’s cryptocurrency exchange.” In or-
+der to participate in the Dogecoin Sweepstakes, Plaintiffs agreed to the Of-
+ficial Rules, which are “final and binding in all matters related to the
+Sweepstakes.” On the Coinbase website or the Coinbase App, below a
+bright blue box that said “See how to enter,” was smaller and lighter print
+that stated, “NO PURCHASE NECESSARY TO ENTER OR WIN....
+Opt-in required. Alternative means of entry available.”'' After Plaintiffs
+clicked “Opt-in,” they were taken to a new screen which confirmed their
+
+If you have a dispute with Coinbase, we will attempt to resolve any such disputes through
+our support team. If we cannot resolve the dispute through our support team, you and
+we agree that any dispute arising under this Agreement shall be finally settled in binding
+arbitration, on an individual basis, in accordance with the American Arbitration Associ-
+ation’s rules for arbitration of consumer-related disputes .. . [and] [t]he arbitration will
+be conducted by a single, neutral arbitrator and shall take place in the county or parish
+in which you reside, or another mutually agreeable location, in the English language.
+The arbitrator may award any relief that a court of competent jurisdiction could award,
+including attorneys’ fees when authorized by law, and the arbitral decision may be en-
+forced in any court.
+
+Id. (quoting Declaration of Carter-McPherson-Evans at 12, Suski, 2022 U.S. Dist. LEXIS 5528).
+Other Coinbase users agreed to similar provisions. See id. at *2-5.
+
+9 See id. at *2 (describing Plaintiffs’ participation in Dogecoin Sweepstakes). The Dogecoin
+Sweepstakes advertisement stated:
+
+Trade DOGE. Win DOGE. Starting today, you can trade, send, and receive Dogecoin
+on Coinbase.com and with the Coinbase Android and iOS apps. To celebrate, we’re
+giving away $1.2 million in Dogecoin. Opt in and then buy or sell $100 in DOGE on
+Coinbase by 6/10/2021 for your chance to win. Terms and conditions apply.
+
+Id. at *5 (quoting Second Amended Complaint at 2, Suski, 2022 U.S. Dist. LEXIS 5528).
+'0 See id. at *8 (explaining Official Rules control any matters related to Sweepstakes). The
+Official Rules state:
+
+THE CALIFORNIA COURTS (STATE AND FEDERAL) SHALL HAVE SOLE
+JURISDICTION OF ANY CONTROVERSIES REGARDING THE PROMOTION
+AND THE LAWS OF THE STATE OF CALIFORNIA SHALL GOVERN THE
+PROMOTION, EACH ENTRANT WAIVES ANY AND ALL OBJECTIONS TO
+JURISDICTION AND VENUE IN THOSE COURTS FOR ANY REASON AND
+HEREBY SUBMITS TO THE JURISDICTION OF THOSE COURTS.
+
+id. at *8-9 (quoting Official Rules at 10, Suski, 2022 U.S. Dist. LEXIS 5528). “The Official Rules
+apply to all Sweepstakes entrants, including entrants who are not subject to the User Agreement
+because they used an alternative mail-in procedure. ... [T]he Official Rules make no distinction
+between entrants who are Coinbase users subject to the User Agreement’s arbitration clause and
+those who are not....” Suski, 55 F.4th at 1231.
+
+1! See Suski, 2022 U.S. Dist. Lexis 5528, at *6-7 (quoting Second Amended Complaint at 23,
+Suski, 2022 U.S. Dist. LEXIS 5528) (explaining how customers opted into Sweepstakes and fine
+print stating no purchase necessary).
+352 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+
+entry into the Dogecoin Sweepstakes, but it stated that they still needed to
+buy or sell Dogecoin for a chance to win.”
+
+Plaintiffs brought their claims under California’s False Advertising
+Law, Unfair Competition Law, and Consumer Legal Remedies Act.’? In re-
+sponse, Coinbase filed a motion to compel arbitration under its User Agree-
+ment.'4 The scope of the arbitration provision was not in dispute, but rather
+whether the User Agreement was superseded by another separate contract.’°
+The issue of how to address the interaction between the two separate con-
+tracts is “not clearly and unmistakably delegated in the arbitration provision
+to the arbitrator.”'© Therefore, the California Northern District Court deter-
+mined the court would decide which contract superseded the other and de-
+nied Coinbase’s motion to compel arbitration.'’ Because the User Agree-
+ment and Official Rules conflicted on whether the parties’ dispute must be
+resolved by an arbitrator or by California Law in court, the Ninth Circuit
+
+12 See id. at *7 (describing new screen prompt after entering payment required to participate).
+The new screen stated “[y]ou’ve successfully opted in to our Dogecoin Sweepstakes. Remember,
+you'll still need to buy or sell $100 in Dogecoin on Coinbase by 6/10/2021 for a chance to win.”
+Id. However, there were two methods of entry and Coinbase-users were in fact not required to buy
+or sell $100 or more in Dogecoin to enter. See id. at *7-8. The Official Rules state the two methods
+of entry to the Sweepstakes: (1) existing and new account holders must opt-in to participate and
+must complete $100 trade (buy/sell) of Dogecoin during the promotion period, or (2) hand write
+“your name, address, city, state, zip, e-mail address, telephone number and date of birth” on a 3x5
+card, mail it in, and create a new Coinbase account. See id. at *9-10.
+
+13° See Suski, 55 F.4th at 1229 (listing legal posture for Plaintiffs’ claims). Plaintiffs alleged
+Coinbase’s Sweepstakes was an unlawful lottery, the solicitation for the Sweepstakes violated the
+California Business and Professions Code 17539.15, unlawful and unfair conduct under Unfair
+Competition Law, false advertising in violation of California’s False Advertising Law, and viola-
+tion of California’s Legal Remedy Act. See Suski, 2022 U.S. Dist. LEXIS 5528, at *10 (explaining
+theories of Plaintiffs’ alleged claims). Plaintiffs argued that the existence of an arbitration clause
+was at issue rather than scope. See Suski, 55 F.4th at 1230 (providing Plaintiffs’ leading argument
+was based on whether arbitration clause even existed).
+
+14 See Suski, 55 F.4th at 1229 (providing Coinbase’s legal argument to compel arbitration in
+accordance with its User Agreement). Coinbase argued that the scope of the arbitration clause was
+at issue, not the existence of the provision. See id. Coinbase contended that the Official Rules of
+the Dogecoin Sweepstakes fell within the arbitration agreement in the User Agreement because the
+issue of any superseding agreements concerns the scope of the arbitration provision, which Plain-
+tiffs accepted when they signed the User Agreement. See id. Coinbase requested that the court
+read the User Agreement and Official Rules harmoniously because the User Agreement contained
+an integration clause and procedures for amendment. See id. at 1231.
+
+15 See Suski, 2022 U.S. Dist. LEXIS 5528, at *14 (discussing central issue of case determining
+which contract will control).
+
+16 See id. at *15 (concluding that issue of superseding contracts is not clearly delegated to
+arbitrator).
+
+17 See id. at *15, *25 (explaining district court’s holding). “In light of the presumption that
+the Court address this issue, the Court will determine which contract applies.” Jd. at *15.
+2024] CLICKWRAP CRYPTOCURRENCY ARBITRATION 353
+
+affirmed the district court’s holding that the Official Rules superseded the
+User Agreement and denied Coinbase’s motion to compel arbitration."
+Congress enacted the Federal Arbitration Act (“FAA”) in 1925 to
+validate and enforce written agreements to arbitrate disputes between par-
+ties.'? The three branches of the federal government each impact the FAA
+in distinct ways: (1) Congress can amend or create exceptions to the FAA,
+(2) the United States Supreme Court (“Supreme Court”) has interpreted the
+FAA, and (3) the federal agency Consumer Financial Protection Bureau
+(“CFPB”) prohibits and imposes conditions in arbitration agreements in con-
+sumer financial services contracts.” Since the 1980s, the Supreme Court has
+
+18 See Suski, 55 F.4th at 1231 (affirming district court ruling that “Official Rules” forum se-
+lection clause controls dispute). The Ninth Circuit held that the district court correctly concluded
+that the issue of whether the official rules superseded the arbitration clause in the User Agreement
+should not be delegated to an arbitrator, but rather was for the court to decide. See id. Coinbase
+appealed and the Supreme Court has agreed to hear Coinbase’s petition. See Joint Petition for a
+Writ of Certiorari at 19, Coinbase, Inc. v. Suski, 144 8. Ct. 375 (U.S. 2023) (No. 23-3) (appealing
+Ninth Circuit’s holding); Coinbase, Inc. v. Suski, 144 S, Ct. 375, 375 (U.S. 2023) (granting cert).
+
+19 See 9 U.S.C. § 2 (defining validity, irrevocability, and enforcement of arbitration agree-
+ments).
+
+A written provision in any maritime transaction or a contract evidencing a transaction
+involving commerce to settle by arbitration a controversy thereafter arising out of such
+contract or transaction, or the refusal to perform the whole or any part thereof, or an
+agreement in writing to submit to arbitration an existing controversy arising out of such
+a contract, transaction, or refusal, shall be valid, irrevocable, and enforceable, save upon
+such grounds as exist at law or in equity for the revocation of any contract....
+
+Id, The FAA was originally enacted in 1925 and then reenacted and codified in 1947. See Gilmer
+v. Interstate/Johnson Lane Corp., 500 U.S. 20, 24 (1991) (holding claim under Age Discrimination
+in Employment Act could be subjected to compulsory arbitration). The “purpose was to reverse
+the longstanding judicial hostility to arbitration agreements that had existed at English common
+law and had been adopted by American courts, and to place arbitration agreements upon the same
+footing as other contracts.” /d. at 24. The FAA preempts state laws; however, through § 2, the
+FAA preserves a role for state laws controlling the issue of contract revocation. See Susan Randall,
+Judicial Attitudes Toward Arbitration and the Resurgence of Unconscionability, 52 BUFFALO L.
+REV. 185, 186 (2004) (discussing federal and state law interactions in contract law and arbitration
+agreements); Stephen J. Ware, The Politics of Arbitration Law and Centrist Proposals for Reform,
+53 HARV. J. ON LEGIS. 711, 712 (2016) (discussing congressional intent).
+
+20 See Ware, supra note 19, at 714 (reasoning three branches of federal government have “sig-
+nificant power with respect to the law governing adhesive arbitration agreements”). “Since the
+United States Supreme Court’s decision in Southland Corp. v. Keating in 1983, the [FAA] has been
+read as embodying a ‘national policy favoring arbitration.’”” Randall, supra note 19, at 185 (finding
+courts cannot invalidate contractual waiver of arbitration on grounds that arbitration costs exceed
+recovery (quoting Southland Corp. v. Keating, 465 U.S. 1, 10 (1984))); AT&T Mobility LLC v.
+Conception, 563 U.S. 333, 344 (2011) (holding requirement of classwide arbitration interferes with
+FAA arbitration purpose to facilitate streamlined proceedings); CompuCredit Corp. v. Greenwood,
+565 U.S. 95, 104 (2012) (following FAA requirement that arbitration agreements signed by con-
+sumers be enforced according to their terms). The Dodd-Frank Act of 2010 created the CFPB. See
+Ware, supra note 19, at 714. “[T]he Dodd-Frank Act broadly authorizes the [CFPB] to ‘prohibit
+354 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+
+applied arbitration agreements in “contracts of adhesion” between busi-
+nesses and consumers or employees.”! Relying on the FAA’s statutory
+framework, the Supreme Court has liberally interpreted the FAA in favor of
+arbitration.”” |
+
+As a result of the Supreme Court’s liberal approach to interpreting
+the FAA and lack of definition for the term “arbitration,” a circuit split has
+emerged over how to interpret arbitration clauses.”* The Ninth and Fifth
+Circuits hold that state law controls the definition and interpretation of the
+term “arbitration,” while the First and Tenth Circuits hold that federal law is
+to be applied.“ Whether state or federal law controls the definition of arbi-
+tration effects the type of contract law applied to the case and determining
+
+or impose conditions or limitations on the use of ... arbitration agreements in many consumer
+financial services contracts.” See Ware, supra note 19, at 750-51.
+
+21 See Ware, supra note 19, at 712 (discussing Supreme Court ruling in contracts of adhesion).
+Contracts of adhesion are contracts created and implemented “on a take-it-or-leave-it basis,” re-
+quiring arbitration rather than litigation, creating an imbalance of power. Jd. at 712-13. Mandatory
+arbitration is arbitration required by law or contractual agreement, or a pre-dispute arbitration
+clause in a contract of adhesion. See ARBITRATION CLAUSE, supra note 3 (providing Black’s Law
+Dictionary definition of arbitration in contract of adhesion).
+
+22 See sources cited supra note 20 and accompanying text (describing Supreme Court liberal
+interpretation of FAA arbitration policy); Craig E. Cataldo, Note, Delegating the Administration of
+Justice: The Need to Update the Federal Arbitration Act, 52 SUFFOLK U, L, REV. 37, 37 (2019)
+(articulating need for FAA reform); see also Daniel Burkhart, Note, Agree to Disagree: The Circuit
+Split on the Definition of “Arbitration,” 92 U. DET. MERCY L. REV. 57, 57 (2015) (discussing
+circuit split on arbitration issue). Positively, alternative dispute resolution is “a popular substitute
+to traditional litigation as it is generally regarded as faster and more economical.” See Burkhart,
+supra, at 58. Arbitration has the potential: (1) to save parties time by avoiding the lengthy process
+of a filing a lawsuit, (2) to alleviate financial burdens associated with seeking relief in court, (3) to
+provide certainty if there is a dispute, (4) to give parties control over the dispute process, and (5) to
+alleviate the burden on court resources. /d. at 61-62.
+
+23 See Southland Corp., 465 U.S. at 16 n.10 (holding FAA interpreted liberally as preemptive
+of state arbitration laws and applicable in state courts); Randall, supra note 19, at 238-39 (finding
+courts cannot invalidate contractual waiver of arbitration on grounds that arbitration costs exceeded
+recovery); Burkhart, supra, at 57 (describing circuit split in arbitration due to Supreme Court’s
+minimal guidance). The FAA does not statutorily define the term “arbitration.” Jd.
+
+24 See Burkhart, supra note 22, at 64 (listing circuits in favor of state law and circuits in favor
+of federal law); see also Wasyl, Inc. v. First Boston Corp., 813 F.2d 1579, 1583 (9th Cir. 1987)
+(holding state law defining “arbitration” within scope of federal policy favoring arbitration is con-
+trolling); Hartford Lloyd’s Ins. Co. v. Teachworth, 898 F.2d 1058, 1063 (Sth Cir. 1990) (reasoning
+exclusion of state law regarding “arbitration” definition would extend the FAA “beyond its in-
+tended scope”); Fit Tech, Inc. v. Bally Total Fitness Holding Corp., 374 F.3d 1, 6 (Ist Cir. 2004)
+(refusing to apply state law to definition of arbitration); Salt Lake Trib. Publ’g Co., LLC v. Mgmt.
+Planning, Inc., 390 F.3d 684, 689 (10th Cir. 2004) (holding Congress did not intend “arbitration”
+to mean different things in different states). Although there is tension among the circuits, the ma-
+jority of circuits favor federal law application over state law. See Burkhart, supra note 22, at 64
+(discussing circuit’s preferred method of law). However, the Supreme Court is silent on whether
+state or federal law should control the definition of arbitration. /d. at 81.
+2024] CLICKWRAP CRYPTOCURRENCY ARBITRATION 355
+
+when to compel arbitration.”> In order for the court to enforce the delegation
+clause and compel arbitration, the court must first resolve the threshold issue
+of whether the existence or the scope of the arbitration clause is in dispute.”°
+
+25 See 9 U.S.C. § 4 (1954) (defining “failure to arbitrate under agreement” and “petition . . . to
+compel arbitration”).
+
+A party aggrieved by the alleged failure, neglect, or refusal of another to arbitrate under
+a written agreement for arbitration may petition any United States district court...ina
+civil action or in admiralty of the subject matter of a suit arising out of the controversy
+between the parties, for an order directing that such arbitration proceed in the manner
+provided for in such agreement.
+
+Id. Courts have appellate jurisdiction from an order denying a petition under 9 U.S.C. § 4 to order
+arbitration to proceed. See 9 U.S.C. § 16(a)(1)(B) (1990) (authorizing appellate jurisdiction); 9
+U.S.C. § 4 (1954) (providing initial motion and hearing procedure). “[W]hether the court or the
+arbitrator decides arbitrability is ‘an issue for judicial determination unless the parties clearly and
+unmistakably provide otherwise.”” See Oracle Am., Inc. v. Myriad Grp. A.G., 724 F.3d 1069, 1072
+(9th Cir. 2013) (holding certain issues presumptively reserved for court (quoting Howsam v. Dean
+Witter Reynolds, Inc., 537 U.S. 79, 83 (2002))). However, issues of contract formation may not
+be delegated to an arbitrator unless the parties formed an agreement to arbitrate with an enforceable
+delegation clause. See Granite Rock Co. v. Int’] B’hood of Teamsters, 561 U.S. 287, 299-300
+(2010) (holding parties cannot delegate issues of formation to arbitrator without consent); see also
+Ahlstrom v. DHI Mortg. Co., 21 F.4th 631, 635 (9th Cir. 2021) (holding parties cannot delegate
+issues of formation to arbitrator); Caremark, LLC v. Chickasaw Nation, 43 F.4th 1021, 1030 (9th
+Cir. 2022) (finding issues regarding scope or enforceability arbitrable if parties properly formed
+enforceable delegation clause), The Ninth Circuit “appli[es] general state-law principles of contract
+interpretation, while giving due regard to the federal policy in favor of arbitration by resolving
+ambiguities as to the scope of arbitration in favor of arbitration.” See Wagner v. Stratton Oakmont,
+Inc., 83 F.3d 1046, 1049 (9th Cir. 1996) (considering FAA policy when applying state contracts
+law). Courts may apply state-law principles of contract formation and interpretation. See Holl v.
+USS. Dist. Ct. (in re Holl), 925 F.3d 1076, 1083 (9th Cir. 2019) (relying on California state law to
+determine whether arbitration agreement is contractually binding). Under California state law,
+[t]he general rule is that when parties enter into a second contract dealing with the same subject
+matter as their first contract without stating whether the second contract operates to discharge or
+substitute for the first contract, the two contracts must be interpreted together and the latter contract
+prevails to the extent they are inconsistent.
+
+See Capili v. Finish Line, Inc., 116 F. Supp. 3d 1000, 1009 n.1 (N.D. Cal. 2015) (quoting 17A
+C.J.S. Contracts § 574).
+
+26 See Caremark, 43 F 4th at 1030 (laying principles to arbitrability). A court must: (1) resolve
+any challenge to an agreement to arbitrate, then (2) resolve any challenges directed to the enforce-
+ability of delegation clause, and lastly, (3) if the parties did form an agreement, all disputes related
+to scope or enforceability are for the arbitrator to decide. /d. The first “gateway” issue for the
+court’s inquiry to compel arbitration is to determine whether a valid agreement to arbitrate exists.
+See Lim v. TForce Logistics, LLC, 8 F.4th 992, 999 (9th Cir, 2021) (establishing motion to compel
+arbitration inquiry). “Ifthe parties contest the existence of an arbitration agreement, the presump-
+tion in favor of arbitrability does not apply. If the parties contest the scope of an arbitration agree-
+ment, we must determine whether the scope of the agreement covers the relevant dispute.” Gold-
+man, Sachs & Co. v. City of Reno, 747 F.3d 733, 742 (9th Cir. 2014) (determining whether
+existence or scope of arbitration clause is at issue). In Goldman, Sachs & Co., the Ninth Circuit
+addressed whether a forum selection clause superseded an obligation to arbitrate, discussing the
+existence of an arbitration agreement. See id. at 736 (holding court determines arbitrability because
+356 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+
+Once the existence of the arbitration clause is determined to be the issue, the
+court applies contract law principles in determining which contract super-
+sedes and prevails, and therefore determine if arbitration must be com-
+pelled.”’
+
+In addition to the circuit split, there is a political divide between the
+current widespread enforcement of arbitration, supported by conservatives,
+and the proposals to regulate arbitration agreements tighter, supported by
+progressives.”®> The emerging cryptocurrency market has increased the use
+of arbitration clauses in online “clickwrap” user agreements.” Arbitrating
+cryptocurrency disputes is different from “traditional securities” arbitration
+
+Reno disclaimed right by agreeing to forum selection clauses). The scope of an arbitration clause
+concerns how widely the clause applies, not whether it has been superseded by a subsequent agree-
+ment. See id. at 743.
+
+27 See Goldman, Sachs & Co., 747 F.3d at 741 (holding forum selection clause supersedes
+arbitration agreement where forum selection clause “sufficiently demonstrate[s] the parties’ intent
+to do so”); Mohamed v. Uber Techs., Inc, 843 F.3d 1201, 1208 (9th Cir. 2016) (holding arbitration
+agreement between drivers and Uber clearly and unmistakably indicated parties’ intent for arbitra-
+tion). Ifa valid arbitration agreement exists, the second “gateway” issue for the court’s inquiry to
+compel arbitration is to determine whether the agreement encompasses the dispute at issue. See
+Lim, 8 F.4th at 999 (establishing motion to compel arbitration inquiry). In Mohamed, the Ninth
+Circuit reversed the district court’s decision and ordered Uber drivers to submit to arbitration. 843
+F.3d at 1216 (compelling arbitration). This decision “delivered a devastating blow to drivers seek-
+ing redress from administrative agencies.” See Kniss, supra note 3, at 440 (commenting on Mo-
+hamed’s decision and its impact on scope of consumer and employment protection). This decision
+also highlights the need for the FAA to be reformed and modified by Congress to “adapt to modern
+technological contracts, and to prevent companies from abusing their power over those they con-
+tract with.” See id. at 441-42.
+
+28 See Ware, supra note 19, at 715 (discussing opposing political stances towards forcing ar-
+bitration agreements in consumer contracts). Conservatives see regulation of adhesion contracts
+terms “as raising costs to, and restricting the freedom of, both parties to the contract,” while pro-
+gressives see regulating consumer, employment, and other adhesive contract terms “as protecting
+vulnerable people from rapacious businesses.” See id. The contract law standard of consent en-
+forces contract terms the adhering party probably did not know before manifesting consent by
+clicking “agree” on a website. See id. at 739.
+
+29 See Tamar Meshel & Moin A. Yahya, Crypto Dispute Resolution: An Empirical Study, 2021
+U. ILL. J.L. TECH. & POL’Y 187, 194 (2021) (illustrating cryptocurrency blockchain as alternative
+to traditional banking verification). “Economic actors could purchase cryptocurrencies using tra-
+ditional cash[,]” or “mining” within the cryptocurrency’s blockchain system and then “exchange
+one [form of] cryptocurrency for another.” See id. at 195-96. On a crypto exchange platform, users
+can open accounts and transfer cryptocurrencies, where the actual currencies are held by the ex-
+change platform. See id. at 196-97. Then, miners verify the transaction, allowing the users transfer
+the values to their personal wallets. See id. at 197. Clickwrap agreements require ‘‘website users
+to click ‘on an “I agree” box after being presented with a list of terms and conditions of use[.]’”
+See id. at 465 (quoting Ngyuen v. Barnes & Noble Inc, 763 F.3d 1171, 1175-76 (9th Cir. 2014)).
+In Leidel, the Eleventh Circuit held that the plaintiffs claims did not fall within the scope of the
+user agreement’s arbitration clause and therefore the plaintiff was not required to arbitrate their
+claims. See Leidel v. Coinbase Inc., 729 F. App’x 883, 887-90 (11th Cir. 2018) (affirming district
+court’s denial of Coinbase’s motion to compel arbitration).
+2024] CLICKWRAP CRYPTOCURRENCY ARBITRATION 357
+
+because there is comparatively more freedom of contract; at the same time,
+large companies have increased the use of forced arbitration clauses in
+“clickwrap agreements.”
+
+In Suski v. Coinbase, Inc., the Ninth Circuit held that the contest’s
+Official Rules’ forum selection clause superseded the User Agreement’s ar-
+bitration clause.*! In determining the delegation issue, the Ninth Circuit first
+determined that the existence of the arbitration agreement was at issue.*” The
+Ninth Circuit disagreed with Coinbase on whether the scope of the arbitra-
+tion agreement should be at issue, and therefore fall within the User Agree-
+ment’s delegation clause, because the User Agreement and Official Rules
+were two separate contracts.*? Therefore, the Ninth Circuit affirmed the
+
+30 See Theodore Snyder, Arbitrating Cryptocurrency Disputes, LAW360, (May 29, 2018, 11:56
+AM), [https://perma.cc/867L-3P3U] (addressing growth of cryptocurrency market and parallel
+growth of arbitration). Traditional “securities” arbitrations against broker-dealers adhere to rules
+of the Financial Industry Regulatory Authority (“FINRA”), but parties in cryptocurrency disputes
+have greater freedom in determining which disputes are arbitrable and the specific forum for arbi-
+tration. See id. “Digital asset exchanges ... who favor arbitration will want to draft arbitration
+clauses that are as broad in scope as possible to cover the broadest range of disputes.” See id. Large
+companies, such as Facebook, have been criticized for unconscionable clickwrap Terms of Services
+agreements that attempt to force users to give up their right to sue. See Canis, supra note 3, at 128.
+Because of the increase in online agreements, users typically click the “I agree” button without
+reading the agreement and clickwraps do not allow users to proceed on the website unless they
+click said button. See id. at 133.
+
+31 See Suski v. Coinbase, Inc., 55 F.4th 1227, 1231 (9th Cir. 2022) (holding Official Rules
+supersede User Agreement and therefore control arbitration issue). The Ninth Circuit determined
+it had the jurisdiction and ability to decide arbitrability issues because “[wJhether the court or the
+arbitrator decides arbitrability is an issue for judicial determination unless the parties clearly and
+unmistakably provide otherwise.” See id. at 1229 (affirming arbitrability issue is generally for
+judicial determination (quoting Oracle Am., Inc. v. Myriad Grp. A.G., 724 F.3d 1069, 1072 (9th
+Cir. 2013))).
+
+32 See id. at 1230 (determining existence, rather than scope, of arbitration clause is at issue).
+Because issues of contract formation may not be delegated to an arbitrator, the court reasoned it
+would first decide whether the arbitration clause in the User Agreement was enforceable in light of
+the Official Rules. See id. at 1229; see also Ahlstrom v. DHI Mortg. Co., 21 F.4th 631, 635 (9th
+Cir. 2021) (holding decisions on contract formation cannot be delegated to arbitrators). The court
+agreed with the Plaintiffs’ argument that the existence of the arbitration was at issue. See Suski, 55
+F.4th at 1230; Goldman, Sachs & Co. v. City of Reno, 747 F.3d 733, 742-43 (9th Cir. 2014) (de-
+termining whether forum selection clause applied was issue of contract formation). Relying on
+Goldman’s determination that whether a contractual obligation to arbitrate between the parties ex-
+isted was a question for the court, not the arbitrator, the Ninth Circuit affirmed that the issue of
+superseding contracts was similarly for the court to decide. See Suski, 55 F.4th at 1230; Goldman,
+747 F.3d at 743.
+
+33° See Suski, 55 F.4th at 1229-30 (disagreeing with Coinbase argument because of superseding
+contract issue); see also Mohamed v. Uber Techs., Inc, 848 F.3d 1201, 1208 (9th Cir. 2016) (illus-
+trating scope issue with delegation and forum selection clauses included in same contract). The
+court distinguished Suski from Mohamed by concluding “there was no question about a later, po-
+tentially-superseding agreement,” as compared to the two separate User Agreement and Official
+358 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+
+district court’s ruling that the court, not the arbitrator, should decide if the
+forum selection clause in the Official Rules superseded the arbitration clause
+in the User Agreement.**
+
+Applying state law principles of contract formation, the Ninth Cir-
+cuit reasoned that the User Agreement and Official Rules cannot be read
+harmoniously.*> The court conceded with Coinbase that the Official Rules
+lack explicit language nullifying the arbitration clause in the User Agree-
+ment.°° However, the presence of the forum selection clause in the Official
+Rules indicated that the parties did not intend for the User Agreement’s ar-
+bitration clause to govern sweepstakes-related disputes.*’ Ultimately, the
+
+Rules. See Suski, 55 F.4th at 1229-30 (distinguishing Mohamed because delegation clause and
+forum selection clause are part of different contracts).
+
+34 See Suski, 55 F.4th at 1230 (affirming lower court’s decision denying motion to compel
+arbitration). Issues of contract formation cannot be arbitrated, so the superseding forum selection
+clause in the Official Rules fell within the court’s jurisdiction. fd.
+
+35 See id. at 1231 (interpreting two contracts separately); Jn re Holl, 925 F.3d 1076, 1083 (9th
+Cir. 2019) (upholding state-law principles of contract formation and interpretation for online com-
+merce agreements). Based on California state law, if two separate contracts of the same subject
+matter conflict, the latter one takes precedence. See Capili v. Finish Line, Inc., 116 F. Supp. 3d
+1000, 1009 n.1 (N.D. Cal. 2015) (quoting 17A C.J.S. Contracts § 574). Therefore, the court in
+Suski determined that because the User Agreement and Official Rules were inconsistent concerning
+the Dogecoin Sweepstakes, the Official Rules should prevail. See Suski, 55 F.4th at 1231. Coin-
+base’s argument that the Official Rules were intended to amend the User Agreement and should be
+read harmoniously was rejected by the court because the contracts make no distinction between the
+Coinbase cryptocurrency user and the Dogecoin Sweepstakes entrants. Jd The court found that
+the Official Rules did not differentiate between those bound by the User Agreement’s arbitration
+clause and those who were not because of the alternative mail-in entry procedure, as entrants could
+participate in the sweepstakes without creating an account online. See id.
+
+36 See Suski, 55 F Ath at 1231 (agreeing that Coinbase Official Rules do not revoke User Agree-
+ment). The district court determined the issue over the interactions “between [the] two separate
+contracts is not clearly and unmistakably delegated in the arbitration provision to the arbitrator.”
+Suski v. Marden Kane, No. 21-cv-04539-SK, 2022 U.S. Dist. LEXIS 5528, at *15 (N_D. Cal. Jan.
+11, 2022) (finding ambiguity in arbitration provision). Subsequently, the Ninth Circuit concluded
+the issue was not clearly and unmistakably delegated to the arbitrator and therefore, the court had
+jurisdiction to interpret the contracts. See Suski, 55 F.4th at 1230 (holding ambiguity in arbitration
+clause).
+
+37 See Suski, 55 F 4th at 1231 (illustrating intent of Official Rules to be governed by state law).
+A forum selection clause supersedes an arbitration agreement when it sufficiently demonstrates the
+parties’ intent to do so. See Goldman, 747 F.3d at 741 (holding Financial Industry Regulatory
+Authority’s FINRA rule requires arbitration unless disclaimed through contract). Here, because
+amidst the disputed intent of the parties is disputed, the court relied on state law contract interpre-
+tation to and concluded that the subject matter of the sweepstakes issue was solely governed by the
+Official Rules. See Suski, 55 F.4th at 1231 (holding Official Rules applicable to all Sweepstakes
+entrants, even those not subject to User Agreement). Therefore, the forum selection clause super-
+seded the arbitration clause because it sufficiently demonstrated the parties’ intent not to be gov-
+erned by the User Agreement. Jd, The Official Rules stated that “California courts . . . shall have
+sole jurisdiction of any controversies regarding the promotion and the laws of. .. California shall
+2024] CLICKWRAP CRYPTOCURRENCY ARBITRATION 359
+
+Ninth Circuit concluded the Official Rules contradicted the User Agreement
+thus, the court denied Coinbase’s motion to compel arbitration against
+sweepstakes entrants because the Official Rules’ forum selection clause su-
+perseded the User Agreement’s arbitration clause.**
+
+In Suski v. Coinbase, Inc., the Ninth Circuit hastily affirmed the dis-
+trict court’s ruling to deny Coinbase’s motion to compel arbitration.*? While
+the Ninth Circuit properly distinguished Suski’s facts from Mohamed, it ex-
+cessively relied on its previous decision in Goldman to agree with Plaintiffs,
+determining the arbitration clause’s existence was the fundamental issue.”
+The court’s affirmation of denying Coinbase’s motion to compel arbitration
+reflects a historical judicial aversion to arbitration and extends the doctrine
+of unconscionability to invalidate arbitration agreements beyond their usual
+scope.”!
+
+Additionally, the Ninth Circuit’s application of state-law contract
+principles in arbitration matters aligns with the minority perspective, thereby
+
+govern the promotion...” Suski, 2022 U.S. Dist. LEXIS 5528, at *8-9 (providing Official Rule
+language showing intent to be governed by California state law).
+
+38 See Suski, 55 F.4th at 1231 (denying Coinbase’s motion to compel arbitration because forum
+selection clause superseded). The court distinguished Mohamed because its clauses were within
+the same contract, whereas in Suski, the User Agreement was the original contract and the Official
+Rules was a subsequent contract. See Suski, 55 F.4th at 1231 (rejecting Coinbase’s argument that
+Official Rules and User Agreement be read harmoniously like Mohamed). But see Mohamed, 843
+F.3d at 1208 (reading clauses harmoniously because contained in same contract).
+
+99 See Suski, 55 F.4th at 1231 (affirming district court’s ruling that Official Rules’ forum se-
+lection clause superseded User Agreement’s arbitration clause).
+
+40 See cases cited supra notes 26, 33 and accompanying text (addressing facts of Goldman and
+Ninth Circuit’s reliance on its previous ruling); Goldman, 747 F.3d at 743 (holding determination
+of contractual obligation to arbitrate between parties was court’s jurisdiction); Mohamed, 843 F.3d
+at 1208 (holding arbitration clause within scope because clauses in same contract); see also Kniss,
+supra note 3, at 443 (commenting “Ninth Circuit’s trailblazing precedent has limited complainants’
+access to courts and other administrative remedies”). The Mohamed decision was “a big win” for
+Uber; however, litigation persisted and major concerns were raised about Uber drivers’ awareness
+and understanding of the arbitration agreement. Kniss, supra note 3, at 441. The Ninth Circuit
+merely distinguished Mohamed because the dispute between Plaintiffs and Coinbase involved two
+separate contracts, neglecting its own precedent and failing to address Plaintiffs’ understanding of
+the agreement as consumers. See id.
+
+“1 See Randall, supra note 19, at 186 (suggesting federal and state judges oppose arbitration
+clauses created by unconscionability). The court found the User Agreement’s arbitration clause
+unenforceable because it did not cover the subject matter of the dispute—the Dogecoin sweepstakes
+false advertising—potentially influencing judges’ future opposition to arbitration clauses. See id.
+at 192 (illustrating “[t]he nature of unconscionability allows simple circumvention of the Federal
+Arbitration Act”); see also AT&T Mobility LLC v. Concepcion, 563 U.S. 333, 344 (2011) (holding
+arbitration agreement unconscionable because it did not allow class suits). But see Gilmer v. Inter-
+state/Johnson Lane Corp., 500 U.S. 20, 24 (1991) (establishing intention was “to place arbitration
+agreements upon the same footing as other contracts”),
+360 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+exacerbating the existing circuit split.*” Although the Ninth Circuit appropri-
+ately applied state-law contract principles to determine whether the Official
+Rules superseded the User Agreement, the court ignored the FAA policy fa-
+voring arbitration.*? While arbitration is often a more cost-effective and ef-
+ficient alternative to litigation, it can potentially harm consumers and disre- ,
+gard their constitutional rights.“* Instead of delving into the cost-benefit
+analysis, the Ninth Circuit joined the district court’s rationale without ac-
+knowledging the consequences that its decision will have on both Plaintiffs
+and Coinbase.*
+
+42 See Suski, 55 F.4th at 1230 (applying state-law principles); see also cases cited supra note
+24 and accompanying text (addressing circuit split and how arbitration contracts are interpreted
+differently without Supreme Court guidance). “[T]he Ninth Circuit maintained that arbitrability
+and the merits of a dispute are ‘independent’ legal issues. . . . But this misses the point. An arbitra-
+bility appeal raises the fundamental issue whether ‘the litigation may go forward in the district
+court’ at all.” Joint Petition for a Writ of Certiorari, supra note 18, at 19 (criticizing Ninth Circuit’s
+minority view).
+
+43 See 9 U.S.C. §§ 1-16 (2023) (favoring arbitration agreements when parties intend to agree
+to them); see also Wagner v. Stratton Oakmont, Inc., 83 F.3d 1046, 1049 (9th Cir. 1996) (allowing
+arbitration about ambiguities in scope of agreement). The FAA “embod{[ies] a national policy fa-
+voring arbitration.” Randall, supra note 19, at 185-86 (explaining “[FAA] preempts all state laws
+which undermine arbitration”). The court correctly interpreted the contract law; nonetheless, its
+reasoning narrowly centered on the existence of the arbitration clause. See Suski, 55 F.4th at 1230
+(finding existence rather than scope of arbitration agreement at issue). By disregarding the policy
+favoring arbitration, the court undermined the goals of the FAA. Compare Randall, supra note 19,
+at 185 (discussing FAA purpose “to reverse longstanding judicial hostility to arbitration agree-
+ments”), with Cataldo, supra note 22, at 58 (“Regulations would undermine the FAA because im-
+plementing litigation-type procedures would turn the streamlined process into a glorified mini-
+trial.”’).
+
+44 See Ware, supra note 19, at 713 (discussing “defenders of the FAA . . . tend to be business-
+oriented conservatives.”); see also Canis, supra note 3, at 136, 153 (reasoning consumers should
+not be unknowingly giving up constitutional right to jury trial). As websites and corporations con-
+ceal their mandatory arbitration clauses from consumers, the Supreme Court is currently using the
+FAA asa shield, enabling businesses to disadvantage and harm individual consumers. See Canis,
+supra note 3, at 154. The court should have emphasized the importance of striking a balance be-
+tween court efficiency and consumer protection when deciding whether to compel arbitration; this
+could have influenced the Supreme Court’s decision. See id.
+
+45 See Suski v. Marden-Kane, Inc., Case No. 21-cv-04539-SK, 2022 U.S. Dist. LEXIS 5528,
+at *6-7 (N.D. Cal. Jan. 11, 2022) (outlining process of opting in). To create a Coinbase account or
+participate in the Dogecoin Sweepstakes, consumers were required to agree to the User Agreement
+or the Official Rules by clicking the designated box before gaining access to the crypto exchange.
+See id.; Ware, supra note 19, at 715 (discussing opposing political stances). Conservatives view
+the regulation of adhesion contract terms as impinging on the freedom of both parties involved,
+whereas progressives perceive it as a means of safeguarding vulnerable individuals from exploita-
+tive businesses. See Ware, supra note 19, at 715. Although the plaintiff consented to the arbitration
+agreement by signing it, the plaintiff’s ability to fully agree to its terms was arguably hindered when
+presented in small print on a phone application or small tablet screen. See Kniss, supra note 3, at
+442: see also Meshel & Yahya, supra note 29, at 198 (highlighting criticism of “mandatory arbi-
+tration by companies in standard form consumer . . . contracts”). Contract law may enforce terms
+that the adhering party was unlikely to have known about prior to manifesting consent by clicking
+2024] CLICKWRAP CRYPTOCURRENCY ARBITRATION 361
+
+Furthermore, there was a lack of dissenting opinions among the
+Ninth Circuit justices, potentially influencing the Supreme Court’s decision
+regarding Coinbase’s appeal in a detrimental manner.*® Because this marks
+the first time a high profile case involving a crypto company has presented
+itself before the Supreme Court, the Court will heavily rely on the Ninth
+Circuit’s reasoning.*” The Ninth Circuit inadequately addressed arbitration
+clauses in the cryptocurrency environment by mishandling the distinction
+between mandatory arbitration and clickwrap terms of services.*® Although
+the Ninth Circuit disregarded any state law alternatives, such as negotiation
+or mediation, it correctly denied Coinbase’s motion to compel arbitration and
+the Supreme Court should uphold this decision to safeguard the interests of
+future consumers.*?
+
+“agree” on a website. See Ware, supra note 19, at 738-39, Apart from consumers’ dislike of forced
+arbitration, businesses have also become hesitant of litigation due to its unpredictable jury verdicts
+and the escalating legal expenses. See Meshel & Yahya, supra note 29, at 197 (leaning away from
+arbitration).
+
+46 See Suski, 55 F.4th at 1231 (affirming district court without addressing alternative out-
+comes). While the court relied on controlling precedent and addressed Coinbase’s counterargu-
+ments, it failed to consider the possibility of mandating arbitration between Plaintiffs and Coinbase.
+See id; see also cases cited supra note 24 and accompanying text (illustrating some circuits apply-
+ing federal law and others applying state law). However, the Supreme Court is silent on whether
+state or federal law should control the definition of arbitration. See Burkhart, supra note 22, at 81
+(addressing lack of direction from Supreme Court enforcing circuit split); see also Joint Petition
+for a Writ of Certiorari, supra note 18, at 19 (providing possible solution for Supreme Court).
+
+7 See Suski, 55 F.4th at 1231 (disregarding consequences of decision affecting environment
+of cryptocurrency and failure to address clickwrap agreements sufficiently). Disputes arising from
+cryptocurrency trading are likely to rise alongside the growing popularity of cryptocurrencies; how-
+ever, arbitration may not be a proper remedy for the crypto world. See Meshel & Yahya, supra
+note 29, at 187 (discussing complex legal issues in cryptocurrency disputes).
+
+48 See Canis, supra note 3, at 152 (describing difference between mandatory arbitration and
+clickwrap agreements in new technology era of online contracts). Mandatory arbitration clauses
+were upheld similarly to any other contract term, “where two parties formed a valid contract and
+both signed on the dotted line.” See id. In contrast to hard copy contracts, online contracts appear
+less serious and there’s a tendency for people not to concentrate on the fine print of the Terms of
+Service. See id. at 153.
+
+See Suski, 55 F.4th at 1231 (applying state law correctly and denying motion to compel
+arbitration). The recent Supreme Court rulings “in favor of mandatory arbitration appears to clash
+with the fact that consumers today are not even aware they are signing away fundamental legal
+rights ....” See Canis, supra note 3, at 150. These decisions tend to align with big businesses’
+interests and enforce arbitration, leaving consumers unprotected from FAA standards. See id. at
+149. The Supreme Court also favors federal law, holding the FAA trumps state law; however,
+“consumer-friendly states, such as California,” avoid enforcing arbitration where it may harm con-
+sumers. See id. at 149-50. The Ninth Circuit had the best interests of its consumers in mind but
+did not sufficiently convey that in its reasoning. See Suski, 55 F.4th at 1231 (holding in favor of
+Plaintiffs). As a result, the Supreme Court lacks guidance and may revert to its previous decisions
+because the Ninth Circuit relied on state law and did not offer a strong argument to protect Plain-
+tiffs. See Canis, supra note 3, at 149-50; Burkhart, supra note 22, at 81 (providing Supreme Court’s
+silence on whether state or federal law should control the definition of arbitration).
+362 JOURNAL OF TRIAL & APPELLATE ADVOCACY [Vol. XXIX
+
+In Suski v. Coinbase, Inc., the Ninth Circuit considered whether the
+Dogecoin Sweepstakes Official Rules forum selection clause superseded the
+User Agreement arbitration clause. Ultimately, the Ninth Circuit’s reasoning
+relying on state law contract principles and ignoring the FAA’s policy in
+favor of arbitration forces parties to litigate if a subsequent agreement con-
+flicts with a prior arbitration clause. The Ninth Circuit’s minority view fur-
+thered the deeply rooted circuit split controlling how circuits interpret arbi-
+tration clauses. This will be the first high profile case involving a crypto
+company to reach the Supreme Court and the Ninth Circuit did not offer suf-
+ficient analysis of cryptocurrency clickwrap agreements to guide the Su-
+preme Court towards creating a consumer-friendly crypto environment. Alt-
+hough this case will be decided in the present Supreme Court term, this
+analysis is pertinent to how courts should handle this issue with future tech-
+nological developments.

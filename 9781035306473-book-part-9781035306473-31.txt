@@ -1,0 +1,987 @@
+20. Cryptocurrencies and stablecoins regulation
+Edoardo D. Martino!
+
+1. INTRODUCTION
+
+The advent of the blockchain technology, more than 15 years ago, spurred a countless number
+of applications and experimentations that can be labelled as ‘crypto economy’.” The financial
+applications of the blockchain technology have always been at the forefront of the debate.
+This chapter focuses on those financial applications, ‘crypto finance’. Within crypto finance,
+the chapter focuses on the comparative regulation of its two key instruments, cryptocurrencies
+and stablecoins. This adds to the literature on the regulation of crypto finance as it provides
+a functional framework to approach an area whose regulation is quickly evolving. Moreover, it
+also adds to the comparative law literature, looking at the sources and dynamics of divergence
+in the regulation of innovative technologies.
+
+The first-ever blockchain application, the Bitcoin protocol, aimed at creating “purely
+peer-to-peer version of electronic cash [that] would allow online payments to be sent directly
+from one party to another without going through a financial institution’ .*
+
+As the Bitcoin White Paper proudly stated, the vision of Bitcoin, and many other cryptocur-
+rencies that followed, was to build a financial system without intermediaries; hence, to com-
+pletely revolutionize finance. Steering away from the debate about the classification of some
+cryptocurrencies as “financial instruments’, at a more conceptual level it is crucial to highlight
+that eliminating, or perhaps substituting, traditional intermediaries carrying out financial activ-
+ities in the blockchain has massive implications for legislators and policymakers. Regulating
+intermediaries is, indeed, the most common and simple approach to regulating financial activ-
+ities.” From a regulatory perspective, this means that fostering market efficiency, protecting
+investors, safeguarding financial stability and any other regulatory goal become much more
+complicated when confronted with crypto finance.®
+
+' Thanks to Ugo Malvagna and the participants to the ACLE-EY Workshop on Comparative
+Financial Regulation of their feedback and insights. I am grateful to Melek Redzheb for the out-
+standing research assistance. Usual disclaimers apply.
+
+2 Tris HY Chiu, Regulating the Crypto Economy: Business Transformations and Financialisation
+(Bloomsbury Publishing 2021).
+
+3 Arguably, because of the growth of the technology and the various financial scandals, the
+non-financial applications of the blockchain technology, such as smart contracts, DAOs and Asset
+Tokenization are getting more and more traction. See, for instance, Lin W Cong and Zhiguo He,
+‘Blockchain Disruption and Smart Contracts’ (2019) 32 The Review of Financial Studies 1754.
+
+4 Satoshi Nakamoto, ‘Bitcoin: A Peer-to-Peer Electronic Cash System’ <https://bitcoin .org/
+bitcoin.pdf> 1.
+
+> See Chapter 1 in this volume, p. 6.
+
+6 John Armour and others, Principles of Financial Regulation (Oxford University Press 2016)
+52.
+
+323
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+324 Comparative financial regulation
+
+The counternarrative promoted by the early proponents of crypto finance is that getting rid
+of intermediaries and relying on trustless protocols to validate transactions is the real way to
+empower the people and have a free and efficient financial system.’
+
+After 15 years, we can safely say that the promises of the early crypto enthusiast did not
+stand the test of time. However, these radically different positions lead to a heterogeneous and
+at times polarized policy debate whose focus has repeatedly changed in different jurisdictions
+and across time, alternating moments of crypto hype with moments of crypto winter, depending
+on the performance and the reliability of the crypto economy compared with the ‘traditional’
+financial sector. A functional approach also allows abstraction from the contingencies of the
+current, ongoing and fast evolving policy debate, making sense of the divergent approaches.
+
+Accordingly, this chapter maps and analyses the main regulatory approaches to crypto
+finance in different jurisdictions, primarily but not exclusively the EU, the UK and the US.
+The scope of the analysis is delimited even further, as it only looks at the traditional regulatory
+tools used in financial regulation applicable to cryptocurrencies and stablecoins: conditions to
+operate, obligations on the issuers, crisis management tools and so forth.®
+
+The chapter unfolds as follows. Section 2 sets out the key functional difference between
+crypto and stablecoins. Section 3 discusses the main dimensions that it 1s crucial to regulate,
+respectively, for cryptocurrencies and stablecoins. Based on the functional analysis, Section
+A presents different regulatory models for cryptocurrencies and stablecoins, both with respect
+to ‘corner solutions’ as exemplified by China and El Salvador, and with regard to ‘interior’
+solutions, with a focus on the EU, UK and US regimes. Section 5 provides insights into the key
+regulatory features of the EU and UK, as these are the jurisdictions with the most advanced
+regulatory projects and they offer a perfect example of the source, dynamics and implications
+of regulatory divergences.
+
+2. FINANCIAL (DIS)INTERMEDIATION AND REGULATORY
+GOALS
+
+The first step to build a functional framework for comparative analysis is to look at how
+different blockchain applications, namely cryptocurrencies and stablecoins, aim at disrupting
+traditional finance.’
+
+This allows a functional comparison to be drawn between blockchain finance and traditional
+finance. Specifically, cryptocurrencies functionally resemble financial activities in the capital
+
+7 See, for instance, Aaron Wright and Primavera De Filippi, ‘Decentralized Blockchain
+
+Technology and the Rise of Lex Cryptographia’ (2015) <https://papers.ssrn.com/sol3/papers.cfm
+?abstract_1d=2580664>.
+
+8 However, it is worth stressing that the legal and regulatory perimeter is much wider including
+the areas of AI regulation, privacy regulation, money laundering and terrorism financing regulation.
+See, for instance, Qi Feng and others, ‘A Survey on Privacy Protection in Blockchain System’
+(2019) 126 Journal of Network and Computer Applications 45; Daniel Dupuis and Kimberly
+Gleason, ‘Money Laundering with Cryptocurrency: Open Doors and the Regulatory Dialectic’
+(2020) 28 Journal of Financial Crime 60.
+
+° Dirk A Zetzsche, Douglas W Amer and Ross P Buckley, ‘Decentralized Finance (Defi)’
+(2020) 6 Journal of Financial Regulation 172.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 325
+
+market, as they offer investment opportunities characterized by high upside potential and high
+volatility. On the other hand, stablecoins aim at promising safety and liquidity in the crypto
+economy, gearing more towards (shadow) banking.
+
+This section details why these functional comparisons hold and what can be inferred from
+a regulatory perspective. As a first approximation, it 1s important to notice that different finan-
+cial activities bring about different regulatory priorities. Namely, capital market activities tra-
+ditionally need a regulatory framework protecting investors and fostering market efficiency;
+whereas banking activities should be subject to preventive regulation whose main purpose is
+to safeguard financial stability.
+
+Delving into the specific regulatory goals for cryptocurrencies and stablecoins provides an
+understanding of the dynamics underpinning law-making in such a new and fast-evolving area.
+Before doing so, one additional caveat needs to be spelled out. Policymakers and regulators
+may not act purely following financial and legal rationales, but they are likely to be influenced
+by the willingness to engage in regulatory competition, so attracting crypto activities into their
+jurisdiction. Moreover, lobbying by influential figures in industry also has an impact on the
+timing and content of law-making. These two tendencies would advise a lenient regulatory
+approach. Two examples suffice to substantiate this claim.
+
+Soon after being appointed as the new Prime Minister of the UK, Rishi Sunak publicly
+stated his intention to turn the country into a global hub for crypto.!° This would imply, among
+other things, an effort to increase legal and regulatory certainty around the crypto economy
+and promote regulation that does not hamper growth and innovation in the sector.!! This
+approach 1s likely to alter the previous, harsher, positions of independent regulators.
+
+Another relevant example is provided by the peculiar trajectory of Sam Bankman-Fried,
+the former CEO of FTX, the second largest crypto exchange in the world, currently awaiting
+trial for his responsibility for the collapse of FTX, for which he faces charges that may lead to
+up to 155 years of jail time.!* Interestingly, before FTX went bankrupt, Bankman-Fried was
+considered a reliable industry leader with whom federal agencies and the US legislator often
+discussed the most desirable regulatory approach to the growing crypto industry. For instance,
+in a testimony to the House of Representatives given on December 2021, less than a year
+before the FTX collapse, Bankman-Fried stated that ‘an appropriate policy framework for
+market regulation of crypto assets should remain market-structure neutral and expressly allow
+
+non-intermediated markets’. !?
+
+10 Sandali Handagama, ‘Now That He Has the Power to Make His Crypto Dreams Come True,
+Will He?’ (CoinDesk, 5 December 2022) <https://www.coindesk.com/consensus-magazine/2022/
+12/05/rishi-sunak-most-influential-2022/> accessed 9 June 2023.
+
+| Lyllah Ledesma, ‘UK Crypto-Focused Parliament Group Calls on New PM Sunak to Clarify
+Crypto Policies’ (ComDesk, 25 October 2022) <https://www.coindesk .com/policy/2022/10/25/
+uk-crypto-focused-parliament-group-calls-on-new-pm-sunak-to-clarify-crypto-policies/> accessed
+17 April 2023.
+
+2 Associated Press, ‘FTX Founder Sam Bankman-Fried Facing up to 155 Years in Jail after
+New Fraud Charges Announced’ (Euronews, 24 February 2023) <https://www.euronews.com/
+next/2023/02/24/ftx-founder-sam-bankman-fried-facing-up-to-155-years-1n-jail-after-new-fraud
+-charges-annou> accessed 9 June 2023.
+
+'3 Committee on Financial Services, ‘Digital Assets and the Future of Finance: Understanding
+the Challenges and Benefits of Financial Innovation in the United States’ (House of Representatives
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+326 Comparative financial regulation
+
+Lobbying and regulatory competition are invariant in the regulation of financial activities,!4
+
+and their impact in new, fast-growing, sectors characterized by a high degree of uncertainty
+can be massive and single-handedly explain the divergence in regulatory regimes. Against this
+background, a functional framework to analyse the key regulatory goals of cryptocurrencies
+and stablecoins is ever more necessary. A fruitful starting point is to provide a clear functional
+definition of the two categories of crypto assets.
+
+Cryptocurrencies are digitally scarce units of value, the properties and circulation of which
+are prescribed via computer code.!> This broad definition includes currencies that were
+designed as a means of payment and alternative investment opportunities, such as Bitcoins,
+native currencies supporting wider blockchain platforms such as Ethereum as well as crowd-
+funding schemes based on blockchain protocols, such as the thousands of initial coin offerings
+(ICOs) that flourished as of 2017.'° All of these assets are highly volatile by design and are
+traded in centralized or decentralized crypto exchanges.!”
+
+Stablecoins are a subset of cryptocurrencies whose aim is to maintain stable value refer-
+encing physical, financial or crypto-assets (asset-linked stablecoins) or via specific protocols
+adjusting supply in response to a change in demand (algorithmic stablecoins).!* The stabiliza-
+tion mechanism is the key feature differentiating stablecoins from other cryptocurrencies as it
+generates an expectation of safety and liquidity in stablecoin holders.!? The existence of crypto
+assets promising safety and liquidity is a key feature of any financial system characterized by
+some level of complexity.7° Therefore, the rise of stablecoins does not simply represent an
+innovation in the crypto landscape, rather a stepping stone towards the development of the
+crypto finance and the crypto economy at large.*!
+
+The overarching goal of a regulatory regime for cryptocurrencies is to make sure that, in
+the presence of frictions and market failures, the “digitally scarce units’ representing the cur-
+
+2021) Congressional Hearings 1 17—63, 107 <https://www.govinfo.gov/app/details/CHRG-1 1 7hhrg
+46302/CHRG-1 1 7hhrg46302/summary> accessed 9 June 2023.
+
+'4 Deniz Igan, Prachi Mishra and Thierry Tressel, ‘A Fistful of Dollars: Lobbying and the
+Financial Crisis’ (2012) 26 NBER Macroeconomics Annual 195; Jonathan R Macey, ‘Regulatory
+Globalization as a Response to Regulatory Competition’ (2003) 52 Emory LJ 1353.
+
+'S Valeria Ferrari, ‘The Regulation of Crypto-Assets in the EU — Investment and Payment
+Tokens under the Radar’ (2020) 27 Maastricht Journal of European and Comparative Law 325,
+327.
+
+‘© Wulf A Kaal, ‘Initial Coin Offerings: The Top 25 Jurisdictions and Their Comparative
+Regulatory Responses (as of May 2018)’ (2018) 1 Stan. J. Blockchain L. & Pol’y 41.
+
+'” Evgeny Lyandres, Berardino Palazzo and Daniel Rabetti, ‘Initial Coin Offering (ICO)
+Success and Post-ICO Performance’ (2022) 68 Management Science 8658.
+
+'8 Financial Stability Board (FSB), Regulation, Supervision and Oversight of ‘Global
+Stablecoin’ Arrangements: Final Report and High-Level Recommendations (Financial Stability
+Board 2020) 5.
+
+'19 Edoardo D Martino, ‘Regulating Stablecoins as Private Money between Liquidity and Safety.
+The Case of the EU “Market in Crypto Asset” (MiCA) Regulation’ [2022] Amsterdam Center for
+Law & Economics Working Paper No. 2022-07 26.
+
+20 Gary B Gorton, ‘The History and Economics of Safe Assets’ (2017) 9 Annual Review of
+Economics 547.
+
+I Sirio Aramonte, Wenqian Huang and Andreas Schrimpf, ‘DeFi Risks and the Decentralisation
+Illusion’ (2021) BIS Quarterly Review 21, 26.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 327
+
+rency are allocated efficiently, i.e. to who values them the most. The blockchain technology
+promise is that such an efficient application directly descends from the algorithmic set-up of
+the blockchain so that regulation is unnecessary since the ‘code’ regulates party transactions.”
+However, this promise has been repeatedly frustrated by the numerous frauds and manipula-
+tions in the market for cryptocurrencies.
+
+Consequently, the role of ‘traditional’ state regulation seems unavoidable and should follow
+the ‘traditional’ approach of financial market regulation: preventing fraud and manipulation
+and making sure that the market participants have all the relevant information to correctly
+price the tokens.
+
+This does not necessarily have immediate normative repercussions, since at this point of the
+analysis I steer away from the debate of the legal classification of crypto assets as “financial
+instruments’, which will be further discussed in Sections 4 and 5. However, irrespective of the
+specific legal classification that different jurisdictions may provide, financial instruments and
+cryptocurrencies share some functional characteristics largely aligning their regulatory goals.
+
+Stablecoins are different. Despite being a ‘sub-category’ of cryptocurrencies, their ‘liquid-
+ity’ and ‘safety’ promise to completely subvert the regulatory priorities as they add financial
+stability concerns. This implicit promise of liquidity and safety 1s not necessarily matched
+by the liquid and safe management of the issuer’s reserves.*? On the contrary, the issuer’s
+incentives will be to use reserves to invest in relatively illiquid and risky projects to maximize
+their return, hence performing qualitative asset transformation — an activity that is proper
+for (shadow) banks. Such mismatch between assets and liabilities, if not well managed and
+regulated, generates incentives to run when the trust in the solvency of the issuer sways.7*
+Therefore, preventing runs and panics should be the quintessential regulatory goal for sta-
+blecoins. This implies the necessity to regulate more carefully the legal rights of stablecoins
+holders and the requirements of stablecoin issuers in using and investing reserves, to make
+sure the mismatch is correctly managed.”°
+
+So far, the stability concerns are mainly within the crypto economy as evidenced by the
+‘crypto winter’ triggered by the collapse of the Terra stablecoin in May 2022.*° However,
+wider spillovers to the real economy cannot be ruled out should the industry grow and become
+more interconnected with the rest of the financial system. Some signals of the possibility of
+generating wider spillovers were recently observed in the failure of Signature Bank, a “crypto
+friendly’ bank that was shut down by the Federal Deposit Insurance Corporation in March
+2023.77 However, this has to be attributed mainly to a reckless management of Signature and
+
+22 Wright and De Filippi (n 7) 11.
+
+23 Martino (n 19) 38.
+
+74 Douglas W Diamond and Philip H Dybvig, ‘Bank Runs, Deposit Insurance, and Liquidity’
+(1983) 91 Journal of Political Economy 401.
+
+29 Martino (n 19) 31.
+
+26 Antonio Briola and others, ‘Anatomy of a Stablecoin’s Failure: The Terra-Luna Case’ (2023)
+51 Finance Research Letters 103358.
+
+27 Gary B Gorton and Jeffery Y Zhang, ‘Bank Runs During Crypto Winter’ (2024) 14 Harvard
+Business Law Review 297.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+328 Comparative financial regulation
+
+this concerns can be better handled indirectly, through better regulation and supervision of
+banks.”8
+
+3. FINANCIAL (DIS)INTERMEDIATION AND REGULATORY
+STRATEGIES
+
+The second step of this comparative functional analysis 1s to look at the regulatory strategies
+and tools to achieve this goal as these are key drivers of divergence across jurisdictions. This
+section looks at four key aspects of the regulatory regime for intermediaries applied to the
+regulation of cryptocurrencies and stablecoins. Namely, this section discusses the regulatory
+point of entry, the obligations imposed on issuers, the supervisory powers and the specific
+crisis management tools.
+
+Broadly speaking, regulators could attract crypto-related financial activities within the
+regulatory perimeter in two ways: first regulating the activities of issuing and trading crypto-
+currencies and/or stablecoins in themselves, also called an activity-based regulatory approach.
+Second, regulators may prefer to target the entities who issue and trade cryptocurrencies and/
+or stablecoins, also called an entity-based regulatory approach. Both approaches have positive
+and problematic aspects and relate to goals pursued by the regulation.””
+
+An activity-based approach, as the name suggests, applies to the activity, irrespective of
+the entity carrying it on. This approach has the benefit of decreasing the scope for regulatory
+arbitrage and forum shopping, as it can apply to any activity carried out in a given jurisdic-
+tion. It also seems to better capture the nature of the blockchain activities in so far as it does
+cryptocurrencies and stablecoins can be issued by decentralized protocols that are difficult to
+trace back to a traditional ‘entity’. Moreover, an activity-based regulation is more conducive
+to innovation as it does not strive to standardize the type of entities that can carry out a certain
+activity according to a rather homogeneous organizational structure.
+
+On the other hand, and in close connection with the latter observation, under an
+activity-based regulation cryptocurrencies and/or stablecoins would be more difficult to
+supervise and rules would be more difficult to enforce. Moreover, to capture heterogeneity,
+standards most likely dominate rules as a regulatory technique, which can allow for more inno-
+vation but also prevents the imposition of tailored-based obligations when needed.*? A pure
+activity-based regulation does not seem possible. However, regulators may decide to pursue
+a hybrid approach whereby issuers are regulated according to the activities carried out and
+gatekeepers, such as custodians, trading platforms and so forth, are regulated according to an
+entity-based regulation and are used as an indirect point of entry to discipline the activities in
+the cryptocurrency market.
+
+An entity-based approach has several advantages revolving around the simplicity in the
+regulatory design, supervision and enforcement. In a nutshell, any entity aiming at carrying
+out a certain activity, such as issuing cryptocurrencies and/or stablecoins, must first obtain
+
+?8 Basel Committee on Banking Supervision (BCBS), ‘Prudential Treatment of Cryptoasset
+Exposures’ (BCBS, December 2022) <https://www.bis.org/bcbs/publ/d545 htm>.
+
+22 Fernando Restoy, Fintech Regulation: How to Achieve a Level Playing Field (Financial
+Stability Institute, Bank for International Settlements, 2021).
+
+3° Louis Kaplow, ‘Rules versus Standards: An Economic Analysis’ (1992) 42 Duke LJ 557.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 329
+
+a licence from the relevant authority. All and only the licensed entities can carry out a certain
+activity and are, consequently, subject to the relevant regulatory regime. This ensures a more
+preventive approach, as ‘bad apples’ can be prevented from entering the market in the first
+place. The harmonization and standardization reduce regulatory costs and empower regula-
+tors and supervisors, but may not capture the heterogeneity of the actors acting in the crypto
+economy, especially when activities are carried out through decentralized, non-incorporated,
+protocols. Moreover, this approach is prone to regulatory arbitrage, as non-licensed entities
+may try to carry out functionally equivalent operations to escape the tighter regulatory regime.*!
+
+The second key aspect relates to the obligations imposed on the issues of cryptocurren-
+cies and/or stablecoins. This is the aspect is tightly related to the regulatory goals discussed
+in Section 2. Regulation prioritizing different policy goals should resort to different,
+non-mutually exclusive, tools. To guarantee investor protection and foster market efficiency,
+regulators should focus on disclosure duties, the conduct of business rules and civil liability
+regimes for wrongdoings of material risk takers.** Disclosure duties aim at providing the
+necessary, high-quality information to decrease the information asymmetry between the issuer
+and the investors. In turn, this should allow the investors to price the instruments correctly.*+
+Conduct of business rules want to make sure that the issuer and its management body are
+prevented from acting opportunistically.*4 The effectiveness of such rules must be guaranteed
+by an appropriate liability regime for the management body of the issuer. On top of these rules,
+market efficiency must be supported by another set of rules prohibiting the abuse of inside
+information and market manipulations. Based on the framework proposed in Section 2, this set
+of rules should be the main focus for cryptocurrency regulation.*°
+
+In contrast, the obligations imposed on (the issuers of) stablecoins should go beyond
+investor protection and market efficiency, prioritizing stability. This does not mean that
+tules protecting stablecoin holders and the efficiency of the market for stablecoins should
+not be enacted. It means that further, stricter, rules should apply to stablecoins and that when
+a trade-off between investor protection, market efficiency and financial stability exists, finan-
+cial stability considerations should prevail.*° Specifically, preserving financial stability may
+require tighter authorization requirements; hence, entity-based regulation should be preferred.
+Beyond authorization requirements, regulators should make sure that the regulatory design
+minimizes the risk of a run even 1f stablecoin holders are not insured by any form of deposit
+guarantee.*’ This should look at two inter-related components: first, the risk management
+regime on the issuer’s reserves; and second, the legal rights conferred upon stablecoins holders
+
+31 Victor Fleischer, ‘Regulatory Arbitrage’ (2010) 89 Tex. L. Rev. 227, 277.
+
+32 Stephen J Choi, ‘A Framework for the Regulation of Securities Market Intermediaries’
+(2004) 1 Berkeley Bus. LJ 45.
+
+33° Luca Enriques and Sergio Gilotta, ‘Disclosure and Financial Market Regulation’ in Niamh
+Moloney, Eilis Ferran and Payne, Jennifer (eds), The Oxford Handbook of Financial Regulation
+(Oxford University Press 2015).
+
+34 Alessio M Pacces, ‘Financial Intermediation in the Securities Markets Law and Economics
+of Conduct of Business Regulation’ (2000) 20 International Review of Law and Economics 479.
+
+3° Text to note 21.
+
+36 Text to note 22.
+
+37 Gary B Gorton and Jeffery Zhang, ‘Taming Wildcat Stablecoins’ (2023) 90 University of
+Chicago Law Review 909.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+330 Comparative financial regulation
+
+in terms of withdrawal. In other terms, the regulator should limit the ability of stablecoins
+issuers to perform maturity and liquidity transformation. It can do so by limiting the activities
+that the stablecoin issuer can undertake, for instance limiting the assets it can invest in, or on
+the other hand, by limiting the possibility to withdraw on demand or setting accounting rules
+for the valuation of the market value of stablecoins that curb the incentive to run in case of
+turmoil 38
+
+The third regulatory dimension to consider relates to ongoing supervision. The key is the
+design of the power of the competent authority. Again, a broad distinction can be drawn
+between supervisory powers aiming at protecting investors and preserving market efficiency
+on the one hand, and supervisory powers aiming at preserving financial stability on the other
+hand. In protecting investors and preserving market efficiency supervisors should be empow-
+ered to require information and mandate additional disclosure related to the regulated activ-
+ities. Moreover, supervisors should have the power to bring to an end potential infringement
+of the applicable regulation. This 1s particularly relevant in cases of activity-based regulation,
+where issuers do not need to preventively acquire a licence. On the other hand, safeguarding
+financial stability requires more intrusive, preventive, powers in the hands of the competent
+authority. For instance, the supervisor can impose additional requirements on issuers to cover
+for additional risks not covered in primary regulation, stress-test the relevant market players
+and adapt their requirements and supervision accordingly, and so forth.
+
+Finally, the last key regulatory element is the provision of special crisis management tools.
+This latter element exclusively relates to instances when normal insolvency and liquidation
+procedures are considered unfit; hence, financial stability considerations must have some level
+of priority. There are two main categories of crisis management tools: first, tools that apply
+before the failure of the issuer, such as redemption gates or liquidity fees imposed on the
+holders of liquid claims in times of liquidity stress; and second, special resolution procedures
+that apply instead of normal insolvency procedures to avoid market disruption.
+
+Finally, it is important to mention that the specific regulation of cryptocurrencies and sta-
+blecoins is part of a more complex regulatory framework, beyond the scope of the analysis.
+Therefore, the regulation of key intermediaries in crypto finance, such as crypto exchanges
+and custodians, also has a considerable impact on the regulatory regime of cryptocurrencies
+and stablecoins.*”
+
+4. REGULATING CRYPTO: UBI IRE?
+
+The last task to complete the framework for a comparative analysis of cryptocurrencies and
+stablecoins regulation is to look at the possible rule-making strategies pursued by different
+jurisdictions. Chronologically, the first regulatory approach tried to attract the new instru-
+ments within the realm of traditional financial regulation.*? The US Securities and Exchange
+
+38 Martino (n 19) 39.
+
+3? On the role of intermediaries and their regulation in fintech, see Fatjon Kaja, Edoardo D
+Martino and Alessio M Pacces, ‘FinTech and the Law and Economics of Disintermediation’,
+Routledge Handbook of Financial Technology and Law (Routledge 2021).
+
+40 Ferrari (n 15) 330.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 331
+
+Commission (SEC) was the first to propose such approach in the ‘DAO Report’.*! The SEC
+applied the Howey Test as developed by the US Supreme Court in 1946.4 According to
+the Howey test, a contract is to be considered an ‘investment contract’ in the scope of the
+Securities Exchange Act of 1934 if it entails (1) an investment of money (2) in a common
+enterprise (3) with a reasonable expectation of profits (4) deriving from the effort of the
+promoter or a third party. Soon after, a similar approach was followed in the EU, enquiring
+whether cryptocurrencies fell within the definition of ‘transferable securities’.
+
+Beyond this initial and reactive approach, this section analyses three different approaches:
+designing and implementing a completely new regime, expressly referring to an existing
+regime and an agency-driven enforcement of the existing regime based on legal interpretation.
+These approaches loosely describe the rule-making strategies pursued by, respectively, the
+EU, the UK and the US. This section also consider ‘corner solutions’ whereby some countries
+gave cryptocurrencies — mainly Bitcoin — legal tender status. In contrast, other countries —
+chiefly China — enacted some sort of ban on cryptocurrencies.
+
+The EU 1s the front-runner in the design and implementation of a dedicated regime for
+cryptocurrencies and stablecoins. On 31 May 2023, the European Parliament finally approved
+the ‘Market in Crypto Asset’ (MiCA) Regulation.*+ MiCA will apply to cryptocurrencies and
+stablecoins that are not considered ‘financial instruments’ according to EU law.*? MiCA also
+expressly exempts potential issuance of Central Bank Digital Currency.”
+
+This proactive rule-making approach has some clear advantages. The European Regulator
+aims at having a first-mover advantage and setting the tone of the international debate over
+crypto finance regulation. Moreover, enacting a completely new and independent regulatory
+framework allows the regime to be tailored to the specific risks and opportunities that relate
+to cryptocurrencies and stablecoins, in terms of both regulatory requirements and supervisory
+oversight. Finally, a dedicated regime is relatively easy to adjust over time, tracking the devel-
+opments of the industry.
+
+However, this approach also has negative implications. It generates an un-level playing field
+between crypto and traditional financial activity. This can go both ways: traditional financial
+activities can be advantaged because of a more efficient or laxer regulatory framework or the
+other way around. Additionally, a dedicated regime, especially if stringent, runs into the risk
+of crystalizing the industry and discouraging innovation. From a public finance perspective,
+a dedicated regime for regulation and supervision is more costly to design, implement and
+enforce.
+
+41 Securities and Exchange Commission, ‘Report of Investigation Pursuant to Section 21(a) of
+
+the Securities Exchange Act of 1934: The DAO’ (2017) Release No. 81207.
+
+42 SEC v. W. J. Howey Co., 328 U.S. 293 (1946).
+
+43° Article 4(1)(44) Directive 2014/65/EU of the European Parliament and of the Council of 15
+May 2014 on markets in financial instruments (MiFID I) [2014] OJ L 173/349. See also European
+Securities and Market Authority, ‘Initial Coin Offerings and Crypto-Assets’ (2019) 37 <https://
+www.esma.europa.eu/sites/default/files/library/esma50-157-1391_crypto_advice.pdf> accessed 9
+June 2023.
+
+44 Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023
+on markets in crypto-asset [2023] OJ L 150/40. hereinafter MiCA.
+
+49 Article 2(4)(a) MiCA.
+
+46 Article 2(2)(c) MiCA.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+332 Comparative financial regulation
+
+The UK decided to regulate cryptocurrencies and stablecoins following a ‘staged’ approach
+in the Financial Service and Market Bill (FSMB), in stark contrast with the EU’s approach
+to MiCA, which aims to comprehensively regulate crypto finance.*’ The FSMB is a key
+post-Brexit piece of legislation approved in October 2022 by the House of Common and
+currently waiting for the final approval of the House of Lords. The UK decided to include sta-
+blecoins within the scope of existing legislations, namely the regulation of payment systems.
+On the other hand, it provides a wide regulatory power to the Treasury for the regulation of
+cryptocurrencies.*®
+
+This rule-making approach, especially compared with the EU MiCA, has the appeal of being
+easy to design and implement, as it does not require a whole new regulatory infrastructure to
+be built. Moreover, this approach ensures a level playing field between blockchain-based and
+other instruments. This is a crucial point in the British approach, as confirmed by Andrew
+Griffith, the Economic Secretary to the Treasurer: ‘The substance here is to treat [crypto]
+like other forms of financial assets and not to prefer them, but also to bring them within the
+scope of regulation for the first time’.*? In turn, this approach is in line with the manifesto of
+the Prime Minister Rishi Sunak, who pledged to make the UK the crypto hub of the world.°?
+Such a light, wait-and-see approach, where a wide regulatory power is allocated on the HM
+Treasury, clearly looks at promoting innovation and experimentation in the crypto industry.
+On the other hand, this approach may prove unfit to handle crypto-specific risks from both
+a regulatory and a supervisory perspective.
+
+The third example of rule-making strategy is the US. Perhaps, it would be more accurate to
+say that the US 1s, so far, an example of the lack of a clear rule-making strategy. At Federal
+level, there is still no comprehensive regulation of cryptocurrencies and stablecoins, whereas
+the several attempts to pass a comprehensive or sectoral regulation have, so far, failed.
+Therefore, the regulatory and supervisory debate has been driven by the activism of agencies,
+mainly the SEC and the Commodity Future Trading Commission (CFTC).°! These agencies
+widened the scope of their mandate, interpreting it in a way that includes the oversight and
+enforcement of cryptocurrencies.°* On the one hand, this activism is trying to compensate
+for the lack of coherent federal legislation but, on the other hand, it generated considerable
+uncertainty and confusions.*?
+
+In contrast, individual states undertook specific regulatory initiatives for regulating crypto
+assets and stablecoins. It is difficult to summarize many different state legislative initiatives.*
+
+47 Financial Services and Markets HC Bill (2022-2023) [124], hereinafter FSMB.
+
+48° See art 21 FSMB.
+
+49 Sandali Handagama, ‘UK Lawmakers Vote to Recognize Crypto as Regulated Financial
+Instruments’ (Yahoo Finance, 25 October 2022) <https://finance.yahoo.com/news/uk-lawmakers
+-vote-recognize-crypto- 153128469. .html> accessed 9 June 2023.
+
+°° Text to note 9.
+
+>! Chris Brummer, Yesha Yadav and David T Zaring, ‘Regulation by Enforcement’ (2022)
+University of Southern California Law Review, 1297.
+
+> Taylor Anne Moffett, ‘CFTC & SEC: The Wild West of Cryptocurrency Regulation’ (2022)
+57 U. Rich. L. Rev. 713.
+
+3 ibid 720.
+
+>4 For an overview ‘Cryptocurrency Laws and Regulations by State’ (Bloomberg Law)
+<https://pro.bloomberglaw.com/brief/cryptocurrency -laws-and-regulations-by-state/> accessed 9
+June 2023.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 333
+
+However the most far-reaching of these seem to engage in regulatory competition, trying to
+create a ‘crypto-friendly’ environment to attract crypto activities.>
+
+Finally, it is interesting to briefly look at ‘corner solutions’, meaning extreme legislative
+approaches to cryptocurrencies and stablecoins that either fully embrace or radically ban them.
+
+The first ‘benevolent’ corner solution is to adopt cryptocurrencies as legal tender. This
+radical choice was made only by two countries: El Salvador and the Central African Republic.
+Both jurisdictions adopted Bitcoin as legal tender. In particular, El Salvador’s ‘Bitcoin Law’
+requires both the government and businesses to accept Bitcoins as a means of payment and
+launched a State-backed wallet, Chivo.°° There are two main reasons for this choice: first,
+the government wanted to promote financial inclusion, giving access to crypto wallets also
+to unbanked citizens and facilitating remittances from abroad; and second, El Salvador lacks
+monetary sovereignty, and it has used the Dollar since 2001.°’ The volatility in the value of
+Bitcoin has put this experiment under pressure, especially considering the sharp decrease in
+value experienced by Bitcoin since the first half of 2022.
+
+The second, opposite, corner solution is a ban on crypto activities. Several countries have
+adopted some form of ban. The most famous and relevant case is the ban on crypto activities
+enacted by China as of 2017.>8 At first, such prohibition was directed at ICOs, cryptocurrency
+mining and the trading of other currencies, such as Bitcoin and Ether.>? In 2018, the Chinese
+government banned all offshore cryptocurrency trading platforms to completely eradicate
+trading.
+
+However, the stance of the Chinese government against cryptocurrencies seems stronger on
+paper than in practice. In 2019, the Hangzhou Internet Court became the first Chinese court to
+recognize Bitcoin as virtual property according to the “General Civil Law’, stating that digital
+currencies possess the value, scarcity and dominance required of property as an object of
+rights.°! In 2020, the Shanghai No. | Intermediate People’s Court held that Bitcoin was legal
+property and deserved protection under Chinese law.®* Moreover, research shows that the
+
+°° Pierluigi Matera, ‘Delaware’s Dominance, Wyoming’s Dare: New Challenge, Same
+Outcome?’ (2022) 27 Fordham J. Corp. & Fin. L. 73.
+
+°° ~Pwe, ‘El Salvador’s Law: A Meaningful Test for Bitcoin’ (2021) <https://www.pwce.com/gx/
+en/financial-services/pdf/el-salvadors-law-a-meaningful-test-for-bitcoin.pdf>.
+
+>7 On sovereignty and digital money, see Edoardo D Martino, ‘Monetary Sovereignty in the
+Digital Era’ (2023) 141 European Banking Institute Working Paper Series <https:// papers .ssrn
+.com/sol3/papers.cfm?abstract_id=4437723>.
+
+°8 Hui Deng, Robin Hui Huang and Qingran Wu, ‘The Regulation of Initial Coin Offerings
+in China: Problems, Prognoses and Prospects’ (2018) 19 European Business Organization Law
+Review 465, 471.
+
+>? ibid 472.
+
+60 John Riley, ‘The Current Status of Cryptocurrency Regulation in China and its Effect around
+the World’ (2021) 7 China and WTO Review 135, 141.
+
+61 Mitchell Moss, ‘Chinese Court Upholds Legality of Bitcoin Ownership, BTC Protected by
+China’s Property Laws’ (Cryptoslate, 7 November 2019) <https://cryptoslate.com/chinese-court
+-upholds-legal-bitcoin-ownership-btc-protected-china-property-law/> accessed 17 April 2023.
+
+62 Riley (n 60) 144.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+334 Comparative financial regulation
+
+level of adoption of crypto assets in China is still very high, concluding that the ban has been
+either ineffective or loosely enforced.
+
+5. DIVERGENT REGULATORY REGIMES
+
+This section looks at the current legislative actions for the regulation of cryptocurrencies and
+stablecoins. Specifically, it will look at the Market in Crypto Asset Regulation for the EU and
+the Financial Service and Market Bill for the UK. A comparison between only two jurisdic-
+tions has limitations from a comparative perspective; however, comparing the EU and UK
+approaches perfectly fits the functional approach of this chapter as it perfectly highlights the
+source, dynamics and implications of regulatory divergences.
+
+At the time of writing, these two legislative initiatives are the most advanced comprehensive
+approaches to cryptocurrency and stablecoin regulation. Therefore, the analysis focuses on
+the key functional choices related to the regulatory goals and strategies, rather than on legal
+details that may be amended or modified. This section looks first at cryptocurrencies and then
+at stablecoins.
+
+5.1 Cryptocurrencies: Different Path to Protect Investors
+
+When regulating cryptocurrencies, all of the analysed jurisdictions aim at protecting investors.
+However, they do so by adopting different legal strategies and tools as well as pursuing par-
+tially divergent goals.
+
+In the EU, cryptocurrencies belong to the broader category of crypto assets defined as
+‘a digital representation of value or rights which may be transferred and stored electronically,
+using distributed ledger technology’.
+
+The key regulatory tool is the ‘crypto asset white paper’. Issuers of cryptocurrencies are not
+required to seek ex-ante authorization from the relevant authority. Rather they must draft the
+white paper, notify it to the competent authority and publish it on their website.© Only after
+the notification and publication can the cryptocurrency seek admission to a crypto trading
+platform. Therefore, MiCA takes an activity-based approach to cryptocurrency regulation,
+coupled with an entity-based regulation of the relevant gatekeepers, mainly the crypto-trading
+platform.© These platforms shall not admit for trading cryptocurrencies whose white paper
+was not duly published and shall assess the quality and reliability of the cryptocurrency
+
+63 ‘The 2022 Global Crypto Adoption Index: Emerging Markets Lead in Grassroots Adoption,
+China Remains Active Despite Ban, and Crypto Fundamentals Appear Healthy’ (Chainalysis 2022)
+10 <https://blog .chainalysis .com/reports/2022 -global -crypto -adoption-index/> accessed 9 June
+2023.
+
+64 Art 3(2) MiCA.
+
+6° Respectively, arts 5, 6 and 7 MiCA.
+
+66 Trading platforms must be authorized as Crypto Asset Service Providers pursuant arts 53 and
+54 MiCA.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 335
+
+according to their operating rules, including due diligence procedure, requirements for fair and
+orderly trading and so forth.°’
+
+MiCA chiefly aims at protecting investors by putting in place a comprehensive framework
+centred on disclosure duties and rules of conduct. The white paper, a sort of simplified pro-
+spectus, is again the key tool which allows investors to make informed choices. In the white
+paper, the issuer must provide, among other things, a detailed description of the project, the
+main participants involved, the nghts and obligations attached to the crypto asset and of the
+risks related to it.°° These transparency requirements are complemented by rules of conduct
+for the issuer of crypto assets, which should act honestly, fairly and professionally; provide
+clear and non-misleading communication; prevent, identify, manage and disclose any conflicts
+of interest that may arise; and maintain their systems and security access protocols to appro-
+priate standards.© The violation of these obligations results in civil liability for the issuer of
+cryptocurrency.’° Consistent with the regulatory design, the supervisory powers are focused
+on ensuring the effectiveness of these disclosure duties and suspend, or require the gatekeepers
+to suspend, trading shall the issuer materially infringe the regulation. ”!
+
+In contrast to the European approach, the UK FSMB has lower protective ambitions, at least
+in primary regulation. The key focus is on the regulatory scope, namely whether a crypto asset
+can be used for the settlements of payment obligations. In this case, crypto assets are consid-
+ered payment services and are regulated according to the Electronic Money Regulations and
+Payment Service Regulations.’* These instruments are discussed in Section 5.2.
+
+‘Other’ crypto assets are defined as ‘cryptographically secured digital representation of
+value or contractual rights that (a) can be transferred, stored or traded electronically, and (b)
+that uses technology supporting the recording or storage of data’.”?
+
+As discussed in Section 4, the HM Treasury retains a wide and crucial regulatory power
+to determine the actual regulatory regime applicable to different cryptocurrencies, as it can
+amend by regulation the definition itself of crypto assets to expand or tighten the regulatory
+scope.’4 The only clear regulatory regime applicable to all crypto assets is the restrictions
+on financial promotions.’> This aims at protecting naive and unexperienced investors from
+the most aggressive marketing activities. Beyond financial promotion, crypto assets can be
+included as ‘designated activity’ among the “financial instruments, financial products and
+financial investments’ as disciplined by the Financial Service and Market Act of 2000.” The
+inclusion of crypto assets in this category depends by the HM Treasury determination through
+
+67 Article 58. The operating rules are part of the documents needed to receive the relevant
+
+authorization.
+
+68 Article 5(1) MiCA.
+
+69 Article 13(1) MiCA.
+
+7 Article 14 MiCA.
+
+11 See, respectively, art 82(1)(t) and art 82(1)(q) and (r) MiCA.
+
+? Article 21 FSMB.
+
+7 Article 65 FSMB.
+
+74 Article 65(4)(b) FSMB.
+
+> Amendment to Financial Service and Market Act (FSMA) 2000, Section 21 explicitly includ-
+ing cryptoassets.
+
+76 Article 71K (7) FSMA 2000, as amended by the FSMB.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+336 Comparative financial regulation
+
+regulation, leaving the Treasury with the widest regulatory discretion.’ Should cryptocurren-
+cies be included among the designated activities, it would be subject to the oversight of the
+Financial Conduct Authority.
+
+5.2 Stablecoins and Financial Stability: Between Stable Value and Payment
+Services
+
+Stablecoins are crypto assets that aim to maintain a stable value relative to a specified asset
+or a pool or basket of assets.’* Broadly speaking, stablecoins can be distinguished into two
+broad categories according to the nature of reserve assets: first, those with reserve assets
+made almost exclusively of fiat currencies, government bonds and other very liquid money
+market instruments, hence functioning as tokenized electric money; and second, those with
+reserves composed of a wider range of assets, allowing for a more pronounced qualitative
+asset transformation activity, hence posing more stability risks. While the first category poses
+little risk and is almost unanimously regulated similarly to electric money, the second category
+is potentially more cumbersome and its regulatory regime more divergent. Therefore, this
+section mainly focuses on this second category.
+
+In the EU, MiCA labels these stablecoins as ‘Asset Referenced Tokens’ (ART), defining
+them as ‘crypto-asset that purports to maintain a stable value by referring to the value of
+several fiat currencies that are legal tender, one or several commodities or one or several
+crypto-assets, or a combination of such assets’ .’””
+
+The key regulatory tool is the authorization that is granted by the competent authority upon
+the request of the ART issuer. To be authorized, the issuer must submit the crypto asset white
+paper together with other documents proving the operational resilience of the ART project and
+the fact that the main participants in the project possess the necessary fit and proper qualifi-
+cations.8° The authorization is refused if the management is not fit and proper; the applicant
+issuer fails to meet or is likely to fail to meet the relevant requirement; and most notably, if the
+business model of the applicant issuer may pose a serious threat to financial stability, monetary
+policy transmission or monetary sovereignty.*! This signals the focus of the European regula-
+tor on the crypto-specific issues related to financial stability.
+
+The regime applicable to the ART is more stringent than that applicable to general crypto
+assets in terms of obligations on the issuer. The rules on transparency and conduct of busi-
+ness are adapted and reinforced. On top of those, the issuers shall establish, maintain and
+implement sound governance arrangements related to all the relevant aspects of their business
+model: from the treatment of reserve assets to the ways to handle conflict of interests passing
+through the protocols for validating the transactions, and so forth.*?
+
+77 Article 8 FSMB.
+
+78 Financial Stability Board (FSB) (n 18) 5. This leaves ‘algorithmic stablecoins’ out of this
+working definition.
+
+Article 3(3) MiCA. The difference between ART and eMoney Tokens is that the latter can
+only refer to the value of a fiat currency that is legal tender.
+
+80 Article 16 MiCA.
+
+81 Article 19 MiCA.
+
+82 Article 30 MiCA; see article 28 Regulation (EU) No 575/2013 of the European Parliament
+and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment
+firms [2013] OJ L 176/1, hereinafter CRR.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 337
+
+However, the most relevant and distinctive regulatory tool consists of the substantive
+restrictions on the ART issuer business model, specifically on the treatment of reserve assets
+and redemption. First, ART issuers must have in place own funds equal to 2% of the average
+amount of reserve assets, 3% for significant ART. Own funds must be of the same quality
+required for Common Equity Tier 1 in banking.*’ This guarantees that ART issuers have
+an equity buffer to withstand losses. Moreover, MiCA regulated reserve assets and token
+withdrawal/redemption in an attempt to limit maturity and liquidity transformation. On the
+asset side, issuers of ART must at all times maintain a reserve of assets that matches the
+amount of issued tokens, and the management body must ensure the effective and prudent
+management of the reserve assets.*4 The issuers shall ensure that the creation and destruction
+of asset-referenced tokens are always matched by a corresponding increase or decrease in the
+reserve of assets and that such increase or decrease is adequately managed to avoid any adverse
+impacts on the market of the reserve assets. The ART issuer can invest the reserve assets only
+in instruments considered as ‘High-Quality Liquid Assets’ under the bank regulation.*° On
+the other hand, on the liability side, the holders of ARTs have a general right to liquidity and
+issuer shall at all times grant redemption.*° These provisions are supported by more intrusive
+supervisory powers, with the possibility to adopting supervisory measures similar to those
+granted for banking supervision.®’
+
+Finally, in terms of crisis management provisions, the issuers of ART must draw up and
+maintain a ‘living will’, which is a plan with prearranged state contingent measures in case
+of a sudden deterioration of the issuers’ financial condition. Crucially, the plan must ‘include
+appropriate conditions and procedures to ensure the timely implementation of recovery actions
+as well as a wide range of recovery options’, including (1) the imposition of liquidity fee on
+redemption; (2) a cap on maximum day redemption; and (3) the possibility of suspending
+redemption.*®
+
+The European approach looks at regulating stablecoins mainly looking at the promise of
+value stability as the main problematic issue for institutions that are not backed by deposit
+insurance and a fiscal backstop. While imperfect, this approach seems to match, at least in
+principle, the framework depicted in Section 2 in terms of regulatory goals.
+
+In contrast, the UK model diverges from this approach, mainly looking at the regulation
+of stablecoins as a payment service. As previously discussed, the FSMB defines digital set-
+tlement assets (stablecoins) as crypto assets that can be used for the settlements of payment
+obligations. The regulatory regime follows accordingly. Article 21 of the FSMB provides
+that the regime for payments services is extended to Digital Settlement Assets (DSA).*? This
+implies that issuers of in-scope stablecoins will have to seek a licence as an “Electronic Money
+Institution’ (EMI) as detailed in the Electronic Money Regulation 2011.?° The stablecoin
+
+83 Article 31 MiCA.
+
+84 Article 32 MiCA.
+
+85 Article 34 MiCA; see art 412 CRR.
+
+86 Article 35 MiCA.
+
+87 Article 112 MiCA.
+
+88 Article 41a(1) MiCA. For comparison, see art 34 MMF regulation.
+
+89 See Schedule 6 of the FSMB for the specific amendments needed to the Part V of the Banking
+Act 2009 and to the Financial Services (Banking Reform) Act 2013.
+
+°° Electronic Money Regulation 2011, hereinafter EMR.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+338 Comparative financial regulation
+
+issuer applies for the licence to the Financial Conduct Authority (FCA), submitting a business
+plan that identifies the main activities of the issuer and the type of payment services to be
+provided.?! The issuer must set up appropriate governance arrangements, internal controls,
+risk management and money laundering controls.”* Fit and proper requirements for relevant
+participants also apply.”
+
+In terms of prudential regulation, EMIs must at all times comply with minimum capital
+regulation of 2% average outstanding e-money.”* Moreover, EMIs must segregate the client’s
+funds.”
+
+The FCA generally has oversight and enforcement power over e-money, and issuers of
+in-scope stablecoins will also be supervised by the FCA. The specific supervision regime is
+yet to be established by the Treasury.” Issuers that are deemed systemic will become subject
+to the supervision of the Bank of England.”
+
+In terms of crisis management, the FSMB grants HM Treasury the regulatory power to
+design insolvency arrangements in relation to payment systems that include arrangements
+using DSA.?8 HM Treasury has issued a public consultation on the possibility of extending
+to DSAs the ‘Special Administration Regime’ applicable to Central Counterparties. This
+would provide a proper resolution regime for distressed stablecoins, in contrast to the MiCA
+approach that only relies on early intervention measures designed after the Money Market
+Funds Regulation.
+
+This is a brief overview of the baseline applicable regulation to UK stablecoin issuers.
+However, the actual regulatory regime is as yet uncertain. First, the regulatory scope is as
+yet uncertain, meaning that stablecoin will be considered “for the settlements of payment
+obligations’. While it is clear that eMoney tokens will be in-scope, the scope determination
+is particularly relevant for stablecoins that do not simply retain reserves in money market
+instruments and fiat currencies, that is that the EU MiCA categorizes as ‘Asset Referenced
+Tokens’. This uncertainty is not accidental; rather, it seems to perfectly fit the UK ‘staged’
+regulatory strategy. Indeed, the FSMB provides impressive regulatory powers to HM Treasury
+to re-define the regulatory scope of DSA and, even more far-fetched, HM Treasury also retains
+the regulatory power to amend primary legislation to design a tailored regime for DSA.%?
+Practically speaking, it may well be that risky stablecoin issuers engaging in considerable
+qualitative asset transformation may be completely exempted from the EMI regulation and
+only subject to the very light regime on crypto assets.
+
+This stark divergence between the EU and UK approach to stablecoin regulation can be
+explained also, and perhaps chiefly, by the post-Brexit regulatory competition approach.
+Indeed, the FSMB is considered one of the key post-Brexit pieces of legislation. This raises
+concerns in terms of the relationship between the UK and EU financial regulation in the
+
+1 Schedule 1, EMR 2011.
+
+°° Reg. 6(5) and (7), paras 5 and 6 of Schedule 1, EMR.
+°3 Reg. 6(6)(b), para 9 of Schedule 1, EMR.
+
+4 Reg 19 EMR.
+
+°° Reo 20 EMR.
+
+°° See art 22(13) FSMB.
+
+°7 Schedule 6 to the FSMB, Parts 1, 11 and 20.
+
+°8 See art 22 FSMB.
+
+9 Article 22 FSMB.
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC
+Cryptocurrencies and stablecoins regulation 339
+
+post-Brexit era that is consistent with the framework depicted in Section 2 but whose detailed
+analysis goes beyond the scope of this contribution.!
+
+6. CONCLUDING REMARKS
+
+This chapter proposed an analytical framework to approach the (financial) regulation of
+cryptocurrencies and stablecoins from a comparative perspective. It links the regulatory goals
+pursued by different policymakers to different, possibly divergent, regulatory strategies,
+focusing on the regulatory point of entry, the substantive obligations imposed on the issuers,
+the role and powers of the supervisors and the existence of crisis management tools.
+
+Building on this framework, the chapter reviews the divergent regulatory approaches of
+several jurisdictions, differentiating between ‘corner’ and ‘interior’ regulatory solutions and
+highlighting the sources and effects of regulatory divergence. Finally, the chapter zooms in the
+comparison between the EU and UK regulatory regimes, as these jurisdictions have the most
+advanced regulatory projects, and they offer a perfect example of the source, dynamics and
+implications of regulatory divergence.
+
+100 For initial considerations and current practices, see Christy Ann Petit and Thorsten Beck,
+‘Recent Trends in UK Financial Sector Regulation and Possible Implications for the EU, Including
+its Approach to Equivalence’ (European Parliament 2023).
+
+Edoardo D. Martino - 9781035306473
+Downloaded from https:/Avww.elgaronline.com/ at 11/14/2025 09:29:16AM
+via Universiteit Leiden / LUMC

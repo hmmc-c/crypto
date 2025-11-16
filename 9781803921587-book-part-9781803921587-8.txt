@@ -1,0 +1,1303 @@
+2. Initial Coin Offerings — how it all
+started
+
+INTRODUCTION
+
+In this chapter, we delve into the economic and financial environment pre-
+vailing in the early 2010s that laid the groundwork for the creation of ICOs,
+offering a comprehensive understanding of the factors that have shaped this
+novel approach to fundraising. In the first section, we examine the changing
+economic environment that has contributed to the rise of Initial Coin Offerings
+(ICOs). It begins with an analysis of the incumbent financial industry — suffer-
+ing from a credit crunch brought about by the Great Recession of 2008 — and
+how traditional institutions have been challenged by the emergence of fintech
+startups. The section also discusses the shifting regulatory landscape and its
+implications for the financial sector.
+
+In the second section, the chapter explores traditional funding methods for
+startups, including bank loans, venture capital, and Initial Public Offerings
+(IPOs). This discussion provides a basis for understanding the limitations of
+these conventional financing models, setting the stage for the emergence of
+alternative funding methods which are briefly analysed in section three. We
+look at the emergence of crowdfunding as a response to the shortcomings of
+traditional funding mechanisms. Section three overviews the establishment
+and growth of crowdfunding platforms and examines various crowdfunding
+models, while also covering the regulatory developments that have shaped the
+crowdfunding industry and highlighting notable success stories and challenges
+that the industry faced at that time.
+
+In section four, the chapter shifts focus to the technological breakthroughs
+that underpin ICOs — namely, Bitcoin and blockchain technology. The section
+provides an overview of the key features of these innovations and their impli-
+cations for the financial industry. Finally, the chapter concludes by summa-
+rizing the key findings and offering insights into the economic and financial
+environment that has led to the creation of ICOs. It emphasizes the importance
+of understanding these contextual factors in order to grasp the potential of
+ICOs as an innovative funding mechanism and appreciate their impact on the
+future of finance.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 9
+
+THE CHANGING ECONOMIC ENVIRONMENT
+
+So, it is the beginning of the 2010s and the world economy is not in very good
+shape. Virtually all countries still feel the aftermath of the global financial
+crisis that began in 2007-2008. The crisis, which was largely triggered by
+a housing market bubble in the United States and the collapse of several large
+financial institutions, led to a severe and protracted global recession. Whereas
+the general mood was initially somewhat optimistic about economic recovery
+and financial conditions at the start of the decade (IMF 2010), later, global
+recovery was showing signs of further weaknesses (IMF 2012).
+
+Developed economies such as the United States, the European Union,
+and Japan struggle to regain pre-crisis growth rates and unemployment rates
+remain elevated and persistent. Governments across the world implement
+austerity measures to reduce budget deficits and public debt levels. These
+measures often include spending cuts, tax increases, and reductions in social
+welfare programmes, which further constrain economic growth. This period is
+characterized by the escalation of the European sovereign debt crisis, where
+several European countries, including Greece, Ireland, Portugal, Spain, and
+Italy, are facing severe fiscal problems. The crisis has led to bailouts, austerity
+measures, and significant economic turmoil in the Eurozone.
+
+As a result, real-world Gross Domestic Product (GDP) growth rates are far
+below the pre-crisis levels, hovering around 2.2—2.3 per cent in 2011-2012
+(The World Bank 2013a). In response to the slow economic recovery and
+persistently high unemployment, central banks around the world implement
+unprecedented monetary policy measures, such as quantitative easing (QE)
+and near-zero or negative interest rates. These policies aim to stimulate eco-
+nomic growth, reduce unemployment, and prevent deflation — and it seems that
+they are somewhat effective. However, financial industry, by and large, 1s still
+in bad shape.
+
+Incumbent Financial Industry
+
+Following the 2008 financial crisis, in the 2010s the financial industry faces
+several structural problems that need to be addressed to efficiently function as
+a lending channel for corporations, small and medium enterprises (SMEs), and
+startups. The major problems plaguing the industry are as follows (IMF 2013):
+
+1. Excessive reliance on complex financial instruments and high levels of
+leverage, which make the entire system vulnerable to shocks.
+
+2. Excessive risk-taking due to industry deregulation and complexity of
+supervising diversified institutions that are lacking transparency.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+10 Understanding initial coin offerings
+
+3. ‘Too-big-to-fail’ issue, where large financial institutions have become
+so interconnected and systemically important that their failure would
+pose a threat to the entire financial system. The global financial crisis
+demonstrates that governments are often forced to step in and rescue these
+institutions, which creates moral hazard and distorts market incentives.
+
+4. Stricter capital requirement for banks introduced to avoid their failures
+and prevent bank runs. As a result, many banks and financial institutions
+have engaged in downsizing through asset sales, divesting of non-core
+businesses, and strengthening their balance sheets to meet new capital
+requirements. This process leads to a shift in focus towards more con-
+servative business practices, as banks seek to reduce risk and improve the
+quality of their assets. More conservative business practices have led to
+reduced lending, especially to the higher-risk cohort of borrowers such as
+SMEs and startups.
+
+5. European sovereign debt crisis. European banks have been heavily
+exposed to sovereign debt, particularly from peripheral EU countries. As
+concerns grew over these countries’ ability to repay their debts, banks
+faced significant losses and were forced to deleverage and raise additional
+capital. The crisis also led to a tightening of credit conditions, which
+further constrained economic growth and placed additional pressure on
+the financial industry.
+
+To sum up — as of 2013, the crisis has led to a severe tightening of credit con-
+ditions, as banks became more risk-averse and reluctant to lend to consumers
+and businesses. For example, Ivashina and Scharfstein (2010) documented
+that, already in the fourth quarter of 2008, the US banks cut new loans to large
+borrowers by almost half compared to pre-crisis levels. The credit crunch has
+been even more severe for smaller, high-risk enterprises that often have insuf-
+ficient collateral (Beck et al. 2010).
+
+This credit crunch has further exacerbated the economic downturn, as
+reduced access to credit constrained consumption, investment, and overall
+economic growth. Uncertainty and reduced access to credit during the crisis
+has led banks and other financial institutions to scale down their investment
+activities. Additionally, many banks have faced losses from their exposure to
+toxic assets, which has further limited their ability to invest in new projects or
+businesses. Moreover, they must deal with higher overhead costs and increased
+expenditures on risk management and compliance systems. In response, many
+banks have implemented cost-cutting measures, such as layoffs, branch clo-
+sures, and divestiture of non-core businesses.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 11
+
+The Shifting Regulatory Landscape
+
+The collapse of Lehman Brothers in 2008 served as a stark warning for regu-
+lators about the vulnerabilities in the financial system and the potential conse-
+quences of the failure of a large financial institution. With over $600 billion in
+assets at the time of its collapse, Lehman Brothers was the largest bankruptcy
+filing in US history up to that point, and it led to widespread panic in financial
+markets, a dramatic tightening of credit conditions, and a deepening of the
+global financial crisis (Fernando et al. 2012).
+
+This substantial shock to financial stability has been followed by equally
+spectacular bankruptcies and failures of large financial institutions such as
+Washington Mutual in 2008 ($307 billion in assets), Anglo Irish Bank in 2009
+(€100 billion), Dexia, a Franco-Belgian bank, in 2011 (€516 billion), Bankia,
+a Spanish bank, in 2012 (€300 billion) and many smaller banks.
+
+In response, regulators around the world have introduced new regulations,
+such as the Dodd-Frank Wall Street Reform and Consumer Protection Act in
+the United States, to increase transparency, limit risk-taking, and strengthen
+capital and liquidity requirements for banks. These reforms aim to create
+a more stable and resilient financial system by ensuring that banks are better
+capitalized and able to withstand future crises. At the same time, these regu-
+lations have led to increased red tape and administrative burdens for banks,
+as well as significantly higher compliance costs. While these measures were
+necessary to create more stability in the financial system, they also presented
+challenges for banks as they sought to adapt to the new regulatory environment
+and to restore profitability.
+
+Emergence of Fintech Startups
+
+Fintech startups emerged as a result of several driving forces and have been
+able to compete with traditional banks since the 2010s. One key factor con-
+tributing to their rise was the technological advancements that occurred during
+this time. Innovations in the internet, mobile devices, and cloud computing
+enabled these startups to develop new financial products and services that
+were more accessible and user-friendly. The global financial crisis of 2008
+also played a significant role in the emergence of fintech startups. The crisis
+led to widespread mistrust in traditional banking systems, creating a demand
+for alternative financial solutions. As a result, entrepreneurs and investors saw
+an opportunity to disrupt the financial industry by offering new, innovative
+services that catered to changing customer preferences.
+
+Fintech startups initially focused on specific niches within the financial
+industry, such as payments, lending, and personal finance management. By
+addressing the pain points in these areas, they were able to deliver better
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+12 Understanding initial coin offerings
+
+customer experiences and to gain traction. For example, they made it easier
+for people to transfer money, obtain loans, and manage their finances using
+digital platforms. Another reason fintech startups could compete with tradi-
+tional banks was their agility and ability to innovate rapidly. These companies
+tended to have leaner organizational structures, which allowed them to adapt
+more quickly to market changes and customer needs. Moreover, they were not
+burdened by the legacy systems and regulatory constraints that often hindered
+traditional banks.
+
+Furthermore, fintech startups benefited from the rise of a digitally savvy
+customer base. As more and more people became comfortable with using
+technology for everyday tasks, they were more open to adopting digital finan-
+cial services. Fintech startups catered to this shift in consumer behaviour by
+providing seamless, convenient, and secure services that were often cheaper
+than those offered by traditional banks.
+
+Lastly, regulatory support also played a role in the growth of fintech start-
+ups. Governments around the world recognized the potential of these new
+financial service providers to improve financial inclusion and stimulate eco-
+nomic growth. As a result, many countries introduced regulatory frameworks
+that were supportive of fintech innovation, paving the way for the emergence
+and growth of these startups.
+
+According to Emst and Young (2016) and Haddad and Hornuf (2019),
+fintech startups were active in the following nine sectors of the financial
+industry during the 2010s:
+
+Asset management
+Exchange services
+Financing
+
+Insurance
+
+Loyalty programmes
+Other business
+Payment
+
+Regulatory technology
+Risk management
+
+OS RNNAMP WN
+
+Examples of successful fintech stories include firms such as Betterment
+(betterment.com, USA) and Wealthfront (wealthfront.com, USA) in the asset
+management sector. Established in 2008, both companies have revolutionized
+the industry by providing online investment platforms that offer personalized
+recommendations and automated investment management. In the exchange
+services niche, Coinbase (coinbase.com, USA), founded in 2012, and Kraken
+(kraken.com, USA), established in 2011, have emerged as leading digital cur-
+rency exchange platforms, enabling users to buy, sell, and store cryptocurren-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 13
+
+cies. In the financing domain, startups such as LendingClub (lendingclub.com,
+USA) and OnDeck (ondeck.com, USA), both founded in 2006, have gained
+significant traction by offering innovative lending platforms that connect
+borrowers with investors and provide small businesses with term loans and
+lines of credit.
+
+In the insurance industry, Oscar Health (hioscar.com, USA), founded
+in 2012, and Metromile (metromile.com, USA), established in 2011, have
+emerged as leaders by using technology to simplify health insurance and
+offer pay-per-mile car insurance, respectively. In the loyalty programmes
+space, Belly (bellycard.com, USA), founded in 2011, and Points (points.
+com, Canada), established in 2000, provide businesses with digital customer
+loyalty platforms and customizable rewards programmes. Other successful
+fintech businesses, such as Square (squareup.com, USA), founded in 2009, and
+Xero (xero.com, New Zealand), established in 2006, offer a range of services
+such as payment processing, point-of-sale solutions, payroll services, and
+cloud-based accounting software.
+
+Payment platforms like Stripe (stripe.com, USA), founded in 2010, and
+Adyen (adyen.com, Netherlands), established in 2006, have become integral
+to the fintech landscape by enabling businesses to accept and manage online
+payments in multiple currencies. In the regulatory technology (RegTech)
+niche, companies like Trulioo (trulioo.com, Canada), founded in 2011, and
+Chainalysis (chainalysis.com, USA), established in 2014, provide identity
+verification and blockchain analysis solutions to help businesses prevent
+fraud, meet regulatory compliance, and assist governments in their investi-
+gations. Lastly, in the risk management sector, Credit Karma (creditkarma.
+com, USA), founded in 2007, and Zest AI (zest.ai, USA), established in 2009
+as ZestFinance, empower users with personal finance platforms offering
+free credit scores, reports, and monitoring, as well as providing lenders with
+machine learning software to enable better credit decisions and to reduce
+default risk.
+
+Traditional banks have employed various strategies to compete with fintech
+startups and adapt to the changing financial landscape. One of these strategies
+included embracing digital transformation by investing heavily in digital tech-
+nology to improve their online and mobile banking offerings. Another strategy
+was instead partnering with, or investing in, fintech companies (Hornuf et al.
+2021). By collaborating with these innovative startups, banks could leverage
+their technology and expertise to develop new products and services. This
+approach allowed banks to benefit from the agility and innovation of fintech
+entrants without building everything in-house.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+14 Understanding initial coin offerings
+
+TRADITIONAL FUNDING METHODS FOR STARTUPS
+
+Funding is crucial to startups for several reasons, including fuelling growth,
+attracting top talent, and staying competitive. Startups require capital to grow
+and expand their operations, invest in research and development, and to scale
+their products or services (Stiglitz and Weiss 1981). Obtaining funding allows
+startups to invest in necessary resources and infrastructure that can lead to
+increased market share and profitability, enabling them to attract and retain top
+talent, and proving vital to withstand competitive pressures, invest in market-
+ing efforts, and develop strategic partnerships. Adequate financing can help
+startups navigate challenges such as economic downturns or increased compe-
+tition, by providing a financial cushion that allows them to remain operational
+and provides space for them to continue to innovate (Denis 2004).
+
+While friends, family, and fools (often referred to as the 3/s) can be
+a crucial first source of funding for startups, this approach might not be suffi-
+cient for long-term growth and success. These initial investors often provide
+seed capital, which allows entrepreneurs to develop their ideas and start their
+ventures. However, the amount of funding from this source is usually limited,
+and the expectations of such investors may not always align with the busi-
+ness’s needs.
+
+As startups grow and their financial needs increase, they must explore
+various other channels for funding. Banks can be a primary source of funding
+for certain types of business and some startups may seek loans or lines of credit
+from financial institutions, or even explore alternative financing options such
+as invoice factoring or revenue-based financing. However, startups often face
+challenges in securing bank loans due to their risk profile, lack of collateral,
+and uneven cash flows. As a result, startups usually look everywhere to obtain
+the money needed for developing their business ideas.
+
+These alternative sources include angel investors, who typically invest in
+early-stage startups and provide mentorship and guidance; venture capital
+firms, which invest larger sums of money in exchange for equity in the
+company; and government grants, which can offer non-dilutive funding for
+specific research and development projects or industries. Crowdfunding plat-
+forms, such as Kickstarter or Indiegogo, have also become popular funding
+sources, allowing startups to raise capital directly from their potential custom-
+ers or supporters. Lastly, blockchain financing has emerged as an innovative
+source of funding for startups, providing new opportunities for raising capital
+and supporting business growth.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 15
+
+Bank Loans
+
+In a bank-based financial systems, firms predominantly rely on bank loans
+for their external financing needs rather than capital markets. This is because
+banks play a central role in such systems, acting as intermediaries between
+savers and borrowers. As a result, firms in a bank-based financial system often
+find it more convenient and accessible to obtain financing through bank loans
+rather than through issuing bonds or stocks in capital markets.
+
+The 2008 financial crisis, also known as the global financial crisis, had
+a profound impact on loan issuance worldwide. The crisis, which originated in
+the United States due to the collapse of the subprime mortgage market, quickly
+spread across the global financial system, affecting banks, financial institu-
+tions, and economies around the world. Banks, in an effort to mitigate their risk
+exposure and manage potential losses, have tightened their lending standards,
+making it more difficult for firms to obtain loans. This credit tightening, as
+described by Davis and Stone (2004), had a significant impact on the overall
+economy and businesses seeking financing.
+
+In reality, bank loans may not be the most suitable funding source for
+startups for several reasons. One significant factor is that banks are generally
+risk-averse institutions and prefer to lend to established businesses with
+a proven track record and steady cash flows. Moreover, bank loans typically
+require collateral, which many startups may not possess. Additionally, the
+repayment structure of bank loans can be burdensome for startups. Startups
+may face difficulties in meeting the fixed repayment schedules associated with
+traditional bank loans and they usually need quick access to capital to seize
+opportunities and respond to market demands, whereas securing a bank loan
+may take weeks or even months.
+
+Grants and Other Governmental Support
+
+An alternative to banking resources, the startups may tap into entrepreneurial
+support programmes such as direct grants, or support through hubs or incu-
+bators. Hubs and incubators can be financed by various entities, including
+governments, private organizations, universities, or a combination of all three.
+While some business hubs and incubators receive government funding, others
+are privately funded or sponsored by corporations, foundations, or educational
+institutions.
+
+In Europe, the United States, and the United Kingdom, during the 2010s,
+government grants were playing a more crucial role in supporting early-stage
+startups and innovative projects, especially in sectors such as technology,
+clean energy, and life sciences, following the credit crunch of bank financing.
+For instance, in Europe, the European Commission’s Horizon 2020 pro-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+16 Understanding initial coin offerings
+
+gramme has provided billions of euros in funding for research and mnovation
+initiatives. The European Investment Bank (EIB) also offers various financial
+instruments and support programmes for innovative companies, including
+grants, loans, and guarantees. Similarly, the United States has programmes
+like the Small Business Innovation Research (SBIR) and Small Business
+Technology Transfer (STTR) grants, which provide funding for early-stage
+technology development and commercialization. In the United Kingdom,
+agencies like Innovate UK offer grants and other funding opportunities to
+support innovation across different sectors.
+
+In the United States, the Small Business Administration (SBA) offers
+various grant and loan programmes tailored to startups and small businesses,
+but its primary focus is on providing loans and loan guarantees. In the fiscal
+year 2021, the SBA approved over $36.5 billion of funding (SBA 2022).
+Additionally, state and local government grant programmes contribute to the
+overall funding landscape, but their size and scope can vary widely across
+different regions.
+
+Business Angels and Venture Capital
+
+Equity financing, which can be provided by venture capitalists (VCs) and
+business angels (BAs), has proven to be an effective alternative source of
+funding for innovative startups. Equity financing involves raising capital by
+selling shares or ownership stakes in a company, as opposed to borrowing
+money through loans. VCs and BAs are more willing to invest in early-stage
+companies with high growth potential, despite the inherent risks, in exchange
+for equity in the business (Drover et al. 2017). They often have a higher risk
+tolerance than banks and are more focused on the potential long-term returns
+generated by successful startups (Kaplan and Lerner 2017).
+
+VCs typically invest in startups through venture capital funds, pooling
+resources from various investors and managing the investments on their
+behalf. Not only do they bring financial resources to the table, but also val-
+uable expertise, industry connections, and strategic guidance to help startups
+grow and succeed. VCs often invest in multiple startups, creating a diversified
+portfolio that helps them manage risk, as they anticipate that only a few of
+these companies will yield substantial returns (Cumming 2012).
+
+Corporate Venture Capital (CVC) financing is an investment approach
+where established corporations invest in startups or early-stage companies as
+a means to gain strategic advantages and financial returns. These investments
+are a form of equity financing, with the investing corporation acquiring shares
+or ownership stakes in the target company. CVC differs from traditional
+venture capital in that the investors are established companies rather than
+venture capital firms or individual investors.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 17
+
+When corporations engage in CVC financing, they often focus on startups
+operating within the same industry or in complementary sectors. This strategic
+alignment allows the investing corporation to gain access to innovative tech-
+nologies, products, or services that can potentially enhance their own offerings
+or provide a competitive advantage. For startups, CVC financing can be an
+attractive source of funding, as it may offer more than just capital (Gompers
+and Lerner 2000, 2001). The investing corporation can provide valuable
+resources, such as industry expertise, access to distribution channels, and
+operational support, which can help the startup scale and grow more rapidly.
+In addition, the endorsement of an established corporation can lend credibility
+to the startup, making it easier to attract customers, partners, and additional
+investors (Boreiko 2019).
+
+However, CVC financing also has its potential drawbacks. Startups may
+face the risk of being overly influenced by the investing corporation’s strategic
+objectives, which could potentially limit their flexibility and independence.
+Moreover, some corporations may seek to exert control over the startups they
+invest in, potentially hindering innovation or stifling creativity. For example,
+Kamepalli et al. (2021) argue that the dominance of major technology plat-
+forms, such as Google, Facebook, and Amazon, can create a kill zone that
+stifles innovation and competition. These platforms have the ability to control
+access to their ecosystems and leverage their market power to either acquire
+potential competitors or suppress their growth. As a result, startups and inno-
+vative companies operating in the kill zone may find it challenging to grow and
+scale their businesses, leading to reduced innovation and a less competitive
+market.
+
+BAs, on the other hand, are typically high-net-worth individuals who invest
+their own money in startups. They tend to have significant business experi-
+ence and often serve as mentors to the entrepreneurs they invest in, offering
+guidance and support based on their personal experience and expertise. BAs
+usually invest in smaller amounts than VCs, making them more accessible
+to early-stage startups that may not yet be ready for larger investments from
+venture capital firms. According to Sohl (2015), in 2014 around 73,000 ven-
+tures received over $24 billion in angel investments in the US alone and this
+figure consistently rose to reach $29.1 billion in 2021 (Sohl 2022),
+
+Figure 2.1 illustrates the size of the worldwide VC market by stages. We see
+that the total funding is high but varies considerably across years. We observe
+a peak in 2021, followed by a slow decline in subsequent years. Later Stage
+financing constitutes the largest part, followed by Early Stage funding, with
+the more mature Seed Stage taking up only a small portion of the total funding.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+18 Understanding initial coin offerings
+
+m@ Early Stage Later Stage mSeed Stage
+
+600
+
+500
+
+lull
+
+2017 2018 2019 2020 2021 2022 2023(e
+
+fo)
+
+Oo
+oO
+
+Oo
+c)
+
+Source: Statista.com and author’s calculations. The data for 2023 is an estimation.
+
+Figure 2.1 Venture capital raised worldwide. The figure shows the value
+of venture capital by stages raised in $US billion worldwide
+
+CROWDFUNDING INNOVATION
+
+With the emergence of the internet, geographical boundaries that once limited
+the interaction between financing parties have been eliminated. Many finan-
+cial institutions have established purely online subsidiaries for private and
+corporate customers. A new class of lenders, such as peer-to-peer (P2P) online
+lending platforms have also stepped in, assuming the roles of traditional finan-
+cial institutions by matching assets and liabilities, conducting credit checks,
+and monitoring borrowers.
+
+A more revolutionary development emerged in the form of crowdfunding,
+which typically involves online platforms that enable entrepreneurs and
+companies to raise funds from individual investors by showcasing and pro-
+moting their projects. Initially centred around donation- and reward-based
+crowdfunding, this approach has evolved into an alternative means of securing
+seed capital for entrepreneurs or small firms with limited access to traditional
+financing sources. As a result, online platforms have taken on the role of finan-
+cial intermediaries in the early stages of business development, significantly
+reducing costs and expanding the investor base.
+
+What emerged in the early 2000s as a novel, decentralized way for indi-
+viduals, entrepreneurs, and organizations to raise funds for their projects or
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 19
+
+causes, later gained momentum with the launch of platforms like ArtistShare
+(2003), Kickstarter (2009), and Indiegogo (2008). These platforms made it
+easy for project creators to showcase their ideas and receive financial support
+from a broad audience. In its initial stages, crowdfunding mainly focused on
+donation-based and reward-based models, where contributors donate money
+without expecting anything in return, or expecting to get products or experi-
+ences in exchange for their financial support.
+
+Over time, crowdfunding has evolved and expanded into various forms,
+such as equity, debt, or real estate crowdfunding, and today it has become
+a truly global phenomenon with numerous platforms operating across conti-
+nents, catering to various industries, and supporting diverse funding models.
+While initial forecasts for the worldwide crowdfunding market in the 2020s
+projected a size in the range of hundreds of billions of dollars (The World
+Bank 2013b), more recent estimates paint a different picture. The current data
+indicates that the market was valued at $13.6 billion in 2021, a more modest
+figure than previously anticipated.' However, the market still demonstrates
+a strong compound annual growth rate (CAGR) of 11.2 per cent through 2028,
+reflecting the industry’s resilience and potential for continued expansion.
+
+Emergence and Growth of Crowdfunding Platforms
+
+Quasi-crowdfunding examples from the earlier centuries can be traced back to
+instances where communities or groups pooled resources to support a common
+cause or project. This form of collective financing laid the groundwork for
+modem crowdfunding, even though it lacked the technological infrastructure
+and online platforms that characterize today’s crowdfunding industry.
+
+One notable example of an early crowdfunding campaign is the British rock
+band Marillion’s 1997 US tour. Marillion’s endeavour was exceptional for its
+time, as the band raised $60,000 from fans through the internet to fund their
+tour.” This demonstrated the potential of using the internet to connect creators
+and their supporters directly, paving the way for crowdfunding platforms that
+would later emerge. Inspired by the success of this novel method of financing,
+the online platform ArtistShare (artistshare.com) was launched in 2003 as
+the first dedicated crowdfunding platform. ArtistShare’s initial focus was to
+help musicians fund their projects by connecting them with fans who would
+contribute money in exchange for exclusive content, such as behind-the-scenes
+access, updates, and limited-edition releases.
+
+Five years later, other major crowdfunding platforms started to enter the
+scene, with a broader focus and introducing other forms of crowdfunding.
+In 2008, Indiegogo (indiegogo.com), offered a more general crowdfunding
+platform for various types of creative and entrepreneurial projects. A year
+later, in 2009, Kickstarter (kickstarter.com) launched a platform tailored to
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+20 Understanding initial coin offerings
+
+creative projects in various categories such as art, music, film, and technology.
+These early crowdfunding platforms laid the groundwork for the growth and
+diversification of the industry, enabling creators and entrepreneurs to access
+alternative funding sources for their projects.
+
+In 2006, LendingClub (lendingclub.com) created a P2P lending platform
+that enables individuals and businesses to borrow money directly from inves-
+tors. SeedInvest (seedinvest.com) was the first equity crowdfunding platform
+that connected startups with investors in 2012, allowing individuals to invest
+in early-stage companies in exchange for equity shares.
+
+As of 2022, there are approximately 6.5 million crowdfunding campaigns
+taking place annually worldwide.* A significant number of these campaigns
+can be attributed to the United States, which alone is home to around 1500
+active crowdfunding platforms.’ This demonstrates the growing popularity and
+reach of crowdfunding as a viable alternative for raising funds across various
+industries and project types.
+
+Still, despite the global reach of the internet, crowdfunding has primar-
+ily remained nationally bounded. This limitation is due to factors such as
+regulatory frameworks, cross-border financial transactions, and the need to
+navigate diverse legal, tax, and cultural environments. While some platforms
+have expanded their services to multiple countries, true global crowdfunding
+remains a challenge. However, the continued development of financial tech-
+nologies and efforts to harmonize international regulations could pave the way
+for a more globally integrated crowdfunding industry in the future. Moreover,
+as argued by Rossi and Vismara (2018) in order to survive tough competition,
+the platforms that become de facto financial intermediaries able to offer a wide
+range of pre- and post-issue services, will be the ones to attract more lenders
+and investors.
+
+As an example of such a platform, SeedInvest has emerged as a top choice
+for startups seeking funding to launch their ventures.* With a user base of over
+700 000 investors, this platform has successfully facilitated funding for more
+than 250 startups, raising a total of over $465 million in financial support.
+What sets SeedInvest apart from other crowdfunding platforms 1s its focus on
+equity-based financing (discussed below) and its rigorous vetting process that
+carefully selects high-potential startups, which boosts investor confidence in
+the quality of projects featured on the platform.
+
+In recent years, the subject of crowdfunding and alternative financing (AF)
+has garnered significant research interest, resulting in numerous academic
+papers and even special issues of entrepreneurship journals dedicated to the
+phenomenon of crowd investing. Scholars such as Agrawal et al. (2014, 2015,
+2016) have contributed substantially to the growing body of knowledge on
+this topic. With access to rich datasets containing information about investors,
+fund-seekers, and the platforms themselves, researchers have been able to
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 21
+
+explore various aspects of the investment process and its participants. For
+a comprehensive overview of the latest literature on this subject, one can refer
+to the work of Drover et al. (2017).
+
+Crowdfunding Models
+
+In its initial stages, crowdfunding mainly focused on donation-based and
+reward-based models. In donation-based crowdfunding, contributors donate
+money without expecting anything in return, while reward-based crowdfund-
+ing involves offering incentives, such as products or experiences, to backers
+in exchange for their financial support. While these were the predominant
+methods at the start of the crowdfunding epoch, by 2020 these two models,
+usually grouped together into non-investment crowdfunding, represented
+only half a per cent of overall crowdfunding volume (Cambridge Centre for
+Alternative Finance or CCAF 2020).
+
+Even though the other types were conceptually feasible, there was little to
+no regulation specifically tailored to crowdfunding, as it was a novel concept.
+Crowdfunding campaigns in the early days were required to comply with exist-
+ing laws and regulations that varied by country and jurisdiction. Otherwise,
+they would operate at their own risk and potentially face legal consequences
+(an example will follow in the next subsection).
+
+Over time, crowdfunding has evolved and expanded into two main alterna-
+tives — P2P lending and equity crowdfunding. P2P lending involves individ-
+uals or businesses borrowing money from multiple investors, usually through
+an online platform. In this model, borrowers create loan requests specifying
+the amount, interest rate, and loan term. Investors then lend money to the
+borrowers, either in full or as a part of the total loan amount. The borrowers
+are obligated to repay the loan with interest over a specified period. This
+crowdfunding method first appeared in 2005 in the US but was regarded by
+the regulators at that time as unregistered offerings of securities. By 2020,
+this model accounted for approximately 93 per cent of crowdfunding volume
+(CCAF 2020).°
+
+Equity crowdfunding enables businesses, specifically startups and small
+enterprises, to raise capital by selling shares or stakes in their company to
+a collective of investors via an online platform. In this model, investors furnish
+funds in return for equity in the company. As shareholders, investors may
+potentially reap benefits from the company’s growth and success via capital
+appreciation and, occasionally, dividends. However, equity crowdfunding
+bears risks, as investors may lose their investment if the company flounders or
+underperforms.
+
+Equity crowdfunding models often garner significant attention due to the
+excitement associated with raising funds from the public. However, with $5
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+22 Understanding initial coin offerings
+
+billion raised in 2020 (CCAF 2020), representing only 5.6 per cent of total
+crowdfunding proceeds (1.6 per cent if China is included), equity models
+contribute a relatively small portion to the overall funds raised through
+crowdfunding.
+
+Real estate crowdfunding 1s a specialized form of crowdfunding that focuses
+on raising capital for real estate projects or investments. It can be considered
+a subset of both equity and debt crowdfunding. Investors either lend money
+that is secured by the real estate property and receive interest payments along
+with principal repayment at the end of the loan term, or they invest in exchange
+for ownership shares and may potentially benefit from property value appre-
+ciation, rental income, or profits from the sale of the property, which in turn
+increases the value of their equity stakes.
+
+™ Donation and Reward Equity Debt
+
+45
+40 L =
+35 ; —
+30
+25
+20
+15
+
+10
+
+2017. 2018 ~=39— 2019 = «2020'S 2021':~S 2022 ~=— 2023(e) +2024(e) 2025(e) 2026(e) 2027(e)
+
+Source: Statista and author’s calculations. The data for 2023-2027 is an estimation.
+
+Figure 2.2 Crowdfunding capital raising worldwide. The figure shows
+the value of crowdfunded funds by type of campaigns raised
+in US$ billion worldwide
+
+Figure 2.2 illustrates the trends and relative sizes of the various types of
+crowdfunding campaigns over the past six years, as well as projections for
+the upcoming five years. It 1s evident that debt crowdfunding dominates the
+landscape, accounting for more than 90 per cent of the total. The total market
+is projected to reach $40 billion by 2027, with the majority of this increase
+attributable to debt crowdfunding, and to a lesser extent, equity crowdfunding.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 23
+
+Donation and reward-based crowdfunding campaigns are expected to maintain
+their current levels over the next five years.
+
+Regulatory Developments
+
+Since their inception, P2P lending platforms have acted as financial interme-
+diaries and, as a result, have been subject to existing financial regulations and
+securities laws. Therefore, when Prosper Marketplace (prosper.com, 2005)
+and LendingClub platforms launched their websites that allowed individuals to
+lend money to borrowers directly, bypassing traditional financial institutions,
+they were de facto offering securities (the loan notes) and were supposed
+(from the legal point of view) to register their offerings with the US Securities
+and Exchange Commission (SEC) and to adhere to the regulations governing
+securities. In 2008, the SEC even issued a cease-and-desist order to Prosper,
+stating that its lending activities constituted the sale of unregistered securities.’
+As aresult, Prosper and other P2P lending platforms had to register their loan
+offerings with the SEC and comply with relevant securities laws which greatly
+hindered the development of this crowdfunding model.
+
+Before 2012, equity crowdfunding platforms did not exist in the US because
+the sale of securities to non-accredited investors was prohibited, and equity
+crowdfunding was undeniably viewed as a form of securities offering. The
+first significant regulation in the crowdfunding space emerged in the United
+States with the Jumpstart Our Business Startups (JOBS) Act, signed into law
+by President Barack Obama in April 2012.8 The JOBS Act aimed to facilitate
+access to capital for small businesses and startups, allowing them to raise funds
+more easily from non-accredited investors through crowdfunding platforms.
+It did this by easing various securities regulations, such as lifting the ban on
+general solicitation for certain offerings and raising the limits for how much
+individuals could invest.
+
+The JOBS Act created a more permissive environment for crowdfunding,
+leading to an increase in its popularity and usage. In 2015, the SEC adopted the
+final rules for Title III of the JOBS Act, known as Regulation Crowdfunding
+(Reg CF). This allowed companies to raise up to $1 million (increased to $5
+million in 2021) from non-accredited investors, further opening up the crowd-
+funding market and providing a push for its growth.’
+
+In Europe, the evolution of the regulatory environment for crowdfunding
+was slower. Different countries introduced their own sets of rules, often with
+varying levels of rigidity. For instance, in the nascent stages of crowdfunding
+in the UK, platforms were required to navigate the prevailing regulatory land-
+scape, ensuring compliance with regulations pertaining to securities offerings,
+investor protection, and anti-money laundering, among others. In certain cases,
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+24 Understanding initial coin offerings
+
+platforms needed to secure specific permissions or licences from the Financial
+Conduct Authority (FCA) to operate.
+
+Nevertheless, retail investors were allowed to participate in UK equity
+crowdfunding even before the introduction of specific crowdfunding reg-
+ulations in 2014. Dedicated crowdfunding platforms such as Crowdcube
+(crowdcube.com) and Seedrs (seedrs.com) were subject to existing financial
+and securities regulations and were opened to non-professional investors. The
+FCA only published a consultation paper (CP13/13) in October 2013, which
+outlined their proposed approach to regulating crowdfunding, including both
+loan-based and investment-based platforms.'° The paper sought feedback from
+industry stakeholders and the public.
+
+Surprisingly, it was Italian regulators, and not British ones, that were the
+first in Europe to address the new crowdfunding activity through the Italian
+Securities and Exchange Commission (CONSOB), which established spe-
+cific regulations for equity crowdfunding to support SMEs, and innovative
+startups by its Regulation No. 18592 (July 2013)."! This regulation provided
+a framework for equity crowdfunding, outlining the criteria for the operation
+of crowdfunding platforms, investor protection, disclosure requirements, and
+platform management.
+
+The UK followed suit, with the FCA publishing Policy Statement 14/4
+(PS 14/4) in March 2014, setting out the final rules for regulating crowdfunding
+platforms.'* These rules aimed to balance investor protection and financial
+stability, while also promoting competition in the interest of consumers.
+
+It was only in late 2021 that the EU adopted the European Crowdfunding
+Service Provider (ECSP) Regulation as a legal framework that governs
+crowdfunding service providers across the European Union. Effective from
+10 November 2021, the regulation aims to create a harmonized environment
+for crowdfunding platforms, streamlining operations across EU countries and
+reducing the complexity associated with different national regulations. This
+makes it easier for businesses and individuals to access crowdfunding oppor-
+tunities throughout the EU.
+
+One of the main objectives of the ECSP Regulation is to enhance investor
+protection. This is achieved through measures such as disclosure requirements
+for crowdfunding projects and platforms, as well as rules to prevent conflicts
+of interest. The regulation also facilitates cross-border operations by allowing
+crowdfunding service providers to obtain a ‘European Crowdfunding Service
+Provider’ passport, which permits them to operate across the EU under the
+same set of rules without needing separate authorization from individual
+countries.
+
+As regards the Asian region, regulatory progress varies widely, with some
+countries adopting comprehensive frameworks, while others are still in the
+process of developing their regulations. For example, in China, the govern-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 25
+
+ment has implemented several regulatory measures, primarily focusing on P2P
+lending platforms. The China Banking and Insurance Regulatory Commission
+(CBIRC) has set guidelines to reduce risks, improve transparency, and protect
+investors. Meanwhile, in India, the Securities and Exchange Board of India
+(SEBI) released a consultation paper on crowdfunding regulations in 2014,
+but a comprehensive framework has not yet been implemented. Equity
+crowdfunding operates in a regulatory grey area, while P2P lending platforms
+are regulated by the Reserve Bank of India (RBI) under the Non-Banking
+Financial Company (NBFC) framework.
+
+In contrast, Japan introduced regulations for crowdfunding in 2015, with the
+Financial Services Agency (FSA) establishing rules for both P2P lending and
+equity crowdfunding platforms. These regulations focus on investor protection,
+including disclosure requirements and investment limits for non-accredited
+investors. Singapore’s Monetary Authority of Singapore (MAS) regulates
+crowdfunding in the country, and in 2016, the MAS simplified the regulatory
+framework for securities-based crowdfunding. This reduced compliance costs
+for intermediaries and promoted the growth of crowdfunding platforms.
+P2P lending platforms are also regulated under the Securities and Futures
+Act (SFA) and the Financial Advisers Act (FAA). Lastly, South Korea’s
+Financial Services Commission (FSC) implemented a regulatory framework
+for crowdfunding in 2016, mainly targeting equity crowdfunding platforms.
+The regulations include investor protection measures, disclosure requirements,
+and investment limits based on investor types.
+
+Success Stories and Challenges
+
+The crowdfunding landscape has seen numerous platforms rise to success.
+They have enabled creators to fund their projects and bring innovative prod-
+ucts to life by tapping into a community of eager supporters. However, not
+all platforms have thrived, with, for example, Lending Club shutting its P2P
+business down due to regulatory issues and declining performance in 2020.
+Table 2.1 lists the main crowdfunding platforms and some summary statistics
+of the selected largest players in the market.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+26 Understanding initial coin offerings
+
+Table 2.1 Largest crowdfunding platforms
+Platform Country Year Model Types No. of Largest Funds raised,
+Campaigns Campaign USS billion
+
+Prosper USA 2005 P2P Lending 1.5m+ Limit of $550k Over 23
+
+Lending USA 2006 P2P Lending N/A Limit of $40k Over 15
+
+Club
+
+GoFundMe USA 2010 Donation, 10m+ America’s Over 17
+Fundraising, Food Fund
+Charity — $45m
+
+Kickstarter USA 2009 Reward, Equity, 500,000+ Pebble Time Over 7
+Donation, Lending — $20m
+
+Indiegogo USA 2008 Reward, Equity, 800,000+ MATE X Over 2
+Donation, — $18m
+
+Lending, Charity
+
+Seedrs UK 2012 Equity, Lending 1,700+ Revolut Over 2
+— $3m
+Crowdcube UK 2011 Equity, P2P 1,000+ Monzo Over 1
+Lending —$24m
+
+Source: the data is sourced from platforms’ websites, Wikipedia, and various research reports.
+Note: Year column refers to the year of establishment of each crowdfunding platform.
+
+Several crowdfunding campaigns have garnered significant attention and
+success, such as the Pebble Time smartwatch, which raised over $20 million
+on Kickstarter, and the MATE X, a foldable eBike project, which raised
+over $18 million on Indiegogo. These campaigns showcased the potential of
+crowdfunding to not only fund projects but also create massive traction and
+awareness.
+
+Despite these success stories, there have been instances where famous start-
+ups secured funding but failed to deliver on their promises. Notable examples
+include Zano, a mini-drone project that raised $3.5 million on Kickstarter,”*
+and Skully, an augmented reality motorcycle helmet that raised $2.4 million
+on Indiegogo.'* Both companies faced production and financial challenges,
+ultimately resulting in their inability to deliver the promised products.
+
+Fraud is not a frequent occurrence in crowdfunding, but it does happen.
+Even so the reported figures of 10 per cent of all campaigns that misuse the
+collected funds seem to be an overstatement.’ More reliable data indicates
+that fraudulent activities are not so frequent in crowdfunding. The platforms
+themselves are taking strict measures to ensure the authenticity of campaigns
+and protect backers by implementing verification processes and terms of
+use. For example, Cumming et al. (2023) identify only 193 clear fraud cases
+on Kickstarter which makes up only less than | per cent of all campaigns
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 27
+
+launched on this platform. Nevertheless, it does not mean that backers should
+not conduct their own due diligence and research projects before supporting
+crowdfunding projects.
+
+BITCOIN AND BLOCKCHAIN
+
+As crowdfunding platforms gained traction, the traditional financial system,
+with its intermediaries such as banks, still played a significant role in process-
+ing payments. However, the emergence of Bitcoin and decentralized digital
+currencies marked a paradigm shift, enabling a new way to transact and further
+disrupting the financial landscape. Prior to Bitcoin’s emergence, there were
+several attempts to create decentralized digital currencies. Examples include
+David Chaum’s DigiCash in the 1990s and Nick Szabo’s Bit Gold in the early
+2000s. While these early attempts showed promise, they ultimately failed
+due to factors such as regulatory pressures, lack of widespread adoption, and
+technical limitations.
+
+Bitcoin in a Nutshell
+
+Bitcoin’s introduction in 2008 by the pseudonymous creator Satoshi Nakamoto
+(Nakamoto 2008) marked a breakthrough in the world of digital currencies.
+Built on a decentralized network called the blockchain, Bitcoin solved the
+double-spending problem that plagued previous digital currency attempts.
+Using cryptographic techniques and a consensus mechanism, Bitcoin elim1-
+nated the need for a central authority, fostering trust among participants in the
+network.
+
+Bitcoin is a decentralized digital currency that enables P2P transactions
+without the need for intermediaries like banks or other financial institutions.
+The underlying technology that powers Bitcoin is called blockchain, which
+is essentially a public, distributed ledger that records every transaction made
+within the network. The blockchain ensures transparency, security, and immu-
+tability, as once a transaction is recorded, it cannot be altered or deleted.
+
+The Bitcoin network is maintained by a group of participants called miners,
+who use powerful computers to solve complex mathematical problems.
+These problems are related to validating and adding new transactions to the
+blockchain, a process known as mining. When miners successfully validate
+a new block of transactions, they are rewarded with newly minted bitcoins and
+transaction fees paid by users.
+
+Transactions on the Bitcoin network are secured using cryptography. Each
+participant has a unique pair of public and private keys, which are used to send
+and receive bitcoins. The public key acts as an address to which others can
+send bitcoins, while the private key 1s required to access and spend the bitcoins
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+28 Understanding initial coin offerings
+
+held at that address. It 1s crucial for users to keep their private keys secure, as
+losing access to them would mean losing their bitcoins permanently.
+
+One of the key innovations of Bitcoin is its solution to the double-spending
+problem, which refers to the nsk of a digital currency being spent more
+than once. In traditional financial systems, this issue is resolved by relying
+on central authorities to verify and validate transactions. However, Bitcoin
+tackles this problem by using a consensus mechanism called proof-of-work,
+where miners compete to solve the mathematical problems and validate trans-
+actions. This process ensures that only legitimate transactions are recorded
+on the blockchain, preventing double-spending without the need for a central
+authority.
+
+Even though Bitcoin is a decentralized network without any intermediary
+between the parties willing to use it as a means of payment, it still serves as
+a form of money, built on new innovative principles. As argued by Martin
+(2013), throughout human history, various types of money have represented
+a social contract, implying a collective agreement among numerous parties
+involved, including sovereigns and bankers, who frequently attempted to
+change the terms of the bargain to their advantage. The introduction of Bitcoin
+and other blockchain-based coins or tokens marks one of the first successful
+attempts to ensure that such an agreement is just, fair, and immutable at all
+times and for all negotiating parties.
+
+Bitcoin and Illicit Transactions
+
+The advantages offered by Bitcoin include lower transaction fees, faster
+payment processing, and increased financial privacy. It also provides an alter-
+native for individuals who are disillusioned with central banks and governmen-
+tal control over monetary policy. However, the anonymity and decentralized
+nature of Bitcoin has also attracted criminals and tax evaders, who saw it as
+a means to conduct illicit transactions and evade law enforcement. According
+to Foley et al. (2019), about one-quarter of Bitcoin users are involved in illicit
+transactions, with an estimated $76 billion worth of illegal activities conducted
+through Bitcoin each year. This figure is comparable to the size of the US and
+European illegal drug markets. Foley et al. also suggest that the illegal share
+of Bitcoin activity is likely to decrease as mainstream interest in the digital
+currency grows and more privacy-focused cryptocurrencies emerge.
+
+These findings underscore the double-edged nature of cryptocurrencies.
+While they offer numerous benefits such as lower transaction fees, faster pay-
+ments, and increased financial privacy, their decentralized and pseudonymous
+nature also attracts criminals and those engaged in illegal activities. By ena-
+bling ‘black e-commerce’, cryptocurrencies have the potential to revolutionize
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 29
+
+black markets in the same way they have transformed legitimate financial
+transactions.
+
+In the early days of blockchain technology and cryptocurrencies, around the
+start of the 2010s, the association with black e-commerce and illicit activities
+deterred many investors from entering the space. As a result, blockchain enthu-
+siasts and early adopters faced significant challenges in securing funding for
+their projects. Lacking support from traditional investors, these pioneers often
+had to rely on personal savings, friends, family, and other informal sources of
+funding.
+
+Coloured Coins
+
+Coloured coins emerged as an early attempt to build upon the success of
+Bitcoin and expand the use of blockchain technology beyond just a digital cur-
+rency. The concept of coloured coins involved co/ouring or marking specific
+Bitcoins to represent other assets, such as real estate, stocks, or commodities.
+By doing so, coloured coins aimed to enable the creation and transfer of digital
+tokens that represented these assets on the Bitcoin blockchain, thereby paving
+the way for more versatile use cases.
+
+Prior to the first ICO of the Mastercoin in 2013, several projects and ini-
+tiatives sought to implement coloured coins on the Bitcoin blockchain. One
+of the earliest attempts was the ChromaWallet project, which aimed to create
+a wallet that supported the management and transfer of coloured coins.'°
+Another notable project was the Open Assets Protocol (OAP),'’ which pro-
+posed a standard for encoding the issuance and transfer of coloured coins using
+Bitcoin transactions.
+
+However, these early coloured coin projects faced several challenges,
+including technical limitations, lack of standardization, and limited scalability.
+The complexity of implementing coloured coin solutions on the Bitcoin block-
+chain also made it difficult for developers to create user-friendly applications
+that could drive widespread adoption.
+
+CONCLUSION
+
+Back in the 1990s, during the time of great experimentation and exploration
+of emerging internet network, the challenges faced by early internet startups
+in securing funding from banks were numerous. As the success stories of
+Amazon, eBay, and other internet giants unfolded, the world witnessed as
+these once-unlikely ventures transformed into titans of industry. Their rise
+served as a testament to the importance of embracing innovation and taking
+risks, a lesson that the traditional banks would eventually learn as undeterred
+internet entrepreneurs sought alternative means of funding. They turned to the
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+30 Understanding initial coin offerings
+
+emerging venture capital industry, which was more open to embracing the risk
+and potential rewards of these ground-breaking endeavours. Angel investors,
+too, played a significant role in nurturing these digital seeds, providing not
+only financial support but also mentorship and guidance.
+
+The situation mirrored itself in the 2010s, but this time with startups that
+were developing blockchain-based projects. What was worse, was that VCs
+and BAs took a very cautious stance at this time. It is true that VCs are often
+hesitant to invest in open-source projects due to the unique challenges they
+present compared to traditional, closed-source business models. One of the
+primary concerns for them is usually the monetization aspect of open-source
+projects and their decentralized nature, which often results in greater uncer-
+tainty in terms of governance, decision-making, and overall direction of the
+projects that lack clear business strategies and efficient execution.
+
+At the crossroads of innovation and traditional funding channels, blockchain
+startups of the 2010s found themselves at an impasse. With regulatory frame-
+works and incumbent players struggling to keep pace, entrepreneurs needed
+to find a solution that would both satisfy their financial needs and fuel the
+progress of their cutting-edge projects. As history has shown, when visionaries
+encounter obstacles, they have a knack for forging new paths. The limitations
+posed by conventional funding methods for blockchain startups created
+a strong demand for an AF approach.
+
+While many developers struggled to develop their business ideas, cut off
+from any funding source, it was just a question of time before some visionary
+would offer a long-sought solution. It was 2013 and a developer named J.R.
+Willett was looking for investors to support his Bitcoin 2.0 idea. Little did he
+know, his brainchild would eventually lay the groundwork for the first ICO,
+a ground-breaking mechanism that would forever change the way innovative
+projects, like his own, raised capital in the digital era. So, it is time to have
+a closer look at the ICOs.
+
+NOTES
+
+1 www statista.com/statistics/1078273/global-crowdfunding-market-size.
+
+2 news.bbc.co.uk/2/hi/entertainment/1325340.stm.
+
+3 www statista.com/outlook/dmo/fintech/digital-capital-raising/worldwide.
+
+4 www.zippia.com/advice/crowdfunding-statistics.
+
+5 Acquired by Circle Inc. in 2019 and divested to another startup fundraising
+
+platform, StartEngine, in 2022.
+
+6 Excluding China. If we include China, debt-based crowdfunding makes up 98
+per cent of the total volume.
+
+7 www.sec.gov/litigation/admin/2008/33-8984 pdf.
+
+8 www .govinfo .gov/ content/ pkg/ PLAW -112publ106/ pdf/ PLAW -112publ1106
+pdf.
+
+9 www.ecfr.gov/current/title-17/chapter-II/part-227.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+How it all started 31
+
+10  www.fca.org.uk/publication/consultation/cp13-13.pdf.
+
+11 = www.consob .it/web/consob-and-its-activities/laws-and-regulations/documenti/
+english/laws/reg18592e.htm.
+
+12. www.fca.org.uk/your-fca/documents/policy-statements/ps14-04.
+
+13. www.bbc.com/news/technology-35356147.
+
+14 mashable.com/article/skully-motorcycle-helmet-bankrupt.
+
+15 cmr berkeley .edu/ 2021/ 09/ unveiling -and -brightening -the -dark -side -of
+-crowdfunding.
+
+16 __ bitcointalk.org/index. php?topic=106373.0.
+
+17 _ bitcoinmagazine.com/business/colored-coins-come-life-coinprism -open -assets
+-1400184072.
+
+REFERENCES
+
+Agrawal, A., Catalini, C., and Goldfarb, A. (2014) ‘Some simple economics of crowd-
+funding’, Innovation Policy and the Economy, 14(1), pp. 63-97.
+
+Agrawal, A., Catalini, C., and Goldfarb, A. (2015) ‘Crowdfunding: Geography, social
+networks, and the timing of investment decisions’, Journal of Economics and
+Management Strategy, 24(2), pp. 253-274.
+
+Agrawal, A., Catalini, C., and Goldfarb, A. (2016) ‘Are syndicates the killer app of
+equity crowdfunding?’, California Management Review, 58(2), pp. 111-124.
+
+Beck, T., Demirguc-Kunt, A., and Levine, R. (2010) ‘Financial institutions and markets
+across countries and over time: The updated financial development and structure
+database’, The World Bank Economic Review, 24(1), pp. 148-170.
+
+Boreiko, D. (2019) Blockchain-based Financing with Initial Coin Offerings (ICOs):
+Financial Industry Disruption or Evolution? Mantova: Universitas Studiorum.
+
+Cambridge Centre for Alternative Finance (2020) The 2nd Global Alternative Finance
+Market Benchmarking Report.
+
+Cumming, D. (2012) The Oxford Handbook of Venture Capital. USA: Oxford Uni-
+versity Press.
+
+Cumming, D., Hornuf, L., Karami, M., and Schweizer, D. (2023) ‘Disentangling cro-
+wdfunding from fraudfunding’, Journal of Business Ethics, 182, pp. 1103-1128.
+Davis, E. and Stone, M.R. (2004) ‘Corporate financial structure and financial stability’,
+
+IMF Working paper WP/04/124.
+
+Denis, D.J. (2004) ‘Entrepreneurial finance: An overview of the issues and evidence’,
+Journal of Corporate Finance, 10(2), pp. 301-326.
+
+Drover, W., Busenitz, L., Matusik, S., Townsend, D., Anglin, A., and Dushnitsky,
+G. (2017) ‘A review and road map of entrepreneurial equity financing research:
+Venture capital, corporate venture capital, angel investment, crowdfunding, and
+accelerators’, Journal of Management, 43, pp. 1820-1853.
+
+Ernst & Young (2016) ‘UK FinTech on the cutting edge — An evaluation of the interna-
+tional FinTech sector’. Available at: http://(www.ey.com/Publication/vwLUAssets/
+EY-UK-FinTech-On-the-cutting-edge/“024FILE/EY-UK-FinTech-On-the-cutting
+-edge.pdf (accessed: 1 July 2023).
+
+Fernando, C.S., May, A.D., and Megginson, W.M. (2012) ‘The value of investment
+banking relationships: Evidence from the collapse of Lehman Brothers’, Journal of
+Finance, 67, pp. 235-270.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC
+32 Understanding initial coin offerings
+
+Foley, S., Karlsen, J.R., and Putnins, T.J. (2019) ‘Sex, drugs, and Bitcoin: How much
+illegal activity is financed through cryptocurrencies?’, Zhe Review of Financial
+Studies, 32(5), pp. 1798-1853.
+
+Gompers, P.A. and Lerner, J. (2000) ‘The determinants of corporate venture capital
+success’. In Morck, R. (ed.), Concentrated Corporate Ownership, Chicago: Univ-
+ersity of Chicago Press, pp. 463-498.
+
+Gompers, P.A. and Lerner, J. (2001) ‘The venture capital revolution’, Journal of Ec-
+onomic Perspectives, 15(2), pp. 145-168.
+
+Haddad, C. and Hornuf, L. (2019) ‘The emergence of the global fintech market:
+Economic and technological determinants’, Sma// Business Economics, 53,
+pp. 81-105.
+
+Hornuf, L., Klus, M.F., Lohwasser, T.S., and Schwienbacker, A. (2021) ‘How do banks
+interact with fintech startups?’ Small Business Economics, 57, pp. 1505-1526.
+
+International Monetary Fund (2010) World economic outlook: Rebalancing growth,
+Washington, DC, April.
+
+International Monetary Fund (2012) New setbacks, further policy action needed,
+Washington, DC, July.
+
+International Monetary Fund (2013) Global financial stability report: Old risks, new
+challenges, Washington, DC, April.
+
+Ivashina, V. and Scharfstein, D.S. (2010) “Bank lending during the financial crisis of
+2008’, Journal of Financial Economics, 97, pp. 319-338.
+
+Kamepalli, S.K., Rajan, R.G., and Zingales, L. (2021) ‘Kill zone’, SSRN. Available at:
+https://ssrn.com/abstract=3555915 (accessed: 1 July 2023).
+
+Kaplan, S.N. and Lerner, J. (2017) ‘Venture capital data: Opportunities and chal-
+lenges’. In J. Haltiwanger, E. Hurst, J. Miranda, and A. Schoar (eds.), Measuring
+Entrepreneurial Businesses: Current Knowledge and Challenges. Chicago: Uni-
+versity of Chicago Press, pp. 413-431.
+
+Martin, F. (2013) Money: The Unauthorised Biography. New York: Alfred A. Knopf.
+
+Nakamoto, S. (2008) ‘Bitcoin: A peer-to-peer electronic cash system’, White Paper.
+Available at: https://bitcoin.org/bitcoin.pdf (accessed: 1 July 2023).
+
+Rossi, A. and Vismara, S. (2018) ‘What do crowdfunding platforms do? A comparison
+between investment-based platforms in Europe’, Eurasian Business Review, 8,
+pp. 93-118.
+
+Small Business Administration (2022) Small Business Administration 7(a) Loan Gu-
+aranty Program. Available at: https://sgp.fas.org/crs/misc/R41146.pdf (accessed: 1
+July 2023).
+
+Sohl, J. (2015) ‘The angel investor market in 2014: A market correction in deal size’,
+Centre for Venture Research Report.
+
+Sohl, J. (2022) ‘The angel investor market in 2021: Metrics indicate strong market’,
+Center for Venture Research.
+
+Stiglitz, JE. and Weiss, A. (1981) ‘Credit rationing in markets with imperfect informa-
+tion’, The American Economic Review, 71(3), pp. 393-410.
+
+The World Bank (2013a) Global Economic Prospects, Volume 7, Washington, DC,
+June.
+
+The World Bank (2013b) Crowdfunding’s Potential for the Developing World, Finance
+and Private Sector Development Department. Washington, DC.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:03AM
+via Universiteit Leiden / LUMC

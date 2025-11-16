@@ -1,0 +1,1332 @@
+social . :
+sciences Cogent Social Sciences
+
+oA
+
+a ES ISSN: 2331-1886 (Online) Journal homepage: www.tandfonline.com/journals/oass20
+
+Blockchain arbitration: roadmap to recognition
+and enforcement of arbitral award
+
+Danrivanto Budhijanto, Prita Amalia & Naufal Ahmad Shiddiq
+
+To cite this article: Danrivanto Budhijanto, Prita Amalia & Naufal Ahmad Shiddig (2025)
+Blockchain arbitration: roadmap to recognition and enforcement of arbitral award, Cogent
+Social Sciences, 11:1, 2536726, DOI: 10.1080/23311886.2025.2536726
+
+To link to this article: httos://doi.org/10.1080/23311886.2025.2536726
+
+a © 2025 The Author(s). Published by Informa
+UK Limited, trading as Taylor & Francis
+Group
+
+ieee Published online: 03 Aug 2025.
+
+J
+(g Submit your article to this journal @
+
+all Article views: 1614
+
+N
+Q) View related articles 4
+
+® View Crossmark data
+
+CrossMark
+
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journallnformation?journalCode=oass20
+COGENT SOCIAL SCIENCES
+2025, VOL. 11, NO. 1, 2536726
+https://doi.org/10.1080/23311886.2025.2536726
+
+c#gent
+
+a OPEN ACCESS | ® Gheok for updates
+
+LAW, CRIMINOLOGY & CRIMINAL JUSTICE | RESEARCH ARTICLE
+
+Blockchain arbitration: roadmap to recognition and enforcement of
+arbitral award
+
+Danrivanto Budhijanto? @, Prita Amalia® @ and Naufal Ahmad Shiddiq>? @
+
+*Department of Information Communication Technology and Intellectual Property Law, Faculty of Law, Universitas
+Padjadjaran, Bandung, Indonesia; "Department of Transnational Business Law, Faculty of Law, Universitas Padjadjaran,
+Bandung, Indonesia
+
+ABSTRACT
+
+Can blockchain arbitral awards be enforced under existing legal frameworks?
+Blockchain arbitration offers an efficient and transformative arbitration approach.
+While on-chain awards self-enforce within the blockchain ecosystem, off-chain awards
+concerning external assets require court recognition. Using a normative-doctrinal
+methodology, we analyse the New York Convention, the UNCITRAL Model Law and
+Indonesia's Arbitration Act. We find that blockchain arbitration satisfies core arbitral
+elements: party consent, submission to a neutral decision-maker, binding
+outcomes, and fair procedures. Its awards meet typical criteria: they arise from an
+agreement to arbitrate, are issued by a neutral decision-maker in a quasi-judicial role
+intended to deliver final, binding resolution. Moreover, the awards can fulfil the
+formal requirements under the New York Convention and the Model Law through
+
+ARTICLE HISTORY
+Received 8 March 2025
+Revised 4 July 2025
+Accepted 15 July 2025
+
+KEYWORDS
+
+Arbitral award; blockchain
+technology; enforcement;
+international commercial
+
+arbitration; recognition
+
+SUBJECTS
+Dispute Resolution;
+International Law — Law;
+
+broad interpretations of the in-writing requirement. We demonstrate this interaction
+with a case study from Mexico, where blockchain award was recognised using a
+hybrid mechanism. We then contextualise blockchain awards in Indonesia, where
+enforceability depends on classification: international or domestic. Both are governed
+by the Arbitration Act and further clarified in a Constitutional Court Decision. Under
+these, Indonesia imposes formal hurdles, including jurisdictional and wording criteria,
+however these do not bar enforcement. Blockchain arbitral awards ultimately comply
+with Indonesian law.
+
+Legal Theory; Regulation
+
+1. Introduction
+
+Bitcoin was created in 2009, but it was not until 2017 that it captured the limelight. That year, Bitcoin
+hit its first bubble and reached the value of $20,000 per BTC, marking a significant milestone. All said
+and done, Bitcoin is now a highly traded expensive asset costing as much as $100,000 per BTC (Bentley
+et al., 2024; Cooper et al., 2024). Likewise, in the scholar community, the interest progressively began to
+increase. There were 83 articles on Bitcoin in 2009 which grew to 3580 in 2016.
+
+However, Bitcoin is only one manifestation of a broader innovation: the blockchain, the foundational
+technology behind Bitcoin and other cryptocurrencies. Like Bitcoin, blockchain was swiftly heralded as
+transformative and quickly found application across diverse sectors. In elections, it enhances security and
+transparency; in pharmaceuticals, it ensures drug authenticity and serves as a platform for delivering
+health information; in mining, it enables the traceability of diamonds to verify ethical sourcing. The legal
+field, particularly arbitration, is no exception (Gaynor et al., 2024, pp. 3-5; Onifade et al., 2024, pp. 503-
+505; Taherdoost, 2024, pp. 1-2). In arbitration, the role of blockchain may go beyond that of a supple-
+mentary tool. While other industries use blockchain primarily for verification or recordkeeping, its
+integration into arbitration is far more fundamental. Through mechanisms such as smart contracts,
+decentralised juror selection and embedded enforcement systems like escrow, blockchain embeds itself
+
+CONTACT Danrivanto Budhijanto @Q danrivanto@unpad.ac.id © Department of Information Communication Technology and Intellectual
+Property Law, Faculty of Law, Universitas Padjadjaran, Bandung, Indonesia
+
+© 2025 The Author(s). Published by Informa UK Limited, trading as Taylor & Francis Group
+
+This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/), which
+permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. The terms on which this article has been
+published allow the posting of the Accepted Manuscript in a repository by the author(s) or with their consent.
+2 (eo) D. BUDHUANTO ET AL.
+
+into the very structure of dispute resolution. Some proponents even argue that blockchain could repre-
+sent the future of arbitration itself, offering a novel model that is decentralised, efficient, cost-effective
+and independent of traditional legal infrastructures. This is the essence of blockchain arbitration, a trans-
+formative method that restructures not only how disputes are managed, but also how awards are ren-
+dered and enforced.
+
+This redefined approach to arbitration, where blockchain serves not merely as a tool but as the foun-
+dational framework, is known as blockchain arbitration. Expected to revolutionise dispute resolution, it
+offers several advantages. It provides relatively affordable access to alternative dispute resolution, which
+is often financially out of reach for much of the population. It enables independent and automatic exe-
+cution of arbitral awards through an embedded escrow mechanism. It also promotes greater tribunal
+independence, as jurors (the blockchain equivalent of arbitrators) are drawn from an anonymous pool.
+Simultaneously, it facilitates expert pooling by allowing specialists from diverse fields to participate with-
+out geographical or institutional barriers. Moreover, blockchain arbitration enhances accessibility through
+its decentralised structure, which reduces reliance on traditional legal infrastructures, minimises bureau-
+cratic hurdles and limits delays (Gabuthy, 2023, pp. 4-5; Salger, 2024, p. 6).
+
+As a jurisdiction uniquely suited to this form of arbitration, Indonesia stands to benefit signifi-
+cantly from the advantages offered by blockchain arbitration. As technology continues to evolve, it
+presents new opportunities to enhance accessibility, promote fairness and expand the reach of arbi-
+tration. However, despite its promising potential, blockchain arbitration still faces significant road-
+blocks before it can fully take shape, gain widespread adoption and be enforced to its fullest extent.
+A number of these roadblocks have been researched, ranging from procedural aspects, privacy,
+enforcement and usefulness.
+
+Ortolani has discussed blockchain arbitration extensively in a number of papers, in one paper
+they drew from the successful characteristics of Bitcoin adjudication and applied them to enforce-
+ment issues in ODR (Ortolani, 2016). Building upon this, in another paper, Ortolani took a more
+foundational approach, examining the convergence between blockchain technologies and smart
+contracts and its effects on dispute resolution, namely the development of blockchain-based alter-
+native dispute resolution mechanism. Consequently, they posited the idea of a blockchain arbitral
+model: a decentralised, self-enforcing and self-sufficient arbitral mechanism of private adjudication
+system that operates independently of State court support (Ortolani, 2019). Chevalier shares a sim-
+ilar view regarding the role of blockchain arbitration within the legal order. They present it as a new
+arbitral paradigm, whose strength lies in its decentralised nature and argue that blockchain arbitra-
+tion may not, and need not, conform to conventional arbitral frameworks, in part due to its
+self-enforcing capability (Chevalier, 2021).
+
+On a more practical level, Bergolla extensively discussed the full mechanism behind the block-
+chain arbitration model exemplified by Kleros. The paper addressed, amongst others, key
+platform-specific concepts, inner workings and procedural pathways for participation as both dispu-
+tant and juror (Bergolla et al., 2021). Conversely, Buchwald engaged the topic more broadly by iden-
+tifying a wide range of flaws facing blockchain-based arbitration such as the difficulty of document
+discovery, juror selection bias and the mechanism’s scalability limitations (Buchwald, 2020). Identifying
+a similar issue, Sriram’s paper addresses procedural concerns in juror selection vis-a-vis fairness, spe-
+cifically the predictability of weighted random selection of jurors based on token staking, which
+undermines the intended randomness. They recommend a fair-spread algorithm to improve network
+representation and ensure unpredictability in jury selection (Sriram & Augustine, 2025). Shiddiq and
+Kdoksal in their respective papers addressed the issue of confidentiality in blockchain arbitration,
+highlighting how juror anonymity poses challenges. Shiddiq noted the inability to establish and
+ensure full trust and liability between parties and jurors, especially when handling sensitive dis-
+closed information (Shiddigq et al., 2024). Koksal, on the other hand, focused on the trade-off between
+the anonymity and transparency (K6oksal, 2024).
+
+Jovanovic, meanwhile, approached the topic from a value-based perspective. In comparison to con-
+ventional arbitration, they examined the suitability of blockchain arbitration as the dispute resolution
+method for conflicts arising out of smart contracts. Their research finds that blockchain arbitration cur-
+rently is most suitable for low-value and straightforward disputes (Jovanovic, 2023). Sharing the same
+COGENT SOCIAL SCIENCES @&) 3
+
+concern regarding suitability, Kasatkina compared traditional arbitral institutions and blockchain arbitra-
+tion in handling disputes concerning smart contracts, assessing the benefits and challenges of both
+mechanisms. Unlike Jovanovic, Kasatkina advocated for a hybrid approach that preserves the benefits
+of smart contracts. The hybrid approach uses multi-level arbitration, where disputants first submit their
+dispute to blockchain arbitration. However, they are then permitted to bring the dispute before con-
+ventional arbitration administered by institutions for appeal (Kasatkina, 2022). However, this hybrid
+approach, too, treats blockchain arbitration as a separate legal order and renders the first stage of the
+proceedings somewhat moot, given that finality and binding effect should be inherent to any arbi-
+tral awards.
+
+In relation to blockchain arbitral awards, equally important to assess is the challenge of enforcement
+in blockchain arbitration. Arbitration, after all, is only as effective as its enforceability. Its significance lies
+in the fact that an arbitral award is not merely an alternative to a court judgement but a final, binding
+and enforceable resolution, one that supplants judicial authority in resolving a dispute. Accordingly, for
+blockchain arbitration to serve as a viable alternative to conventional arbitration, its awards must carry
+equivalent enforceability, both in relation to court judgements and traditional arbitral awards. This article
+takes the position that if blockchain arbitration is to reach full parity with conventional arbitration, par-
+ticularly in resolving disputes involving offline assets, then serious consideration of how it might be
+integrated into existing enforcement frameworks is not merely useful but necessary. Without enforceabil-
+ity, blockchain arbitration risks remaining a parallel mechanism of limited scope rather than a transfor-
+mative component of modern arbitration.
+
+Despite this, there remains little discussion, if any, focusing specifically on the enforceability of block-
+chain arbitral awards. As illustrated in the studies previously discussed, the prevailing academic view and
+attitude are to treat blockchain arbitration as a wholly separate legal regime, detached from the conven-
+tional arbitral enforcement mechanism. This framing has contributed to blockchain arbitration’s status as
+a marginal and isolated mechanism, trapped in a self-reinforcing cycle. Because scholars often regard it
+as incompatible with established legal systems, its enforceability is rarely scrutinised in practical terms of
+through established legal frameworks. Without serious doctrinal or jurisprudential engagement, the sys-
+tem will remain underdeveloped, unsuitable for complex, high-stakes disputes and lacking the legitimacy
+to bring such disputes to resolute ends.
+
+We concur with Ortolani and Chevalier that on-chain blockchain arbitral awards, due to their nature,
+are to a degree self-sufficient and may not need interfacing with the conventional arbitral order at large.
+As a result, requiring no State courts involvement in some contexts. However, framing blockchain arbi-
+tration solely in this manner imposes a significant limitation. It restricts enforceability to on-chain dis-
+putes only, where disputed assets exist entirely within blockchain ecosystems. This is insufficient for a
+system that aspires to achieve arbitral parity, especially when commercial disputes often involve off-chain
+assets that require court recognition and enforcement.
+
+Moreover, this scholarly disinterest in integration with the conventional arbitral enforcement system
+only deepens the uncertainty surrounding blockchain arbitral awards. While the mechanism itself may
+warrant further refinement, dismissing its compatibility from the outset denies it the legal evolution that
+traditional arbitration once underwent, an evolution that ultimately led to arbitral awards being final and
+binding.
+
+To that end, this study offers an alternative perspective: it considers blockchain arbitral awards not as
+separate legal instruments, but as digital arbitral awards and assesses their potential for recognition and
+enforcement within existing arbitral frameworks, particularly under the New York Convention, the
+UNCITRAL Model Law and Indonesian arbitration law.
+
+Consequently, to contribute to the broader discourse on integrating blockchain technology into arbi-
+tration and its implications for legal practice and procedure, this paper will address the following key
+questions:
+
++ What distinguishes on-chain and off-chain blockchain arbitral awards, and how do these differences
+affect their enforceability?
+
+* Can blockchain arbitral awards be recognised and enforced under existing international arbitral
+frameworks such as the New York Convention and the UNCITRAL Model Law?
+4 (eo) D. BUDHUANTO ET AL.
+
+- How does Indonesia's recent Constitutional Court Decision No. 100/PUU-XXII/2024 affect the classifi-
+cation and enforcement of blockchain arbitral awards?
+
+* How can blockchain arbitral awards be recognised and enforced under Indonesian arbitration law
+(Law No. 30 Year 1999)?
+
++ What legal and procedural barriers hinder the enforcement of blockchain arbitral awards in Indonesia,
+and how might they be overcome?
+
+2. Methods
+
+This study uses a normative legal approach due to its highly compatible nature with library research, which
+focuses on secondary data to which primary, secondary and tertiary legal materials are constituents. Primary
+legal sources emphasise statutes, laws and applicable regulations. This study first analyses the mechanism
+of blockchain arbitration, its award is then analysed through a doctrinal legal approach, examining relevant
+legal instruments, case law and scholarly writings. Furthermore, this study assesses the recognition and
+enforceability of blockchain arbitral awards within the legal frameworks by analysing regulatory policies
+with a focus on procedural compatibility, recognition mechanisms and potential legal barriers.
+
+In this study, statutes are selected based on their authoritativeness and relevance to enforcement and
+blockchain dispute resolution, therefore we include an examination of international treaties, such as the
+New York Convention, the UNCITRAL Model Law on International Commercial Arbitration and Indonesian
+Arbitration Law, specifically Law No. 30 Year 1999 on Arbitration and Alternative Dispute Resolution (Law
+No. 30 Year 1999).
+
+In addition, the selection of statutory and case law sources was guided by their relevance, authorita-
+tiveness and interpretive weight. Supreme Court Decision No. 904 K/Pdt.Sus/2009 was included due to its
+precedential role in interpreting the international character of an arbitral award. It is the notable case in
+which the Indonesian Supreme Court explicitly moved away from the territoriality principle, holding
+instead that the presence of a foreign element, eg the use of international arbitration rules, may suffice
+to classify an award as international. It became a key reference point for lower courts. Prior to the very
+recent clarification introduced in the Constitutional Court Decision No. 100/PUU-XXII/2024, the case was
+doctrinally significant and central in academic discussions regarding the internationality of arbitral awards
+in Indonesia. Likewise, Constitutional Court Decision No. 100/PUU-XXII/2024 was selected for its recent
+and potentially transformative constitutional interpretation relevant to the issue. Given the previous lack
+of uniform interpretation on this issue, this ruling contributes to a more structured understanding of
+what constitutes an international award under Indonesian law, making it timely and authoritative in
+evaluating blockchain arbitral awards.
+
+Furthermore, this study incorporates a case study from Mexico, a jurisdiction that is State Party to the
+New York Convention whose arbitration framework is based on the UNCITRAL Model Law. This case was
+selected due to the documented judicial enforcement of a hybrid blockchain arbitration mechanism. The
+case is thus included for the same criteria, it is the most relevant, timely, authoritative and demonstrative
+evidence of how blockchain arbitral award working not in isolation but functioning within the New York
+Convention and Model Law framework.
+
+In regards to secondary legal sources which include books, journal articles, conference papers and other
+relevant documents. The secondary sources included in this study were selected based on the depth of their
+discussion, credibility and relevance to the subject matter. Preference was given to peer-reviewed publica-
+tions. A keyword-based search was conducted across database including Scopus, Google Scholar, HeinOnline,
+reputable journal publications and peraturan.go.id using relevant terms. This filter ensures that selected works
+directly supported the legal analysis and allow for reproducibility by future researchers.
+
+3. Results and discussion
+3.1. How blockchain arbitration might transform legal practices globally and in Indonesia
+
+Catapulted by the COVID-19 pandemic, arbitration has taken a step further in embracing digital assis-
+tance. What was once a major hurdle in geographical constraints, has gradually been reduced by the
+COGENT SOCIAL SCIENCES @&) 5
+
+adoption of technology in arbitration. As beneficial as this may be, geography is not the only constraint
+in arbitration. Financial constraints are also significant. Despite being touted as a cost-efficient measure,
+arbitration remains relatively expensive, and its proceeding can take a long time, compounding its cost
+and thus limiting its accessibility for small to medium enterprises (Risvas, 2023, p. 368).
+
+Blockchain arbitration has been designed to minimise these concerns by being more cost-effective,
+efficient and faster, thus making it accessible to business actors from various backgrounds. In terms of
+cost, it is primarily intended to handle a large number of low-value cases (Ortolani, 2023, p. 650).
+Additionally, the purported advantages of blockchain arbitration may suit Indonesia's legal landscape.
+First, many Indonesian workers participate in freelance and gig work, ranging from creative work in the
+media industry to the more formalised platform driver in the transportation gig sector; still legal protec-
+tion remains uncertain across both and many other sectors (Luik & Aritonang, 2022, p. 4). Second, the
+Indonesian court system has a very high workload, with first-level courts handling 123,164 civil cases in
+2023 alone (Chief Justice of the Supreme Court of the Republic of Indonesia, 2023, p. 102). Of these, 88%
+were completed. The number of cases has a clear upward trend because there were 121,435 cases to be
+processed in 2022 and 112,925 cases in 2021 with varying rates of completion (Chief Justice of the
+Supreme Court of the Republic of Indonesia, 2021, p. 102, 2022, p. 110). Third, despite the jurisdiction
+clause, Indonesia has shown a history of nullifying that in preference to the deeply embedded principle
+of actor sequitur forum rei, under which lawsuits are filed in the court of the respondent’s domicile,
+particularly in international litigation (Kusumadara, 2022, pp. 431-435). Taking into account Indonesia's
+geographical diversity and yet-to-be equal development, this requirement can pose challenges for plain-
+tiffs, particularly those in remote areas, as it may lead to increased costs and logical difficulties in pursu-
+ing legal action, even more so if foreign element is involved. Amongst others, these are the reason why
+blockchain arbitration might prove beneficial for not only globally, but particularly the legal landscape
+in Indonesia. It is not cost prohibitive and its digital nature allows for greater accessibility to dispute
+settlement despite geographical constraints.
+
+3.2. What is blockchain arbitration and how it works
+
+Not to be confused with dispute concerning blockchain or cryptocurrency, blockchain arbitration refers
+to an arbitration process that embeds blockchain technology into its dispute-resolution mechanism
+(Chakravarty, 2020, pp. 5-6). As the name suggests, this approach integrates blockchain so that the arbi-
+tral process can enjoy the benefits brought by blockchain such as transparency, security and efficiency.
+In general, it works by having the disputing parties draft a digital contract in which they opt for block-
+chain arbitration in their dispute resolution clause (Bergolla et al., 2021, p. 60).
+
+To paint a clearer picture, we use Kleros as an example of how blockchain arbitration works, as it is
+currently one of the most widely recognised blockchain arbitration services available. Having outlined all
+pertinent details in the digital contract, such as obligations, allotted time and other contractual terms,
+including that blockchain arbitration is the dispute resolution process selected, the contracting parties
+then register their contract or transaction on Kleros’ escrow service. Because the process is entirely on
+blockchain, the parties pay the registration fee in cryptocurrency (Ethereum) and the agreed-upon sum
+is placed in escrow. This marks the beginning of the contractual period, during which the parties fulfil
+their obligations as they would normally. If both parties are satisfied, escrowed funds are released to the
+receiving party. However, if a dispute arises, both parties must pay an arbitration fee, which initiates the
+arbitration process (Bergolla et al., 2021, pp. 63-64).
+
+Once the arbitration process is initiated, a tribunal of jurors, which serves as Kleros’ equivalent to
+arbitrators, is formed from the pool of applicants. Indeed, interested users may apply to become jurors
+by ‘staking, which essentially is a process of bidding or posting bond. Those who posted higher bond
+are more likely to be chosen. The disputing parties then present their case by uploading the evidence
+they deem relevant; however, this marks the extent of the discovery process within the system (Buchwald,
+2020, p. 1388). After reviewing the evidence, each juror casts their vote independently. Depending on
+the terms of the contract, they may vote binarily to reach a conclusion or, alternatively, they may have
+other options for determining the outcome (Zhuk, 2023, pp. 356-357).
+6 (eo) D. BUDHUANTO ET AL.
+
+To maintain the jurors’ propriety and to prevent them from voting arbitrarily, Kleros utilises focal point
+game theory by withholding the aforementioned jurors’ bids. Jurors who vote in the minority forfeit their
+escrowed bids, which are then redistributed in proportion to those who vote in the majority. In contrast,
+jurors who vote in the majority receive their bids back, along with a share of the redistributed bids
+(Metzger, 2019, p. 99).
+
+The blockchain arbitral dispute resolution process concludes with the creation of a blockchain arbitral
+award, which, depending on the contractual terms, its execution and enforcement may proceed smoothly
+or encounter complications, leading us to the next point of discussion.
+
+3.2.1. The two types of blockchain arbitral award enforcement
+
+While the literature to date has focused to one type of blockchain arbitral award, ie on-chain blockchain
+arbitral awards. Building upon this premise, this article proposes a second, underexamined type: off-chain
+blockchain arbitral awards, which raise distinct enforcement challenges within the conventional arbitral
+systems.
+
+Although the terms on-chain and off-chain have yet to receive formal standardisation, they are con-
+sistently used within the blockchain community to distinguish between processes integrated directly into
+the blockchain protocol (on-chain) and those occurring externally to the blockchain (off-chain). For
+example, in the context of blockchain governance, on-chain may refer to the settings of blockchain
+infrastructure, whereas off-chain pertains to the formalisation of communication channels between stake-
+holders (Cappiello, 2021, pp. 26-27; Liu et al., 2022, p. 7). Building upon this understanding, we choose
+to distinguish between on-chain and off-chain blockchain arbitral awards, each reflecting the nature of
+the processes involved. Table 1 provides a summary of the enforcement framework for a blockchain
+arbitral awards under applicable regulations, based on the Mexico case study to be examined in the
+subsequent chapter.
+
+3.2.1.1. On-chain blockchain arbitral award. On-chain refers to a blockchain arbitral award that is fully
+integrated, in its entirety, into the blockchain environment. This award deals exclusively with assets that
+are entirely escrowed on the blockchain, meaning that the award is solely concerned with assets held
+within the system. As a result, on-chain blockchain arbitral awards typically do not face enforcement
+issues. Additionally, since the enforcement process is also on-chain, the award can be executed
+immediately on the blockchain without requiring further enforcement measures often found in regular
+arbitral processes, such as applying for recognition and enforcement in national courts. In short, on-chain
+blockchain arbitral award is self-reinforcing, and disputing parties can largely expect no issues and
+therefore a swift conclusion to their dispute.
+
+3.2.1.2. Off-chain blockchain arbitral award. However, some blockchain arbitral awards may contain
+physical quality to it, either because the award involves elements that are by choice not on the blockchain
+or because the inherent limitations that prevent certain items from being placed on the blockchain. It is
+this counterpart that we call off-chain blockchain arbitral award.
+
+Table 1. Enforcement of blockchain arbitral awards under the NY Convention.
+
+Enforcement under Art. Il and V NY Convention
+
+No. On-chain (self executing) Off-chain (requiring court exequatur)
+
+1 The disputing parties initiate the blockchain arbitration The appointed arbitrator submits the parties’ arguments and
+mechanism and follow its process accordingly. evidence to a designated blockchain arbitration mechanism,
+
+delegating the decision-making process to the system.
+
+2 A blockchain arbitral award is rendered through the A blockchain arbitral award is rendered.
+blockchain system.
+
+3 The award is distributed to the disputing parties via the The arbitrator adopts the decision and integrates it into a
+platform. conventional arbitral award, which is then delivered to the
+
+disputing parties.
+
+4 The award is enforced automatically, without requiring an ‘The prevailing party files an application with the competent
+application for recognition or enforcement by a domestic court seeking recognition and enforcement of the
+domestic court. award.
+
+5 Assets held in escrow on the blockchain are redistributed § The court grants exequatur, thereby recognising the award and
+
+in accordance with the terms of the arbitral award. permitting its enforcement under applicable law.
+
+COGENT SOCIAL SCIENCES @&) 7
+
+An off-chain blockchain arbitral award remains integrated within the blockchain environment; how-
+ever, as previously mentioned, it requires partial external intervention. After all, it is possible, and often
+the case, that the underlying obligation or reciprocal exchange in a digital contract involves real-life
+actions and so is the restitution asked for.
+
+To conclude, on-chain blockchain arbitral award presents minimal challenges, largely because it uti-
+lises on-chain enforcement, as all relevant elements are centralised within a controlled environment,
+enabling prompt self-execution. Even in cases of party unwillingness, enforcement remains less of an
+issue and is thus assured because system's automated nature. However, when a dispute extends beyond
+the blockchain arbitral system — that is, when the dispute and its award prescribe obligations or con-
+cerns matters external to the system - enforcement may become complicated in the absence of party
+compliance. This difficulty arises because there remain legal questions pertaining to the status of block-
+chain arbitral award, which brings us to the next topic.
+
+3.3. The framework for arbitral award and how it relates to blockchain arbitral award
+
+While most existing research treats blockchain arbitration as a self-contained regime, this article will
+attempt to challenge that view by assessing its and its awards compatibility with conventional arbitral
+frameworks. This reframing aims to promote integration and enforceability without requiring an entirely
+new arbitral order.
+
+Typically, a jurisdiction’s international arbitration enforcement regime consists of at least two key reg-
+ulations: the jurisdiction’s arbitration law and the United Nations Convention on the Recognition and
+Enforcement of Foreign Arbitral Awards (‘New York Convention’). The two legal instruments work in con-
+junction to ensure the effective enforcement of arbitral awards across borders, and thus it is biased to
+endorse a pro-enforcement attitude, so long as its jurisdictional requirements are satisfied.
+
+The New York Convention is widely adopted, and the prevailing trend in arbitration law is for jurisdic-
+tions to adopt and incorporate the UNCITRAL Model Law, although there are still jurisdictions that con-
+tinue to draft and implement their own arbitration framework. Regardless, for the majority, the New York
+Convention and UNCITRAL Model Law prescribes the criteria that arbitral awards must meet for them to
+be recognised and enforced (Born, 2021, chap. 22). The New York Convention has achieved this several
+ways. First, it mandates that Party States recognise and enforce international arbitral awards. Article III
+requires the presumptive recognition of awards made in other jurisdictions, that is, international arbitral
+awards, provided that the awards meet procedural requirements that are no more burdensome than
+those applied to domestic awards. Article IV upholds this obligation by setting forth mandatory and
+streamlined requirements to demonstrate the existence of an award in the recognition proceedings.
+Article V establishes clear boundaries by providing a strictly limited and exhaustive set of grounds for
+non-recognition. Its exceptions are exclusive, meaning that an award made under the New York
+Convention can only be denied recognition based on the reason explicitly stated in Article V. These
+pro-enforcement measures are largely mirrored in Articles 35 and 36 of the UNCITRAL Model Law.
+Consequently, an arbitral tribunal has an obligation to satisfy the formal requirements set forth in this
+legal regime (Born, 2021, chap. 22).
+
+After an award is made that fulfils the requirements, the disputing party may seek its recognition and
+enforcement in accordance with the applicable legal framework, in this case, the New York Convention
+and the Model Law. The process typically involves submitting the award to the relevant domestic court,
+which assesses its compliance with the procedural and substantive standards outlined in the governing
+arbitration laws. The output of this process is a court judgement that effectively integrates or reiterates
+the content of the arbitral award. The process of recognising an international arbitral award essentially
+confers upon it the status of a national court judgement in the jurisdiction where it is recognised, which
+reflects how the international arbitration regime leans towards promoting the recognition and enforce-
+ment of arbitral awards. However, this pro-enforcement endorsement applies only to awards subject to
+the New York Convention and arbitration law.
+
+Therefore, for the blockchain arbitral award to take the benefits offered by the New York Convention
+and the Model Law, it must be an arbitral award as understood by the respective regulations.
+8 (eo) D. BUDHUANTO ET AL.
+
+Consequently, we argue that the blockchain arbitration and its award is enforceable as it fulfils the fun-
+damental criteria of arbitration and arbitral award.
+
+3.4. Blockchain arbitral award can be recognised and enforced
+
+Given that much of the scholarship views position blockchain arbitration as a separate legal order with-
+out connection to conventional arbitration at all, if any. There remains a clear gap regarding whether
+blockchain arbitral mechanisms is an arbitration and whether its awards qualify as arbitral awards. This
+section aims to address that question.
+
+3.4.1. Blockchain arbitration is sufficiently arbitration
+
+Even at the most fundamental level, the New York Convention does not provide a definition for arbitra-
+tion. Instead, it focuses on facilitating the recognition and enforcement of arbitral awards among State
+Parties by immediately assuming purview these matters in Article 1. The UNCITRAL Model Law offers
+little to no clarity as well, defining arbitration in a circular manner as ‘any arbitration whether or not
+administered by a permanent arbitral institution’ (Greenberg, 2022, pp. iii-iv).
+
+The New York Convention does not define the constituent elements of arbitration. In this regard, the
+Model Law is more elaborate in Article 1(1); within its scope of application, it explicitly states its appli-
+cability to international commercial arbitration and clarifies the meanings of international and commer-
+cial elements. However, it still does not provide a strict definition of arbitration itself.
+
+Blockchain arbitration meets the constituent elements of Article 1(1). It is primarily conducted to
+resolve disputes of a commercial nature, although, for the time being, they are mostly commercial tech-
+nological disputes (Aouidef et al., 2021, p. 3). It also frequently has an international dimension, whether
+due to the parties’ differing places of business, their agreement, or the cross-border nature of their obli-
+gations, any of which, if fulfilled, qualifies the arbitration as international under Article 1(3) of Model Law.
+
+To further draw from scholarly opinions, noting the lack of agreements over the matter, Fouchard,
+Gaillard and Goldman opined that arbitration should be defined with reference to two key elements,
+which are almost unanimously recognised by both commentators and the courts, namely the arbitrators’
+responsibility to resolve a dispute and that their judicial authority stems from a contract, as their authority
+is willed from the mutual intent of the parties (Fouchard et al., 1999, p. 11). Likewise, Gary Born derived
+from sources concluded that there is a common core definition applicable to international and domestic
+arbitration conventions that follow the standard set by the New York Convention, which is to quote,
+
+arbitration is — and only is — a process by which parties agree to submit a dispute to a non-governmental
+decision-maker, chosen by or for them, to render a binding decision finally resolving that dispute between the
+parties in accordance with adjudicatory procedures affording the parties an opportunity to be heard. (Born,
+2021, chap. 2).
+
+Consequently, there are key elements that must be present to classify a dispute resolution as arbitration; the
+existence of a consensual agreement between the parties (1) to submit their disputes (2) to a non-governmental
+decision maker chosen by or for them (3), which outputs a binding decision that resolves the dispute (4), and
+the procedures involved must ensure both parties are heard (5) (Born, 2021, chap. 2).
+
+Blockchain arbitration meets the criteria established by Fouchard, Gaillard and Goldman. It is designed
+to resolve commercial disputes, requiring both parties to not only consent but also to the prescribed
+procedure, thereby demonstrating full commitment to the blockchain arbitral process. It fulfils the
+elements prescribed by Gary Born as well. Blockchain arbitration is a process based on a consensual
+agreement to resolve a commercial dispute, which involves submission of said dispute to blockchain
+arbitration service, which outputs a binding decision on the parties and uses a procedure that provides
+opportunities for both parties to be heard.
+
+3.4.2. Blockchain arbitral award is arbitral award
+Neither the New York Convention nor the Model Law defines an arbitral award. Article | (2) of the New
+York Convention indicates that an arbitral award is made by arbitrators or arbitral bodies to whom the
+COGENT SOCIAL SCIENCES @&) 9
+
+parties have delegated the dispute resolution, but that is the extent of the article, it does not expressly
+provide definition as to the term arbitral award itself. Likewise, the Model Law and most arbitration laws
+do not provide for the definition of arbitral awards. Unfortunately, this sows confusion as to what an
+arbitral award is, as not all awards that have been administered by a tribunal are recognised as arbitral
+awards by national courts (Ortolani, 2023, p. 658).
+
+It is suggested by Gary Born that international arbitration regime mandates three conditions that
+relate to the concept of arbitral award, they are namely that the award must be the result of an agree-
+ment to arbitrate; the award must fulfil the minimal formal characteristics found in the concept of an
+award; and the award must be a resolution to a substantive issue; as opposed to procedural issue. Upon
+meeting these conditions, an instrument can be considered an arbitral award and thus subject to the
+pro-arbitration regime of the New York Convention and arbitration laws.
+
+The first condition is that the arbitral award must arise from and be the result of an agreement to
+arbitrate, rather than from other dispute resolution methods such as litigation, mediation, or negotiation.
+Second, the decision must be in the form of an ‘award’ as not every decision made by arbitral tribunal
+qualifies as such. As previously discussed, only decisions that meet this criterion fall within the scope of
+the New York Convention and arbitration laws. Therefore, the award should be within the meaning of
+these two laws. Regarding what constitutes minimum formal characteristics, the prevailing view is that
+it must be a written instrument (discussed in the next section). Third, an award must resolve a substan-
+tive issue, meaning that there is a dimension of intent for the award to serve as a final and binding
+decision on the dispute between the parties.
+
+In the context of blockchain arbitral award, we highlight that it meets the three basic criteria sug-
+gested before. A blockchain arbitral award is the eventual output of disputing parties’ agreement to
+arbitrate; it is borne out of the parties’ desire to arbitrate as opposed to other dispute resolution meth-
+ods. It is written, albeit electronically, by the neutral decision maker to whom the disputing parties have
+agreed to grant the authority to settle the dispute. Thus, it satisfies the implicit requirement set in the
+New York Convention and expresses the requirements in jurisdictions that adopt the Model Law. Third,
+the blockchain arbitral award resolves a substantive issue, carrying the intent to serve as a final and
+binding decision on the dispute. As such, it aligns with the prevailing view that an arbitral award must
+conclusively determine the rights and obligations of the parties, reinforcing its validity under both the
+New York Convention and arbitration laws adopting the Model Law.
+
+3.4.3. Blockchain arbitral award fulfils the form requirements prescribed by the NY Convention and
+Model Law
+
+Fulfilment of formal requirements in arbitral awards is crucial in ensuring that, when necessary, an award
+can be recognised and enforced; otherwise, it would have limited value to the parties. Across regulations,
+these requirements vary but they generally must be in writing (1), signed by the tribunal (2), delivered
+to the parties (3) and the original or its authorised copy must be delivered to the court that would
+recognise and enforce it if needed. Failure of this may result in non-recognition, making the award unen-
+forceable. This requirement to a degree is echoed in both the NY Convention and the Model Law.
+
+As far as formal requirements are concerned, the NY Convention only asks State Parties to recognise
+arbitration agreement that is in writing (United Nations, 1959, art. Il, 1). It does not prescribe further
+requirements. Meanwhile, the Model Law mandates that the award be made in writing and be signed.
+The award must elaborate its reasonings as to how it is achieved, unless the parties ask otherwise, and
+the award must state its date and place of arbitration (United Nations Commission on International Trade
+Law, 2006, art. 31). We can see that the two regulations prescribing requirements that are uncontroversial
+and relatively lax in nature.
+
+There has been discussion as to the meaning of in writing, how is the phrase ‘in writing’ going to be
+interpreted. When the New York Convention was written, it was against the world in which most docu-
+ments were still in the form of paper; although already available, it was yet to be a common approach
+to handle documents electronically. At present, arbitration has taken the benefit offered by technological
+devices by rendering an award digitally. A recent survey showed that 60% of respondents stated that
+their institutions render arbitral awards both digitally and on paper, showing that, in general, the arbi-
+tration community is receptive to digital awards (Ongenae, 2023, para. 35).
+10 & D. BUDHUANTO ET AL.
+
+The New York Convention does not offer an explanation as to the phrase, but the more recent legal
+instruments elucidated more on the matter. The UNCITRAL Model Law on Electronic Commerce 1996, on
+the verge of widespread technological adoption, expressly spells out the functional-equivalent approach,
+which states that the legal requirement prescribing the use of traditional paper-based documents often
+hinders the development of modern communication methods (Commission On International Trade Law,
+1999). In response, the Model Law on Electronic Commerce extends the concepts of writing, signature
+and original copy to include digital formats, ensuring that digital documentation has the same legal
+validity as its paper counterpart. More importantly, this approach is also used on the Model Law on
+International Commercial Arbitration.
+
+Although they are primarily codes, a digital contract from which blockchain arbitral proceedings
+begin, supports the inclusion of regular writings. In this matter, they are not different from conventional
+digital documents, only that they are embedded within the electronic contract. Therefore, blockchain
+arbitration is sufficiently in writing. Likewise, other form requirements, such as signatory requirement
+could be fulfilled in this way.
+
+3.4.4. Conclusion: blockchain arbitral award is enforceable under the New York Convention and the
+Model Law
+
+To conclude, mere agreement between parties is insufficient; an arbitral award from an identifiable pro-
+cess of arbitration must comply with the legal framework requirements so that it may gain recognition
+and enforcement. The blockchain arbitral award fulfils these requirements to a degree. In regard to its
+arbitration-ness, blockchain arbitration meets all the elements found in arbitration. Second, its blockchain
+arbitral award contain all the elements found in arbitral award. Third, although embedded within an
+electronic contract, the blockchain arbitral award is still in writing and may if needed, include the other
+pertinent details required by a jurisdiction.
+
+3.5. Recognition and enforcement of blockchain arbitral award in the New York Convention and
+the Model Law jurisdiction
+
+There has been a case in which blockchain arbitration is recognised and enforced by a jurisdiction of the
+New York Convention and the Model Law. Mexico is a State Party to the New York Convention and its
+Commercial Code, which governs arbitration, is an adoption of the 1958 version of the Model Law. It
+later reformed the Commercial Code to adopt the 2006 amendment to the Model Law (Garcia-Bolivar &
+Otero, 2015, pp. 173, 175). Furthermore, Mexico makes no distinction as to the regime governing domes-
+tic and international arbitration, as they are both governed by the Commercial Code, meaning that he
+Model Law is applicable to both domestic and international arbitration in Mexico (Garcia-Bolivar & Otero,
+2015, p. 179).
+
+Under this framework, there has been a documented instance in which blockchain arbitration inter-
+acted with the New York Convention and the Model Law in Mexico, highlighting the real-world applica-
+tion of blockchain-based dispute resolution within a recognised legal system. This particular dispute
+arose from a real estate leasing agreement. The two parties agreed to include an arbitration clause sub-
+ject to Mexican Law. Once a dispute arose and arbitration was initiated, they instructed their arbitrator
+to defer the dispute to Kleros blockchain arbitration. The arbitrator submitted the dispute to Kleros along
+with pertinent evidence. On Kleros, three jurors were chosen and they rendered the award accordingly.
+The arbitrator then passed the blockchain arbitral award. The winning party eventually filed before the
+Mexican court to pursue for recognition and enforcement of the award, which the court later approved
+(Carrera, 2023, chap. 4; Dincer, 2023, p. 107; Samal, 2024, p. 29).
+
+However, while the hybrid method proved to be adequate for resolving and enforcing the specific
+dispute in the Mexico case, particularly given its relatively straightforward nature involving a payment
+issue under a leasing agreement, its adaptability to more complex scenarios remain uncertain. Several
+notable limitations may hinder its broader applicability.
+
+For instance, is the constraint in the inability of blockchain jurors to compel discovery. The evidentiary
+scope is limited to what the disputing parties voluntarily submit through their appointed arbitrator.
+COGENT SOCIAL SCIENCES @) 11
+
+Consequently, jurors are confined to evaluating only the documents and materials initially provided, with
+no procedural mechanism to request or compel additional evidence during the decision-making process
+(Buchwald, 2020, pp. 1394-1395). This stands in contrast to traditional arbitration, which typically relies
+on a constant back and forth between the disputing parties as guided by their arbitral tribunal (Baron,
+2011, pp. 17-23). Moreover, Kleros and other blockchain arbitration services offer almost no guidance as
+to what the disputing parties should produce to the jurors in an attempt to create a comprehensive
+resolution of the dispute. The services do urge users to provide additional and optional statement in
+which they argue for their position. However, this is the maximum extent concerning discovery. Given
+this restrictive input of evidentiary documents, jurors are limited to the documents they have in deter-
+mining the case. The hybrid model adopted in the Mexico case remains susceptible to this limitation.
+Although the involvement of a traditional arbitrator could, in theory, introduce conventional safeguards,
+such as the ability to compel discovery or exercise professional judgement in assessing the merits of the
+case, those benefits were effectively neutralised in this instance. This is because the parties instructed
+their arbitrator to defer entirely to the Kleros platform in determining the dispute. As a result, the arbi-
+trator did not exercise independent evaluative authority or procedural discretion, which would otherwise
+allow for consideration of additional circumstances or evidence arising later in the process.
+
+Another significant concern is the potential for bias. In conventional arbitration or litigation, arbitra-
+tors and judges are compensated through transparent, fixed arrangements. By contrast, blockchain arbi-
+tration relies on an incentive-based voting system (Buchwald, 2020, pp. 1403-1308). A subset of users
+who have ‘staked’ tokens (ie posted a bond) are selected as jurors. Those whose vote align with the
+majority are rewarded with cryptocurrency, while those who dissent forfeit their stake (Bergolla et al.,
+2021, pp. 60-66, 78-82). This structure might encourage jurors to anticipate the majority opinion rather
+than independently assess the merits of the case based on the presented evidence. What is unique to
+the Mexico case is that in this regard, is that this issue was compounded by added cost. Despite engag-
+ing a conventional arbitrator, who would typically offer impartial and professional judgement, the parties
+instructed the arbitrator to fully defer to the blockchain mechanism. As a result, they incurred additional
+expenses, including both the arbitrator’s fee and blockchain-related fees such as processing (gas) and
+juror payments (denominated in PNK tokens), without the benefit of traditional procedural safeguards.
+
+Lasty, scalability poses a significant challenge. In blockchain systems, the cost of validating new trans-
+actions increases as the chain grows. Kleros, for example, operates on the public Ethereum blockchain,
+which is used for a wide range of unrelated applications (Oliva et al., 2020, pp. 2-5). Because the block-
+chain verifies all transactions indiscriminately, each arbitration submission and award must undergo the
+same resource-intensive validation process. This leads to higher computing demands and, consequently,
+rising processing fees. Over time, as more data accumulates on the blockchain, from all applications,
+related or otherwise, the efficiency and cost-effectiveness that once distinguished blockchain arbitration
+are gradually eroded (Bodkhe et al., 2020, p. 79788; Hafid et al., 2020, p. 6; Wang et al., 2019, pp. 9-10).
+
+However, despite these challenges, in the Mexico study case instance, although blockchain arbitration
+is not utilised solely, this case demonstrates the incorporation of blockchain arbitration and its block-
+chain arbitral award into arbitration, resulting in a hybrid arbitration mechanism. The court did not dis-
+pute the process; specifically, the parties directed the arbitrator to defer to the jurors in determining the
+award. However, without actual jurisprudence, it remains unclear how other jurisdictions will view block-
+chain arbitration and whether they will take the same attitude towards this approach. For the time
+being, it seems that should disputing parties prefer to use blockchain arbitration, this hybrid approach
+is the surest yet to gain recognition and enforcement.
+
+3.6. Recognition and enforcement of blockchain arbitral award in Indonesia - development
+following Constitutional Court decision No. 100/PUU-XXII/2024
+
+On a more specific level in Indonesia, there has been no scholarly studies as to blockchain arbitration at
+all, much less how it might interact with the arbitral framework in the country. Having established that
+blockchain arbitration and its awards may be enforceable under international arbitral regime, we exam-
+ine how would blockchain arbitration be interpreted in Indonesia and assess whether it would be clas-
+sified as domestic or international arbitral award.
+12 & D. BUDHUANTO ET AL.
+
+A recent ruling by the Indonesian Constitutional Court introduced a development that impacts the
+interpretation of territoriality in international arbitration within Indonesia, potentially influencing block-
+chain arbitration.
+
+This development arose from Constitutional Court Decision No. 100/PUU-XXII/2024. The decision made
+a ruling on a contention regarding the word ‘deemed’ in Article 1(9) of the Arbitration Act 1999 in rela-
+tion to Articles 66 and 67 of the same Act (Undang-Undang Republik Indonesia Nomor 30 Tahun 1999,
+art. 66-67). In accordance with the articles, there are two possible interpretations of an international
+arbitral award. First, an arbitral award is international if it is made outside Indonesia. Second, an arbitral
+award is international as well if it is considered so by the applicable regulations in Indonesia.
+
+The first interpretation pertains to awards made abroad. The second interpretation refers to interna-
+tional award that is not considered domestic award. Which means that for the time being, there could
+be an arbitral award made in Indonesia, but it is classified as an international arbitral award. This is
+worsened due to the fact that the applicable regulations as referenced by the phrase ‘considered so by
+the applicable regulations in Indonesia is yet to exist! For better or worse, judges may freely draw with-
+out constraint, thus creating legal uncertainty (The Office of the Constitutional Court of the Republic of
+Indonesia, 2024, p. 127). Constitutional Court Decisions saw it that the first interpretation is attributed to
+the narrow territoriality principle, whereas the second interpretation is related to the wide territoriality
+principle (The Office of the Constitutional Court of the Republic of Indonesia, 2024, pp. 136-137).
+
+This lack of clarity was evidenced in a number of litigations, notably in Pertamina EP v. Lirik Petroleum
+as decided in Supreme Court Decision No. 904K/Pdt.Sus/2009, in which the court deviated by ruling that
+territoriality is not a qualifying factor in determining whether an arbitral award is domestic (The Supreme
+Court of the Republic of Indonesia, 2009, p. 91). The removal of the word ‘deemed’ removes the ambi-
+guity concerning non-domestic international arbitral award, which now has to be interpreted by regula-
+tions, which in itself is yet to exist (The Office of the Constitutional Court of the Republic of Indonesia,
+2024, p. 140).
+
+For blockchain arbitration, it means that its classification is more certain. Previously, the word deemed
+allowed for flexibility. With the removal of this term, international status is now strictly tied to territori-
+ality. Since blockchain arbitration does not by default offers explicit jurisdiction due to its decentralised
+nature, it becomes even more important for the parties to assign territoriality to their arbitration clause
+and makes sure the blockchain arbitral award is not nation-less, so that it may be enforced in Indonesia.
+Building on this, we will now turn to the next issue.
+
+3.6.1. Recognition and enforcement of blockchain arbitral award in Indonesia
+
+Indonesia is not an adopter of the Model Law and prescribes its own set of arbitration laws in the Law
+No. 30 Year 1999 on Arbitration and Alternative Dispute Resolution. However, Indonesia is a State Party
+to the New York Convention, which means that while it does not follow the Model Law framework,
+Indonesia is still obligated to recognise and enforce foreign arbitral awards in accordance with the pro-
+visions of the New York Convention. For example, this entails a presumptive recognition of international
+arbitral awards subject to the limited and exhaustive grounds for non-enforcement set forth in Article V
+of the New York Convention (United Nations, 1958, art. V).
+
+Historically, Indonesia ratified the New York Convention 1958 through Presidential Decree No. 34 of
+1981. This was later reinforced by Supreme Court Regulation No. 1 of 1990, which established the pro-
+cedures for implementing arbitration awards. Subsequently, in 1999, the government enacted the
+Arbitration Act 1999, incorporating provisions on the enforcement of foreign arbitral awards.
+
+Consequently, the enforcement of arbitral awards in Indonesia is governed by the Arbitration Act of
+1999, which establishes distinct regimes for domestic and international awards. Both fall under Chapter
+6 of the Law, which addresses enforcement procedures. The first section, covering domestic awards, is
+outlined in Articles 59 to 64, while the second section, concerning international awards, spans Articles
+65 to 69.
+
+Figures 1 and 2 each present a flowchart outlining the enforcement process for a theoretical block-
+chain arbitral award in Indonesia. Figure 1 covers domestic enforcement under Articles 59-64, while
+Figure 2 illustrates international enforcement under Articles 65-69 of Law No. 30 Year 1999.
+In accordance to
+Article 59-64 (If
+blockchain arbitral
+award is designated as
+domestic award)
+
+An authenticated copy
+of the blockchain
+arbitral award must be
+submitted to the clerk
+of the district court
+where the respondent
+is domiciled (Art.
+59).
+
+COGENT SOCIAL SCIENCES @) 13
+
+The court exequatur is
+issued within thirty
+days from the date the
+
+execution request is
+filed (Art. 62).
+
+Figure 1. Enforcement steps in Indonesia
+blockchain arbitral award is designated as a domestic award).
+
+The applicant must
+submit authenticated
+copies of the
+blockchain arbitral
+award and arbitration
+agreement, each
+accompanied by
+official Indonesian
+translations, along
+with a diplomatic
+statement confirming
+that the issuing
+country has a treaty
+with Indonesia on the
+recognition and
+
+pursuant to Articles 59-64 of Law No.
+
+The documents may
+only be submitted
+to the Clerk of
+the Central
+Jakarta District
+Court (Art. 65,
+66, and 67).
+
+30 Year 1999 (applicable where the
+
+Once the Chief of
+the Central
+Jakarta District
+Court issues the
+execution order,
+further
+enforcement is
+
+delegated to the
+Chief of the
+District Court
+with relative
+
+jurisdiction over
+
+enforcement of
+arbitral awards. (Art.
+wa)
+
+the matter (Art.
+69).
+
+Figure 2. Enforcement steps in Indonesia pursuant to Articles 65-69 of Law No. 30 Year 1999 (applicable where the
+blockchain arbitral award is designated as an international award).
+
+3.6.1.1. If blockchain arbitration award were to be positioned as international arbitral award. We first
+discuss if a blockchain arbitral award were to be classified as an international arbitral award. Naturally,
+in Indonesia, it means the blockchain arbitral award - as far as recognition and enforcement is concerned
+— is subject to Indonesia's application of the New York Convention and the second section of Chapter 6
+of the Arbitration Act 1999.
+
+Insofar as these regulations are concerned, the Arbitration Act 1999, like other arbitration laws, leans
+towards a pro-enforcement bias. It does not impose overly restrictive requirements on the applicants,
+although certain procedural quirks remain. Most notably, the recognition and enforcement of foreign
+arbitral awards in Indonesia are handled exclusively by the Central Jakarta District Court. However, this
+does not significantly impact recognition and enforcement. Beyond this, the requirements are conven-
+tional. Article 66 specifies that an international arbitral award may be recognised and enforced in
+Indonesia only if it meets certain conditions: (1) it must be issued by an arbitrator or tribunal in a coun-
+try that has a bilateral or multilateral treaty with Indonesia on recognition and enforcement; (2) the
+award must fall within the scope of commercial law under Indonesian regulations and not contravene
+public order; and (3) enforcement requires an exequatur from the Chief Judge of the Central Jakarta
+District Court, except when the Republic of Indonesia is a party, in which case approval must first be
+obtained from the Supreme Court before delegation to the Central Jakarta District Court (House of
+Representatives of the Republic of Indonesia, 1999, art. 66).
+
+Still reflecting a pro-enforcement bias, Articles 68(1) and (2) stipulate that no appeal can be lodged
+against a judgement of the Chief Judge of the Central Jakarta District, which recognises and enforces an
+international arbitral award. In contrast, a judgement denying recognition and enforcement is permissive
+to appeal. The remainder of the second section primarily addresses procedural and administrative mat-
+ters and does not prescribe further fundamental requirements regarding recognition and enforcement.
+Consequently, the Arbitration Act 1999 does not impose undue burdens on applicants seeking recogni-
+tion and enforcement of international arbitral awards in Indonesia (House of Representatives of the
+Republic of Indonesia, 1999, art. 68(1), 68(2)).
+
+To receive recognition in Indonesia, the blockchain arbitral award has to meet the criteria stipulated
+in Article 66. Blockchain arbitration does not inherently satisfy the first criterion. To address this, parties
+must explicitly designate a jurisdiction subject to a bilateral or multilateral treaty with Indonesia in their
+arbitration clause, thereby ensuring that the issuing country is classified accordingly. This is particularly
+crucial because by default, blockchain arbitration does not explicitly assign territoriality.
+14 & D. BUDHUANTO ET AL.
+
+The second criterion is met with relative ease, as blockchain arbitration is predominantly utilised for
+commercial disputes. The third criterion is contingent upon the fulfilment of the first two; however, if a
+blockchain arbitral award meets the first two requirements for recognition, the exequatur should logically
+be granted by the court for enforcement.
+
+In conclusion, there is no substantial barrier to the recognition and enforcement of blockchain arbitral
+awards in Indonesia, provided that the necessary jurisdictional requirements may be met, even if not by
+default, then by modifications by the parties in accordance with their party autonomy.
+
+3.6.1.2. If blockchain arbitration award were to be positioned as domestic arbitral award. However, if
+a blockchain arbitral award were to be classified as a domestic arbitral award, the applicable requirements
+would change, as the Arbitration Act 1999 imposes additional conditions that are more detailed for the
+recognition and enforcement of domestic arbitral awards.
+
+Indonesia has specific requirements unique to domestic arbitration. Notably, domestic arbitral awards
+made in Indonesia must adhere to the formal requirements stipulated in Article 54 of the Arbitration Act
+1999. Notably and very unique to Indonesia is the mandatory heading of ‘Demi Keadilan Berdasarkan
+Ketuhanan Yang Maha Esa’ (‘For the Sake of Justice Based on the Almighty God’) (House of Representatives
+of the Republic of Indonesia, 1999, art. 54). Other formal requirements include; the full names and
+addresses of the parties and arbitrators, a brief description of the dispute, the positions of the parties,
+the tribunal’s considerations and conclusions, any dissenting opinions if applicable, the final ruling, the
+place and date of issuance and the signatures of the arbitrator(s) or arbitral tribunal, some of which are
+shared by the Model Law, such as the tribunal’s consideration and the place and date of issuance.
+
+Furthermore, there is an additional mandate that the original copy or an authentic duplicate must of
+the arbitral award must be submitted and registered by the arbitrator or their representative with the
+Registrar of a District Court within 30days from the date the award is rendered to be examined and
+given its writ of execution by the Chief Judge of the District Court. This requirement is not present for
+international arbitral awards.
+
+This is as major as the difference goes between recognition and enforcement of international arbitral
+award and domestic arbitral award. Consequently, although it is an additional hurdle, all of these require-
+ments can still be overcome by the blockchain arbitral award. For instance, blockchain arbitral award
+could be made to include the formal requirements set in Article 54. Additionally, an authorised copy of
+the blockchain arbitral award must be made so that it may be submitted to the registrar of a district
+court to take effect. In conclusion, although there are differences, they can still be overcome by adapting
+the blockchain arbitral award.
+
+3.6.1.3. Additional practical barriers in Indonesia. Although Indonesia has taken steps to accommodate
+online proceeding, of which a blockchain arbitration is one, through Supreme Court Regulations No. 1
+of 2019 and Supreme Court Decree No. 129 of 2019, practical barriers remain. For example, Law No. 30
+Year 1999 requires witness testimony to comply with civil procedural rules under the Herziene Indonesisch
+Reglement (HIR) and the Rechtsreglement Buitengewesten (RBg) (Undang-Undang Republik Indonesia
+Nomor 30 Tahun, 1999, art. 37(3)). As previously discussed, blockchain arbitration operates on a fixed
+evidentiary submission model, where all materials, including witness testimony, must be submitted at the
+outset. This diverges from traditional procedures that allow testimony to be introduced and examined
+dynamically during the proceedings.
+
+Second, as reflected in Law No. 30 Year 1999, Indonesian courts have traditionally favoured hard-copy
+documents as evidence. Although recent amendments to Law No. 11 Year 2008 (the Electronic Transaction
+Law) recognise electronic evidence and the adoption of electronic court systems has marked some prog-
+ress, electronic documents have not yet achieved the same level of practical acceptance as physical
+documents across all areas of legal practice (Budhijanto, 2024, pp. 67-84; Mubdi & Trikusrahayu, 2024,
+pp. 57-59; Sudiarawan et al., 2024, pp. 229-230, 233-234). This is particularly relevant given that a block-
+chain arbitral award is entirely digital in nature, its fundamental form being a code, into which additional
+information may be embedded to satisfy any applicable formal requirements (Wang et al., 2019, pp. 2-6).
+
+Third, there is the issue of procedural ambiguity (Nikam & Nongthombam, 2022, pp. 48-49). Some
+jurisdictions explicitly guarantee the right to a physical hearing. Law No. 30 Year 1999 does not mention
+COGENT SOCIAL SCIENCES @) 15
+
+this expressly, its explanatory notes also offer no guidance on what constitutes an ‘appearance’ at an
+arbitral hearing (Undang-Undang Republik Indonesia Nomor 30 Tahun, 1999 , art. 40(2)). As a result, it
+remains unclear whether Article 40(2) implies a right to a physical hearing. If a simple exchange of writ-
+ten arguments and evidence suffices as an appearance, then the current Kleros model of blockchain
+arbitration mechanism, which is based on document submissions and written statements only, would be
+adequate. However, if the law is later interpreted or amended to require, at minimum, a synchronous
+online meeting where all parties are visibly present, Kleros’ existing mechanism would fall short and
+would need to incorporate real-time interaction. Should anonymity remain a priority for the Kleros model,
+the mechanism could be modified into a text-based, interactive forum between the parties and jurors to
+simulate a hearing. Yet if legal clarity ultimately mandates the visible presence of all participants (an
+online face-to-face meeting so to speak), the Kleros model would be forced to abandon its core principle
+of juror anonymity if it wishes to conform to arbitration regime.
+
+3.7. Findings in context: analytical contribution and practical implications
+
+This study seeks to answer whether blockchain arbitral awards, particularly off-chain, can be recognised
+and enforced under existing international and Indonesian arbitral frameworks. While the growing litera-
+ture on blockchain arbitration acknowledges its potential, most works assume a fundamental incompat-
+ibility between off-chain awards and traditional enforcement mechanisms. This study finds that blockchain
+arbitral awards, while technologically novel, can meet both the formal and substantive requirements
+under the New York Convention, the UNCITRAL Model Law and Indonesian arbitration law. In line with
+prior scholarship, this article affirms that on-chain awards, owing to their self-executing nature, generally
+operate without requiring engagement with traditional enforcement mechanisms. However, this article
+moves beyond that established understanding to focus on the less explored category of off-chain block-
+chain arbitral awards. This article proposes that these awards, rather than constituting a wholly separate
+legal regime, can be understood as digital arbitral awards that remain compatible with existing arbitral
+frameworks. This classification serves as a doctrinal bridge between emerging technologies and the
+established legal frameworks. To support this claim, the analysis draws on doctrinal authorities including
+Fouchard, Gaillard and Goldman and Gary Born, identifying the core definitional elements of arbitration
+and arbitral awards. Blockchain arbitration and its awards satisfy these elements. As such this article
+challenges the prevailing assumption that blockchain arbitration must remain a closed and self-contained
+system outside the bounds of conventional arbitral enforcement. Additionally, the Mexico case highlights
+that blockchain arbitration and its awards need not exist in a self-contained manner, it is possible for
+them to interact with the established arbitral frameworks.
+
+In the Indonesian context, where no prior scholarly work has yet addressed blockchain arbitration, the
+Constitutional Court’s recent ruling attaching the international status of a proceeding and its award to
+territorial criteria puts blockchain arbitral awards in a unique position. This article finds that such awards
+could be classified as either domestic or international depending on how territorial links are defined in
+the blockchain arbitral process or award. Each classification requires its own set of procedures and legal
+requirements.
+
+Consequently, these findings offer direct applications for legal practitioners, blockchain arbitration ser-
+vices and other stakeholders. Courts may adopt the reasoning presented here in future enforcement
+proceedings involving blockchain arbitral awards. Legal practitioners can begin drafting arbitration
+clauses that anticipate enforcement issues and incorporate compatibility into dispute resolution mecha-
+nisms. Ultimately, services such as Kleros may need to evolve to facilitate both on-chain self-execution
+and off-chain legal recognition. Blockchain arbitration services may also consider integrating statutory
+requirements into their mechanisms more seamlessly as enforcement safeguards. These shifts would
+move blockchain arbitration closer to being a viable method of resolving complex disputes, particularly
+those involving mixed on-chain and off-chain elements.
+
+Additionally, the doctrinal bridge proposed in this article could inform long-term legal and institu-
+tional reforms, particularly in jurisdictions like Indonesia. As Indonesian arbitration law is widely regarded
+by practitioners, jurists and scholars as outdated, these findings offer a forward-looking perspective on
+16 & D. BUDHUANTO ET AL.
+
+how emerging digital dispute resolution mechanisms might be accommodated within a revised frame-
+work. Specifically, if online dispute resolution and legal tech integration are to be prioritised in future
+regulatory reform, the recognition of blockchain arbitration under a digital arbitral award framing may
+serve as a critical extension of Indonesia's modernisation agenda in dispute resolution.
+
+Several future research directions arise from this article. First, doctrinal and empirical studies should
+monitor how national courts interpret blockchain arbitral awards as they begin to emerge in actual
+enforcement scenarios. The Mexico case, where a hybrid award was successfully enforced under the
+UNCITRAL Model Law, provides an early precedent but requires broader comparative exploration. Further
+studies might also investigate how different arbitral frameworks approach the issue of blockchain-rendered
+arbitral awards. As this article focuses on the Indonesian legal context, future researchers are encour-
+aged to analyse blockchain arbitration in relation to jurisdictions with more developed digital infrastruc-
+ture or distinct enforcement altogether. Finally, a comparative legal analysis could explore how blockchain
+arbitration fits into the broader evolution of private adjudication and alternative dispute resolution
+globally.
+
+4. Conclusion
+
+Blockchain arbitration can truly transform alternative dispute-resolution practices. It offers advantages
+that are long-looked for in arbitration. In regards to its award, on-chain blockchain arbitral award is con-
+tained within the ecosystem and can be self-reinforced, ensuring compliance to the awards. Its off-chain
+counterpart however, due to dealing with non-chain assets may need recognition from domestic court
+before it can be fully enforced. In this regard, without prejudice to aspects of blockchain arbitration that
+still need to be analysed further and be made compliant with applicable regulations to ensure compli-
+ance and full effect, we submit that blockchain arbitral award could be granted recognition and enforce-
+ment in accordance with the New York Convention and the Model Law.
+
+Blockchain arbitration is an arbitration in that it meets elements fundamentally found in arbitration.
+Consent to resolve a dispute, submission of a dispute to a non-government party, a binding decision
+and a fair procedure are all found in blockchain arbitration. Blockchain arbitral award likewise, meets the
+elements found in arbitral awards, it arises from an agreement to arbitrate, issued by a neutral decision
+maker who fulfils a quasi-judicial role and resolves the substantive issue at hand with the intent to be
+final and binding. Additionally, it fulfils the form requirement prescribed in the New York Convention and
+the Model Law particularly with the wide interpretation of the in-writing requirement.
+
+As to its application. Mexico as a New York Convention and Model Law jurisdiction, recognised and
+enforced a blockchain arbitral award, although it was used in conjunction with an arbitrator in a hybrid
+mechanism. The recognition and enforcement of blockchain arbitral awards in Indonesia depend on
+whether they are classified as international or domestic awards. As an international arbitral award, rec-
+ognition follows the framework of the Arbitration Act 1999, requiring compliance with Article 66, partic-
+ularly regarding jurisdictional designation and its commercial nature. As a domestic arbitral award,
+additional formal requirements apply, such as specific wording, registration with a district court and the
+submission of an authenticated copy. While these create procedural hurdles, they are not insurmountable
+and blockchain arbitral awards can be adapted to comply with Indonesia’s arbitration laws.
+
+Acknowledgments
+
+All authors have read and approved the final manuscript. The authors confirm the contributions to the paper as
+follow:
+Danrivanto Budhijanto
+
+- Conceptualization of the topic and write this journal.
+- — Analyse regulation used as data.
+
+- Wrote methodology.
+
+- Wrote the original draft.
+
+- Reviewed the work.
+COGENT SOCIAL SCIENCES @) 17
+
+- Provide final approval for submitted journal article.
+- Agree to be accountable for all aspects of the work to ensure that questions related to the accuracy
+or integrity of any part of the work are appropriately investigated and resolved.
+
+Prita Amalia
+
+- — Analyse regulation used as data.
+
++ Wrote sections of the original draft.
+
+- Reviewed the work and participated in checking.
+
+- Provide final approval for submitted journal article.
+
+- Agree to be accountable for all aspects of the work to ensure that questions related to the accuracy
+or integrity of any part of the work are appropriately investigated and resolved.
+
+Naufal Ahmad Shiddiq
+
+- Drafting and editing the manuscript.
+
+- Write and analysed regulation used as data.
+
+- Provide final approval for submitted journal article.
+
+- Agree to be accountable for all aspects of the work to ensure that questions related to the accuracy
+or integrity of any part of the work are appropriately investigated and resolved
+
+Author contributions
+
+CRediT: Danrivanto Budhijanto: Conceptualization, Formal analysis, Methodology, Supervision, Writing - original
+draft, Writing — review & editing; Prita Amalia: Formal analysis, Supervision, Writing — original draft, Writing — review
+& editing; Naufal Ahmad Shiddiq: Formal analysis, Writing — original draft, Writing - review & editing.
+
+Disclosure statement
+
+No potential conflict of interest was reported by the author(s).
+
+Funding
+
+The article processing charge (APC) of this work was funded by Universitas Padjadjaran.
+
+About the authors
+
+Associate Professor Dr. Danrivanto Budhijanto, S.H., LL.M (IT Law), FCBArb., FIlArb., is a senior academic at the Faculty
+of Law, Universitas Padjadjaran. With over 30 years of professional experience, he has established expertise in
+Information Technology Law and Privacy. His career spans roles as a researcher, arbitrator, and regulatory specialist,
+particularly in Indonesia’s telecommunications and digital economy sectors. He has made significant contributions to
+the development of ICT legislations, cybersecurity frameworks, and the regulatory of Indonesia’s digital industries.
+
+Associate Professor Dr. Prita Amalia, $.H., M.H., has served as a lecturer and researcher at the Faculty of Law,
+Universitas Padjadjaran since 2006. She obtained her doctoral degree in 2020 and currently holds multiple leadership
+roles, including Head of the Alumni Partnership and Endowment Fund Office, Head of the Department of Transnational
+Business Law, Secretary-General of the University Network for Indonesia Infrastructure Development, and Head of
+Legal Affairs for the Convention of the Air Law Society.
+
+Naufal Ahmad Shiddigq, S.H., is an emerging scholar and researcher affiliated with the Department of Transnational
+Business Law, Faculty of Law, Universitas Padjadjaran. His research focuses on cross-border legal issues and interna-
+tional business law.
+
+ORCID
+
+Danrivanto Budhijanto () http://orcid.org/0009-0006-51 15-6613
+Prita Amalia @® http://orcid.org/0000-0002-5 108-7869
+Naufal Ahmad Shiddiq iD) http://orcid.org/0000-0001-7963-9787
+18 & D. BUDHUANTO ET AL.
+
+Data availability statement
+
+The data that support the findings of this study are available from the corresponding author, Danrivanto Budhijanto,
+upon reasonable request.
+
+References
+
+Aouidef, Y., Ast, F., & Deffains, B. (2021). Decentralized justice: A comparative analysis of blockchain online dispute
+resolution projects. Frontiers in Blockchain, 4, 3. https://doi.org/10.3389/fbloc.2021.564551
+
+Baron, J. (2011). Law in the age of exabytes: some further thoughts on ‘information inflation’ and current issues in
+E-discovery search. Richmond Journal of Law & Technology, 17, 9.
+
+Bentley, A., Shumaker, L., Nomiyama, C., Navaratnam, S., Evans, D., & Craft, D. (2024). Bitcoin storms above $100,000
+as Trump 2.0 fuels crypto euphoria. Reuters.
+
+Bergolla, L., Seif, K., & Eken, C. (2021). Kleros: A socio-legal case study of decentralized justice & blockchain arbitra-
+tion. Ohio State Journal on Dispute Resolution, 37, 57-98. https://doi.org/10.2139/SSRN.3918485
+
+Bodkhe, U., Tanwar, S., Parekh, K., Khanpara, P, Tyagi, S., Kumar, N., & Alazab, M. (2020). Blockchain for Industry 4.0:
+A comprehensive review. IEEE Access, 8, 79764-79800. https://doi.org/10.1109/ACCESS.2020.2988579
+
+Born, G. B. (2021). International commercial arbitration (3rd ed.). Kluwer Law International B.V.
+
+Buchwald, M. (2020). Smart contract dispute resolution: The inescapable flaws of blockchain-based arbitration.
+University of Pennsylvania Law Review, 168, 1369.
+Budhijanto, D. (2024). Revolusi Cyberlaw Indonesia: Revisi UU ITE 2024 Kedaulatan Digital dan Kecerdasan Artifisial [The revolution
+of Indonesian cyberlaw: Amendment to the ITE Law 2024, digital sovereignty and artificial intelligence]. Refika Aditama.
+Cappiello, B. (2021). Blockchain based organizations and the governance of on-chain and off-chain rules: Towards
+autonomous (legal) orders?. In B. Cappiello & G. Carullo (Eds.), Blockchain, law and governance (pp. 13-42). Springer
+International. https://doi.org/10.1007/978-3-030-52722-8 2
+
+Carrera, M. V. (2023). Accommodating kleros as a decentralised dispute resolution tool for civil justice systems: Theoretical
+model and case of application. Kleros.
+
+Chakravarty, A. (2020). Challenges to the assessment of damages claims involving crypto-assets in investment arbi-
+tration. Global Jurist, 20(2), 5-6. https://doi.org/10.1515/gj-2019-0044
+
+Chevalier, M. (2021). From smart contract litigation to blockchain arbitration, a new decentralized approach leading
+towards the blockchain arbitral order. Journal of International Dispute Settlement, 12(4), 558-584. https://doi.
+org/10.1093/jnlids/idab025
+
+Chief Justice of the Supreme Court of the Republic of Indonesia. (2021). Annual report 2021, annual report. Suprem
+e Court of the Republic of Indonesia.
+
+Chief Justice of the Supreme Court of the Republic of Indonesia. (2022). Annual report 2022, annual report. Supreme
+Court of the Republic of Indonesia.
+
+Chief Justice of the Supreme Court of the Republic of Indonesia. (2023). Annual report 2023, annual report. Supreme
+Court of the Republic of Indonesia.
+
+Commission On International Trade Law, U. N. UNCITRAL Model Law on Electronic Commerce with Guide to Enactment
+1996 with additional article 5 bis as adopted in 1998. United Nations, Vienna (1999).
+
+Cooper, A., Lang, H., McGee, S., Nickel, R., & Navaratnam, S. (2024). A timeline of Bitcoin’s wild ride to $100,000 and
+beyond. Reuters.
+
+Dincer, Y. E. (2023). Arbitration in the age of Blockchain. Université de Montréal.
+
+Fouchard, P,, Gaillard, E., & Goldman, B. (1999). Fouchard, Gaillard, Goldman on international commercial arbitration.
+Kluwer Law International.
+
+Gabuthy, Y. (2023). Blockchain-based dispute resolution: Insights and challenges. Games, 14(3), 34. https://doi.
+org/10.3390/g 14030034
+
+Garcia-Bolivar, O., & Otero, H. (Eds.). (2015). Recognition and enforcement of international commercial arbitral awards in
+Latin America: Law, practice and leading cases. Brill Nijhoff. https://doi.org/10.1163/9789004284364
+
+Gaynor, M., Gillespie, K., Roe, A. Crannage, E., & Tuttle-Newhall, J. E. (2024). Blockchain applications in the
+pharmaceutical industry. Blockchain in Healthcare Today, 7(1), 3-5. https://doi.org/10.30953/bhty.v7.298
+
+Hafid, A., Hafid, A. S., & Samih, M. (2020). Scaling blockchains: A comprehensive survey. /EEE Access, 8, 125244-
+125262. https://doi.org/10.1109/ACCESS.2020.3007251
+
+House of Representatives of the Republic of Indonesia. (1999). Law No. 30 Year 1999 on arbitration and alternative
+dispute resolution. State Gazette of the Republic of Indonesia, No. 138, Supplement No 3872.
+
+Jovanovic, S. (2023). Arbitration in smart contracts disputes - A look into the future. Anali Pravnog Fakulteta u
+Beogradu, 71(4), 757-784. https://doi.org/10.51204/Anali_PFBU_23405A
+
+Kasatkina, M. (2022). Dispute resolution mechanism for smart contracts. Masaryk University Journal of Law and
+Technology, 16(2), 143-162. https://doi.org/10.5817/MUJLT2022-2-2
+
+Kdksal, B. (2024). A trade-off in smart contract arbitration; Sacrificing arbitrators’ anonymity for transparency? Fordham
+intellectual property. Media and Entertainment Law Journal, 35, 131.
+COGENT SOCIAL SCIENCES @) 19
+
+Kusumadara, A. (2022). Jurisdiction of courts chosen in the parties’ choice of court agreements: An unsettled issue
+in Indonesian private international law and the way-out. Journal of Private International Law, 18(3), 424-449.
+https://doi.org/10.1080/17441048.2022.2148905
+
+Liu, Y., Lu, Q., Yu, G., Paik, H.-Y., & Zhu, L. (2022). Defining blockchain governance principles: A comprehensive frame-
+work. Information Systems, 109, 102090. https://doi.org/10.1016/j.is.2022.102090
+
+Luik, J. E., & Aritonang, A. |. (2022). Informality of media freelancers in Indonesia: Motives and prospects. Journal of
+Creative Communications, 17(3), 288-302. https://doi.org/10.1177/0973258621 1050332
+
+Metzger, J. (2019). The current landscape of blockchain-based, crowd-sourced arbitration. Macquarie Law Journal, 18, 62-66.
+
+Mubdi, U., & Trikusrahayu, M. (2024). Indonesia’s settlement procedure of small claims: A proposal for the implemen-
+tation of online dispute resolution. Indonesian Journal of Advocacy and Legal Services, 6(1), 53-76. https://doi.
+org/10.15294/ijals.v6i1.74777
+
+Nikam, D. R., & Nongthombam, B. S. (2022). An analytical study on legal validity of online dispute resolution (ODR)
+system in India and Indonesia. Indonesia Law Review, 12, 48-49.
+
+Oliva, G. A., Hassan, A. E., & Jiang, Z. M. J. (2020). An exploratory study of smart contracts in the Ethereum blockchain
+platform. Empirical Software Engineering, 25(3), 1864-1904. https://doi.org/10.1007/s10664-019-09796-5
+
+Ongenae, K. (2023). Electronic arbitral awards: Yea or nay? A glimpse inside the minds of arbitral institutions. Journal
+of International Arbitration, 40(|ssue 3), 263-300. https://doi.org/10.54648/JOIA2023013
+
+Onifade, M., Adebisi, J. A., & Zvarivadza, T. (2024). Recent advances in blockchain technology: Prospects, applications
+and constraints in the minerals industry. International Journal of Mining, Reclamation and Environment, 38(7), 497-
+533. https://doi.org/10.1080/17480930.2024.2319453
+
+Ortolani, P. (2016). Self-enforcing online dispute resolution: Lessons from Bitcoin. Oxford Journal of Legal Studies, 36(3),
+595-629. https://doi.org/10.1093/ojls/gqv036
+
+Ortolani, P. (2019). The impact of blockchain technologies and smart contracts on dispute resolution: Arbitration and
+court litigation at the crossroads. Uniform Law Review, 24(2), 430-448. https://doi.org/10.1093/ulr/unz017
+
+Ortolani, P. (2023). Recognition and enforcement of the outcome of blockchain-based dispute resolution. In A.
+Bonomi, M. Lehmann, & S. Lalani (Eds.), Blockchain and private international law (pp. 642-669). Brill Nijhoff. https://
+doi.org/10.1163/9789004514850_023
+
+Risvas, M. (2023). Review and enforcement of arbitral awards in international investment law and general public
+international law. In C. Tams, S. Schill, & R. Hofmann (Eds.), International Investment Law and General International
+Law (pp. 368-392). Edward Elgar.
+
+Salger, C. (2024). Decentralized dispute resolution: Using blockchain technology and smart contracts in arbitration.
+Pepperdine Dispute Resolution Law Journal, 24, 65-90.
+
+Samal, M. (2024). Addressing challenges in the enforcement of international arbitral awards rendered in smart con-
+tract disputes on the blockchain. Indian Review of International Arbitration, 4, 29.
+
+Shiddiq, N., Budhijanto, D., & Maulana, M. (2024). Blockchain arbitration in confidentiality and impartiality principles:
+Lex Digitalis Arbitri. Unram Law Review, 8(1), 1-16. https://doi.org/10.29303/ulrev.v8i1.339
+
+Sriram, B., & Augustine, J. (2025). Fair and representative jury selection for decentralized justice, In A. Korman, S.
+Chakraborty, S. Peri, C. Boldrini & P. Robinson (Eds.), Proceedings of the 26th International Conference on Distributed
+Computing and Networking. ICDCN 2025: 26th International Conference on Distributed Computing and Networking,
+Hyderabad, India, January 4-7 2025. (pp. 244-248). ACM. https://doi.org/10.1145/3700838.3700840
+
+Sudiarawan, K.A., Yasa, P.G.A.S., Kasih, D.P.D., Dananjaya, N.S., & Damayanti, N.K.D. (2024). Formulation of online dis-
+pute resolution in realizing fair industrial relations dispute settlement: A comparative study. Jurnal [US Kajian
+Hukum Dan Keadilan, 12(2), 227-248. https://doi.org/10.29303/ius.v12i2.1308
+
+Taherdoost, H. (2024). Blockchain innovations, applications, and future prospects. Electronics, 13(2), 422. https://doi.
+org/10.3390/electronics 13020422
+
+The Office of the Constitutional Court of the Republic of Indonesia. (2024). Decision no. 100/PUU-XXII/2024.
+Constitutional Court of the Republic of Indonesia.
+
+The Supreme Court of the Republic of Indonesia. (2009). Decision no. 904 K/Pdt.Sus/2009. Supreme Court of the
+Republic of Indonesia.
+
+Undang-Undang Republik Indonesia Nomor 30 Tahun 1999 Tentang Arbitrase dan Alternatif Penyelesaian Sengketa
+[Law of the Republic of Indonesia Number 30 of 1999 on Arbitration and Alternative Dispute Resolution]. (1999).
+Lembaran Negara Republik Indonesia [State Gazette of the Republic of Indonesia], Tahun 1999 No. 138 (Tambahan
+Lembaran Negara Republik Indonesia No. 3872).
+
+United Nations. (1959). Convention on the recognition and enforcement of foreign arbitral awards (New York, 1958).
+United Nations.
+
+United Nations Commission on International Trade Law. (2006). UNCITRAL model law on international commercial ar-
+bitration 1985: With amendments as adopted in 2006. United Nations.
+
+Wang, S., Ouyang, L., Yuan, Y., Ni, X., Han, X., & Wang, F.-Y. (2019). Blockchain-enabled smart contracts: Architecture,
+applications, and future trends. /EEE Transactions on Systems, Man, and Cybernetics: Systems, 49(11), 2266-2277.
+https://doi.org/10.1109/TSMC.2019.2895 123
+
+Zhuk, A. (2023). Applying blockchain to the modern legal system: Kleros as a decentralised dispute resolution sys-
+tem. International Cybersecurity Law Review, 4(3), 351-364. https://doi.org/10.1365/s43439-023-00086-x

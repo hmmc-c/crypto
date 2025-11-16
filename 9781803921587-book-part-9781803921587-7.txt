@@ -1,0 +1,341 @@
+1. Introduction to Initial Coin Offerings
+
+In the ever-evolving world of startups, the story of the passionate entrepre-
+neur with a brilliant idea is a familiar one. They envision a ground-breaking
+innovation, one that could potentially change the world, but struggle to secure
+funding through traditional means. Their own resources are missing; friends
+and family scorn at their extravagant business ideas; banks, venture capitalists,
+and angel investors turn them away, leaving their dreams in limbo or, worse,
+forgotten. This has long been the plight of many entrepreneurs, whose revolu-
+tionary ideas face the harsh reality of financial constraints.
+
+For instance, consider the early days of the tech giant Apple. Founders
+Steve Jobs and Steve Wozniak, initially struggled to secure funding for
+their innovative computer design back in the 1970s. It was only after they
+managed to secure a $250 000 investment from angel investor and moneyman
+Mike Markkula that they could launch Apple as we know it today (O’Grady
+2008). Similarly, Jeff Bezos incorporated his online bookstore in 1995 with
+a $300 000 loan from his parents and a few other investors, whom he could
+persuade of the potential of the internet channel for selling goods. This modest
+funding ultimately set the stage for the global e-commerce powerhouse that
+Amazon has become (Noe and Weber 2019).
+
+These examples illustrate that securing adequate funding is crucial for
+transforming a brilliant idea into a world-class business. When traditional
+financing options prove to be out of reach, entrepreneurs must think creatively
+and embrace alternative methods of fundraising. By doing so, they can bring
+their innovative ideas to life and change the world for the better. For example,
+the advent of the internet and the rise of crowdfunding have brought about
+significant changes to the startup funding landscape. These changes have not
+only made it easier for entrepreneurs to raise funds, but they have also trans-
+formed the way investors approach the financing of new ventures in the early
+21st century.
+
+However, all this was true for conventional startups, whereas when funding
+was sought for projects related to blockchain or Bitcoin, no investors dared
+risk their money. Bitcoin, envisaged and implemented by anonymous cre-
+ator(s) under the pseudonym Satoshi Nakamoto, is a digital currency that
+operates on a decentralized network, allowing for peer-to-peer transactions
+without the need for intermediaries like banks (Nakamoto 2008). Since the
+creation (or rather, mining, as the generation process is usually called) of the
+
+l
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC
+2 Understanding initial coin offerings
+
+first bitcoins, crypto-related projects were associated with illegal trade during
+that early period, as these entities preferred crypto payments due to Bitcoin’s
+anonymity and decentralization. The lack of established market and regulatory
+frameworks, coupled with the absence of established companies with clear
+leadership structures from whom to acquire equity, further deterred venture
+capitalists from investing.
+
+Not surprisingly, it took several years for a young and ambitious innovator
+named J.R. Willett to understand that he was unable to obtain conventional
+funding to develop his novel solution that would harness the untapped poten-
+tial of blockchain technology. Time and again, he was met with scepticism
+and rejection. With conventional fundraising avenues exhausted, he decided
+to forge his own path, leveraging the very technology he sought to promote.
+
+Determined to bring his vision to life, Willett began drafting a White paper
+that detailed his ground-breaking concept: the /nitial Coin Offering, or ICO
+(Willett 2012). This innovative fundraising method would enable startups and
+projects to issue their own tokens, representing a stake in the venture. These
+tokens could then be purchased by investors using other established cryptocur-
+rencies like Bitcoin. As Willett refined his idea, he realized that the best way
+to demonstrate the potential of ICOs was to launch one himself. Thus, in 2013,
+he initiated the world’s first ICO to raise funds for a project to introduce a new
+crypto coin that he named Mastercoin. The objective of Mastercoin was to
+create a new layer on top of the Bitcoin protocol that would enable advanced
+financial features, such as smart contracts and decentralized exchanges.
+
+It took him only one month after publishing a post on the Bitcointalk.org
+forum website to raise 4740 Bitcoin, which was worth around $500 000 at the
+time.' The Mastercoin ICO garnered significant interest within the cryptocur-
+rency community, as it represented a novel approach to fundraising that did not
+rely on traditional financial institutions. Without help from professional under-
+writers, an army of lawyers, an expensive marketing campaign, or venture
+capitalist involvement, by the end of the fundraising window, Mastercoin
+had successfully raised the targeted amount, demonstrating the viability and
+potential of ICOs as a new fundraising mechanism.
+
+The success of the Mastercoin ICO marked a turning point in the world
+of startup finance. It proved that projects could efficiently raise funds using
+a decentralized model, attracting the attention of entrepreneurs, investors, and
+regulators alike. In the years that followed, ICOs gained popularity as a means
+of raising capital, ushering in a new era of innovation and growth in the cryp-
+tocurrency and blockchain industry. By 2018, ICOs experienced a remarkable
+boom, having collectively raised over $20 billion in funds.” The phenomenon
+of ICOs gained traction as an mnovative method of fundraising, allowing
+blockchain-based projects to bypass traditional venture capital channels and
+connect directly with potential investors.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC
+Introduction 3
+
+The ICO boom in 2017-2018 was fuelled by a combination of factors,
+including the increasing interest in cryptocurrencies, widespread media cov-
+erage, and the promise of high returns on investments (Fromberger and
+Haffke 2020). This led to a surge in both the number of projects and the funds
+raised, as investors and entrepreneurs sought to capitalize on the opportunity.
+However, the rapid growth of ICOs was not without its pitfalls. Many projects
+failed to deliver on their promises, resulting in substantial losses for investors.
+The lack of regulation and oversight in the space made it ripe for fraudulent
+activities and scams (Hornuf et al. 2022).
+
+Back then, the regulatory environment for ICOs was relatively lax, with
+little to no oversight from authorities, putting investors at risk and undermining
+the legitimacy of the ICO market. As ICOs gained more attention, regulatory
+bodies across the globe began to take notice and implement measures to protect
+investors and bring order to the market. One of the most prominent steps taken
+was in July of 2017 when the US Securities and Exchange Commission (SEC)
+issued a report stating that tokens issued through ICOs could be considered
+securities under US law.* This effectively brought ICOs under the purview of
+securities regulations, requiring projects to comply with registration and dis-
+closure requirements. Following this, many countries started to develop their
+own regulations and guidelines for ICOs, with some opting for a more restric-
+tive approach, while others chose to encourage innovation through a balanced
+regulatory framework (Bellavitis et al. 2021).
+
+The increased scrutiny and regulatory actions resulted in a decline in the
+number of [COs and a shift towards more compliant fundraising methods,
+such as Security Token Offerings (STOs), Initial Exchange Offerings (IEOs),
+and later Initial DEX Offerings (DOs) (Fromberger and Haffke 2021). STOs
+involved the issuance of security tokens, which were digital assets representing
+ownership in real-world assets, such as stocks, bonds, or real estate. These
+tokens were subject to securities regulations, providing a more compliant and
+secure approach for both projects seeking funding and investors (Lambert et
+al. 2022).
+
+IEOs were conducted on cryptocurrency exchange platforms, which acted
+as intermediaries between the project developers and the investors. [EOs
+provided a higher level of trust and security for investors compared to ICOs.
+The exchange platform typically conducted due diligence on the projects
+and ensured compliance with regulatory requirements, along with immediate
+liquidity of the issued tokens. By utilizing the established infrastructure and
+user base of the exchange, IEOs offered a more streamlined and secure fund-
+raising process for both project developers and investors (Anson 2021).
+
+IDOs, on the other hand, were conducted on Decentralized Exchanges
+(DEXs) and allowed blockchain projects to raise capital by issuing tokens
+directly to investors. IDOs offered a fast, transparent, and decentralized way
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC
+4 Understanding initial coin offerings
+
+for projects to gain funding while providing investors with an opportunity to
+acquire new tokens early in their development (Chitsaz and Bigdeli 2021).
+They also provided instant liquidity, as the tokens were listed on the DEX
+immediately after the offering.
+
+These DEXs later assumed a much wider role in the crypto ecosystem and,
+at roughly the same time as ICOs began to decline due to increased regulatory
+scrutiny and concerns about fraudulent activities, Decentralized Finance
+(DeF1) gained traction as a new evolutionary venue to raise funds for start-
+ups. DeFi, as an ecosystem of decentralized financial applications, provided
+a more transparent and accessible way for projects to raise capital. Various
+DeF1 platforms enabled startups to leverage decentralized lending, liquidity
+pools, and yield farming as new methods of fundraising that eliminated the
+need for intermediaries and increased trust among investors. DeFi also offered
+improved risk management and compliance, as many platforms integrated
+Know-Your-Customer (KYC) and Anti-Money Laundering (AML) checks,
+which addressed some of the concerns that arose during the ICO boom.
+
+Non-Fungible Tokens (NFTs) also emerged as a unique way for projects to
+raise funds by tapping into the growing interest in digital assets with distinct
+properties. NFTs allowed startups to create and sell unique digital assets tied to
+their projects, offering investors a more tangible and verifiable value proposi-
+tion. The uniqueness and provable scarcity of NFTs also helped address some
+of the concerns around fraud and trust that plagued the ICO market (Borri et
+al. 2022).
+
+By 2023, the blockchain financing industry had significantly matured,
+carving out a distinct niche within the realm of startup financing. In the forth-
+coming chapters, this book delves deeply into the multifaceted ICO phenom-
+enon, aiming to present a comprehensive and exhaustive examination of the
+subject matter. Our exploration will encompass the historical development of
+ICOs, the various regulatory approaches, the role of various parties involved,
+and the evolution of the fundraising landscape, all while shedding light on the
+successes, pitfalls, and lessons learned throughout this transformative period
+in the blockchain and cryptocurrency space. Through this analysis, the author
+hopes to offer valuable insights and guidance for entrepreneurs, investors,
+and enthusiasts alike, as they navigate the ever-evolving world of blockchain
+financing.
+
+In Chapter 2, we will explore the ongins of ICOs, examining the factors
+that led to their emergence and the fusion of crowdfunding and blockchain
+technology. We will also compare ICOs as a funding mechanism with other
+methods prevalent in the industry.
+
+In Chapter 3, we will systematically explore the development and evolu-
+tion of ICOs as a primary method for raising capital within the blockchain
+and cryptocurrency ecosystem. Our discussion will begin with an overview
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC
+Introduction 5
+
+of the early ICO campaigns, highlighting the characteristics that made them
+appealing to both startups and investors. Furthermore, we will explore the
+rise of DeFi and NFTs as innovative developments within the blockchain and
+cryptocurrency space.
+
+Chapter 4 will deal with the economics of ICOs, encompassing the toke-
+nomics and sale structure that play a crucial role in shaping their potential
+success. The ecosystem surrounding an ICO, involving various stakeholders
+like founders, investors, intermediaries, and regulators, is also discussed here.
+
+Chapter 5 elucidates the roles and functions of the diverse actors within
+the ICO ecosystem. The narrative traces the journey from the early, simpler
+ICOs to the more sophisticated current landscape which necessitates various
+intermediaries such as advisors, industry experts, exchanges, auditors, and
+regulatory authorities.
+
+Chapter 6 offers a practical guide to conducting research on ICOs, empha-
+sizing the evolving nature of the field and the methodological challenges it
+presents. ICO research requires dealing with unstructured big data, a lack of
+standardized reporting, limited historical data, variable data quality, and sig-
+nificant heterogeneity among ICOs. Given these challenges, a focus on more
+substantial, confirmed deals and the use of blockchain technology for real-time
+transaction data are suggested.
+
+Chapter 7 presents an overview of the current academic knowledge about
+ICOs, emphasizing the contrast between anecdotal industry literature and
+empirical scientific literature. It highlights the historical delay in academic
+research on ICOs due to the time-consuming nature of ngorous economic
+analysis and the recent focus on crowdfunding.
+
+Chapter 8 counters the widespread misconception equating ICOs with
+scams or fraud. Despite the prevalence of scam-related content in ICO
+searches, it is crucial to understand that many ICOs are legitimate fundraising
+tools for startups. We examine the early days of ICOs, characterized by low
+entry barriers and limited regulation, which attracted fraudsters exploiting the
+ICO platform. To offer a balanced perspective, we delve into the risks for ICO
+investors, comparing fraud levels in ICOs with those in conventional finance.
+
+Chapter 9 navigates the evolving landscape of ICO regulation, delving
+into its complexity and importance. It discusses who should oversee ICOs,
+establishes rules for this fast-paced market, and maintains a balance between
+investor protection, market integrity, and innovation. As ICOs evolve towards
+more structured forms like IEOs and IDOs, the need for a robust regulatory
+framework is paramount. The chapter traverses global ICO regulation history,
+regulatory roles, and the challenges they face in this swiftly developing sector.
+
+Chapter 10 explores the evolution of digital asset fundraising, with a focus
+on STOs and IEOs as significant successors to ICOs. STOs have emerged
+as a regulated and compliant alternative to ICOs, while [EOs, initiated by
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC
+6 Understanding initial coin offerings
+
+cryptocurrency exchanges, provide added credibility and liquidity to investors.
+We discuss the mechanisms and pros and cons of STOs and IEOs, delve into
+notable examples, and assess the regulatory environment surrounding these
+imnovations.
+
+In the last chapter, we delve into DeFi and NFTs as emerging mechanisms
+for blockchain fundraising. We discuss the concept of DeF1, its key compo-
+nents, and how DEXs enable a novel form of blockchain funding, namely,
+IDOs. Additionally, we investigate NFTs, examining their evolution and
+diverse applications. The shift from ICOs and IEOs to IDOs and NFTs 1s ana-
+lysed, highlighting the increased security, transparency, and flexibility these
+mechanisms offer.
+
+So, let the odyssey begin!
+
+NOTES
+
+—
+
+bitcointalk.org/index.php? topic=265488.0.
+
+2 As will be evident in the subsequent chapters, general ICO statistics can be
+inconsistent, making it challenging to precisely identify the total volume and
+value. Various sources provide differing numbers for ICOs and funds raised,
+attributable to the inherent nature of the ICO method and discrepancies in data
+collection methods and timeframes.
+
+3 www.sec.gov/news/press-release/2017-131.
+
+REFERENCES
+
+Anson, M. (2021) ‘Initial exchange offerings: The next evolution in cryptocurrencies’,
+The Journal of Alternative Investments, 23(4), pp. 110-121.
+
+Bellavitis, C., Fisch, C., and Wiklund, J. (2021) ‘A comprehensive review of the
+global development of Initial Coin Offerings (ICOs) and their regulation’, Journal
+of Business Venturing Insights, 15, e€00213. Available at: https://www.sciencedirect
+.com/science/article/abs/pii/S235267342030069X.
+
+Borri, N., Liu, Y., and Tsyvinski, A. (2022) ‘The economics of non-fungible tokens’,
+SSRN. Available at: https://ssrn.com/abstract=4052045 (accessed: 1 July 2023).
+Chitsaz, E. and Bigdeli, M. (2021) ‘Identifying the success factors affecting entre-
+preneurial finance using Initial Dex Offering’, Journal of Entrepreneurship Dev-
+
+elopment, 14(2), pp. 221-240.
+
+Fromberger, M. and Haffke, L. (2020) ‘ICO market report 2018/2019 — Performance
+analysis of 2018’s Initial Coin Offerings’, SSRN. Available at: https://ssrn.com/
+abstract=3512125 (accessed: 1 July 2023).
+
+Fromberger, M. and Haffke, L. (2021) ‘ICO market report 2019/2020 — Performance
+analysis of 2019’s Initial Coin Offerings’, SSRN. Available at: https://ssrn.com/
+abstract=3 770793 (accessed: 1 July 2023).
+
+Hornuf, L., Kueck, T., and Schwienbacher, A. (2022) ‘Initial coin offerings, informa-
+tion disclosure, and fraud’, Small Business Economics, 58, pp. 1741-1759.
+
+Lambert, T., Liebau, D., and Roosenboom, P. (2022) ‘Security token offerings’, Small
+Business Economics, 59, pp. 299-325.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC
+Introduction 7
+
+Nakamoto, S. (2008) ‘Bitcoin: A peer-to-peer electronic cash system’, White Paper.
+Available at: bitcoin.org/bitcoin.pdf (accessed: 1 July 2023).
+
+Noe, C.F. and Weber, J. (2019) ‘Amazon.com, Inc’, Case Study no. 17-183, MIT Sloan
+School of Management. Available at: mitsloan.mit.edu/sites/default/files/2020—03/
+Amazon.com _.%20Inc.IC_.pdf (accessed: 1 July 2023).
+
+O’ Grady, J.D (2008) Apple Inc. USA: Bloomsbury Publishing.
+
+Willett, JR. (2012) ‘The second bitcoin whitepaper’, White Paper. Available at: drive
+.google.com/file/d/18iRKDmZy44YDd3jyEtafouT 1 PA7dEi5e/view (accessed: 1 July
+2023).
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:30:02AM
+via Universiteit Leiden / LUMC

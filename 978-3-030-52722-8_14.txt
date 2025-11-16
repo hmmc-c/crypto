@@ -1,0 +1,403 @@
+About Smart Contract Dispute Resolution @
+
+Check for
+updates
+
+Amedeo Santosuosso
+
+Contents
+
+1 Blockchain, a Technology Among Several Others ........ 0.0... c cece cece eee en eee e eens 205
+2 Contract or Software? The Controversial Nature of Smart Contracts .............00 cece eee 207
+3 If Things Go Wrong ..... 0... nnn een teen enn ene 208
+4 Smart Contract Dispute Resolution «0.0.2.0... cece ccc eee eee n en ee een n nee eeennnes 209
+5 When a Smart Contract Is Embedded in a Blockchain: A Deeper Exploration ........... 210
+6 Disputes Arising from Smart Contracts: The JUR Proposal ......... 00... c cece cece eee 212
+7 A Slow, Expensive Database? ....... 000.006 cece ccc cee een nn dente beeen eae 213
+References 00... nee Een EEE een EEE eee CEE En een nn EE 213
+
+1 Blockchain, a Technology Among Several Others
+
+Blockchain is the way universally used to describe the distributed register or ledger
+technology. It shares several features and aspects with a series of other technologies,
+among the others, cryptocurrencies, bitcoin, smart contracts, Internet, Internet of
+thing and AI. Some very brief clarifications on these interconnections might offer a
+reasonable background for a better understanding of our focus: dispute resolution.
+
+Cryptocurrencies At its origin, it is well known, blockchain’s history is intertwined
+with bitcoins. However, it is nowadays definitively clear that current developments
+of blockchain and its wide use in public institutions, educational entities and among
+professionals exclude a full overlap of blockchain with any cryptocurrency. An
+example, among many others, from the civil law litigations area might help. In the
+field of descent and distribution the major disputes relate to the actual and concrete
+proof of the deceased’s will and rights involved. If all the documents concerning the
+rights enjoyed by the decedent were in blockchain registers, many disputes might be
+avoided and those interested in the property could have access to more reliable and
+
+A. Santosuosso (DX)
+Pavia University, Milan, Italy
+e-mail: a.santosuosso @unipv.it
+
+© Springer Nature Switzerland AG 2021 205
+B. Cappiello, G. Carullo (eds.), Blockchain, Law and Governance,
+https://doi.org/10.1007/978-3-030-52722-8_14
+206 A. Santosuosso
+
+verifiable data than the systems currently allow. Similarly, in the field of labor law
+and people recruitment, the technology of distributed registers would allow to check
+the truth of previous work experiences of a candidate for a job, with great savings of
+time and human resources. An interested experience is offered by Recruit Technol-
+ogies, which, in collaboration with Ascribe.io,' has developed cryptographic certif-
+icates of authenticity of titles and curricula based precisely on a blockchain
+technology.
+
+The Internet Blockchain is essentially tied to the Internet on whose shoulders it
+travels. The Internet is made up of a plurality of protocols which, when combined,
+create different levels of communication (one of which is the well-known TCP/IP).
+Blockchain technology uses application protocols capable of both transmitting data
+and storing information and performing some computational processes, in a way that
+does not depend on any centralized operator. The main aspect is, therefore, the use of
+the Internet, but with two significant variations: the first, consisting of the fact of
+using the network as a place in which not only to transmit, but also to store and
+process data (i.e. the chained blocks) and, the second, to set up an equal and
+non-hierarchical network, based on a consensus mechanism and a decentralized
+virtual mechanism that manages and validates data and carries out computational
+activities. Centralized services, which also exist in a blockchain and interact with it,
+operate independently of the underlying peer network.
+
+Smart Contracts Blockchain and smart contracts have an area where they overlap
+each other, while each of them has its own larger part beyond the overlap. Indeed,
+even though it is, in some sense, the natural environment of smart contracts,
+blockchain has a huge quantity of other different applications, e.g. voting, certifica-
+tion and more (see above). Conversely, smart contracts embedded in blockchain
+belong to the larger family of computable contracts, i.e. contracts which are directly
+written as a software (they totally skip the phase of writing down in natural language
+and then translating in a computable language). Indeed, computable contracts exist
+and are widely developing outside the blockchain environment. The development of
+a Legal specification protocol dedicated to smart contracts on the Internet is a clear
+example of this.
+
+Internet of Things As for the correlation between the Internet of Things (IoT) and
+blockchain, IBM and Samsung have developed a system called ADEPT?
+(decentralized autonomous peer-to-peer telemetry), in which a technology similar
+to blockchain provides the backbone for a decentralized IoT network, functioning as
+a ledger to manage a massive amount of devices. ADEPT is not the only project that
+has tried to combine blockchain technology and IoT, as evidenced by the existence
+
+'See https://www.ascribe.io and https://github.com/ascribe.
+
+*See the Legal Specification Protocol project by Professor Oliver Goodenough and Codex Center at
+Stanford University, USA.
+
+*https://www.ibm.com/downloads/cas/QY YY V9VK visited March 14, 2020.
+About Smart Contract Dispute Resolution 207
+
+of numerous startups who are trying to use the potential of technology in combina-
+tion with IoT.
+
+Artificial Intelligence Blockchain and smart contracts do not belong, strictly speak-
+ing, to the field of AI, even though they have some obvious links.
+
+2 Contract or Software? The Controversial Nature
+of Smart Contracts
+
+A closer look at the nature of smart contracts, might help in focusing the issue of this
+chapter.
+
+At the moment the search for a unique definition of smart contract appears stuck
+on the crucial (perhaps sterile) dilemma whether they are still contracts.
+
+The character of the smart contract is represented by the fact that the parties reach
+an agreement on the contractual clauses and on the timing, taking advantage of the
+if-this-then-that logic, that is, if a presupposition occurs (this), then it achieves a
+result (that). For the rest, a smart contract might be self-executing, in the sense that it
+has some (we will see below in what limits and under what circumstances) ability to
+enforce its clauses and enter into execution without any support of an external party
+(e.g., the payment of a sum of money in the event of contractual breach: upon the
+occurrence of the condition of breach the sum agreed as a penalty will be automat-
+ically paid from one party’s account to that of the other).
+
+This intertwining of software technologies with traditional legal wording (will of
+the parties, agreement, content of the contract) is at the origin of the question: is the
+smart contract still a contract (even if a new type) or is it an IT entity (software, code,
+network), which has nothing of the traditional contract, neither in its structure nor in
+the form of expression of the binding nature of the parties will. Markus Kaulartz, a
+Tech lawyer (according to his self-definition) working for CMS (a group of lawyers
+operating internationally in the new technology sector), in a speech at the Humboldt
+University on Smart contract Dispute Resolution, states verbatim that “a smart
+contract basically is not a contract. It is only software that performs an obligation
+under predefined conditions”* with some exceptions.
+
+The statement, net of a somewhat simplistic tone for a lawyer (executing an
+obligation still looks something legal!), reflects the dual appearance of the smart
+contract, a duplicity that, in my view, is not only between traditional contract and
+software, but also (and perhaps mostly) between the natural language traditionally
+used by the parties (as it has always happened) and the parties agreement which is
+expressed in a formal language (such as that of the code and the software through
+
+“See Kaulartz M Blockchain Arbitration. In: YouTube. https://www.youtube.com/watch?time_
+continue=30&v=N4jtK4HakiQ.
+208 A. Santosuosso
+
+which the agreement is formalized in the blockchain or other technological
+environment).”
+
+It can be preliminarily noted that the statement according to which the smart
+contract is not a contract implies and assumes an idea of a contract that is immutable
+over time, blocked at its latest definition before the advent of IT and the Internet,
+while we shouldn’t forget that the contract (in the many different connotations it
+assumes in the different languages and cultures) is probably the most flexible and
+open tool to changes over time that the legal history of humanity knows. Thus, it
+seems reasonable the point of view of who says that today
+
+in many ways, smart contracts are no different than today’s written agreements. To execute a
+smart contract, the parties must first negotiate the terms of their agreement until they reach a
+‘meeting of the minds’. Once agreed upon, parties memorialize all or parts of their under-
+standing in smart contract code which is triggered by digitally signed blockchain-based
+blocks transactions.°
+
+3 If Things Go Wrong
+
+The scenario that opens up when things do not go well (e.g. a party does not fulfill
+the contract) is more revealing on the nature of the smart contract than many
+theoretical discussions. Even people who strongly maintain smart contracts are not
+contracts have to admit that smart contracts are useful and necessary only when
+simple facts and few legal arguments are to be assessed. The only residual risk of
+disputes should regard only programming errors (there are always bugs!) and other
+minor things, disputes whose solution is arbitration. Conversely “complicated cases
+and where legal assessments are necessary, must be treated with AI techniques”.’
+
+Therefore, the crucial point in order to have a useful smart contract is that facts are
+well defined and legal arguments are not complex. This means, just to make an
+example, that an insurance contract covering let’s say the risk of loss of the crop due
+to drought implies the “natural” risk of disagreement between the parties about the
+severity of the drought, its incidence on the crop, the real entity of damages and
+more. However, the same contract might be replaced with a smart contract where the
+insurance coverage is linked to the extent of rains how reported by an authoritative
+and agreed weather forecast entity in a specific area (e.g. AccuWeather).
+
+Doing so a significant change happens in the concept of risk and in the object of
+the contract. There is clearly a shift from the risk of the crop loss to a parameter (the
+measurement of the rains) which the parties agree to consider linked to the loss of
+crop. The possibility that the same intensity of the rain can cause a higher or lower
+
+°The issue goes beyond the topic of smart contracts and blockchains and rather concerns the
+relationship between computation and law, see Santosuosso (2020), chap. 8.
+
+°Filippi and Wright (2019), p. 74.
+
+7See Kaulartz M Blockchain Arbitration. In: YouTube. https://www.youtube.com/watch?time_
+continue=30&v=N4jtK4HakiQ.
+About Smart Contract Dispute Resolution 209
+
+loss of crop in a specific field is a sort of sub-risk the parties accept in view, the
+client, of getting a prompt and unquestionable payment of a sum of money and, the
+insurance company, of having less disputes and litigations and their related costs of
+legal assistance.
+
+At the end, a contract where the insurance company agrees to pay a sum of money
+in relation to an agreed parameter, can be a computable (reasonably self-executing)
+contract. And this may be true for any kind of contract where the if is a parameter and
+the then are legal consequences clearly foreseen by legislation and/or clearly agreed
+in the contract. We might say that a smart contract would be comfortable in the world
+of Frederick Schauer rules, where only written and with non-general and open
+content rules deserve the quality of ‘rule’.*
+
+Having this in mind we can finally approach the issue of Smart Contract Dispute
+Resolution.
+
+4 Smart Contract Dispute Resolution
+
+The point is that we have to realistically accept that, even though the contract is
+carefully parametrized in its clauses and is self-executing at a high degree, some
+litigation may happen, for several reasons, from bugs which may always happen to
+unexpected and unforeseen events. A fully self-executing contract is not a frequent
+entity in complex matters, and this means that an efficient and reliable system of
+dispute resolution is a crucial point in order to have a fully development of smart
+contracts potentiality.
+
+A UK initiative starts from a similar view of the current system. According to Sir
+Geoffrey Vos, smart contracts will finally be able to take off only when market
+participants and investors have confidence in them. Traditional investors have yet to
+be convinced that their legal rights can be protected when trading in cryptoassets and
+entering into smart contracts.” This is the consideration on which a public consul-
+tation on blockchain and smart contracts was launched in May 2019 in the United
+Kingdom. It is a very pragmatic assumption that, although with an approach
+certainly putting the state at the center (if seen with the eyes of the great supporters
+of these technologies), reflects the widespread awareness that the balance between
+state and international regulations and blockchain is still to be found. The dilemma
+has been summarized as follows:
+
+Regulating too soon could provide valuable guidance as to the legitimate uses of
+blockchain technology but could also stamp out potential benefits. Regulating too
+
+8Schauer (1991).
+
+°The LawTech Delivery Panel, Legal statement on cryptoassets and smart contracts, UK Jurisdic-
+tion Taskforce, November 2019, available at https://35z8e83m 1ih83drye28009d1-wpengine.
+netdna-ssl.com/wp-content/uploads/2019/11/6.6056_JO_Cryptocurrencies_Statement_FINAL_
+WEB_111119-1.pdf visited 21 March 2020 (see the Introduction, p. 4, and the Foreword by Sir
+Geoffrey Vos, Chancellor of the High Court).
+210 A. Santosuosso
+
+late may dissuade the most risk-averse actors from exploring blockchains because of
+legal uncertainty while simultaneously allowing socially objectionable aspects of
+technology to emerge.'°
+
+The supporters of the very particular and different nature of smart contracts
+highlight three characterizing aspects. In the first place, the risk of litigation is
+poor, as smart contracts are programs codes determined by events, which execute
+the rules of the code: deterministic contracts contain sufficient information to
+determine a result without the need for external information (such as, for example,
+a transfer order of funds from one wallet to another on a certain date). Furthermore,
+and in theory, a smart contract does not need intermediaries, lawyers, judges, banks,
+insurance companies, in summary it does not need to resort to the authority of a third
+party. Finally, where conflicts arise, the remedy is arbitration.
+
+However, even arbitration, as it has emerged in blockchain/smart contract prac-
+tice, has its shortcomings. Firstly, the concept and legal value of arbitration change
+according to the environment (if internal to blockchain or off-chain “real world’’) and
+the jurisdictions. Some arbitrations in blockchain environment look like oracles, in
+the sense that the solution is given by a vote without any explanation. On the other
+side, the difference in jurisdictions is relevant in arbitration given in general legal
+systems, where the arbitration may be expensive and taking a long time. For
+instance, the Italian civil law has two kinds of arbitration, where the let’s say higher
+(arbitrato rituale) has the same legal value of a decision given by a court and very
+high costs; the less formal option (arbitrato irrituale) has the nature and value of a
+contract that leaves to the interested party the only choice to initiate an enforcement
+procedure in a public court, addressing the same problems that arbitration in smart
+contracts intends to prevent. At that point having signed the contract through an
+automatic or IT system is a meager satisfaction.
+
+Thus, we might conclude that the dispute resolution system is perhaps the
+bottleneck for a full development of computable contracts, both embedded in
+blockchain or not.
+
+5 When a Smart Contract Is Embedded in a Blockchain: A
+Deeper Exploration
+
+The core of the contractual structure in a blockchain is made up of three main
+elements: account, available assets and contract. By account, we mean an address
+that can identify a person, entity or group of people who will interact with the ledger
+in question, the so-called ledger. The assets include both tangible goods and
+services, invoices and exchanged units of value. More generally, the goods can be
+defined as the set of values exchanged and owned by one or more parties, who
+possess the cryptographic key that allows to give rise to the contract. The last
+
+'Filippi and Wright (2019), p. 57.
+About Smart Contract Dispute Resolution 211
+
+requirement is represented by the actual contract, intended as a logical sequence of
+actions that mediates the transfer of currency and data between the parties.
+
+The accounts send updates to the ledger, which consist of authorized transactions,
+thus changing their status. The transactions, before being aggregated and sequenced
+in a block, are sent to verify their integrity and data integrity. All ledger transactions
+are digitally signed by an account holder on the network. The ledger has three key
+properties, which differentiate it from traditional network traffic: (a) authentication,
+as an attacker cannot disguise himself using the account of a part of the transaction, if
+the party is not; (b) integrity, as the receipt of the transaction cannot be changed after
+the fact; (c) non-malleability, as any changes to the transaction will invalidate the
+issuer’s signature, thus also invalidating the transaction.
+
+Each clause is discussed and approved by both parties before being placed on the
+chain. Once approved, it is inserted in the first block and, at that moment, undergoes
+the transformation from natural language into encrypted language capable of being
+understood by the system. The operations that the parties perform are as follows:
+enter, through their cryptographic keys, both the clauses they intend to enter into the
+contract and the operations that the system will carry out automatically, in the event
+of violation of one of the aforementioned clauses. Thanks to the if/then sequence, if
+the system records the occurrence of the fact referred to in a certain clause (if), the
+contract will progress; if, on the contrary, the content of the clause is violated, the
+contract will automatically carry out the remedies provided by the parties themselves
+or by law. Thanks to the backup system, it will not be possible to find yourself in a
+situation where one party boasts the existence of some clauses and the other party
+boasts different clauses of the same contract. Just like the technologies that are used
+every day, from cell phones to computers, the blockchain is also equipped with a
+data saving system.
+
+In addition to the rescue system, the contract is also duplicated, so that, in the
+event of its modification, it is always clear which is the original shared by the parties
+themselves. A copy of the entire register is stored on each node-device of each
+participant, so that each information record contains both the copy of the transactions
+and the corresponding data in a predetermined format, and the block containing the
+transactions carried out in chronological order, protected then by a Hash code. To
+understand this operation, you can imagine a tree diagram: from a single starting
+point, represented by the agreement of the parties, several roads branch out, of which
+only one leads to the conclusion and full execution of the contract, while the others
+are all possible ramifications of different situations that can occur.
+212 A. Santosuosso
+
+6 Disputes Arising from Smart Contracts: The JUR
+Proposal
+
+On this reality, and on the consideration that in the general legal system the time and
+resources that a party must spend to obtain the execution of a contract (if the other
+party is in default) are much higher than that used to achieve the contractual
+agreement and its drafting, JUR bases its proposal. JUR, a young reality in the
+blockchain and smart contract field, formulates an interesting scheme:
+
+Thanks to blockchain, justice can shift from a centralized system to a
+decentralized one, while smart contracts will transform a slow and expensive process
+into one that is inexpensive, reliable, fast and affordable. Jur mixes these two
+technologies to deliver a dispute resolution system on a global scale, where decen-
+tralization is the fundamental value in order to create transparency, quality and
+incorruptibility. [. ..] Jur was born when CEO and co-founder Alessandro Palombo
+realized that replacing traditional contracts with smart contracts was not enough for
+the intended purpose of changing the law system. Sure, you can create self-
+automated contracts with smart contracts, but a judiciary decision by a court is
+always necessary for having it enforced into the real legal system. That meant that
+the innovative potential contained within smart contracts was nullified."
+
+The system designed by JUR distinguishes the different levels at which a smart
+contract is self-executing and realistically recognizes that, in many cases, the
+contract will be only partially self-executing or even depend on subjective evalua-
+tions, with the consequence that the use of a dispute resolution system offering
+guarantees is an essential condition for the application development of smart
+contracts.
+
+The proposal can be summarized as follows: (a) the judgment is not decentralized
+and requires that one or three arbitrators issue a written decision (the arbitrators earn
+the same amount regardless of their decision); (b) on the decision, the system
+performs a decentralized and blind peer review; (c) the referee being assessed
+remains anonymous; (d) three auditors, randomly selected, evaluate the decision
+and earn or lose tokens and reputation depending on whether they vote for or against
+the majority; (e) the referee being evaluated receives or loses reputation points in
+accordance with the reviewers’ vote.
+
+According to the proposers, in this way, an ecosystem is created that guarantees
+the quality of the judgments and the presence of an impartial judge. Everything
+happens within the blockchain system without recourse to public authorities. The
+idea is “to fill the market gap with an elegant solution that reduces the complexity of
+the current global legal system. In order to offer a truly innovative and affordable
+service, the platform is powered by a token utility, the JUR token, the token of
+justice”.
+
+'1(2020) Jur’s debut: the token of justice (JUR) is on public sale from 28th August. In: Medium.
+https://medium.com/jur-io/jurs-debut-the-token-of-justice-jur-is-on-public-sale-from-28th-august-
+abOffd8cbb59.
+About Smart Contract Dispute Resolution 213
+7 A Slow, Expensive Database?
+
+We do not know if blockchain technology will solve its problems and keep the
+promise we spoke of at the beginning of this chapter or if it will only prove to be a
+slow, expensive database.'* What is certain is that blockchain is increasingly
+intertwined with a complex of constantly evolving technologies. An efficient dispute
+settlement system can be one of the decisive aspects.
+
+References
+
+Filippi PD, Wright A (2019) Blockchain and the law: the rule of code. Harvard University Press,
+Cambridge
+
+Santosuosso A (2020) Intelligenza artificiale e diritto. Perché le tecnologie di IA sono una grande
+opportunita per il diritto. Mondadori Universita, Milano
+
+Schauer F (1991) Playing by the rules: a philosophical examination of rule-based decision-making
+in law and in life. Clarendon Press, Oxford
+
+Song J (2018) Why blockchain is hard. Medium. https://medium.com/@jimmysong/why-
+blockchain-is-hard-604 16ea4c5c
+
+'“Just like ‘cloud’? means someone else’s computer and ‘AI’ means a tweaked algorithm,
+“blockchain’ in this context means a slow, expensive database”: Song (2018).

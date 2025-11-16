@@ -1,0 +1,805 @@
+Arbitration International, 2024, 40, 513-524
+https://doi.org/10.1093/arbint/aiae024
+Advance access publication 8 September 2024
+
+Article
+
+OXFORD
+
+Arbitrability of cryptocurrency
+disputes in India
+Purvi Nema’*®
+
+ABSTRACT
+
+Over the past decade, the growth of cryptocurrencies has amazed policymakers worldwide,
+prompting governments, international organizations, and corporations to address the increasing
+financial activity in this unregulated and decentralized industry. The murmurs of crypto disputes
+accelerated after the dramatic collapse of the crypto-trading platform Binance on the day Bitcoin
+was valued very low, leading to huge losses for its investors. This incident has led to discussions
+about the potential of using a private forum, such as arbitration, to resolve conflicts in the crypto
+world. However, adopting arbitration in cryptocurrency disputes raises complex questions, such as
+whether or not cryptocurrency disputes can be settled by arbitration. This article explores the issue
+of arbitrability of cryptocurrency-related disputes in India, particularly those related to payment
+and security tokens. Before discussing the issue of arbitrability, the article will first provide an over-
+view of Indian law on cryptocurrencies, including their validity and regulation. Based on this legal
+background, it will examine the scope of arbitrability under the Arbitration and Conciliation Act of
+1996, focusing on the subject matter in dispute and the public policy test.
+
+INTRODUCTION
+
+The expansion of cryptocurrencies in the last decade has astounded policymakers across the
+globe, including governments, international organizations and corporations, causing them to
+tackle the rising financial spending in this unregulated and decentralized industry. What seemed
+like an innovative stunt in its inception is now alarming as it portends the collapse of the lender
+of the last resort and democratization of finance. Cryptocurrencies have revolutionized how
+information is stored and authenticated, assets are transferred, services are delivered, and insti-
+tutional issues are addressed.
+
+Primarily, it is significant to understand the expanse of cryptocurrency on the blockchain
+network. Blockchain is a decentralized ledger of digital transactions that operates on a consen-
+sus basis among its network of users regarding what transactions have occurred, between which
+parties, and in what amount.’ The record of this transaction is secured using cryptography
+
+* Purvi Nema is a law graduate from the National University of Study and Research in Law, Ranchi, India. She completed her
+LLM from NALSAR University of Law, Hyderabad, India. Email: purvil621@gmail.com.
+
+' Ernest Edward Badway and Kristen L Howell, ‘Arbitrating in the Cyber World of Cryptocurrency and Blockchain Regimes’
+(2019) https: //www.kluwerarbitration.com/document/kli-ka-drj-74-04-005?q=cryptocurrency (last accessed 18 Sep 2022).
+
+© The Author(s) 2024. Published by Oxford University Press on behalf of the London Court of International Arbitration. All
+rights reserved. For commercial re-use, please contact reprints@oup.com for reprints and translation rights tor reprints. All other
+permissions can be obtained through our RightsLink service via the Permissions link on the article page on our site—for further
+information please contact journals.permissions@oup.com.
+
+GZ0Z JOqWEAON G] UO Jasn apuNyUR|d eule|NdsjoW INNIWSU] Yeeujo|gig Aq 6/20GZZ/E1S/P/OP/e|oUe/UOH esque /LWO ‘dno ‘siluspede//:sdy}Y Woy papeojumMoq
+$14 e¢ FB Nema
+
+known as tokens, which are tradable assets or utilities that reside on their blockchain network,
+Depending upon the characteristics of these tokens, they are used for different purposes, such
+asa mediam of payment (known as a payment token or cryptocurrency) , as crypto rebypoth-
+ecation (known as an asset or security token), as a good or service (known as a utility token),
+and as a representation of a unique asset bke a piece of art, digital content, or media (known as
+a non-fungible token).”
+
+Of all the forms, the global payment token has a wider adoption considering the current global
+cryptocurrency market cap is estimated at over 1.05 trillion US dollars,’ while India ranks fourth
+in the adoption of cryptocurrency.’ Cryptocurrencies have attracted a bounty of investments
+from various businesses, especially from start-ups. In addition, the market of crypto-trading plat-
+forms, crypto exchanges, and crypto brokerage, much like for securities, is flourishing.
+
+It is no hidden fact that there shall be a dispute wherever there is money. Irrespective of
+
+cryptocurrency’s tamper-resistant, automated, transparent, and decentralized nature, it is not
+a dispute-proof system. The lack of regulations and information in the cryptocurrency domain
+has boosted fraudsters to lure investments, increased the scope of money laundering, amplified
+the breach of contractual obligations and dissipation of assets, leaving the defrauded investors
+with practically no recourse. In response to these disputes, the extent of state intervention in
+various jurisdictions diverges in a manner such that while some states like China have issued
+bans on crypto assets, other states like the United States of America (USA) and the United
+Kingdom (UK) have issued regulations to put restrictions on the transactions, while a few like
+Ecuador have accepted cryptocurrency as a legal tender.
+
+‘The popularity of arbitration in crypto disputes came forth in the recent dispute involving
+the collapse of the crypto-trading platform Binance and the consequent loss to its investors.”
+This dispute accelerated deliberation on the possibilities of other disputes that are plausible
+in the crypto world and has stirred policies on arbitration as one of the possible legal sola-
+tions. However, it gives rise to many complexities, such as the issue of arbitrability—whether
+cryptocurrency disputes can be settled by arbitration, Does its legality impose a problem in
+arbitrability? In the article, the author will investigate the arbitrability of disputes related to
+cryptocurrencies (particularly payment and security tokens) in India.
+
+Before delving into a discussion on arbitrability, I will outline the position of Indian law on
+cryptocurrency regarding its validity and then consider who could be an appropriate regulatory
+authority and how it should be regulated. Based on the above legal background, I will discuss
+the circumference of arbitrability under the Arbitration and Conciliation Act of 1996 (Indian
+Arbitration Act) regarding the subject matter in dispute and the public policy test,
+
+CRYPTOCURRENCIES DISPUTES
+Due to the evolving and complex nature of cryptocurrencies, it is important to identify crypto
+disputes. Primarily, itis difficult to compartmentalize it as currency, asset, securities, property,
+goods, or services in order to lay down relevant regulations. Cryptocurrency disputes may range
+
+2? IE Insights, 2022
+; wwwue edn fins e-really- something-there / {last
+accessed 18 Sep 2022).
+* ‘Cryptocurrency Prices, Charts And Market Capitalizations, CoimMarketCap’ https: //coimmarket
+05 - Nov 2022).
+‘Global Crvpto. Adoption Index, 2022' (Chainalysis, 14 September 2022) hitps: / /blog.chain
+- p20! (last ac cessed 14 Oct 2022).
+
+com/ (last accessed
+
+Ve
+AL OLY rpto- adopt
+
+Derivati ves 5 Trading and Decentralised Finance on the Hloclechain (ies uwer "Arbitration Blog, zt) het : nblog.
+
+: the
+>-arhitration-2 “pramcr-on- the-world-of-
+
+/ Cast accessed | 9 Sep 3022).
+
+yee sgnre
+tht
+
+Axbitrability of cryptocurrency disputes in India « S15§
+
+from simple questions of breach of contract to financial crimes. The following disputes have
+been identified so far in different matters: execution or breach of obligations under commercial
+contacts between the crypto actors; differences relating to crypto assets as objects of contract
+such as sale or exchange of cryptocurrencies; lack of access to trading platforms; faihire to make
+payments; the risk of dissipation of assets; using digital currencies to hide assets; seeking to
+assert proprietary claims over particular assets; conversion of cryptocurrencies into fiat carren-
+cies; fraudulent claims or misrepresentations in initial coin offerings; theft of cryptocurrencies;
+money laundering investigations; tax evasions; intellectual property issues, such as patents, etc.
+Many of these issues have been litigated in foreign jurisdictions wherein claimants either sought
+an injunction against the dissipation of assets or an order for the freezing of crypto wallets or
+execution of contracts, or keeping the cryptocurrencies in trust.
+
+Amidst the murmurs of rising numbers of civil lawsuits, the impending arbitration proceed-
+ings against the major crypto-trading platform Binance by thousands of its investors drew the
+attention of the arbitration community. The dispute arose from the shutdown of the Binance-
+trading platform on 19 May 2021, which was the day when the crypto value of Bitcoin dropped
+drastically, but the investors couldn't access their accounts due to the outage, and they suf-
+fered huge losses.“ The terms of use of Binance provided that any dispute shall be contested
+before the Hong Kong International Arbitration Centre (hereinafter referred to as HKIAC),’
+Consequently, around 2300 claimants are in the process of jointly initiating arbitration proceed-
+ings in the HKTAC, which is, interestingly, funded by another crypto token Liti®
+
+in transactional and investrnent matters, the borderless digital existence of cryptocurrency,
+issues of lack of legislation, cross-border jurisdictional hurdles, potential Jack of expertise of the
+domestic judges, dificulty identifying the parties to the dispute and the long period of time that
+it can take make litigation an unfeasible option for the crypto disputes. Internationally, arbitra-
+tion has grown popular as a dispute resolution medium in cross-border transactions, as well
+as investor—state disputes pursuant to bilateral investment treaties.” Prominently, arbitration
+ensures party autonomy, flexible rules, choice of law, neutrality, cost-effectiveness, time-bound
+resolution, cross-border enforcement, and finality of awards.'° Similar to consensus-based trans-
+actions in cryptocurrency, arbitration is also a consensus-based dispute resolution mechanism.
+
+in pace with the technology, specific rules have been rolled out to facilitate alternative dispute
+resolution in the field of cryptocurrencies like the JAMS draft Rules Governing Disputes arising
+out of Smart Contracts’ and the “U.K. Jurisdiction Taskforce Digital Dispute Resolution Rules,
+2021°' The rules provide for the appointment of expert arbitrators, fast-track resolution, con-
+fidentiality, implementation of awards, and the option of an on-chain arbitration mechanism,
+
+REGULATING CRYPTOCURRENCIES IN INDIA
+
+India has been hesitant to take a stance on cryptocurrencies, not just on the question of their
+validity but also on who and how it should be regulated. To decide upon the legal validity of
+these virtual currencies, it is imperative to first decide upon the nature of cryptocurrencies,
+‘The emergence and rise of cryptocurrency has baffled Indian regulators, mainly because its
+
+° ibid.
+
+ Binance, https: //wwwbinance.com (ast accessed 19 Sep 2022).
+
+LL LitiCapital, “The Binance Claim: Liti Capital Funds the First Case of its Kind in the Crypto World’ hity
+case-portfolic/ (last accessed 14 Oct 2022).
+
+° Susan Franck, “The Role of International Arbitrators’ (2006)12 ILSA J. Int'l & Comparative L. 499.
+
+‘© Tarnar Meshel and Moin A Yahya, ‘Crypto Dispute Resolution: An Erapirical Study’ (2021) 2 Journal of Law, Technology
+& Policy 187, 240.
+
+4 Sir William Blair and others, ‘Arbitrating Financial Disputes--Are They Different and What Lies Ahead?’ (2022) 38
+Arbitration International 9.
+
+ital com /
+
+yee sgnre
+tht
+
+516 e« PE Nema
+
+characteristics and functions can not be easily compartmentalized as currency, asset, securities,
+goods, or services,
+
+‘The first cryptocurrency, Bitcoin, was envisioned as a ‘peer-to-peer version of electronic cash
+that would allow online payments to be sent directly from one party to another without going
+through a financial institution.’ If we categorize cryptocurrency simply as a payment method
+or currency, the official lender of last resort, ie the Reserve Bank of India (RBI), would be the
+appropriate regulatory body.
+
+RBI, via a series of press releases in 2013 and 2017, cautioned against the usage, holding and
+trading of virtual currencies.’* In 2018, RBI banned financial entities from facilitating services
+or dealing in virtual currencies."? The aforesaid RBI circular was challenged in the Apex Court
+on the grounds of violating article 19 of the Constitution of India. ‘The Supreme Court, while
+accepting the power of RBI to regulate virtual currencies, lifted the impugned ban imposed by
+RBI on the grounds of non-proportionality and non-application of mind and so, violative of
+article 19(1 }{g).*5
+
+In the meantime, the government's inter-ministerial committee proposed a blanket ban on
+cryptocurrencies. Consequently, the ‘Banning of Cryptocurrency & Regulation of Official
+Digital Currency Bill, 2019’ was published. However, the judgment led to the lapse of the
+bill banning cryptocurrency. Subsequently, in November 2021, it was proposed that the
+‘Cryptocurrency & Regulation of Official Digital Currency Bill, 2021) prohibiting private cryp-
+tocuxrencies except for promoting the underlying technology, should be presented before the
+Lok Sabha for consideration and passing.’°
+
+The next major discourse was introduced through Finance Bill 2022, wherein ‘virtual digital
+assets’ were defined to include cryptocurrency;"’ as well as collecting a whopping 30 per cent
+tax on any transfer,” the bill imposed a 1 per cent TDS (tax deducted at source) on such assets.”
+in the absence of any statutory guidance, the Finance Act 2022 reaflirms the future of regulation
+on cryptocurrencies in India even though ambiguity over the ban on cryptocurrencies subsists
+with discretionary power given to the central government to exclude certain assets from the
+definition of virtual digital assets under section 47A of the Income Tax Act of 1961.
+
+Furthermore, the Advertising Standards Council of India issued “Guidelines in relation to
+Virtual Digital Assets’ on 23 Pebruary 2022, whereby it mandated the display of a disclaimer in
+advertisements containing cryptocurrencies on the grounds that they are unregulated and risky
+with no legal recourse for loss from the underlying transactions. It is interesting that although
+the market regulator, the Securities and Exchange Board of India (SEBL), has not clarified its
+stance on the legitimacy of cryptocurrencies, it was reported that in May 2022, in response to
+queries by the Parliamentary Standing Cornmittee on Finance regarding virtual digital assets,
+SEBI suggested that ‘the advertisement disclosure should also talk about possible violation of
+laws such as the Consumer Protection Act.”
+
+12
+
+Satoshi Nakamoto, ‘Bitcoin: A Peer-to-Peer Electronic Cash System’ (Bitcoin, 2008) www. bit
+IS Reserve Bank of India, Press Release: 2013-2014/1261, RBI cautions users of Virtual Currencies against Risks, December
+24, 2013; Reserve Bank of India, Press Release: 2016-17/2054, RBI cautions users of Virtual Currencies, 01 February 2017.
+4 Reserve Bank of India, RBI/2017-18/154, Prohibition on dealing in Virtual Currencies (VCs), 06 April 2018.
+‘Internet & Mobtie Association of India v Reserve Bank of India (2020) 10 8.C.C. 274.
+6 Lok Sabha, Bolletin-Part If (General Information telating to Parliarnentary and other matters}, No. 3293-3304,
+November 2021.
+7 income Tax Act of 1961, 847A.
+ibid s 11SBBH.
+° ibids 1968.
+® The Hindu, ‘SEB Flags Concerns Over Regulation of Cryptos’ (The Hindu Business i Line, OG June 2022) 3
+
+SSCS
+
+hm
+Ws
+
+PP,
+
+(last
+
+4 ehin
+
+inesstine.c om / Beet oney- and- -banking,
+
+ebi- Hags- COMCOTES -OWeLr ~regulation- of rorypte aS fart
+
+accessed 05 November 2022).
+
+yee sgnre
+tht
+
+Axbitrability of cryptocurrency disputes in India 2 $17
+
+it can be summarily put that sectoral regulators are generally hesitant to regulate cryptocur-
+rency considering the ambiguous character of crypto assets, Currently, the taxation regime is
+the only legislation dealing with cryptocurrency transactions, fany sectoral regulator lays down.
+a definitive guideline, we will have a clearer picture of how it impacts public rights, thereby
+demanding court intervention in disputes. In the absence of any such guidelines, the parties to a
+crypto contract can seek recourse in any private foram for dispute resolution,
+
+UNDERSTANDING THE ARBITRABILITY OF
+
+CRYPTOCURRENCY DISPUTES IN INDIA
+Unlike traditional litigation, arbitration is a voluntary contractual arrangement between the par-
+ties. The decision to arbitrate affects the rights of the parties to the agreement and has limited or
+no implication for the public at large, unlike decisions of the courts (rights in personam v rights
+in rent). This elucidates a significant facet of arbitration, arbitrability, which guides the parties to
+determine the disputes that can be referred to arbitration. Arbitrability is specific to the national
+policy of every country.
+
+The Indian Arbitration Act does not positively lay down the characteristics of arbitrable
+disputes. Rather, it provides a foundation for the courts to draw an interpretation of non-
+arbitrability under section 2(3), read in conjunction with section 34(2)(b), While section 2(3)
+draws a line that certain disputes are not to be referred to arbitration, section 34(2)(b)() pro-
+vides for the setting aside of awards given in a non-arbitrable matter and the subsequent clause
+guides the courts to determine non-arbitrability, ie when ‘the arbitral award is in conflict with
+the public policy of India”! Simply put, section 34(2)(b) lays down two different grounds for
+setting aside awards. Firstly, the underlying subject matter is non-arbitrable and secondly, the
+award conflicts with the public policy of India.
+
+Therefore, to understand the arbitrability of any dispute, it is fair to discuss the dimensions of
+arbitrability set out by judicial decisions under section 34(2)(b). We will bifurcate this discus-
+sion, deliberating upon the subject matter of crypto disputes and their challenge to the public
+policy of India.
+
+The subject matter of dispute
+
+Arbitration in India, essentially a private dispute settlement forum, does not cover disputes
+with subject matter concerning public implications or such permanence that it requires court
+adjudication, Non-arbitrability is a core consideration when deciding the jurisdiction of arbitral
+tribunals, and it was elaborated by the Supreme Court in the Booz Allen case.” In this case, the
+issue before the Court was whether the arbitral tribunal could decide upon the sale of mort-
+gaged property, While answering in negative, the Court held that a suit for the enforcement
+of a mortgage entails action in rem, so it can be dealt with only by civil courts. In determining
+what matters shall not be arbitrated, the Court enlisted three questions that cover the facets of
+non-arbitrability:
+
+(i) “Whether the disputes are capable of adjudication and settlement by arbitration?
+ii) Whether the disputes are covered by the arbitration agreement?
+(iii) Whether the parties have referred the disputes to arbitration?”
+
+4. Arbitration and Conciliation Act of 1996, s 34(2)(b) (ii).
+*” Booz Allen & Hamilton Inc. v SBI Home Finance Ltd. (2011) § SiC.C. 532.
+% ibid at €34.
+
+4
+H
+
+AR Ears
+LAPhL3¢
+
+TAAL LATS Dee Cae
+
+.
+ier)
+
+,
+
+iy Arai ree
+
+mye
+
+:
+SPL IDD IEG CUPPED CLECD IND ETN CURD E OUTED
+
+eh HID Py ae eretaTe)
+GIT TELLS LTS ELS Sees ese MRS LES MOUSE SLL TES La
+
+he
+On
+§18 e« EF Nema
+
+While the second and third questions deal with the ambit of the arbitration agreement and the
+parties’ pleadings, respectively, the first question has a wider connotation for certain disputes
+that are either expressly or irnpliedly barred from adjudication in arbitration, This is because
+arbitral awards resulting from a private agreement cannot alter the rights or obligations of some-
+one not bound by the clause.
+
+The general principle accepted by the courts is that disputes that relate to actions in rem, ie
+‘determining the title to property and rights of the parties, not merely among themselves but also
+against all the persons at any time claiming any interest in the property, are non-arbitrable.“ In
+the Booz Allen case, the Court illustrated certain non-arbitrable disputes: ‘(i) disputes relating
+to criminal offences; (i) matrimonial disputes; (Hi) guardianship matters; (iv) insolvency and
+winding-up matters; (v) testamentary matters and (vi) eviction or tenancy matters where spec-
+ified courts are conferred jurisdiction in special statutes.” This illustrated list guides the parties
+to take matters of like nature to courts and not arbitral tribunals.
+
+Additionally, where the statute excludes the jurisdiction of the civil court and confers exclu-
+sive jurisdiction on a specified tribunal or court, then, as a matter of policy, disputes under those
+statutes shall not be arbitrated.”* It is stressed that the parties cannot choose between the adjudi-
+cating authority. In the words of the Apex Court, ‘implicit non-arbitrability is established when
+by mandatory law the parties are quintessentially barred from contracting out and waiving the
+adjudication by the designated court or the specified public forum.”
+
+Subsequently, while dealing with theissueofthe determinationoflandlord—tenantdisputes, the
+Supreme Court, in the Vidya Drolia case,” ventured into the question of deciding non-arbitrable
+subject matters. It laid down a four-pronged test to determine subject matter arbitrability
+
+(1) ‘When the cause of action and subject matter of the dispute relates to actions in rem, that
+do not pertain to subordinate rights in personam that arise from rights in rem;
+
+(2) When the cause of action and subject matter of the dispute affects third-party rights;
+have erga omnes effect; require centralised adjudication, and mutual adjudication would
+not be appropriate and enforceable;
+
+(3) When the cause of action and subject matter of the dispute relates to inalienable sover-
+eign and public interest functions of the State and hence mutual adjudication would be
+unenforceable;
+
+(4) When the subject matter of the dispute is expressly or by necessary implication non-
+arbitrable as per rnandatory statute(s)?""
+
+‘The Supreme Court, while setting aside the indirect ban imposed on virtual currencies by the
+RBL opined that where cryptocurrency features as a medium of exchange having some value,
+
+it can be treated as currency subject to the RBI regulations.” If it is identified as a rmedium of
+
+exchange, then any adjudication in the matter will affect the rights or Habilities of the public
+
+in general, Furthermore, the currency would subject to RBI governance under the RBI Act of
+
+1934, and cryptocurrency disputes wold then be non-arbitrable. However, other than cau-
+tions, KYC (know your customer) compliances, and taxation policy, the government has
+
+* Vidya Drolia v Durga Trading Corporation (2021) 2 S.C.C 1 at €37.
+
+= Booz Allen e& Hamilton inc. v SBI Home Finance Ltd. (2011) § 8.0.0. $32 at 936.
+
+A, Ayyasamy v A. Paramasivan (2016) 10 $.C.C. 386 at 38; Viral Kishor Shah v Jayesh Dinesh Shah (2016) 8 S.C.C. 788
+” Vidva Drolia v Durga Trading Corpn. (2021) 2S.CC bat G54.
+
+8 ibid,
+
+” Vidya Drolia v Durga Trading Corpn. (2021) 2S.CC 3 at 76,
+
+© Internet & Mabile Assn. of India v RBI (2020) 10 $.C.C. 274.
+
+Indian Computer Emergency Response Teara, Directions under s 70B(6) of the Information Technology Act, 2000 relating
+to information security practices, procedure, prev ention, r¢ response and reporting of cee incidents for Safe & Trasted | Internet.
+Available at: https:, EK 3
+
+MPTVE
+ff wwowcert- in. Org. in it
+
+ae etree
+a vaatl
+
+'
+4
+
+ett
+
+Arbitrability of cryptocurrency disputes in India » $149
+
+not yet clarifed whether the RBI or the SEBT will be the regulatory body for cryptocurren-
+cies. The ambiguous position on the legal validity of cryptocurrencies makes their arbitrability
+contentious, Alternatively, we can say that the non-arbitrability of cryptocurrencies is not yet
+established,
+
+Among the various fields where legal scuffles in cryptocurrency are currently taking place
+other than breach of contract, financial disputes and fraud occupy the major area. In this con-
+text, it should be noted that the arbitrability of financial disputes and fraud in India is in a grey
+zone. In the following part, I will analyse how the arbitrability of cryptocurrency disputes will
+be affected if they are related to the aforementioned areas.
+
+Arbitrability of financial disputes concerning cryptocurrency
+Financial disputes cover a range of disputes, including those relating to insider trading, unfair
+and fraudulent trading in securities, stock exchange defaults, credit defaults, regulatory viola-
+tions, non-compliance with ethical codes of conduct, insurance misselling, banking and finance
+claims, misrepresentation in an issue prospectus, etc. India has a multidimensional regulatory
+frarnework that includes sectoral legislation and governing regulators.
+
+The fragmented financial adjudication system includes governing bodies such as the Ministry
+of Corporate Affairs for compliance under the Companies Act of 2013; SCORES, a central-
+ized grievance redressal system of the Securities and Exchange Board of India Act of 1992 for
+claims related to saving, investment, share and trading of securities; the banking ombudsman
+under the RBI Act of 1934 for claims related to banking and finance; the insurance regula-
+tory and development authority for insurance-related claims; the forward market commission
+for disputes related to commodities; the competition commission of India for antitrust and
+competition-related matters; the debt recovery tribunal for recovery of debt; and the national
+company law tribunal for various corporate compliances as well as insolvency disputes.
+
+in India, while insolvency matters are non-arbitrable, other financial disputes are ousted from
+arbitration by the subjective and wide interpretation of terms like ‘third-party rights’, ‘central
+adjudication, ‘sovereign, and ‘public interest’ in the tests provided in the Vidya Drolia jadg-
+ment. When it comes to other jurisdictions, for reference, arbitrability of financial disputes is
+relaxed and regulated whether it is relaxation for the financial sector under the UK Arbitration
+Act of 1996; the US Financial Industry Regulatory Authority approved by the Securities and
+Exchange Commission; the Singapore Financial Industry Dispute Resolution Centre set up by
+the Monetary Authority of Singapore; or the Hong Kong Financial Dispute Resolution Centre
+or P.R.LMLE, set up by International Chamber of Commerce.”
+
+it is pertinent to note that the nature of current fintech (finance-technology interface) dis-
+putes, whether they relate to digital currency, digital payments, metaverse, non-fungible tokens,
+utility tokens, or cryptocurrency, shatters the compartmentalized notions of finance in the
+Indian financial system. The problem arises due to their multifaceted and transnational charac-
+ter, which makes the traditional dispute resolution mechanism insufficient. The complex nature
+of transactions in cryptocurrency results in disputes of a financial nature, such as fraudulent
+trading, crypto-exchange defaults, misrepresentation in initial coin offerings, etc, In these dis-
+putes, litigation might give rise to dubious results due to a lack of governing regulation, the
+ambiguous identity of cryptocarrency, and a dearth of required expertise in the subject matter.
+
+As we delve more into the nature of disputes, the closest analogous identity to cryptocur-
+rency seems to be that of securities. To analyse what amounts as securities under section 2(h) of
+the Securities Contract Regulation Act of 1956,” the Allahabad High Court applied the famous
+
+? Sir William Blair and others, ‘Arbitrating Financial Dispates—Are They Different and What Lies Ahead?’ (2022) 38
+Arbitration International 4.
+
+® § 2(h) ‘securities’ inclunde—{i) shares, scrips, stocks, bonds, debentures, debenture stock, or other marketable securities
+
+yee sgnre
+tht
+
+§20 e FEF Nema
+
+Howey test that ‘enlists three main features of an investraent contract: G) involves an invest-
+ment of money; (i) investor has an expectation of profit; and (iii) the profit is generated by the
+issuer.” Considering the distinct nature and operation of different cryptocurrencies, it roight
+be better to apply the test subjectively, If the investment amounts to an investment of money
+in the cryptocurrency on the expectation of receiving profit from the entrepreneurial efforts of
+others, it can fall within the definition of securities, presumably within the bead of marketable
+security,
+
+The securities market is governed by the SEBI Act of 1992 in India, which establishes the
+securities appellate tribunal,” and bans the jurisdiction of the civil court.” Furthermore, the
+act also states that ‘since the particular enactment creates special rights, obligations and accords
+special powers to tribunals, the disputes falling under the SEBIT Act shall not be arbitrable\"*
+Against this background, read with the Vidya Drolia case, disputes about cryptocurrency having
+the nature of securities will not be arbitrable.
+
+However, the matter regarding cryptocurrencies is contentious because most disputes
+between the parties result from pre-existing, private, contractual relationships that generally
+do not affect rights in rera, such as insider trading in crypto exchanges or price manipulation
+of crypto assets markets. In this respect, the disputes that result from the transactions between
+the crypto exchanges and the investors might be arbitrable within the purview of the arbitration
+mechanism for stock exchanges and for investor grievance redressal by the SEBI”
+
+Arbitrabitity of fraud disputes concerning cryptocurrency
+
+The judicial journey of arbitrability of disputes related to or on frauds has generally been rocky,
+‘this is because certain fraud disputes address questions of a public nature that need adjadi-
+cation by a public forum and not a private settlement. With regard to cryptocurrency, fraud
+right relate to either the entirety of the transaction, which will have implications of criminal
+offences like cheating, forgery, fabrication of facts and impersonation, or the fraud might be
+post-investment related to false payment in currencies or depicting the wrong value of the cur-
+rencies, In different judicial pronouncements, the courts have tried to distinguish fraud cases
+that can and cannot be arbitrated, which will help us analyse the chance of arbitrability of cryp-
+tocurrency disputes.
+
+In the A. Ayyasamy case,” it was observed that if accusations of fraud make a case for a crimi-
+nal offence, ifthe case involves complex issues that essentially need adjudication by a civil court
+or where it involves allegations of fabrication or forgery or where fraud hits on the validity of the
+contract and so on the arbitration agreement, such matters will be non-arbitrable as they involve
+questions which are of public nature.”
+
+To determine whether the plea of fraud involves serious allegations or not, the Court laid
+down two tests that are: ‘(1) does this plea permeate the entire contract and, above all, the
+
+of a like nature in or of any incorporated company or other body corporate; {ia} derivatives; (ib) units or any other instrument
+issued by any collective investment scheme to the investors in suck schemes; (ic) security receipt as defined in clause (zg) of s 2
+of the SARFESI Act, 2002; Gd} units or any other such instrament issued to the investors under any mutual fond scheme; (ii)
+Government securities; (iia) such other instruments as may be declared by the Central Government to be securities; and (ii)
+sights or interest in securities.
+
+* Securities and Exchange Commission v Wij. Howey Co. 328 US. 293 (1946).
+Paramount Bio-Jech Industries Ltd. v Union of India, 2004 All LJ. 2582.
+Securities and Exchange Board of India Act of 1992, s 180.
+* ibid s 1S¥.
+8 Kingfisher Airlines Ltd. v Prithvi Malhotra, 2013 (7) Born. CR. 738 Ondia).
+Securities and Exchange Board of India, Arbitration Mechanism in Stock Exchanges, CIR/MRD/DSA/24/2010, 11
+August 2010; Securities and Exchange Board of India, Investor Grievance Redressal System and Arbitration Mechanism, CIR/
+CDMRD/DIECE/02/2015, 16 November 2015.
+
+® A. Ayvasamy v A. Paramasivam (2016) 10 SIC.C. 386.
+
+* ibid at $25.
+
+RO
+
+3
+
+a
+
+2,
+
+Xo
+
+yee sgnre
+tht
+
+Axbitrability of cryptocurrency disputes in India 2 §21
+
+agreement of arbitration, rendering it void, or (2) whether the allegations of frand touch upon
+the internal affairs of the parties inter se having no implication in the public domaim* A bet-
+ter clarification of this test by the Supreme Court was set out in the Avitel Post Studioz case,”
+wherein the Court observed that: “The first test is satished only when it can be said that the arbi-
+tration clause or agreement itself cannot be said to exist in a clear case in which the court finds
+that the party against whom breach is alleged cannot be said to have entered into the agreement
+relating to arbitration at all. The second test can be said to have been met in cases in which alle-
+gations are made against the State or its instrumentalities of arbitrary, fraudulent, or mala fide
+conduct, thus necessitating the hearing of the case by a writ court in which questions are raised
+which are not predominantly questions arising from the contract itself or breach thereof but
+questions arising in the public law domain.
+
+Placing reliance on the above cases, we can deduce what matters of cryptocurrency fraud are
+arbitrable. For instance, when initial coin offerings or bios of fictional founders or white papers are
+fabricated, the contract between the investor and the crypto platform is void. Hence, it hits on the
+legitimacy of the arbitration agreements. Similar to traditional Ponzi schemes (as provided under
+the Chit Funds Act of 1982), crypto investments can be used as bait for Ponzi schemes. Under the
+Chit Funds Act, arbitration is mandatory before the Registrar of Chits. In the absence of parent
+regulation, private coramercial arbitration can presumably be a preferable alternative, but again, if
+the matter is of a public nature, private dispute settlement is doubtful. The dispute seems arbitrable
+in matters relating to market manipulation, broker or dealer fraud, or creating artificial demands,
+
+Public policy
+
+Until the 2015 Amendment to the Indian Arbitration Act, public policy was provided only as
+one of the grounds under section 34(2}(b) (ii), upon which arbitral award can be set aside.
+Public policy is not defined in the Act or elsewhere. However, it is generally referred to as ‘all
+such fundamental principles that provide the basis of administration of justice and enforcement
+of law in this country including principles and standards established by the Constitution and
+existing laws of the country.’ Regarding the Indian Arbitration Act, what accounts as public
+policy is an open ground for exercising judicial discretion.
+
+The Apex Court in the Renusagar case,* ‘construing the term public policy in Section 7(1)
+(b) (ii) of Foreign Awards (Recognition and Enforcement) Act, 1961, held that an award will
+be contrary to public policy if it contravenes any of these three factors: fundamental policy of
+Indian law; public interest; or principles of justice and morality’ Subsequently, in the Saw Pipes
+case,’ the Court widened the connotation of public policy and added another feature of patent
+illegality. The Court elucidated that violating statutory provisions is against the public interest
+and adversely affects the administration of justice. Hence, awards premised on illegality under
+a statute shall be patently illegal and against the public policy under sections 34 and 48 of the
+Indian Arbitration Act.
+
+This expansion of the public policy ground in the Saw Pipes judgment was criticized in
+the 246th Law Commission Report for increasing the scope of judicial intervention in the
+enforcement of awards in international commercial arbitration.’ It was suggested that patent
+illegality be extracted from public policy and inserted as a separate ground under section 34,
+Subsequently, the 2015 Amendment to the Act firstly inserted clause (2A) to section 34 that
+
+” Rashid Raza v Sadaf Akhtar (2019) 8 SCC. 710.
+
+’ Avitel Post Studioz Ltd. » HSBC PT Holdings { Mauritius) Ltd. (2021) 4S.C.C. 713, 935.
+
+Sir PC Markanda, Law Relating to Arbitration and Conciliation (10th ed., Lexis Nexis 2020).
+
+% Renusagar Power Co. Lid. v General Electric Co.,1994 Supp (1) S.C.C. 644.
+
+“© ONGC. Lid. » Saw Pipes Lid. (2003) 5 SCC. 705.
+
+7 Law Commission of India, Report No. 246----Amendments to the Arbitration and Conciliation Act 1996, 21-22 (2014).
+
+:
+
+a
+oe
+
+4
+
+&
+
+a
+
+§22 e FEF Nema
+
+provided that an arbitral award in domestic arbitrations can be set aside if it is vitiated by patent
+iWegality; and secondly, added an explanation to section 34(2)(b) (i) to clarify the elements of
+public policy which now inchides awards affected by ‘fraud or corruption or contravention with
+the fundamental policy of Indian law, or conflict with basic notions of morality or justice, or
+violate Section 75 or Section 81 of the Indian Arbitration Act’
+
+With regard to the present discussion on disputes in cryptocurrencies, the plausible ground
+to challenge the arbitrability of an arbitral award is its contradiction with the ‘fundamental pol-
+icy of Indian law. The lack of clarity in fixing the legality of cryptocurrency begs the question of
+whether an arbitral award relating to cryptocurrencies is contrary to the ‘fundamental policy of
+indian law’? What is regarded as a ‘fundamental policy of Indian law’ has been deliberated on
+by the courts in different instances.
+
+Earlier, in the Renusagar case, the Court described the concept of fundamental policy as the
+‘core values of India’s public policy as a nation, which may find expression not only in statutes
+but also time-honoured, hallowed principles which are followed by the courts’ What the
+Court meant by fundamental policy was not merely violation of any statutory provision but vio-
+lation of the basic legal principles of Indian law (posited or not) that cannot be compromised.
+
+Before the 2015 Amendment, the Apex Court in the Western Geco case’ provided that ‘fun-
+damental policy of Indian law would illustratively refer to three juristic principles, namely, judi-
+cial approach; principles of natural justice and Wednesbury principles of reasonableness. This
+was further fortified by the Court in the Associate Builders case.* Indeed, these pronouncements
+would open the expanse of what amounts to reasonableness in fundamental policy to judicial
+intervention. This led to the supplementary report of the Law Commission and, consequently,
+the insertion of caution that ‘the courts should not review the merits of the case while examin-
+ing the question whether an award is in contravention with the fundamental policy of law’ via
+the 2015 Amendment.”
+
+Assuming the government comes up with legislation that directly or indirectly prohibits
+transactions in cryptocurrencies (as deliberated earlier), such a ban will have a different impact
+on foreign and domestic arbitral awards. With regards to domestic awards, what followed the
+2015 Amendment was the clarification in the Ssangyong case,” ie ‘what is not subsumed within
+the fundamental policy of Indian law, namely, the contravention of a statute not linked to pub-
+lic policy or the public interest, cannot be brought in by the backdoor when it comes to set-
+ting aside an award on the ground of patent illegality’. In other words, if cryptocurrencies are
+banned, their prohibition shall result in a refusal to enforce an arbitral award on the ground of
+patent illegality under section 34(2A) and not a contravention of public policy under section
+34(2)(b)} Gi) of the Indian Arbitration Act.
+
+A similar issue on public policy was raised before the Shenzhen Intermediate People’s Court
+of the Republic of China for enforcing an arbitral award issuing damages in US dollars in lieu of
+cryptocurrency. The award was set aside in furtherance of the Circular” that directed a ban on
+the circulation of virtual currencies in the market as a currency. The Court said that ‘the arbitral
+award is contrary to China’s public policy and, in particular, as contravening China's mandatory
+laws prohibiting the exchange of cryptocurrencies into fiat currencies”
+
+* Explanation 1, s 34(2)(b) Gi), Arbitration and Conciliation Act, 1996.
+” Renusagar Power Co. Ltd. v General Electric Co, 1994 Supp (1) S.CL. 644.
+8 ONGC. Lid. » Western Geco International Lid. (2014) 9 $.C.C. 263, 935,
+“ Associate Builders v Delhi Development Authority (2015) 3 SCC. 49, 928.
+% Explanation 2, s 34(2)(b) fii), Arbitration and Conciliation Act, 1996.
+Ssangyong Engg. & Construction Co, Ltd. v NBLA.L, (2019) 15 $.C.C. 131, $37,
+Circular of the People’s Bank of Chima, the Ministry of Industry and Information Technology, the China Banking Regulatory
+Commission, the China Securities Regulatory Commission and the Chima Insurance Regulatory Commission on Preventing
+Risks from Bitcoin (Yin Fa {2013} No 289).
+°° Gao Zheyu »v Shenzhes Yunsilu Innovation Development Fund Enterprise (LP) & Li Bin, (2018) Yae 03 Min Te No. 719.
+
+ae
+
+how
+4
+
+yee sgnre
+tht
+
+Axbitrability of cryptocurrency disputes in India « $23
+
+With regard to foreign awards, the Delhi High Court, in the Cruz City case, stressed that ‘the
+expression fundamental policy of Indian law shall be interpreted to mean only the fundarnental
+and sub-stratal legislative policy and not a provision of any enactment. This is in accordance
+with ‘the principal objective of the New York Convention, i.e, to ensure enforcement of awards
+notwithstanding that the awards are not rendered in conformity to the national laws’ This was
+fortified by the Supreme Court in the Vijay Karia case,” which stated that fundamental policy
+would mean offending the core values or principles of national policy that cannot be compro-
+mised. ‘Therefore, it can be said that a mere statutory regulation will not impede the enforce-
+ment of cryptocurrency awards unless associated with core principles of national policy like the
+issuance and regulation of currency by the RBI.
+
+Conchusively, since the fundamental policy of India is subjective, the determination of crypto
+transactions within the circumference of the fundamental policy will also be subjective. In the
+present situation, the only legislation governing cryptocurrency transactions is the Finance Act
+of 2022, which imposes a tax on the transfer of virtual digital assets, including cryptocurrencies.
+It is a matter of common conscience that illegal transactions cannot be taxed. in this respect,
+cryptocurrency transactions in India can be safely assumed to be not against the national policy
+of the country, so the related disputes shall be arbitrable.
+
+Purthermore, in India, the Bombay High Court in Union of India v Recon” illustrated instances
+of what offends fundamental policy in India, namely, ‘proceeding on a contract that is void, or
+upholding a transaction rendered void by statutory fat’’ On these lines, the Supreme Court
+set aside a foreign award for being contrary to the ‘fundamental policy of Indian law’, wherein
+the applicable law required permission from the government for the validity of the underlying
+transaction, In the event that the parties did not have permission, the contract became void
+under section 32 of the Indian Contract Act of 1872.
+
+in the Indian context, we can infer that disputes related to transactions in cryptocurrencies
+shall be non-arbitrable in situations where these transactions are directly or indirectly prohib-
+ited or require statutory approval from the government authorities, which, if denied, will ren-
+der the transaction and consequently, the contract void.
+
+CONCLUSION
+
+‘the inevitability of cryptocurrency has opened a new avenue for regulations in the form of
+dispute resolution. Unlike traditional transactions of any kind, the underlying technology of
+cryptocurrency is complicated and difficult to understand. Consequently, the complexities in
+choosing a judicial forum, collecting evidence, identifying the parties, and implementing deci-
+sions are also unprecedented. For instance, it is difficult to know the digital addresses of crypto
+wallets, trace inbound and outbound transfers, quantify loss owing to market fluctuations, and
+gO OD,
+
+With the pace at which cryptocurrency has surged, states have not bad time to update their
+regulations, mostly because they hesitated to recognize these transactions. Due to the lack of
+regulations, current issues are mostly dealt with by analogy and extension of the existing laws
+until new regulations are created. With respect to dispute resolution through lawsuits, courts
+have dealt with cryptocurrency transactions in a traditional manner, which has a dubious impact
+considering the nature of cryptocurrency, which doesn’t fit in the current parlance of currency,
+
+% Cruz City Mauritius Holdings v Unitech Lid, (2017) 239 DLT 649, €98,
+
+* Vijay Raria v Prysmian Cavi E Sistemi SRL, (2020) 11 S.C.C. 1, 988.
+
+S@ AER. 2021 (NOC 222} 79.
+
+8 ibid at €16.2.
+
+National Agricultural Co-operative Marketing Federation of India v Alimenta S.A., ALLR. 2020 S.C. 2681.
+
+ae entrance
+a vaatl
+
+4
+
+ett
+§24 e¢ FE Nema
+
+security, property, goods, or services, This opens the door for arbitration as a dispute resolution
+mechanism, considering that private settlement would alow adjudication by expert arbitrators
+in a time-sensitive manner and facilitate cross-border enforcement.
+
+However, arbitration also has certain limitations that need to be answered specific to indi-
+vidual jurisdictions, The Arbitration and Conciliation Act of 1996 of India provides for a neg-
+ative connotation of arbitrability, ie ifeither the subject matter is not arbitrable or the award
+would be against the public policy of India the dispute is not arbitrable. The different kinds of
+cryptocurrency disputes will have to be categorized individually to ascertain the arbitrability
+ofa given dispute. For instance, disputes seeking relief for simple claims of breach or execution
+of the contract are arbitrable; post-contract fraud in cryptocurrency will be arbitrable; crypto
+exchanges or investors’ faux pas will be arbitrable. On the other hand, the dark world of cryp-
+tocurrency cannot be ignored, ie when disputes relate to money laundering or terror financing
+that demands investigative and enforcement actions from government agencies, there can be no
+private dispute settlement. At present, arbitral awards ordering payment in cryptocurrency, in
+certain cases, might pass the public policy test.
+
+However, it depends a lot on how the regulations on virtual digital assets, specifically crypto-
+currencies, pan out. With surging investments in cryptocurrencies and underlying technology,
+a blanket ban doesn’t seem feasible, and in that case, deciding upon a dispute resolution mech-
+anism is a much-needed policy, It is ironic that the parties investing in a decentralized network
+look for a centralized dispute resolution mechanism for certainty. Nonetheless, the government
+needs to make a regulatory call to avoid any situations of any financial instability.
+

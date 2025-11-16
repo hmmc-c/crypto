@@ -1,0 +1,994 @@
+21. Regulatory policies for crypto-asset offerings
+Tris H.-Y. Chiu
+
+1. INTRODUCTION
+
+Unregulated offerings of “crypto-assets’ on permissionless blockchain platforms such as
+Ethereum have, since 2017, attracted regulatory attention. Regulatory debates and discussions
+revolve around how best to treat crypto-asset offerings, which do not neatly fit into many
+jurisdictions’ existing financial regulation categories.'! Crypto-asset offers are often offers of
+tokens that would become developed? to embed future rights in a variety of forms.* Such rights
+include: rights to participate in decentralized applications that facilitate peer-to-peer services
+or digital goods transactions (utility nghts); rights to transfer value (payment, usually denoted
+in the native cryptocurrency, such as ether for the Ethereum blockchain); mining (which is
+a process for the operation of consensus mechanisms programmed in the network’s protocols
+for validation of transactions and writing to the single distributed ledger); and even govern-
+ance, such as voting on protocol changes or development. In some cases, rights include distri-
+bution or profit-sharing based on the levels of crypto-asset (or token) ownership. Crypto-assets
+offer largely involve early-stage digital tokens with a variety of yet-to-be-developed functions.
+They provide, uniquely, an early-stage form of financing for business developers in the per-
+missionless blockchain space.*
+
+Before regulators made moves to clarify or act in this space, there had already been
+self-regulating developments to meet the supply- and demand-side needs for crypto-asset
+offers. Supply-side issuers generally offer information signalling of some form, such as in
+a White Paper, social media communications, and engagement with ICO rating analysts,° to
+
+' Jonathan Rohr and Aaron Wright, ‘Blockchain-based Token Sales, Initial Coin Offerings,
+and the Democratization of Public Capital Markets’ (2019) 70 Hastings Law Journal 463 on
+the characterization debates in the US; Philipp Hacker and Chris Thomale, “Crypto-Securities
+Regulation: ICOs, Token Sales and Cryptocurrencies under EU Financial Law’ (2018) 15 European
+Company and Financial Law Review 645 on the EU.
+
+2 Saman Adhami, Giancarlo Giudici and Stefano Martinazzi, ‘Why do Businesses Go Crypto?
+An Empirical Analysis of Initial Coin Offerings’ (2018) 100 Journal of Economics and Business
+64.
+
+> Carol Goforth, ‘Securities Treatment of Tokenized Offerings under U.S. Law’ (2018) 46
+Pepperdine Law Review 405.
+
+4 Tris H-Y Chiu, Regulating the Crypto-economy (Oxford: Hart Publishing 2022), ch 5.
+
+> Sabrina T Howell, Marina Niessner and David Yermack, ‘Initial Coin Offerings: Financing
+Growth with Cryptocurrency Token Sales’ (2020) 33 Review of Financial Studies 3925,
+
+6 Jongsub Lee, Tao Li and Donghwa Shin, ‘The Wisdom of Crowds in FinTech: Evidence from
+Initial Coin Offerings’ (2022) 11 Review of Corporate Finance Studies 1.
+
+340
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 341
+
+provide visibility for attracting demand. The demand side relies on these relatively selective’
+and even hazardous information signals,® as well as wisdom of the crowd,’ to decide whether
+or not to subscribe for tokens. There is some evidence of investors being able to protect them-
+selves by limiting outlays,!° as well as by diversifying their purchases.'! Further, if a token
+is subsequently listed for secondary trading, investor protection is generally ensured by the
+wisdom of the crowd feeding into price signals!? and the ability of investors to exit. The doc-
+umented significant margins of return'? may to an extent compensate for the self-regulatory
+space with limited investor protection.
+
+However, regulators remain concerned about retail investors being scammed and defrauded,
+even if empirical research shows that a minority of unregulated crypto-offerings worldwide
+are scams.!* Further, regulators are concerned with regulatory arbitrage, as crypto-asset offers
+achieve the same aim as securities offers to raise funds for businesses,!> and yet appear to be
+spared from securities regulatory governance which imposes significant cost on issuers. The
+US Securities and Exchange Commission (SEC) has therefore embarked on capturing many
+crypto-asset offers into the ‘security’ definition based on many crypto-asset holders’ invest-
+ment appreciation expectation.!° Further, in the EU, some commentators support the extension
+of the ‘transferable security’ definition to crypto-assets as many of them are secondarily
+
+7 Anca Mirela Toma and Paola Cerchiello, ‘Initial Coin Offering: Risk or Opportunity?’ (2020)
+3 Frontiers in Artificial Intelligence Article 18, doi: 10.3389/fra1.2020.00018 discuss differences in
+the amount and quality of crypto-asset issuers’ communications.
+
+8 David Florysiak and Alexander Schandlbauer, ‘Experts or Charlatans? ICO Analysts and
+White Paper Informativeness’ (2022) 139 Journal of Banking and Finance 106476.
+
+° Toma and Cerchiello (n 7) on social media discussions, Lee et al. (n 6) on analyst ratings on
+competitive platforms like I[COBench.
+
+10 Many investors do not invest more than $1200 in one crypto-asset offering; Rudiger
+Fahlenbrach and Mare Frattaroli, ‘ICO Investors’ (2021) 35 Financial Markets and Portfolio
+Management 1.
+
+1 ibid; Dmitri Boreiko and Dimche Risteski, ‘Serial and Large Investors in Initial Coin
+Offerings’ (2021) 57 Small Business Economy 1053.
+
+2 Paul Momtaz, ‘Entrepreneurial Finance and Moral Hazard: Evidence from Token Offerings’
+(2021) 36 Journal of Business Venturing 106001.
+
+13 Hugo Benedetti and Leonard Kostovetsky, ‘Digital Tulips? Returns to Investors in Initial
+Coin Offerings’ (2021) 66 Journal of Corporate Finance 101786. But see caution in Francesco
+Cappa and Michele Pinelli, ‘Collecting Money Through Blockchain Technologies: First Insights
+on the Determinants of the Return on Initial Coin Offerings’ (2021) 27 Information Technology for
+Development 561, finding gains attributable mostly to general price hikes in cryptocurrency like
+ether.
+
+‘4 Toma and Cerchiello (n 7).
+
+'S Houman B Shadab, ‘Regulation of Blockchain Token Sales in the United States’ in Ioannis
+Lianos, Philipp Hacker, Stefan Eich and Georgios Dimitropoulos (eds), Regulating Blockchain
+(Oxford: OUP 2019), ch 13; Usha Rodrigues, ‘Semi-Public Offerings? Pushing the Boundaries
+of Securities Law’ (2018) University of Georgia School of Law Research Paper Series Paper No
+2018-30 <https://ssrn.com/abstract=3242205> accessed 5 May 2024.
+
+6 US Securities and Exchange Commission, ‘Framework for “Investment Contract” Analysis
+of Digital Assets’ (SEC, 2023) <https://www.sec.gov/corpfin/framework-investment-contract-ana
+lysis-digital-assets> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+342 Comparative financial regulation
+
+traded and such liquidity forms an essential part of investors’ participation and expectations. !”
+
+However, some crypto-assets are not listed on secondary crypto-asset markets for trading,
+and these trading systems do not meet the Markets in Financial Instruments Regulation’s
+definition.'* Early commentary argued that crypto-asset offers do not fairly and squarely
+fall within the existing definitions of the EU’s regulated suite of financial instruments.!? The
+Swiss regulator introduced three categories of crypto-assets, 1.e. the ‘payment’, “security” or
+‘utility’ crypto-assets in order to clarify that those digital assets that function no differently
+from existing payment or security instruments should be treated as such.*? However, there is
+a large category of ‘utility’ crypto-assets which embed various developmental nghts. These
+have drawn debates in terms of which aspects resemble what existing category of regulated
+financial instruments. However, the three-fold classification has not definitively provided
+answers for regulators grappling with the innovations that have come to fore.
+
+Some aspects of the innovative qualities in crypto-assets make them distinguishable from
+securities regulated in many jurisdictions. One difference concerns the types of nghts to be
+developed for crypto-asset-holders, and these do not always include the conventional rights
+associated with securities, 1.c. voting and corporate governance rights, as well as profit-sharing
+rights.*! Another difference concerns the range of different ‘organizational’ arrangements
+for crypto-asset holders as a community, as crypto-asset holders are not clearly shareholders
+within the organizational framework of a company. Some crypto-asset issuers wish to develop
+a decentralized network such as the Decentralized Autonomous Organization (DAO) where
+crypto-asset holders are bound by certain conventions that would be executed by automated
+code, but are otherwise largely autonomous.”” Arguably, the initial ‘fund-raising’ similarity
+between securities and crypto-asset offers dissipates once one considers that the former 1s for
+general business purposes while the latter is project-based. The initial developers of the project
+for which the crypto-assets are offered may also retreat from development and governance so
+as to hand the project over to the community in due course. Their intentions seem different
+from corporate directors stewarding corporate assets for shareholders as residual claimants.
+
+That is not to say that crypto-asset offers, as a form of fund-raising, should be unregulated
+if they are not treated as securities. It may be efficient for regulators to leverage upon existing
+regulatory categories. Regulatory differences can be based on different regulators’ perceptions
+of what the key defining indicia are for crypto-assets, but these perceptions are also shaped
+
+"7 Philipp Maume and Matthias Fromberger, Regulation of Initial Coin Offerings: Reconciling
+
+US and EU Securities Laws’ (2019) 19 Chicago Journal of International Law 548.
+
+‘8 Filippo Annunziata, ‘Speak, If You Can: What Are You? An Alternative Approach to the
+Qualification of Tokens and Initial Coin Offerings’ (2020) 17 European Company and Financial
+Law Review 129.
+
+19 Niels Vandezande, ‘Regulating Initial Coin Offerings and DAO Tokens under the EU’s
+Financial Instruments Framework’ (2020) 14 Law and Financial Markets Review 33.
+
+20 See <https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/1
+bewilligung/fintech/wegleitung-1co.pdf> accessed 5 May 2024.
+
+1 Fahlenbrach and Frattaroli (n 10).
+
+22 Antonio Garcia Rolo, ‘Challenges in the Legal Qualification of Decentralised Autonomous
+Organisations (DAOs): The Rise of the Crypto-Partnership?’ (2019) 1 Revista de Direito e
+Tecnologia 33; Ori Oren, ‘ICO’s, DAO’S, and the SEC: A Partnership Solution’ (2018) 2018
+Columbia Business Law Review 617.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 343
+
+by regulatory priorities in terms of the competing needs to support innovation, protect retail
+investors, foster credible and reputable financial markets and engage in worthwhile regulatory
+competition.”*
+
+This chapter discusses how the balance of these competing policies shape different regula-
+tors’ approaches to crypto-asset offers. However, with the introduction of the EU’s Markets
+in Crypto-assets Regulation (MiCAR), a policy benchmark is arguably set for other regulators
+to consider. This chapter compares the pre-MiCAR landscape for regulatory differences, with
+the post-MiCAR landscape for regulatory development. It argues that MiCAR forges a certain
+policy balance that sets a benchmark, viz. crypto-assets are innovative but should be governed
+for meeting the established investor protection and financial stability objectives. In early 2023,
+however, it is clear that the collapse of FTX, a significant but unregulated crypto-exchange,
+may be the ‘market failure’ excuse needed by most regulators to embark on explicit forms
+of regulatory governance for crypto-finance. This looks increasingly subject to international
+convergence led by international bodies forging a narrative of common interests and solutions.
+
+Section 2 provides an overview of pre-MiCAR differences in key regulatory approaches
+and how these reflect regulators’ different priorities. Section 3 discusses the introduction of
+MiCAR and how it sets a policy benchmark for crypto-asset regulation. Section 4 predicts
+broad policy convergence in key jurisdictions although with continued differences in regula-
+tory detail amongst regulators. Section 5 concludes.
+
+2. MAPPING REGULATORS’ APPROACHES TO
+CRYPTO-ASSETS: PRE-MICAR
+
+This section provides a brief survey of different approaches that regulators in many jurisdic-
+tions have taken in response to the innovative challenges posed by crypto-assets. Regulators’
+different competing policy interests arguably shape their approaches pre-MiCAR.
+
+The suite of competing policy interests for regulators are: promoting innovation, often
+seen to benefit economic development and competition;** protecting investors, theorized and
+empirically shown to be important for capital markets development;”> as well as what this
+chapter calls ‘other protective interests’, 1.c. protecting economic, social or political institu-
+tions against disruption by technological revolutions (seen perhaps as a threat by authorities in
+power). These protective interests arguably underpin decisions taken by jurisdictions such as
+China, Turkey, India and Indonesia, amongst others, to ban the use of cryptocurrency.*°
+
+23 An overview of the forces driving regulatory divergences or convergence for the same issue
+
+area in finance 1s provided in Chapter 1 of this volume.
+
+24 Maarten J Arentsen, Wouter van Rossum and Albert E Steenge (eds), Governance of
+Innovation (Cheltenham, UK and Northampton, MA, USA: Edward Elgar Publishing, 2010).
+
+25 Rafael La Porta and others, ‘Law and Finance’ (1998) 106 Journal of Political Economy
+1113; Rafael La Porta, Florencio Lopez-de-Silanes and Andrei Shleifer “What Works in Securities
+Laws’ (2006) 61 Journal of Finance 1.
+
+76 Chloe Orji, ‘Bitcoin Ban: These are the Countries Where Crypto is Restricted or Illegal’
+(Euronews, 25 August 2022) <https://www.euronews.com/next/2022/08/25/bitcoin-ban-these-are
+-the-countries-where-crypto-1s-restricted-or-illegal2> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+344 Comparative financial regulation
+
+In jurisdictions where the pro-innovation preference is dominant, one group of jurisdictions
+has adopted a slow/incremental approach to policy reform, therefore leaving unregulated
+crypto-asset offers (that do not fall squarely within the definitions of existing regulated
+financial instruments) to be indirectly permitted to be offered. Another group of jurisdictions
+has adopted regulatory innovation to legitimize crypto-asset offers, so as to attract issuers to
+their jurisdictions. Broadly, this category comprising the two groups is called ‘pro-innovation
+jurisdictions’.
+
+2.1 Regulatory Approaches in Pro-Innovation Jurisdictions
+
+This chapter discusses the UK as the leading example in the first-mentioned group, and
+Switzerland and Singapore adopt similar approaches. The UK regulator, the Financial Conduct
+Authority (FCA) adopted the three-fold classification of crypto-assets as being payment, secu-
+rity or utility tokens. Its regulatory perimeter would be extended over payment and security
+tokens but not utility tokens.*’ Legitimately unregulated, crypto-asset offers for utility tokens
+have been quietly permitted to be made. This section argues that the UK’s approach, followed
+by its subsequent gestures to protect consumers by issuing warnings7® and to ban retail par-
+ticipation in crypto-derivatives,’? reflected a pro-innovation approach while attempting to
+minimize harm to naive retail consumers. A similar tenor in regulatory policy was observed
+in Switzerland*? and Singapore.*! The UK, Switzerland and Singapore remain popular juris-
+dictions for crypto-asset offers, although not having the most significant market shares. These
+jurisdictions have, however, been under pressure to consider more regulatory governance
+since revelations of consumer harm and after the scandal of the collapse of FTX.
+
+There are jurisdictions which have undertaken regulatory innovation to promote techno-
+logical innovation in finance. An early proactive regime that has already passed legislation
+is Thailand. Thailand offers an authorization regime** for digital token offers for those
+crypto-assets that are utility tokens (i.e. conferring nights in respect of future goods or ser-
+
+27 FCA, Guidance on Crypto-assets Policy Statement (July 2019) <https://www.fca.org.uk/
+publication/policy/ps19-22.pdf> accessed 5 May 2024.
+
+28 FCA, ‘FCA Reminds Consumers of the Risks of Investing in Cryptoassets’ (11 May 2022)
+<https://www .fca.org .uk/news/statements/fca-reminds-consumers-risks-investing -cryptoassets>
+accessed 5 May 2024.
+
+22 FCA, ‘FCA Bans the Sale of Crypto-derivatives to Retail Consumers’ (6 October 2020)
+<https://www.fca.org.uk/news/press-releases/fca-bans-sale-crypto-derivatives-retail-consumers>
+accessed 5 May 2024.
+
+30 FINMA, ‘FINMA Publishes ICO Guidelines’ (16 Feb 2018) <https://www.finma.ch/en/
+news/2018/02/20180216-mm-ico-wegleitung/> accessed 5 May 2024.
+
+3! Where it is clarified that token offerings subject to regulation effectively have characteris-
+tics of regulated financial instruments, such as shares, debentures, units in collective investment
+schemes, payment instrument; MAS, A Guide to Digital Token Offerings (2020) <https://www.mas
+gov .sg/-/media/MAS/Sectors/Guidance/Guide-to -Digital -Token-Offerings -26 -May -2020 .pdf>
+accessed 5 May 2024.
+
+32 Baker and McKenzie, ‘A Complete Guide to Cryptocurrencies and ICOs in Thailand’
+<https://www.bakermckenzie.com/-/media/files/insight/guides/2023/guide-to-regulation-on
+-cryptocurrency-and-digital-token.pdf?sc_lang=en&hash=964D4E24866C240B691FC95B484B5265>
+accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 345
+
+vices). These offerings must be made via approved digital token offering portals (1.¢e. the plat-
+forms used for conducting token offers). Digital tokens can also be created for assets such as
+real estate or other debt instruments and special rules apply to them. The authorization regime
+also extends to digital asset exchanges, brokers, dealers fund managers, advisors and custodial
+wallet providers. The Thai authorization regime seems to be a pared down version of the secu-
+rities regulation model, appealing to attract crypto-businesses. Registered digital asset entities
+that are incorporated in Thailand are subject to ‘lite’ versions of regulatory regimes adapted
+from their functional equivalents. To date Thailand has registered about 13 crypto-asset
+exchanges, and one approved ICO portal in 2019. The first ICO happened in 2021°> but was
+based an offering of digitalized real estate tokens. It seems that digitalized tokens in the style
+of utility tokens for permissionless blockchains have not taken off there.
+
+Malta offers a tailor-made regulatory regime for blockchain-based businesses under the
+Innovative Technological Arrangements and Services Act (ITASA)** and virtual assets under
+the Virtual Financial Assets Act.*> This offers broader thinking than a financially focused
+regime, as the ITASA caters for recognition of blockchain-based enterprises as legitimate
+registered enterprises in Malta subject to certain standards of governance and accountability.
+However, the ITASA’s bid to boost credibility in the new organizational form has resulted in
+rather cumbersome legislation imposing responsibilities on systems and technical adminis-
+trators of distributed ledger arrangements, as well as introducing a third-party technological
+auditing system, which has taken time to get underway. In 2020, 20 virtual asset offerings were
+registered with the Maltese regulator but this does not seem to be a significant market share.*°
+
+The Liechtenstein Token Act 2020°” takes a different approach by enabling a tokenized
+economy and the making of liquid markets using the distributed ledger infrastructure.
+Crypto-asset offers are also proportionately regulated, and principles-based conduct regula-
+tion is introduced for issuers, to ensure that DLT arrangements adopted are suitable for users.
+Principles-based regulation would connect investor protection to ex post remedies in general
+civil law.
+
+It is interesting to compare the endeavours by the pro-innovation jurisdictions that have
+engaged in regulatory innovation with the pro-innovation jurisdictions that have refrained
+from regulatory innovation but operate an indirectly permissive regime. The latter group
+comprises reputable financial jurisdictions, and their refrain from regulatory innovation
+
+33 Paul D Volodarsky, ‘Thailand’s First Initial Coin Offering Using Real Estate Backed Security
+Tokens Approved by the Thai Securities and Exchange Commission Expected to Raise THB
+2.4 Billion’, <https://www .dfdl.com/resources/legal -and-tax -updates/thailands -first -initial -coin
+-offering-using-real-estate-backed-security-tokens-approved-by-the-thai-securities-and-exchange
+-commission-expected-to-raise-thb-2-4-billion/> accessed 5 May 2024.
+
+34 See <https://legislation.mt/eli/cap/592/eng/pdf> accessed 5 May 2024.
+
+35. Grant Thornton, ‘Malta Introduced New Regulations Governing Virtual Financial Assets’
+<https://www.grantthornton.com.mt/industry/fintech-and-innovation/The-Malta- Virtual-Financial
+-Asset-Act/> accessed 5 May 2024.
+
+36 Asia Blockchain Review, ‘Malta: A Blockchain Island and Cryptocurrency Wonderland?’
+(2 March 2020), <https://www.asiablockchainreview.com/malta-a-blockchain-island-and-crypto
+currency-wonderland/> accessed 5 May 2024.
+
+37 Philipp G. Sandner, Agata Ferreira and Thomas Dunser. ‘Crypto Regulation and the case for
+Europe’. In Handbook on Blockchain (Springer 2022) 661-693.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+346 Comparative financial regulation
+
+could be motivated by their perception that the already-popular status quo and reputational
+capital should not be unduly disturbed. Further, if the status quo has already been attracting
+crypto-asset issuers, then did more need to be done? Hence, these jurisdictions maintained
+their stance by introducing appropriate balances in consumer protection, such as warnings and
+bans, but not comprehensive regulatory regimes. They have, however, extended anti-money
+laundering and financial crime regulation to crypto-asset service providers in order maintain
+their reputations. On the other hand, jurisdictions engaged in regulatory innovation have ironi-
+cally been less spectacularly successful in this bid for regulatory competition, as perhaps their
+existing reputational capital and market size did not sufficiently attract crypto-asset issuers.
+
+2.2 Regulatory Approaches in Pro-Investor Protection Jurisdictions
+
+Jurisdictions where the investor protection objective is dominant have generally developed that
+way owing to social and institutional pressures. These “pro-investor jurisdictions’ comprise
+two groups, with the key example of the US in its own ‘group’, owing to its institutional archi-
+tecture which has driven a mixture of federal and state approaches. On the other hand, South
+Korea, Japan and Canada form a group in relation to their similar responses to high-profile
+scandals. This is not to say these are not pro-innovation jurisdictions, but the chapter’s catego-
+rization indicates a relative leaning in the face of competing priorities for regulators.
+
+The US features a mixture of state-based and federal approaches to the crypto-economy
+reflecting the dilemmas in its enabling as well as protective policy orientations. This may
+also be attributed to its sectoral regulatory system that introduces a multiplicity of goals for
+financial regulation stewarded by each agency.*® Nevertheless, it is home to the oldest cryp-
+tocurrency exchange, Coinbase, and at the height of 2017 was the top crypto-asset offering
+jurisdiction. Regulatory policy in the US is very much crafted along the lines of established
+sectoral delineations. The regulatory regime for money service businesses is applicable to
+cryptocurrency, the regulatory regime for securities offers is applicable to crypto-asset offers
+and the regulatory regime for commodities, futures and derivatives trading is applicable to
+cryptocurrency and crypto-derivatives. State-level policies have been relatively welcoming
+to innovation in the crypto-economy.*? However, federal regulators, i.e. the SEC and the
+Commodities and Futures Trading Commission (CFTC), signal tougher stances against reg-
+ulatory arbitrage and have taken actions to secure investor protection and market integrity.
+These stances are perceived as necessary to address high profile scams and frauds, such as the
+AriseCoin scam.*?
+
+The SEC and CFTC have interpreted their regulatory perimeters broadly in order to engage
+in enforcement against unregulated activity,*' therefore defending their mandates. However,
+
+38 Howell E Jackson, ‘Regulation in a Multi-sectored Financial Services Industry’ (1999) 77
+Washington University Law Quarterly 319.
+
+3° Over money service businesses, e.g. NY’s Bitlicense.
+
+40 Milind Tiwari, Adrian Gepp and Kuldeep Kumar, ‘The Future of Raising Finance — A New
+Opportunity to Commit Fraud: A Review of Initial Coin Offering (ICOs) Scams’ (2020) 73 Crime,
+Law and Social Change 417.
+
+41 E.g. SEC’s cease and desist order against Munchee Inc. <https://www_.sec .gov/litigation/
+admin/2017/33-10445.pdf>; against Paragoin Coin <https://www.sec.gov/litigation/admin/2018/
+33-10574.pdf> accessed 5 May 2024; ‘SEC Charges Ripple and Two Executives with Conducting
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 347
+
+their actions have not provided clarity in terms of what activity or crypto-financial instrument
+falls within whose regulatory perimeter,*? and a holistic approach to the financial innovations
+posed by the crypto-economy is still lacking in the US. The agencies’ enforcement actions and
+their extension of jurisdiction to crypto-financial instruments have culminated in an absolute
+fall in the issuances of crypto-asset offers in the US.* In the alternative some issuers opt only
+to target accredited investors to avoid securities regulation, and make “securities token offer-
+ings’ instead.** Empirical research has mixed findings regarding the quality and performance
+of such offerings.*> Further, the idea that decentralized applications on permissionless block-
+chains should only be funded by accredited investors can itself be damaging for the future mass
+appeal of such applications.*© The delineation of jurisdiction between the SEC and CFTC also
+makes it difficult to generate holistic policy and coherent regulatory innovation. Policymakers
+in the US acknowledge this, especially in view of the passing of the EU’s MiCAR. We discuss
+in Section 4 to what extent the challenge from MiCAR may galvanize choices in US policy
+regarding the balance of pro-innovation and investor protection.
+
+Jurisdictions such as Canada, Japan and South Korea have also faced challenges in making
+choices between pro-innovation and investor protection policy objectives. Japan was an
+early welcomer of crypto innovations and the now-defunct Mt Gox was one of the earliest
+cryptocurrency exchanges in the world. In response to the failure of Mt Gox and the security
+hack at crypto-exchange Coincheck which lost customers’ cryptocurrency holdings, the
+Japanese have introduced regulation for crypto-exchanges*’ and have introduced regulation
+
+$1.3 Billion Unregistered Securities Offering’ (22 December 2020), <https://www.sec.gov/news/
+press-release/2020-338> accessed 5 May 2024; and CFTC’s enforcement against My Big Coin,
+CFTC v My Big Coin Pay Inc (26 September 2018), <https://www.cftc. gov/sites/default/files/2018
+-10/enfmybigcoinpayincmemorandum092618.pdf> accessed 5 May 2024.
+
+42 Carol R Goforth, ‘U.S. Law: Crypto is Money, Property, a Commodity, and a Security, all at
+the Same Time’ (2019) Journal of Financial Transformation <https://papers.ssrn.com/sol3/papers
+.cfm?abstract_id=3272975> accessed 5 May 2024.
+
+43° Cristiano Bellavitis, Christian Fisch and Johan Wiklund, ‘A Comprehensive Review of the
+Global Development of Initial Coin Offerings (ICOs) and Their Regulation’ (2021) 15 Journal of
+Business Venturing Insights.
+
+44 Y Guseva, ‘When the Means Undermine the End: The Leviathan of Securities Law and
+Enforcement in Digital-Asset Markets’ (Stanford Journal of Blockchain Law and Policy, 2022)
+<https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3694709> accessed 5 May 2024.
+
+45 Lennart Ante and Ingo Fiedler, ‘Cheap Signals in Security Token Offerings’ (2020) 4
+Quantitative Finance and Economics 608; Jingxing (Rowena) Gan, Gerry Tsoukalas and Serguei
+Netessine, “Initial Coin Offerings, Speculation, and Asset Tokenization’ (2022) 67 Management
+Science 914.
+
+46 Chiu (n 4) ch 2; Christian Schaefer and Steffen Stresse, ‘Beyond Fundraising — Token
+Dispersion and Venture Performance in Initial Coin Offerings’ (2021) Academy of Management
+Annual Meeting Proceedings; Evgeny Lyandres, Berardino Palazzo and Daniel Rabetti, ‘Initial
+Coin Offering (ICO) Success and Post-ICO Performance’ (2022) Management Science <https://do1
+.org/10.1287/mnsc.2022.4312> accessed 5 May 2024.
+
+47 Japan has since 2016 regulated crypto-exchanges’ custodial responsibilities under its Payment
+Services Act; Takeshi Nagase, Takato Fuku, and Keisuko Hatano, “Blockchain & Cryptocurrency
+Laws and Regulations 2024’ (Global Legal Insights) <https://www.globallegalinsights.com/
+practice-areas/blockchain-laws-and-regulations/japan> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+348 Comparative financial regulation
+
+for stablecoin issuance by limiting such issuance to be carried out by regulated banks and
+trust companies.*® Retail-level activity in cryptocurrency and crypto-assets was also rife in
+South Korea’? until crypto-exchange scandals and the collapse of stablecoins Terra and Luna
+prompted increasingly intensive regulation.°° South Korea has also banned the issuance of
+crypto-asset offers since 2019.>! Canada has also introduced regulation for crypto-exchanges
+that take custody of their customers’ cryptocurrency or asset holdings,** arguably in response
+to the Quadriga CX fiasco. Customers were locked out of their funds held by the exchange, as
+private keys to customer accounts were stored in the founder’s computer which could not be
+accessed after his sudden demise.
+
+In sum, high-profile scandals and social discontent can feature prominently in the protec-
+tive choices made in financial regulatory policy. This is because the need for an immediate
+response is often pressing. Regulators and policy makers facing scandal-driven pressures often
+choose to tilt in favour of stronger investor protection and concomitantly, restrictions upon
+crypto-asset or service activities. Restrictive regulatory choices, often leveraging existing
+regulatory tenets, can be perceived to be able to deliver investor protection. This position is
+understandable as existing regulation reflects what is forged in the social contract between
+financial citizens and regulators with state-given mandates. However, the result of such regu-
+latory interventions 1s that the enabling aspects of regulation tend to be marginalized.
+
+2.3 Prohibitive Jurisdictions
+
+Finally, some jurisdictions have introduced highly restrictive and defensive stances against
+cryptocurrency or crypto-assets arguably because of the perceived threats to political, social
+or institutional stability. China has been an early mover that has banned crypto-asset commer-
+cial activity, i.e. purchasing, trading, intermediating crypto-asset investments and exchange
+
+48 Helen Partz, ‘Japan Passes Bill to Limit Stablecoin Issuance to Banks and Trust Companies’
+(Cointelegraph, 3 June 2022), <https://comtelegraph.com/news/japan-passes-bill-to-limit-stable
+coin-issuance-to-banks-and-trust-companies> accessed 5 May 2024.
+
+49 Jung Min-kyung, ‘S. Korea’s Crypto Assets Exceed WS55tr’ (The Korean Herald, 1 March
+2022), <http://www.koreaherald.com/view.php?ud=20220301000232> accessed 5 May 2024.
+
+°° Danny Park, ‘Guilty Verdicts Handed Down in S. Korea’s Biggest Crypto Scam’ (Forkast
+News, 11 February 2022) <https://forkast.news/guilty-verdicts-crypto-scam-south-korea/> ac-
+cessed 5 May 2024; Bruno Invernizzi, ‘In the Wake of Terra’s Collapse, South Korea Plans New
+Crypto Oversight Committee: Report’ (Cointelegraph, 31 May 2022) <https://cointelegraph
+.com/news/in-wake-of-terra-collapse-south-korea-plans-new-crypto-oversight-committee-report>
+accessed 5 May 2024.
+
+>! Joseph Young, ‘Why South Korea had to Ban Crypto-ICOs’ (CCN, 2 March 2019), <https://
+www.ccn.com/why-south-korea-ban-crypto-ico-risk-billion-dollars> accessed 5 May 2024.
+
+>2 Canadian Securities Administrators, ‘CSA Staff Notice 21-327 Guidance on the Application of
+Securities Legislation to Entities Facilitating the Trading of Crypto Assets’ (CSA, 16 January 2020),
+<https://www.besc.bc.ca/Securities_Law/Policies/Policy2/PDF/21-327__CSA_ Staff Notice
+__- January_16__2020/> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 349
+
+between fiat and cryptocurrency.°> The Chinese ban>* has been attributed to policymakers’
+concerns that crypto-asset investment and payment systems would facilitate the transfer of
+Chinese capital to overseas markets and evade capital controls put in place by the govern-
+ment. Further, this ban is also in line with China’s crackdown on shadow banking in general,
+where financial activity has been shifting away from mainstream regulated institutions that
+are perceived to be too restrictive or expensive.°> Bans are also in place in jurisdictions such
+as Bolivia,°° Bangladesh*’ and Turkey, where the use of cryptocurrency and crypto-assets
+and making payment or facilitation of transfer or investment in them are prohibited. These
+Jurisdictions seem to be motivated by the need to protect the status of their national currency,
+especially in view of wider contexts of institutional instability. In 2021, India has moved to
+ban cryptocurrency and provided a transition period for users to cash out.°® These protective
+interests are rooted in contextual issues regarding the nature of authority in political regimes
+and perceived existential and institutional threats. These objectives are hence different in
+nature from investor protection priorities discussed above. It is predicted that these regimes
+would probably see no need to respond to MiCAR’s lead in regulatory innovation, and the rest
+of the chapter will be based on a comparison between jurisdictions that largely pursue eco-
+nomically based objectives in dealing with the challenges posed by the crypto-asset market.
+
+Section 3 posits that MiCAR establishes a new policy benchmark for regulators worldwide
+who recognize the economic phenomena on permissionless blockchains and the creation of
+crypto-assets, but have been grappling with different policy priorities. It arguably provides
+a benchmark in terms of a sound policy balance, being enabling and pro-innovation in nature,
+while providing investor protection in proportionate terms. The key features of MiCAR are
+sketched below in order to flesh out the ‘policy balance’ struck in MiCAR.
+
+>3 ‘China’s Top Regulators Ban Crypto Trading and Mining, Sending Bitcoin Tumbling’
+
+(Reuters 24 Sep 2021) <https://www.reuters.com/world/china/china-central-bank-vows-crackdown
+-cryptocurrency-trading-2021-09-24/> accessed 5 May 2024.
+
+>4 Bhushan Akolkar, ‘China Officially Bans All Crypto-Related Commercial Activities’
+(Bitcoinist, August 2018) <https://bitcoimist.com/china-officially-bans-crypto-activities/> accessed
+5 May 2024.
+
+>> See W Shen, Shadow Banking in China: Risk, Regulation and Policy (Cheltenham, UK and
+Northampton, MA, USA: Edward Elgar Publishing 2016) chs 5-9.
+
+°° Pete Rizzo, ‘Bolivia’s Central Bank Bans Bitcoin’ (Coindesk, 19 June 2014) <https://www
+.coindesk.com/markets/201 4/06/1 9/bolivias-central-bank-bans-bitcomn> accessed 5 May 2024.
+
+>7 Golam Mowla, ‘Central Bank Issues Notice Banning Bitcoin in Bangladesh’ (Dhaka Tribune,
+27 December 2017) <https://www .dhakatribune.com/business/banks/133954/central-bank-issues
+-notice-banning-bitcoin-in> accessed 5 May 2024.
+
+8 Sebastian Sinclair, ‘India Grants Crypto Holders Reprieve Ahead of Likely Ban: Report’
+(Coindesk, 12 February 2021) <https://www.coindesk.com/markets/2021/02/12/india-grants-
+crypto-holders-reprieve-ahead-of-likely-ban-report> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+350 Comparative financial regulation
+
+3. MICAR AND ITS POLICY ACHIEVEMENTS
+
+The European Commission’s proposal for a Market in Cryptoassets Regulation (MiCAR)
+finally became law on 31 May 2023.°° This establishes a regulatory policy for crypto-asset
+offers, utility tokens, asset-referenced stablecoins, electronic money tokens and crypto-asset
+service providers. MiCAR is situated against the broader context of the EU’s digital finance
+strategy.°° This strategy encompasses the need to address new risks emanating from Fintech,
+digitalization of financial businesses and interfaces as well as crypto-financial developments,
+while harnessing the benefits of innovation and financial inclusion. In this manner, MiCAR
+strikes a policy balance that encourages innovation while subjecting risks to appropriate
+governance.
+
+MiCAR provides an enabling regulatory framework for crypto-asset offers, allowing
+compliant issuers to benefit from a European passport. These do not include asset-referenced
+and electronic money tokens, as issuers of asset-referenced tokens must be either an existing
+regulated credit institution or be authorized, and issuers of electronic money tokens would
+be regulated electronic money institutions under the Electronic Money Directive. There is
+however an exemption threshold for offers under 1 million euros over a period of 12 months
+or targeted at less than 150 investors or exclusively to qualified investors.
+
+The general crypto-asset offer regime caters for pre-developmental fund-raising for tokens
+that would embed future nghts. The regulatory regime requires issuers to make mandatory
+disclosure in a white paper and is flanked by certain investor protection measures. The dis-
+closure requirements are far less demanding than under prospectus regulation for securities,
+and in view of the speculative and early-development nature of projects, disclosure items are
+rather broadly framed. It may be argued that such open-endedness, such as requiring the broad
+disclosure of ‘underlying technologies’ or ‘information on risks’, allows issuers to provide
+their own narratives, and is less imposing as not being overly prescriptive. But on the other
+hand, issuers’ legal risks may be uncertain since technologies may be in development and may
+change, so issuers are left to determine what extent of disclosure mitigates their legal risk of
+compliance. Further, how do issuers disclose matters like risks to investors, that may change
+in nature owing to the developmental state of the project? If issuers have not finalized their
+technological programming, it is also uncertain if they can give definite disclosure regarding
+principal adverse impact on the environment and climate, a mandatory matter for disclosure.
+Can a crypto-asset issuer developing an application on Ethereum, for example, assume that
+the proof-of-stake consensus mechanisms do not generate adverse climate impact? Although
+principles-based disclosure requirements may seem less imposing, issuers may be left to figure
+out their legal risks.
+
+The regime also provides for a summary to be provided accompanying the white paper. This
+seems derivative of the prospectus regime for securities. It is questioned if this adds much to
+
+>? Commission Implementing Regulation (EU) 2023/1104 of 6 June 2023 amending Regulation
+
+(EC) No 1238/95 as regards the fees payable to the Community Plant Variety Office [2023] OJ L
+147/65.
+
+60 Directorate-General for Financial Stability, Financial Services and Capital Markets Union,
+‘FinTech Action Plan: For a More Competitive and Innovative European Financial Sector’
+(European Commission, 8 March 2018) <https://finance.ec.europa.eu/publications/fintech-action
+-plan-more-competitive-and-innovative-european-financial-sector_en> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 351
+
+retail investor understanding given the already high-level qualitative nature of the white paper
+and the lack of civil remedy for the summary on a stand-alone basis.
+
+There is no merit vetting of white papers by national securities regulators, but mandatory
+warnings to retail investors about the speculative and illiquid nature of these tokens must be
+made. Investors are also protected by the general disclosure standards of ‘fair, clear and not
+misleading’ which can entail civil actions otherwise. Investor protection is not exclusively
+sought in transparency and certain protective measures are in place. Investors have an ex post
+cooling off period of up to 14 days. In order to protect investors, issuers must place raised
+funds in custody so that withdrawal nghts can be expeditiously met.
+
+MiCAR arguably strikes a balance between enabling crypto-asset offers to be made of utility
+tokens, while providing a governance regime for investor protection that is proportionate. The
+proportionality lies in relatively less demanding disclosure on the part of issuers while giving
+investors an opportunity to consider their decisions in a cooling off period, therefore nudging
+investors to take responsibility for their decisions to engage with a speculative and illiquid
+investment. Given the empirical evidence on spectacular gains with some ICOs,°! MiCAR
+arguably takes a liberal position for investors to determine if such investment opportunities
+are worth their while.
+
+The regulation of asset-referenced stablecoins 1s in contrast more protective as these assets
+are intertwined with conventional financial assets or fiat currency. Regulators would assess
+the white papers for such offers, involving also the ECB for opinions, and can consider
+permitting or refusing the offer to be made based on grounds relating to prudence, or the
+reputation and quality of the issuer’s management and shareholders. Continuing regulation
+for asset-referenced stablecoin issuers is introduced in relation to their conduct, for investor
+protection™ as well as other regulatory objectives.
+
+An obligation is placed on issuers with large circulations to ensure that there is a daily cap
+on transaction value. This is intended to prevent tokens’ attainment of systemic or monetary
+importance that may be disruptive for the functioning of public institutions. Further, prudential
+requirements, the regulation of issuers’ governance and the regulation of reserve maintenance,
+custodial arrangements, liquidity management and recovery planning are all targeted towards
+mitigating financial stability risks with respect to these tokens. Regulators’ right to vet the
+potential acquisition of asset-referenced stablecoin issuers pertain to the same objective.
+Significant tokens with a market cap of 5 billion euros or with over 10 million holders are
+regulated more stringently for prudential risk management. However, compared with the reg-
+ulation of money market funds’ compositions and liquidity management, it may be argued that
+the overall regime for asset-referenced stablecoins is relatively less detailed. This is arguably
+a fair position given that the attraction of stablecoins as near cash-like vehicles still remains
+to be seen, while the looming context of bank regulation and risk or liquidity management
+frameworks signal regulators’ preparedness to deal with stablecoins’ financial stability risks.
+There is however a general prohibition for asset-referenced and electronic money token issuers
+to offer interest to investors so as to prevent backdoor competition to deposit-takers.
+
+What may be most significant in MiCAR’s policy choice is that asset-referenced stablecoin
+issues are limited to existing regulated banks or other otherwise authorized issuers whose
+
+61 Seen 13.
+62 Such as redemption rights and custody arrangements.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+352 Comparative financial regulation
+
+authorization processes resemble the ones applicable to banks and investment firms. In this
+manner the asset-referenced stablecoin market is skewed in favour of incumbent financial
+institutions familiar with regulatory demands. On the one hand it can be argued that such
+institutions would more likely be able to accommodate compliance for stablecoins. In this
+manner, issues of stablecoins can be made safely for efficient cross-border peer-to-peer
+payment purposes, such as envisaged in the JPM Coin introduced by JP Morgan.®* This may
+however pose high barriers to entry for other, especially non-financial, competitors, such as
+the now-relegated Diem project started by Meta.** Regulators’ perception of financial stability
+risks from the possibility of payment disruption by BigTech has led to a conservative approach
+relating to asset-referenced stablecoins. This approach is however similarly considered in the
+US, as discussed shortly.
+
+MiCAR also provides for a regulatory regime for crypto-asset service providers. In so
+doing, it makes provisions towards the elimination of regulatory arbitrage between estab-
+lished regulated intermediaries subject to conduct regulation regimes (such as the Markets
+in Financial Instruments regime) and those involved in crypto-asset intermediation. The
+extension of market abuse regulation to crypto-asset trading also achieves the same effect.
+Crypto-asset service providers need to be authorized upon meeting organizational, governance
+(including technological governance), risk management and operational conditions such as
+those relating to client money/asset custody and business continuity. They are subject to
+ongoing regulation of their internal governance, prudential requirements, business continuity,
+conflict of interest management and protective obligations with respect to custody of client
+monies and assets. These standardizations arguably seem all the more imperative after the
+fall of FTX. Principles-based regulation is also deployed to subject all crypto-asset service
+providers across-the-board to conduct of honesty and fairness, reflecting an emerging regime
+where problems are yet to be fully detected. Principles-based regulation can also more elas-
+tically be extended to intermediaries whose nature may be partially decentralized. Providers
+of Decentralized Finance (DeF1) protocols should not be certain that they fall outside of
+MiCAR’s definition for crypto-asset service providers as arguably only high levels of peer
+level autonomy or decentralization would suffice. Partially centralized protocols can still be
+regarded, for example, as ‘crypto-asset service providers’ that “exchange crypto-assets against
+funds’, therefore needing authorization and subject to conduct regulation. This potential elas-
+ticity, which concomitantly creates legal risk for DeFi arrangements, can also be important for
+regulators to take swift actions on the basis of investor and consumer protection.
+
+There are certain specialized rules for crypto-asset intermediaries engaged in relatively
+developed forms of services. Centralized trading crypto-exchanges are subject to specific rules
+regarding their admissions and maintenance of an orderly marketplace, and an equivalent of
+the best execution rule for securities trading is introduced for service providers that intermedi-
+
+63 ONYX, ‘Digital Solutions Enabling Instant Transfer and Clearing of Multi-bank,
+Multi-currency Assets on a Permissioned Distributed Ledger’ <https://www_.jpmorgan.com/onyx/
+coin-system.htm> accessed 5 May 2024. This token allows cross-border transfers within the vast
+and global JP Morgan branch network.
+
+64 BBC, ‘Facebook-funded Cryptocurrency Diem Winds Down’ (BBC News, 1 February
+2022), <https://www.bbc.co.uk/news/technology-60156682> accessed 5 May 2024. Diem was
+envisaged to be a token empowering cross-border transfers across the Facebook platform amongst
+users.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 353
+
+ate others’ trading or exchanges involving crypto-assets. There are also specific conduct obli-
+gations for crypto-asset advisors. These are poised to eliminate regulatory arbitrage between
+crypto and conventional intermediaries engaged in equivalently functional business models.
+
+The MiCAR is a starting point and may need further adjustment as crypto innovations
+change. However, it does provide broad contours of the balance between enabling and gov-
+erning aspects in regulation, employing a significant berth of principles-based regulation for
+conduct while imposing conservatism while financial stability rsks matter. Further it has
+established the preferred policy balance in addressing regulatory arbitrage, fleshing out pol-
+icymakers’ broad preference for ‘same activity, same risks, same rules’. Nevertheless, gaps
+remain, such as there being no specific treatment of algorithmic stablecoins.® But it can be
+argued that offers of these crypto-assets would fall under the general offer regime and their
+specific ‘monetary’ policy should be disclosed in the white paper. MiCAR’s main drawback
+may however lie in national implementation as it remains to be seen if national fragmentation
+can be exacerbated owing to Member States’ different agendas in courting the crypto indus-
+try.© The next section argues that MiCAR has set a benchmark in terms of policy objectives
+and their balance, whether or not critique of its details remains.’ This is especially relevant to
+the US, which is shaping a federal regime. However, by end 2022, the key driver that is spur-
+ring many jurisdictions to consider explicit crypto regulation is the scandal regarding FTX,
+whose narrative, seized upon by international bodies, can forge a path towards convergence of
+key jurisdictions’ regulatory policies.
+
+4. POST-MICAR REGULATORY INITIATIVES
+
+The formalization of MiCAR in the EU as law has most observably galvanized endeavours of
+regulatory innovation in the US. Further, MiCAR’s introduction on the world stage reflects
+the possibility of achieving a bespoke regulatory regime for crypto-assets. Hence, the debate
+between whether to fit into an existing regulatory regime or to forge a new one seems resolved
+in favour of the latter. International financial bodies which have led global standards in
+convergence also leverage upon MiCAR’s framework and principles in order to forge paths
+towards regulatory convergence.
+
+One of the biggest hurdles to regulatory clarity and coherence in the US 1s the sectorally
+delineated regulatory agency structure which comes under test in the face of innovative
+
+6° Ryan Clements, ‘Built to Fail: The Inherent Fragility of Algorithmic Stablecoins’ (2022) 11
+The Wake Forest Law Review Online 131 <https://papers.ssrn.com/sol3/papers.cfm?abstract_1d=
+3952045> accessed 5 May 2024.
+
+66 E.g. Binance, ‘France’s Courting of Binance, “Binance is Now a Fully Regulated Digital
+Asset Service Provider in France”’ (5 May 2022) <https://www.binance.com/en/blog/markets/
+binance-is-now-a-fully-regulated-digital-asset-service-provider-in-france-42 1499824684903809>
+accessed 5 May 2024.
+
+67 Tina van der Linden and Tina Shirazi, ‘Markets in Crypto-Assets Regulation: Does it Provide
+Legal Certainty and Increase Adoption of Crypto-Assets?’ (2022) 9 Financial Innovation 22; David
+Florysiak, ‘Utility Tokens, Markets in Crypto Assets Regulation (MiCAR), and the Costs of Being
+Public’ (2023), <https://papers.ssrn.com/sol3/papers.cfm?abstract_1d=4295913> accessed 5 May
+2024. (With a more positive view. )
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+354 Comparative financial regulation
+
+finance that disrupts sectoral boundaries. Although this financial architecture is situated within
+a rich historical policy context, there is significant need to ensure dynamism and responsive-
+ness to innovations. In June 2022, senators Lummis and Gillibrand introduced the bipartisan
+Responsible Financial Innovation Act,°® hoping to deliver coherent regulatory policy in the
+US despite the institutional barriers. This Bill is being refined for unveiling in the middle
+of 2023 but other endeavours such as the Republican-sponsored McHenry et al. draft is also
+being discussed.
+
+Given the existing sectorally delineated regulatory agency structure, determining the appro-
+priate federal regulator is not straightforward. The Lummis—Gillibrand Act chooses the CFTC
+to be the main regulator while the McHenry et al. draft sees both the SEC and CFTC as having
+possible jurisdiction over different types of intermediaries for digital assets and commodities.
+
+Under both drafts, the regulation of crypto-assets (termed ‘ancillary assets’ as a subset of
+digital assets in the Lummis—Gillibrand Act and as “digital assets’ in the McHenry et al. draft),
+seems proportionate, bearing in mind the need for investor protection. As 1s the tradition in the
+US, investor protection is reliant on mandatory transparency by the issuer. The McHenry draft
+contains requirements for a registration document that is not too demanding, in similar vein to
+the MiCAR. The Lummis—Gillibrand Act relies, however, on semi-annual continuing disclo-
+sure to the market by the issuer 180 days after the initial offer, 1f the market capitalization of
+the issuer is USD5 million or above. Continuing disclosure relates to a list of key information
+which seems pared down from conventional securities disclosure. This approach 1s different
+from that of MiCAR, which places emphasis on initial transparency as well as broad conduct
+regulation on the part of issuers. The continuing transparency approach can arguably be supe-
+rior as continuing transparency is more relevant to investors who invest in a pre-development
+project, as is the case with most crypto-asset offers. Investors would rely on ex post litigation
+for misleading transparency in the continuing disclosure framework. Both Acts compel
+disclosure of source code and the McHenry Act has given some thought to pre-development
+projects and the need to disclose developmental plans as well as the blockchain economics for
+the crypto-asset offer.
+
+The Lummis-—Gillibrand Act subjects digital asset exchanges to voluntary registration
+and oversight but the McHenry et al. draft covers a wider range of crypto intermediaries and
+envisages compulsory registration for the relevant intermediary with either the SEC or CFTC.
+This position has ultimately been supported. The McHenry Act, subject to some modifications
+which see the SEC and CFTC joint committee as the main overseers of the crypto industry,
+passed Congress at the end of 2023 with bipartisan support, with its legislative fate still to
+be determined at the time of writing.©’ Voluntary registration may be untenable after the fall
+of FTX, although that would reflect a more enabling regulatory framework in nature as it
+incentivizes the bonding of digital asset exchanges to high standards, while recognizing the
+international mobility of digital asset exchanges. However, given the need for customer pro-
+tection such as custodial protections and adequate governance, MiCAR’s policy benchmark
+of mandatory regulation for crypto-asset exchanges seems to have been preferred. Further, as
+
+68 § 4356, 117th Congress, 2d session, introduced in the Senate, 7 June 2022 <https://www.
+congress.gov/bill/1 17th-congress/senate-bill/4356/text#toc-1dc9eee73973994df0a3 74639
+e54ad8al f> accessed 5 May 2024.
+
+6° See <https://www.congress. gov/118/bills/hr4763/BILLS-1 1 8hr4763ih.pdf> accessed 5 May
+2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 355
+
+customers can be attracted to unregulated venues by the promise of low or no fees,” market
+discipline may be lacking where registration of exchanges remains voluntary.
+
+The leadership of the MiCAR has influenced the US response to crypto-regulation’! as
+a bespoke regulatory framework seems increasingly likely. This moves away from the current
+approaches of the SEC and CFTC enforcement actions which can only fit crypto develop-
+ments into existing frameworks, risking misfit and the lack of clarity.’* Nevertheless, MiCAR
+may suffer from fragmented national regulatory administration which affects law in action.
+Authorization, supervision and enforcement will be largely at a Member State level except
+where asset-referenced stablecoins are involved with bank supervisors and the ECB. There is,
+however, a high-level vision for the crypto-asset industry in the US,”* whose policy balance
+shares a similar tenor with that of the EU.
+
+By the end of 2022, the crypto universe has been dogged by a significant scandal — the fall of
+FTX," a large crypto-exchange fronted by charismatic founder and CEO Sam Bankman-Fried.
+The exchange is incorporated and domiciled in the Bahamas and suffered a liquidity run after
+story broke regarding concentrated investments made by the exchange in Alameda Research,
+Bankman-Fried’s hedge fund, and missing unaccountable monies from FTX. FTX suffered
+withdrawals to the point of being unable to honour customers’ requests, and has since filed
+for bankruptcy protection. Revelations of fund misappropriations have now culminated in
+criminal charges filed against Bankman-Fried.’> Mainstream investors such as Blackrock and
+Singapore wealth fund Temasek Holdings nursed significant losses.
+
+The power of a major scandal to drive regulation is an enduring one, as financial regulators
+are often hesitant to act unless there is incontrovertible evidence of market failure. The UK,
+which has long refrained from comprehensive MiCAR-like regulation, has now changed
+its tune and has introduced in its Financial Services and Markets act 2023 a new power for
+the FCA to regulate the crypto-assets. A blueprint for comprehensive regulation, including
+
+7 Such as Zero-fee trading introduced by Binance, for Bitcoin and Ether; Binance, ‘Binance
+Launches Zero-Fee Bitcoin Trading’ (6 July 2022) <https://www. binance.com/en/support/announce
+ment/10435147c55d4a40b64fcbf43cb46329> accessed 5 May 2024.
+
+71 Amitoj Singh, ‘U.S. House Will Have Crypto Bill in 2 Months: Rep. McHenry’ (Coindesk,
+28 Apr 2023) <https://www.coindesk.com/policy/2023/04/28/us-house-will-have-crypto-bill-in-2
+-months-mchenry/> accessed 5 May 2024.
+
+” For example, the NY district court’s indeterminate ruling on whether crypto-assets are secu-
+rities, SEC vs Ripple 13 July 2023 <https://www.nysd.uscourts. gov/sites/default/files/2023-07/SEC
+%20vs%20Ripple%207-13-23.pdf> accessed 5 May 2024.
+
+® The White House, ‘FACT SHEET: President Biden to Sign Executive Order on Ensuring
+Responsible Development of Digital Assets’ (9 March 2022) <https://www.whitehouse.gov/
+briefing-room/statements-releases/2022/03/09/fact-sheet-president-biden-to-sign-executive-order
+-on-ensuring-responsible-innovation-in-digital-assets/> accessed 5 May 2024.
+
+74 Kenneth Rapoza, ‘FTX Debacle: Is There Anyway To Calm Crypto Investors Down?’
+(22 November 2022) <https://www forbes .com/sites/kenrapoza/2022/11/22/ftx-debacle-is-there
+-anyway-to-calm-crypto-investors-down/> accessed 5 May 2024.
+
+™ The Guardian, ‘FTX Founder Sam Bankman-Fried Charged with Defrauding Investors’
+(The Guardian, 13 December 2022) <https://www.theguardian.com/technology/2022/dec/13/sam
+-bankman-fried-ftx-charged-sec-crypto-exchange> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+356 Comparative financial regulation
+
+crypto-asset offers, the regulation of centralized crypto-exchanges and other service providers,
+as well as approaches to stablecoins, has been unveiled.”
+
+There is imminent movement that many jurisdictions worldwide are considering crypto
+regulation more explicitly and comprehensively in the wake of the FTX scandal. Hong Kong is
+considering regulating crypto-exchanges explicitly,’’ and Singapore has considered more spe-
+cific consumer protection rules in the wake of the failure of Three Arrows, a Singapore-based
+hedge fund that suffered significant losses owing to the collapse of algorithmic stablecoins
+Terra and Luna.’® With these articulations, it is also opportune that international financial
+bodies such as the FSB and IOSCO have now made clearer regulatory recommendations for
+crypto-finance, leading a path towards policy convergence.
+
+IOSCO has unveiled a consultation’? on regulatory standards for crypto and digital asset
+markets, focusing on centralized crypto-exchanges and crypto-service providers. These policy
+recommendations are highly aligned with MiCAR, and respond clearly to the fall of FTX.
+Market operators and service providers intermediating crypto-assets are to be brought within
+the same conduct and governance frameworks including customer protection and custodial
+responsibility, conflict of interest management and operating a fair, orderly and transparent
+marketplace as well as combatting market abuse and manipulation. Further, the FSB will,
+building on its early endeavours to warn of stablecoin risks, unveil concrete recommenda-
+tions for international policy convergence for crypto-assets and stablecoins.®° It is perhaps
+no coincidence that the FSB European group’s announcement came on the same day as the
+IOSCO consultation. International coordination seems more orchestrated than was observed
+pre-MiCAR.
+
+This chapter perceives MiCAR’s policy benchmark as a turning point that entails a need for
+response, especially from key jurisdictions like the US. International financial bodies where
+European Member States are well represented also provide fora for MiCAR’s policy bench-
+mark to become more influential, overcoming the earlier ambiguities in international bodies’
+natratives. There is potential for convergent policy recommendations to be made, even if regu-
+latory details may differ to an extent. Such convergence 1s remarkable given the starting point
+of major differences in terms of how crypto-asset offers, stablecoins and crypto-intermediaries
+are conceptualized and risk-assessed in terms of regulatory objectives and approaches.
+
+76 HM Treasury, ‘Future Financial Services Regulatory Regime for Cryptoassets’ (1 February
+2023) <https://www.gov.uk/government/consultations/future-financial-services-regulatory-regime
+-for-cryptoassets> accessed 5 May 2024.
+
+77 Prashant Jha, ‘Hong Kong to Subject Crypto Exchanges to the Same Laws Governing
+TradF1’ (Coindesk, 8 December 2022) <https://cointelegraph.com/news/hong-kong-to-subject-
+crypto-exchanges-to-the-same-laws-governing-tradfi> accessed 5 May 2024.
+
+78 Tris H-Y Chiu, ‘Singapore Proposes Crypto Rules to Bolster Consumer Protection’, Financial
+Times (26 October 2022) <https://www.ft.com/content/9074c158-bd38-4355-92dc-30e3d4ea0c01>
+accessed 5 May 2024, although predating FTX, was in response to the failure of Three Arrows.
+
+7 OICU-IOSCO, ‘Policy Recommendations for Crypto and Digital Asset Markets: Consultation
+Report’ (May 2023) <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD734 .pdf> accessed 5
+May 2024.
+
+80 Financial Stability Board, ‘FSB Europe Group Discusses Risks to Financial Stability,
+Including Recent Banking Sector Stress, DeF1 and Climate Change’ (FSB, 23 May 2023) <https://
+www.fsb.org/2023/05/fsb-europe-group-discusses-risks-to-financial-stability-including-recent
+-banking-sector-stress-defi-and-climate-change/> accessed 5 May 2024.
+
+Tris H.-Y. Chiu - 9781035306473
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:29:14AM
+via Universiteit Leiden / LUMC
+Regulatory policies for crypto-asset offerings 357
+
+5. CONCLUSION
+
+This chapter discusses regulatory approaches to crypto-asset offers, a phenomenon that
+exploded in 2017-2018, as a form of unregulated fund-raising. Initial different policy
+approaches were taken by regulators owing to different priorities for pro-innovation, inves-
+tor protection or other protective interests. The EU has now introduced the MiCAR which
+offers a policy balance between enabling regulation and proportionate governance for the
+crypto-asset market. This has led to accelerated regulatory policy in the US as well as the start
+of international policy convergence. International convergence has also been driven by the fall
+of large unregulated exchange FTX which provides a culminating market failure moment for
+regulators worldwide. This chapter offers two key takeaways in policy development compari-
+son. One, policy and regulatory divergences often emerge amongst jurisdictions in the face of
+a new phenomenon, but these divergences and priorities may be forged towards convergence
+if narratives of a global and common problem arise and capture regulators’ imaginations.
+Two, the leadership of a pioneering policy in a key jurisdiction, such as the EU in the form of
+MiCAR, can provide a benchmark effect for other regulators’ considerations, although on its
+own (without the global driver of FTX’s failure), the convergence persuasion as such may be
+mixed.
+

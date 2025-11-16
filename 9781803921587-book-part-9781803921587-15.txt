@@ -1,0 +1,765 @@
+9. Approaches to Initial Coin Offering
+regulation: Who’s in charge?
+
+INTRODUCTION
+
+This book’s journey through the intricate world of ICOs has persistently led
+us back to a central, pivotal theme: the role and influence of regulators in
+this burgeoning market. As we have seen, the ICO landscape has undergone
+significant metamorphosis over the years, moving from largely ad hoc and
+unregulated offerings to more organized structures such as Initial Exchange
+Offerings (IEOs) and Decentralized Exchange Offerings (IDOs). Given this
+rapid evolution, the pressing need for a robust, clear, and effective regulatory
+framework to protect investors, ensure market integrity, and foster innovation
+has never been more vital.
+
+This chapter delves into the complex and crucial topic of regulation. It grap-
+ples with the question of who should regulate ICOs and their successors, and
+how to establish rules in this fast-paced market while maintaining a balance
+between protecting investors, upholding market integrity, and fostering inno-
+vation. It is important to note that at the time of writing, the regulatory land-
+scape 1s like a canvas still being painted, with new developments, discussions,
+and draft regulations appearing at a rapid pace.
+
+This chapter takes readers on a journey through the global history of ICO
+regulation, exploring the multifaceted roles of various regulatory bodies, the
+inherently international nature of ICOs, and the hurdles that regulators encoun-
+ter in trying to keep pace with this rapidly evolving marketplace. Furthermore,
+it probes into existing regulatory approaches around the world, assessing
+their effectiveness and identifying best practices. It also peers into the future,
+speculating about potential developments in this ever-evolving regulatory
+landscape.
+
+Initially, the chapter focuses on the accumulated experience of investment
+industry regulation, looking at examples from established financial markets
+such as equity and derivatives trading. These markets have also been the
+stage for competition in regulatory approaches and have, on occasion, fallen
+victim to fraudsters, market bubbles, and more. Subsequently, key topics
+are addressed, including the roles and responsibilities of different regulatory
+
+201
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+202 Understanding initial coin offerings
+
+bodies in overseeing ICOs worldwide, the need for international cooperation in
+ICO regulation, industry-led initiatives, and the challenges inherent in creating
+a comprehensive regulatory framework for ICOs. The discourse continues by
+examining current regulatory approaches in various jurisdictions and potential
+future developments in the ICO regulatory landscape, along with the role and
+impact of technological advancements on regulatory enforcement.
+
+By the end of this chapter, the goal is for readers to have gained a deeper
+understanding of the current state of ICO regulation, the complexities involved
+in regulating this innovative market, and the potential future directions of
+regulatory frameworks in this dynamic arena. It should be noted that while this
+chapter provides the latest insights into regulatory approaches as they stand in
+the first half of 2023, it does not claim to have the final word on the matter. The
+regulatory saga is far from concluded. So, let’s get started.
+
+HISTORICAL CONTEXT OF ICO REGULATION
+
+It is true that when the first ICO campaigns were initiated between 2014 and
+2016, they operated in a regulatory vacuum. The new crypto tokens sold and
+subsequently traded had no legal status (Pilkington 2018). Many regarded
+them as either scams or harmless trinkets, merely tokens, that crypto enthu-
+siasts traded amongst each other in a vast online game within the crypto un1-
+verse. However, many other innovative financial instruments, diverging from
+the conventional dichotomy of bonds (fixed income) versus shares (equity
+capital), were also created in a similarly regulatory-free environment, with
+regulation often following later, sometimes with a considerable lag.
+
+Take, for instance, derivative instruments such as options. Nowadays, they
+are standard financial instruments essential for risk management. However,
+they were once an unusual innovation based on principles different from those
+of shares or bonds. The issue of valuing such instruments was only resolved in
+the last century. Modern options began to take shape in the early 17th century
+in Amsterdam with the establishment of the Amsterdam Stock Exchange,
+regarded as the world’s first formal stock exchange (Gelderblom and Jonker
+2004). Traders on the exchange began dealing in forward contracts and options
+on shares of the Dutch East India Company, the first publicly traded company.
+In those early days, there was no standardized pricing model for options, and
+regulation was minimal. Trading often occurred informally, with contracts
+negotiated directly between buyers and sellers. Consequently, the market was
+marked by inefficiencies and a lack of transparency (Poitras 2009).
+
+It wasn’t until the 20th century that the options market began to evolve
+into a more organized and regulated environment. The establishment of the
+Chicago Board Options Exchange (CBOE) in 1973 represented a significant
+milestone, as it introduced standardized option contracts and a centralized
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 203
+
+marketplace for trading options (Millo 2004). Over time, options markets have
+become increasingly regulated to protect investors and ensure market integrity.
+Nowadays, options are traded on regulated exchanges, and their issuance and
+trading are overseen by financial regulators such as the US Securities and
+Exchange Commission (SEC) and the Financial Industry Regulatory Authority
+(FINRA).
+
+Convertible securities, which allow investors to convert their debt or pre-
+ferred stock into common shares, have been around since the 19th century. The
+first recorded issuance of convertible bonds occurred in the United States in
+the 1850s (Calamos 1998). Railroad companies, eager to raise capital for their
+rapid expansion, issued convertible bonds to attract investors. The convertible
+feature made the bonds more appealing by offering potential for capital appre-
+ciation if the company’s stock price increased. Convertible preferred shares,
+another type of convertible security, were introduced later. Like convertible
+bonds, convertible preferred shares offer investors the option to convert their
+preferred stock into common stock at a predetermined conversion rate.
+
+The introduction of convertibles enabled companies to raise capital more
+easily by offering an attractive combination of fixed-income security and
+potential capital appreciation. Simultaneously, it provided investors with some
+degree of downside protection through regular interest or dividend payments,
+coupled with the potential for upside participation through the conversion
+option. Still, regulation of convertibles was not enacted until 1934, under the
+Securities Exchange Act.
+
+More recent examples of financial novation include collateralized debt
+securities (CDSs) and crowdfunding instruments. Initially, the CDS market
+was largely unregulated, with trades conducted as privately negotiated transac-
+tions between parties (Tavakoli 2008). The lack of transparency and standardi-
+zation contributed to the financial crisis of 2007—2008. In response, regulators
+have introduced measures to increase transparency, reduce counterparty risk,
+and standardize contracts. Today, CDSs are subject to more stringent reg-
+ulation, with many transactions cleared through central counterparties and
+reported to trade repositories.
+
+The regulation of crowdfunding is a more recent development, following
+the proliferation of crowdfunding platforms. Crowdfunding, as we know it
+today, began to gain popularity in the late 2000s and early 2010s with the rise
+of platforms such as Kickstarter and Indiegogo. However, in the United States,
+regulation around crowdfunding was primarily addressed in 2012 with the
+Jumpstart Our Business Startups (JOBS) Act (Stemler 2013). Title II of the
+JOBS Act, also known as the CROWDFUND Acct, provided a legal framework
+for equity crowdfunding, allowing small businesses to solicit investments from
+the general public. Furthermore, the SEC did not finalize its rules on equity
+crowdfunding under the JOBS Act until 2015. These regulations retrospec-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+204 Understanding initial coin offerings
+
+tively established a framework enabling small businesses and startups to raise
+capital from a large pool of investors, each of whom invests a small amount
+of money.
+
+In essence, regulatory frameworks typically trail behind innovation. As new
+practices emerge and gain traction, regulators must then scramble to establish
+rules that protect investors, ensure fair markets, and facilitate capital forma-
+tion. ICOs were no different in this respect. Not surprisingly, they developed
+in their early years without guidance, regulation, or any limitations, due to the
+unbounded nature of the crypto universe. The exponential growth of the ICO
+market in 2016-2017 necessitated the creation of regulations to ensure inves-
+tor protection and maintain the stability of financial markets. The next section
+will delve into the historical context of ICO regulation, starting with investor
+protection in financial markets, the early days of ICOs, and the evolution of
+regulatory approaches.
+
+INVESTOR PROTECTION IN THE ICO MARKET
+
+General investor protection 1s considered a critical aspect of financial markets
+regulation, as it fosters trust and stability in the financial system. Historically,
+regulatory bodies have been established to ensure transparency, prevent fraud,
+and maintain fair practices in the financial industry. The Great Depression,
+for instance, prompted the creation of the SEC in 1934 to regulate securities
+markets and protect investors (Duca 2017). Regulatory frameworks have
+evolved over time to address new financial products and services, as well as
+to adapt to the global nature of financial markets. One such example is the
+European Union’s Markets in Financial Instruments Directive (MiFID), which
+aims to improve the competitiveness of European financial markets while
+safeguarding investor interests.
+
+In general, investor protection regulations aim to provide a secure environ-
+ment for the investment of capital. These safeguards are designed to reduce
+the risks associated with investing, thereby promoting trust and encouraging
+further investment. Key principles include providing investors with accurate
+and timely information, ensuring fair and transparent market practices, and
+preventing fraud, manipulation, and abusive practices. Regulations also often
+include provisions for redress in cases where investors suffer losses due to
+non-compliance with these standards. Thus, investor protection regulations
+play a crucial role in the functioning of financial markets, underpinning market
+confidence, fostering investment, and facilitating economic growth.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 205
+
+Early Days of ICOs
+
+During the early days of ICOs, the regulatory landscape was sparse and often
+unclear. Regulators were slow to react to such a novel and unconventional way
+of raising funds for startups. Historically, financial innovation had come at
+a much slower pace, and many regulators likely thought they had ample time
+to address the ICO phenomenon. However, this lack of regulation allowed for
+rapid growth, but it also resulted in several high-profile scams and fraudulent
+activities. The previous chapter discussed this phenomenon in detail.
+
+The regulators’ reaction to the development of token sales could be likened
+to the early days of complex derivatives related to subprime mortgages.
+Regulation was limited, and in many instances, it was introduced post-factum.
+These complex derivatives, such as mortgage-backed securities (MBS) and
+collateralized debt obligations (CDO), were financial instruments created by
+pooling mortgages and other debt, which were then sold to investors. These
+products gained popularity in the early 2000s, as they were seen as a way to
+diversify risk and generate attractive returns.
+
+Regulatory oversight was limited for several reasons. Firstly, many of these
+complex derivatives were traded on the over-the-counter (OTC) market, which
+is less regulated compared to exchange-traded markets. Similarly, [COs were
+conducted in the crypto space, completely out of reach of national authorities.
+Secondly, there was a general belief in the efficiency of markets and a reli-
+ance on credit rating agencies to accurately assess the risk of these products.
+Likewise, the blockchain community firmly believed in the principles of
+decentralization and the ability of blockchain to ensure trust and the smooth
+functioning of financial markets without any intermediaries. Finally, financial
+innovation outpaced regulatory frameworks, as regulators struggled to under-
+stand and keep up with the rapid development of these complex instruments.
+This argument fully applied to the idea of tokens, their role, and functions.
+
+This lack of regulation and oversight in the mortgage derivative markets
+contributed to the subsequent financial crisis of 2007-2008 (Kumar and
+Singh 2013). The limited regulation allowed financial institutions to take on
+excessive risk, as there was a lack of transparency and understanding of the
+underlying risks associated with these complex derivatives. Additionally,
+the reliance on credit rating agencies proved to be flawed, as many of these
+products received high credit ratings despite the high levels of risk involved.
+When the US housing market started to decline, the value of these complex
+derivatives plummeted, leading to significant losses for financial institutions
+and investors. The resulting financial crisis exposed the weaknesses in the
+regulatory framework and prompted calls for reform.
+
+In response to the crisis, regulators introduced several new regulations
+to address the issues that had been revealed. These regulations included the
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+206 Understanding initial coin offerings
+
+Dodd-Frank Wall Street Reform and Consumer Protection Act in the United
+States, and the European Market Infrastructure Regulation (EMIR) in the
+European Union. These regulations aimed to increase transparency, reduce
+systemic risk, and improve oversight of complex derivatives and the financial
+institutions involved in their creation and trading.
+
+However, the regulators’ approach towards ICOs was much slower. In fact,
+from 2014 to 2016, the ICO market was still relatively new, and the amounts
+being raised were small compared to what would follow in 2017. Most regula-
+tors around the world were not yet fully aware of this new fundraising method,
+and it did not attract much regulatory attention.
+
+In the United States, the SEC did not issue any specific guidance or reg-
+ulation on ICOs until 2017, after the explosive growth of the ICO market.
+Similarly, European regulatory bodies such as the European Securities and
+Markets Authority (ESMA) and the UK’s Financial Conduct Authority (FCA)
+did not provide specific guidance on [COs until 2017. In Asia, where some of
+the earliest ICOs originated, there was similarly little regulatory attention from
+2015 to 2016. Regulatory bodies in countries such as Singapore and Japan
+began issuing guidance on ICOs only in 2017.
+
+Overall, the years from 2014 to 2016 can be seen as a grace period for ICOs,
+where regulatory attention was limited. It was not until the ICO market grew
+significantly in size and scope in 2017 that regulators around the world began
+to take notice and formulate responses (Kaal 2018).
+
+Evolution of Regulatory Approaches
+
+As ICOs gained popularity in 2017, regulators around the world began to pay
+closer attention to this emerging market. The regulatory response to ICOs has
+evolved over time, reflecting a balance between promoting innovation and pro-
+tecting investors from potential risks. Early regulatory responses were limited
+to warnings and guidelines. In 2017, the SEC released the DAO Report, which
+stated that tokens issued in ICOs could be considered securities under the
+Securities Act of 1933, and therefore subject to SEC regulation.' Similarly, the
+ESMA in Europe issued a statement warning investors about the risks associ-
+ated with ICOs and highlighting the need for regulatory compliance.*
+
+At the same time, following the release of guidelines, regulators started
+taking enforcement actions against [COs that violated securities laws. In 2017,
+the SEC initiated its first enforcement action against an ICO, targeting a project
+called PlexCoin, which had raised $15 million through an allegedly fraudulent
+offering.* Subsequent enforcement actions have targeted other fraudulent ICOs
+and non-compliant projects. At the same time the European authorities took
+a more cautious approach, with some countries (such as Switzerland, Malta,
+Gibraltar, and Estonia) swiftly adopting ICO-friendly regulations, while other
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 207
+
+countries delayed taking a clear stance. Similar developments were observed
+in Asia, except for a drastic move to ban all national ICO activity in China in
+September of 2017.4
+
+As ICOs continued to evolve, regulators sought to provide more clarity
+on the classification of tokens and applicable regulations. The SEC’s 2019
+Framework for “Investment Contract’ Analysis of Digital Assets provided
+additional guidance on determining whether a digital asset is a security, using
+the Howey Test as a reference. This test evaluates whether a transaction
+involves an investment of money in a common enterprise, with the expectation
+of profits derived from the efforts of others. The framework helped market
+participants better understand the regulatory implications of their ICOs and
+token offerings.
+
+Still, the US regulatory response is considered by many as hesitant and
+fluctuating. In the DAO report, the SEC determined that DAO tokens were
+securities and therefore subject to federal securities laws but did not suggest
+that all ICOs constituted securities offerings. The key conclusion was that
+the determination depends on the facts and circumstances of each individual
+ICO. However, as ICO activity proliferated and attracted a wider spectrum of
+participants, the SEC began to voice concerns about potential investor harm. In
+a public statement in December 2017, SEC Chairman Jay Clayton emphasized
+that merely calling a token a utility token, or structuring it to provide some
+utility, does not prevent the token from being a security.’ In this statement,
+Clayton suggested that most ICOs are likely securities offerings due to their
+resemblance to traditional investment contracts.
+
+Later, in 2018, the same Chairman started to assert that the majority of ICO
+tokens were securities. His catchy phrase, ‘Every ICO I’ve seen 1s a security’,
+soon became an internet meme.° Later on, his successor, the next Chairman
+Gary Gensler, echoed this view, expressing his belief that the vast majority of
+crypto tokens and ICOs violate US securities laws. Interestingly, many media
+sources misquoted him as saying that ‘Every ICO is a security’, which, in
+reality, he never stated. Instead, his words could be interpreted to imply that
+‘everything other than Bitcoin’ could potentially be classified as a security
+from the SEC’s perspective.’
+
+Indeed, the SEC’s actions align with this viewpoint. Apart from enforcement
+actions taken against ICOs deemed fraudulent, the SEC continuously updated
+its list of crypto tokens it considered to be securities, consistently expanding
+it to include additional entities. In December 2020, Ripple Labs, the company
+behind the XRP token, became the first established and credible project to be
+sued by the SEC. The regulator alleged that Ripple had conducted an unreg-
+istered securities offering by selling XRP to raise funds, sparking a landmark
+case in the regulatory treatment of cryptocurrencies.* As of June 2023, the
+SEC’s list of alleged securities has expanded to include 67 different coins.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+208 Understanding initial coin offerings
+
+Furthermore, the SEC has shifted its focus to cryptocurrency exchanges. In
+June 2023, the SEC initiated charges against leading cryptocurrency Binance?
+and Coinbase"® for operating its crypto asset trading platforms as unregistered
+national securities exchanges, brokers, and clearing agencies.
+
+In summary, it should be noted that after an initial delay, US regulators sig-
+nificantly stepped up their efforts to halt apparent fraud and sought to bring all
+tokens and cryptocurrency exchanges under their jurisdiction, firmly regarding
+all crypto assets as securities under US regulations. This stance sharply con-
+trasts with an alternative, more radical approach — outright banning all ICO
+activity within national borders. This latter method was adopted by China and
+South Korea in September 2017, and by India in April 2018, which prohibited
+all dealings in virtual currencies altogether. Surprisingly, this decision was
+reversed by the Supreme Court of India in March 2020, allowing banks to
+handle cryptocurrency transactions from exchanges and traders. Furthermore,
+South Korean authorities announced prospective regulations in August 2022
+that would once again permit ICOs."' At the time of writing this book, the
+Digital Assets Framework Act has not yet been enacted, and South Korean
+authorities are still investigating the matter.
+
+Several countries have adopted a more favourable or open stance towards
+ICOs and cryptocurrencies, seeing them as opportunities to attract technologi-
+cal innovation and foster a new sector in the economy. These countries provide
+legal clarity and supportive regulatory frameworks to help these emerging
+types of businesses navigate legal requirements. For instance, in 2018, the
+Swiss Financial Market Supervisory Authority (FINMA) issued guidelines
+outlining how it would treat ICOs under existing securities regulations, based
+on the characteristics of the tokens being offered. These guidelines classified
+tokens into three categories: payment tokens, utility tokens, and asset tokens,
+each subject to different regulatory requirements.
+
+Among other countries is Singapore, where the Monetary Authority of
+Singapore (MAS) has been relatively open to ICOs and cryptocurrencies,
+provided they adhere to anti-money laundering (AML) and counter-terrorism
+financing (CTF) regulations. [COs are permitted, but tokens can be classified
+as securities and should comply with relevant regulations. Estonia, known
+for its e-residency program and digital initiatives, generally supports ICOs
+and blockchain-based enterprises. The country has implemented a licensing
+system for cryptocurrency businesses to ensure compliance with AML and
+CTF regulations.
+
+Known as Blockchain Island, Malta has established a comprehensive regu-
+latory framework for distributed ledger technology, including ICOs. This has
+made it a popular destination for blockchain startups. Gibraltar has also taken
+steps to attract blockchain businesses, including ICOs. It introduced a regula-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 209
+
+tory framework for distributed ledger technology in 2018, aiming to protect
+consumers and Gibraltar’s reputation while encouraging innovation.
+
+The small European nation of Liechtenstein has proposed a Blockchain
+Act, aiming to provide comprehensive regulation for the token economy. The
+law seeks to provide legal clarity for businesses using blockchain technology.
+Luxembourg, a global hub for financial services, has a forward-thinking
+approach towards blockchain and crypto assets. The country’s regulators have
+issued various licences to cryptocurrency and blockchain companies, and they
+are actively exploring regulatory frameworks for ICOs.
+
+Instead of outright banning or permitting ICOs, some countries have imple-
+mented so-called sandbox and pilot approaches. These allow startups and other
+market participants to test their products and services in a controlled environ-
+ment under regulatory supervision. Examples include the United Kingdom’s
+FCA sandbox and the MAS fintech sandbox. These initiatives foster innova-
+tion while allowing regulators to gather insights and tailor their regulatory
+approaches to the unique challenges posed by ICOs and digital assets.
+
+In conclusion, the evolution of regulatory approaches to ICOs has been
+characterized by an increased focus on providing clarity, enforcing compli-
+ance, and promoting international cooperation, as opposed to banning all ICO
+activity outright. Regulators have sought to strike a balance between fostering
+innovation and ensuring investor protection and market stability. As the ICO
+market continues to develop and new challenges emerge, regulatory frame-
+works will likely continue to evolve, reflecting the need for adaptability and
+responsiveness in this rapidly changing landscape.
+
+ICO REGULATION BY JURISDICTION
+
+In the previous section, we demonstrated that different jurisdictions around the
+globe have adopted varying stances — from outright bans and discouragement
+to open encouragement and support. The diverse attitudes reflect differing
+economic conditions, legal frameworks, and cultural attitudes towards tech-
+nological innovation and financial risk. These multifaceted strategies result
+in a complex mosaic of regulatory landscapes for ICOs worldwide. In this
+section, we survey the most recent regulatory initiatives and events up to
+June 2023, painting a picture of the current global environment for ICOs. We
+survey a range of jurisdictions, examining their unique regulatory postures
+and delving into the specificities of their approaches to provide a nuanced
+understanding of the challenges and opportunities presented by these dynamic
+markets.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+210 Understanding initial coin offerings
+
+United States
+
+In the United States, the SEC 1s the primary regulatory authority responsible
+for overseeing ICOs. The SEC has taken the position that most ICOs involve
+the issuance of securities, and as such, they are subject to federal securities
+laws. This stance was taken in the DAO Report, released in 2017, which
+concluded that tokens issued in ICOs could be considered securities under the
+Securities Act of 1933.
+
+Since then, the SEC has issued further guidance and taken enforcement
+action against non-compliant ICOs. The 2019 Framework for “Investment
+Contract’ Analysis of Digital Assets provided additional clarity on when digital
+assets may be considered securities, using the Howey Test as a reference.'* The
+SEC actively asserted that anything happening in the crypto world falls under
+their supervision, and continuously reinstated their viewpoint. However, as
+many crypto parties have complained, the SEC was never absolutely clear in
+expressing their stance. Instead of halting the ICO activity mn 2017-2018, it
+tacitly subpoenaed a considerable number of ICO founders, which intimidated
+a lot of market participants. As a result, many planned ICOs were cancelled,
+and many completed ones returned money to investors just to avoid becoming
+the next target of the SEC’s attention."
+
+As the ICO landscape continued to evolve, the SEC found itself thrust into
+the spotlight due to several high-profile cases. This shift signalled an era of
+heightened scrutiny and increased regulatory oversight in the world of ICOs.
+One of the notable instances involved Ripple Labs, the creators of the XRP
+cryptocurrency. In December 2020, the SEC filed a lawsuit against Ripple
+Labs, alleging that Ripple’s sale of XRP constituted an unregistered securities
+offering worth over $1.38 billion.
+
+Around the same period, the SEC had another high-profile case with
+Telegram, a popular messaging app. In 2018, Telegram raised $1.7 billion
+through an ICO for its TON blockchain platform and the associated Gram
+tokens. However, the SEC intervened in October 2019, halting the launch
+of the network and the delivery of the tokens by filing an emergency action
+and obtaining a temporary restraining order.'* The SEC alleged that the Gram
+tokens were securities and that the ICO was, therefore, an unregistered securi-
+ties offering. In March 2020, a federal court sided with the SEC and issued an
+injunction, which effectively shut down the project.
+
+Facebook’s (now Meta) proposed Libra project (later renamed Diem)
+was another major development that attracted the attention of regulators
+worldwide. Announced in June 2019, the project aimed to create a stablecoin
+backed by a basket of currencies and government bonds.'? However, regula-
+tors, including the SEC, expressed concerns over potential issues, including
+money laundering, financial stability, and the challenge of regulating an
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 211
+
+entity that could potentially become a globally systemic financial institution.
+Amid growing scrutiny and several key partners withdrawing their support,
+Facebook scaled back its plans in December 2020, and ultimately cancelled the
+project altogether in 2022.'°
+
+The SEC also targeted crypto exchanges Binance and Coinbase, accusing
+them of being venues that sell unregistered securities, 1.e., all cryptocurrencies
+excluding Bitcoin. The most recent proposal, in the form of the currently
+debated bipartisan bill titled the Crypto-Asset National Security Enhancement
+Act of 2023, would require decentralized finance (DeF1) protocols to impose
+bank-like controls on their user base. This has shifted the focus onto decentral-
+ized exchanges (DEXs), where new coins are listed in a way that somewhat
+resembles the old-fashioned ICOs."”
+
+However, this situation is not a one-sided battle. In April 2023, the crypto
+exchange Coinbase proactively filed a narrow action in federal court to compel
+the SEC to respond to Comnbase’s pending rulemaking petition, which sought
+overdue guidance for the crypto industry. It is estimated that more than 1700
+entities and individuals submitted comments in support of Coinbase’s petition,
+emphasizing the need for clarity.'* In a surprising twist for many observers,
+on 13 July 2023, the United States Southern District Court of New York ruled
+that Ripple’s tokens (XRP) were not a security when sold to the public, but
+were considered unregistered securities offerings when sold to institutional
+investors. This decision was seen by many as a victory for Ripple, as it
+implies that XRPs can be freely traded on any cryptocurrency exchange.’® The
+ongoing battle between the SEC and other major exchanges such as Binance
+and Coinbase is still unfolding, and while the outcome is uncertain, we await it
+without the presumption that the SEC will necessarily prevail.
+
+European Union
+
+In the European Union, ICO regulation is primarily overseen by individual
+member states, as there is no EU-wide regulatory framework specifically for
+ICOs. However, existing EU regulations, such as the Markets in Financial
+Instruments Directive (MiFID II) and the Prospectus Regulation, may apply to
+ICOs depending on the nature of the tokens being offered and the jurisdiction
+in which the offering takes place. The ESMA has issued statements and guide-
+lines on ICOs, stressing the need for compliance with existing regulations and
+warning investors about the risks associated with ICOs. ESMA has also called
+for a common EU approach to regulating [COs and digital assets. Some EU
+countries have implemented their own regulatory frameworks for ICOs. For
+instance, France introduced the PACTE law in 2019, which includes a volun-
+tary regulatory framework for ICOs, allowing issuers to seek a ‘visa’ from the
+French Financial Markets Authority (AMF) if they meet specific requirements.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+212 Understanding initial coin offerings
+
+In May 2023, there was a recent development in which the European Council
+adopted the world’s first comprehensive set of rules for crypto assets regula-
+tion (MiCA). MiCA, which was already approved by EU member states and
+the European Parliament, requires crypto firms to be authorized by the EU
+to serve customers in the bloc and to comply with safeguards against money
+laundering and terrorism financing. In the view of many, MiCA 1s a politically
+acceptable and workable compromise, building on existing rules frameworks,
+offering entrepreneurs certainty, and providing some guidance to the crypto
+markets.”°
+
+Asia
+
+ICO regulation in Asia varies greatly by jurisdiction, with some countries
+taking a more restrictive approach, while others are more open to the market.
+In 2017, China banned ICOs outright, citing concerns about financial risk
+and fraud. The Chinese government has maintained a strong stance against
+cryptocurrencies and ICOs, shutting down domestic exchanges and prohibiting
+financial institutions from engaging in crypto-related activities. At the time of
+writing, there has been no change in their views. However, some progress in
+Hong Kong’s development of a regulatory framework for stablecoins hints at
+a potential shift in China’s stance on cryptocurrencies in the near future.’!
+
+Japan, on the other hand, has a relatively open approach to cryptocurrencies
+and has implemented regulations for crypto exchanges. However, ICO regula-
+tion remains unclear. The Japanese Financial Services Agency (FSA) has indi-
+cated that some ICOs may fall under existing securities laws, depending on the
+nature of the tokens being offered. On 1 May 2020, Japan’s new crypto asset
+regulations, promulgated in April 2019, officially came into effect. The new
+legislation that amends Japan’s Payment Services Act (PSA) and Financial
+Instruments and Exchange Act (FIEA) will be enforced by FSA. Under the
+new regulation, electronically recorded transferable nghts were expanded to
+include Security Token Offerings (STOs) and ICO tokens.
+
+After initially banning ICOs in 2017, South Korea has gradually softened its
+stance. The country is considering the introduction of a regulatory framework
+for ICOs, which would require issuers to register with the Financial Services
+Commission (FSC) and comply with specific requirements. In contrast, The
+MAS has issued guidelines for ICOs, stating that if tokens constitute capital
+market products under the Securities and Futures Act (SFA), they will be
+subject to regulation. The MAS has also introduced a fintech sandbox, allow-
+ing companies to test their products and services in a controlled environment.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 213
+
+CONCLUSION
+
+In the United States, the SEC 1s the primary regulatory authority responsible
+for overseeing ICOs. The SEC has taken the position that most ICOs involve
+the issuance of securities and, as such, they are subject to federal securities
+laws. This stance was taken in the DAO Report, released in 2017, which
+concluded that tokens issued in ICOs could be considered securities under the
+Securities Act of 1933. Since then, the SEC has issued further guidance and
+taken enforcement actions against non-compliant ICOs. The 2019 Framework
+for ‘Investment Contract’ Analysis of Digital Assets provided additional
+clarity on when digital assets may be considered securities, using the Howey
+Test as a reference.
+
+This has led to the SEC actively taking the stance that anything that happens
+in the crypto world falls under their supervision. However, many in the
+crypto community have complained that the SEC was never absolutely clear
+in expressing their views. Instead of halting ICO activity during 2017-2018,
+the SEC has tacitly subpoenaed a considerable number of ICO founders. This
+move scared quite a few market participants, resulting in many planned [COs
+being cancelled and many completed ones returning money to investors just to
+avoid being the next target of the SEC’s attention.
+
+As the ICO landscape continued to evolve, the SEC found itself thrust into
+the limelight due to several high-profile cases. This shift signalled an era of
+intensified scrutiny and increased regulatory oversight in the world of ICOs.
+Notable instances involved Ripple Labs, creators of the XRP cryptocurrency,
+and Telegram, a popular messaging app. In both cases, the SEC filed lawsuits,
+alleging that their token offerings were unregistered securities offerings.
+
+The SEC also took action against crypto exchanges Binance and Coinbase,
+suing them for allegedly selling unregistered securities, 1.e., all cryptocur-
+rencies excluding Bitcoins. The most recent proposal, in the form of the
+currently discussed bipartisan bill titled the Crypto-Asset National Security
+Enhancement Act of 2023, would require DeFi protocols to impose bank-like
+controls on their user base. This has shifted the focus onto DEXs, where new
+coins are listed in a manner that somewhat resembles the old-fashioned ICOs.
+
+The European Union and Asia, in contrast, have taken varied approaches
+to ICO regulation. While individual EU member states primarily govern
+ICO regulation, existing EU regulations may also apply to ICOs depending
+on the nature of the tokens being offered. In Asia, regulatory stances range
+from China’s outright ban on ICOs to Japan and South Korea’s more open
+approaches and existing regulations for crypto exchanges.
+
+Throughout all of these developments, the common theme 1s clear: the
+global ICO frenzy dwindled under increasing regulatory pressure. By 2019,
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+214 Understanding initial coin offerings
+
+ICOs had fallen out of fashion. The US market was effectively closed to them,
+investors grew wary of scams and mediocre token performance, and the advent
+of the COVID-19 era slashed financial asset valuations, including crypto.
+However, the need and desire for funding from blockchain projects persisted
+and so, the industry innovated once again. Instead of ICOs, investors were
+offered similar products, either compliant with existing regulations or backed
+by new intermediaries that guaranteed the legitimacy and soundness of the
+businesses offering their tokens to the public. The era of STOs and IEOs had
+arrived. The following chapter discusses them in turn.
+
+NOTES
+
+—
+
+www.sec. gov/litigation/investreport/34-31207.pdf.
+2 www .esma .europa .eu/ press -news/ esma -news/ esma -highlights -ico -risks
+-investors-and-firms.
+
+3 www.sec. gov/litigation/litreleases/2019/l1r24635 htm.
+
+4 www.cnbc.com/2017/09/04/chinese-icos-china-bans-fundraising-through-initial
+-coin-offerings-report-says.html.
+
+5 www.sec.gov/news/public-statement/statement-clayton-2017-12-11.
+
+6 www.coindesk .com/markets/2018/02/06/sec-chief-clayton -every -ico-ive-seen
+
+-1S-a-security.
+
+7 nymag .com/intelligencer/2023/02/ gary -gensler -on -meeting -with -sbf-and -his
+-crypto-crackdown.html.
+
+8 www.sec.gov/news/press-release/2020-338.
+
+9 www.sec.gov/news/press-release/2023-101.
+
+10  www.sec.gov/news/press-release/2023-102.
+
+11 www -forbesindia .com/ article/ crypto -made -easy/ south -korean -central -bank
+-announces-future-regulations-to-allow-icos-again/79403/1.
+
+12. www.sec.gov/corpfin/framework-investment-contract-analysis-digital-assets.
+
+13. ~www.nytimes.com/2018/02/28/technology/nitial-coin-offerings-sec. html.
+
+14. www:sec.gov/news/press-release/2019-212.
+
+15. www.theguardian.com/technology/2019/jun/18/libra-facebook-cryptocurrency
+-new-digital-money-transactions.
+
+16 techmonitor .ai/ technology/ emerging -technology/ facebook -diem -stablecoin
+-cryptocurrency.
+
+17 ~www.coindesk .com/policy/2023/07/19/new -us -senate -bill -wants -to -regulate
+-defi-like-banks.
+
+18 = www.coinbase.com/blog/coinbase-takes-another-formal-step-to-seek-regulatory
+-clarity-from-sec-for.
+
+19  www.investopedia.com/sec-vs-ripple-6743752.
+
+20 www .coindesk .com/ consensus -magazine/ 2023/ 04/ 20/ is -europes -mica -a
+-template-for-global-crypto-regulation.
+
+21 beincerypto.com/china-lift-crypto-ban-hong-kong-regulatory-progress.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC
+Approaches to initial coin offering regulation 215
+
+REFERENCES
+
+Calamos, J. (1998) Convertible Securities. New York: McGraw-Hill Professional Pub-
+lishing.
+
+Duca, J.V. (2017) ‘The Great Depression versus the Great Recession in the US: How
+fiscal, monetary, and financial polices compare’, Journal of Economic Dynamics
+and Control, 81, pp. 50-64.
+
+Gelderblom, O. and Jonker, J. (2004) ‘Completing a financial revolution: The finance
+of the Dutch East India trade and the rise of the Amsterdam capital market,
+1595-1612’, The Journal of Economic History, 64(3), pp. 641-672.
+
+Kaal, W.A. (2018) ‘Initial Coin Offerings: The top 25 jurisdictions and their com-
+parative regulatory responses (as of May 2018)’, Stanford Journal of Blockchain
+Law and Policy. Available at: stanford-jblp.pubpub.org/pub/ico-comparative-reg
+(accessed: 1 July 2023)
+
+Kumar, N. and Singh, J.P. (2013) ‘Global financial crisis: Corporate governance fa-
+ilures and lessons’, Journal of Finance, Accounting and Management, 4(1), pp.
+21-34.
+
+Millo, Y. (2004) ‘Creation of a market network: The regulatory approval of Chicago
+Board Options Exchange (CBOE)’, Discussion Paper 23, Centre for Analysis of
+Risk and Regulation, London School of Economics and Political Science, pp. 1-32.
+
+Pilkington, M. (2018) ‘The emerging ICO landscape — Some financial and regulatory
+standpoints’, SSRN. Available at: https://ssrn.com/abstract=3 120307 (accessed: 1
+July 2023).
+
+Poitras, G. (2009) ‘From Antwerp to Chicago: The history of exchange traded deriva-
+tive security contracts’, Revue d’histoire des sciences humaines, 20(1), pp. 11-50.
+Stemler, A.R. (2013) ‘The JOBS Act and crowdfunding: Harnessing the power — and
+
+money — of the masses’, Business Horizons, 56(3), pp. 271-275.
+
+Tavakoli, J.M. (2008) Structured Finance and Collateralized Debt Obligations: New
+Developments in Cash and Synthetic Securitization. Hoboken, NJ: John Wiley &
+Sons.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://www.elgaronline.com/ at 11/14/2025 09:29:50AM
+via Universiteit Leiden / LUMC

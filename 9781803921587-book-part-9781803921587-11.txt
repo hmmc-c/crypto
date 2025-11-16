@@ -1,0 +1,1591 @@
+5. Key players in Initial Coin Offerings
+
+INTRODUCTION
+
+In the Initial Coin Offerings (ICOs) ecosystem, each player indeed has a crucial
+role in a token sale’s success and in the project’s long-term viability. Founders
+or developers come up with the vision and implement it, creating the ground-
+work for the ICO project. Investors, both retail and institutional, provide the
+necessary financial support for the ICO project, purchasing tokens and essen-
+tially bringing the project to life. These key stakeholders are at the heart of the
+token sale process, with tokens being traded for financial investments.
+
+From 2013-2015, the earliest ICOs, such as Mastercoin, NXT, Counterparty,
+NEM, and MaidsafeCoin, took a streamlined, fully decentralized approach
+to fundraising. Using only Bitcointalk threads, these projects were able to
+describe their vision, call for funding, communicate with potential investors,
+and update on token sale results and project development. The simplicity of
+these initial ICOs showcased the potential of this new fundraising mechanism,
+demonstrating that a project could be successfully launched without a plethora
+of intermediaries.
+
+However, as the scale and complexity of projects grew, the need for inter-
+mediaries became more apparent. The reasons for this shift included the need
+for more sophisticated marketing to reach a broader audience, ensuring regu-
+latory compliance in a rapidly evolving legal landscape, and providing more
+robust security measures to protect investor interests. Intermediaries such as
+advisors and industry experts, ICO listing and rating portals, exchanges, wallet
+providers, auditors/security firms, legal advisors, regulatory authorities, and
+the community, have since proved indispensable in the ICO landscape.
+
+Advisors and industry experts lend their expertise and reputation to the
+project, providing guidance and instilling confidence in potential investors.
+ICO rating portals provide valuable assessments and rankings of ICO projects,
+aiding potential investors in decision-making. ICO listing portals, on the other
+hand, serve as directories for ongoing and upcoming token sales, increasing
+visibility and credibility for these projects among potential investors.
+
+Exchanges play a multifaceted role, providing a platform for token trading,
+enabling liquidity and price discovery, and later acting as token sales platforms
+themselves, lending their reputation to convince investors of a project’s quality
+
+107
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+108 Understanding initial coin offerings
+
+and viability. Wallet providers offer secure storage solutions for tokens, an
+essential element in a landscape where security breaches could lead to signif-
+icant losses. Auditors/security firms ensure the project’s security, examining
+smart contracts and other technical elements to prevent potential attacks.
+
+Legal advisors have turned out to be crucial in navigating the complex
+regulatory environment around ICOs, ensuring compliance with relevant laws
+and regulations to avoid potential legal repercussions. Regulatory authorities,
+in turn, attempt to enforce compliance with relevant regulations, maintaining
+investor protection and market integrity. Their role became increasingly
+important as the ICO market matured and became more regulated. Lastly, the
+community of developers, users, and supporters contributes valuable feedback,
+provides support, and engages with the project, contributing to the project’s
+overall success and long-term sustainability. Their participation often extends
+beyond the ICO stage, contributing to the ongoing development and success
+of the project.
+
+In this chapter, we will closely examine each participant in the ICO ecosys-
+tem. We will look into who they are, what they do, and the roles they play in
+token sales. In addition, we will look at the challenges they face and the solu-
+tions they employ to overcome them, providing a comprehensive view of the
+inner workings of the ICO ecosystem. By doing so, we aim to give you a better
+understanding of how these different pieces fit together to make an ICO suc-
+cessful. This is a crucial part of understanding the ICO process as a whole, and
+how innovative ideas in the world of cryptocurrencies are brought to life.
+
+STARTUPS
+
+In this section we focus on the key role of founders in ICOs. These individuals
+and their background, experience, and expertise often serve as the driving
+force behind a startup’s success or failure. Initially, the ICO landscape was
+dominated by blockchain enthusiasts, but over time, entrepreneurs from
+various sectors recognized the potential of blockchain technology and entered
+the fray.
+
+The geographic location of a startup, along with its proximity to technologi-
+cal resources and favourable regulation, can undeniably play a significant role
+in its success. However, the advent of the internet has made the world a smaller
+place, reducing the importance of physical location and enabling teams spread
+across the globe to collaborate effectively.
+
+In the beginning, ICOs were exclusively a realm of blockchain infrastruc-
+ture projects. However, as the ICO wave grew, this trend saw a shift. At the
+height of ICO activity, startups from a myriad of industries were using [COs
+as a fundraising mechanism. Interestingly, even businesses with tenuous links
+to blockchain technology began to launch token sales, lured by the surge of
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 109
+
+investor enthusiasm reminiscent of the internet boom in the 1990s. This block-
+chain hype fuelled financing for a wide range of ventures, including plenty of
+fraudulent ones, so long as they could claim some association with blockchain
+technology.
+
+Schueckes and Gutmann (2021) delved into the various economic and
+behavioural aspects that guided entrepreneurs towards funding their startups
+through ICOs. Through comprehensive interviews with executives and found-
+ers of startups that have benefited from ICO funding, this study revealed four
+key factors that influence the decision to initiate an ICO. These include the
+necessity of funding, the aim of building a community, the strategic impli-
+cations of tokenomics, and a range of personal and ideological motivators.
+A noteworthy finding from the study is the role of the entrepreneur’s identity,
+exhibited through behavioural and ideological drivers, in deciding to opt for
+an ICO. This is a unique factor that may not typically be considered in other
+forms of fundraising.
+
+Teams
+
+The success of a startup and an ICO project is significantly influenced by the
+entrepreneur and the team of developers involved. The entrepreneur plays
+a critical role in the early stages, as their vision and leadership drive the
+startup’s direction, growth, and eventual success. The entrepreneur’s ability
+to inspire and motivate the team 1s also vital, as it can have a direct impact
+on the morale and productivity of the entire organization. A strong leader can
+encourage the team to work towards a common goal, which is essential for
+overcoming the various challenges that startups typically face. Moreover, the
+entrepreneur’s networking skills and connections can help attract the nght
+talent, funding, and other resources necessary for the startup to flourish.
+
+In the case of crowdfunding, an accumulated body of research repeatedly
+underscores the importance of the team and founders in the success of fund-
+raising campaigns. For example, Mollick (2014) looked into the determinants
+of success and failure in crowdfunding campaigns and discovered that the
+background and reputation of the project creator are crucial. Campaigns led by
+individuals with proven track records or with clear expertise in a relevant field
+were more likely to succeed.
+
+Building upon this, Ahlers et al. (2015) expanded the understanding of this
+phenomenon by examining how venture quality signals, such as the back-
+ground of the founding team, can influence investor decisions in crowdfunding
+platforms. They found that well-educated and experienced teams were often
+seen as more credible and, therefore, attracted more funding.
+
+Furthermore, research by Kuppuswamy and Bayus (2017) points out the
+critical role of the founders’ commitment and passion. Their findings sug-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+110 Understanding initial coin offerings
+
+gested that teams demonstrating high levels of dedication and enthusiasm are
+often more successful in their crowdfunding efforts. Lastly, the influence of
+the founders’ network has been validated by several studies, including the
+work of Agrawal et al. (2014), which found that the size and activity level of
+the founders’ network significantly contribute to crowdfunding success.
+
+In the case of ICO projects, the team of developers holds significant impor-
+tance for the success of the project. The technical expertise, experience, and
+skills of the developers play a crucial role in ensuring that the underlying
+technology, such as blockchain, smart contracts, or decentralized applications,
+is designed and implemented effectively. A capable development team can
+deliver a robust and secure platform that meets the needs and expectations of
+the project’s stakeholders. The founders of a successful ICO project should
+ideally have valuable industry connections that can help attract talent, addi-
+tional funding, and other resources necessary for the project’s success.
+
+Furthermore, the credibility and reputation of the development team can sig-
+nificantly influence investor confidence in the ICO. A skilled team with a strong
+track record is more likely to attract investors and gain their trust, ultimately
+leading to a successful fundraising campaign. In addition, a well-coordinated
+development team can effectively handle project management, ensuring that
+milestones and deadlines are met, and the project progresses as planned.
+
+Similar to crowdfunding literature, the body of research examining [COs
+strongly emphasizes the role of human and social capital in success. For
+instance, studies have found that entrepreneur traits such as self-efficacy and
+media presence significantly influence ICO outcomes (Campino et al. 2021).
+Characteristics of the project team, including their location and network
+strength, are also considered vital (Roosenboom et al. 2020). Another aspect
+that is stressed is the diversity of knowledge within the team and the manage-
+ment team’s confidence. This confidence, even when conveyed non-verbally
+(for example, through facial expressions), is seen as a positive signal impacting
+the funds raised (Huang et al. 2021).
+
+Digital social capital, which includes factors such as positive language
+tweets, active community building, appointment of well-networked advisors,
+and overall social network activity, 1s found to be crucial in influencing the
+success of ICOs and their post-valuation (Giudici et al. 2020, Perez et al.
+2020). Finally, CEO loyalty is highlighted as an important aspect. As a rep-
+resentation of entrepreneurial quality, loyalty has been found to reduce the
+cost of interactions between entrepreneurs and investors, improving the ICO’s
+success (Momtaz 2021).
+
+In summary, academic studies robustly support the idea that human and
+social capital, demonstrated through various traits and actions, play a pivotal
+role in the success of ICOs, influencing both the amount of funds raised and
+the post-ICO valuation of the project. This fact was tacitly acknowledged by
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 111
+
+fraudsters, who quickly realized the importance of presenting a credible team
+for their projects and, consequently, frequently posted fake identities of the
+founders to add credibility to their scam ICOs. Figure 5.1 illustrates that fake
+identity was found to be present in exactly one-quarter of all potentially fraud-
+ulent ICOs that tried to collect funds from investors between 2019 and 2021,
+through advertising their fundraising campaigns on Bitcointalk.org.
+
+Fake Team
+25%
+
+2%
+
+Ponzi scheme
+73%
+
+Note: Fake Team stands for fake identity of the founders or replicated data from the original
+genuine ICO project.
+
+Source: Bitcointalk Scam Accusation thread by tvplus006 that identifies potential scam ICOs
+between 2019 and 2021, and the reasons for the accusation. !
+
+Figure 5.1 Scam ICOs red flags
+
+Nevertheless, a substantial number of ICO campaigns were launched and
+successfully concluded by the developer teams that stayed anonymous, even
+though it was most often regarded as a clear red flag of a potential fraud (see
+Figure 4.1, Chapter 4, for more details). The teams of various projects such as
+NXT, NEM, and also projects from the gambling industry, run their fundrais-
+ing campaigns without disclosing their identities. Anonymity helped teams
+avoid legal and regulatory scrutiny, particularly if the ICO involves untested or
+controversial technology or concepts. It also made it more difficult for hackers
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+112 Understanding initial coin offerings
+
+and other cybercriminals to target team members individually, reducing the
+risk of personal information theft or extortion. Moreover, anonymity in some
+way shifted the focus of the ICO from individual team members to the project
+itself, which was supposed to be beneficial if the team believed that the pro-
+ject’s merits should have spoken for themselves.
+
+Geography of ICOs
+
+Were ICOs a truly international phenomena or were these confined to a par-
+ticular set of countries? Indeed, there appears to be a distinct geographical
+distribution when it comes to the origination of ICOs. Data derived from
+multiple sources (see Table 5.1) indicates that certain countries seem to be
+particularly favoured as locations for launching ICOs. Specifically, the United
+States, Russia, the United Kingdom, Singapore, and Switzerland have emerged
+as leading hubs, collectively hosting approximately half of all ICOs launched
+up to 2020. This disproportionate concentration of ICOs in specific countries
+prompts us to question why these regions might be more appealing to block-
+chain startups when choosing a location for their headquarters and operations.
+It seems there are several factors contributing to this phenomenon.
+
+Table 5.1 Geography of ICOs by country of incorporation (founder's
+country of residence)
+
+Boreiko (2019) Huang, Meoli, and Vismara Momtaz (2021)
+(2020)
+
+USA 23% USA 20% Singapore 14%
+Russia 11% Russia 12% USA 10%
+UK 8% UK 9% UK 9%
+Unknown 7% Singapore 8% Estonia 6%
+Singapore 6% Switzerland 5% Switzerland 6%
+Canada 4% Canada 3% Russia 4%
+Switzerland 4% Estonia 3% Hong Kong 4%
+China 4% Hong Kong 2% Cayman Islands 3%
+Israel 2% Slovenia 2% British Virgin Islands 2%
+Slovenia 2% Australia 2% Gibraltar 2%
+
+Notes: The data shows the top ten countries of ICO origin and 1s sourced from Boreiko (2019):
+time period 2013-2017, Q3; Huang et al. (2020): time period 2017-2018, Q1; Momtaz (2021):
+time period 2014-2020.
+
+The regulatory environment of a country 1s a pivotal consideration for block-
+chain startups planning to launch an ICO. For instance, countries such as
+Singapore and Switzerland have crafted clear and comprehensive regulatory
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 113
+
+frameworks for ICOs. These guidelines offer a degree of certainty and safety,
+which can be particularly enticing to startups. Given the legal intricacies
+surrounding token sales, this can significantly mitigate the risk of regulatory
+hurdles. Additionally, these countries are known for having strong technolog-
+ical infrastructures and rich ecosystems of technological talent, making them
+attractive locations for tech startups more generally. These locations often also
+have a reputation for being innovative and forward-thinking, values which
+align well with the ethos of many blockchain startups.
+
+However, not all countries have such welcoming regulatory landscapes for
+ICOs. A notable example is the United States, where, since 2018, the regu-
+latory environment for ICOs has been viewed as less friendly. This reality is
+evident in the data presented by Momtaz (2021) in Table 5.1, which covers
+a later period and reveals a noticeable decrease in ICOs originating from the
+United States. The implications of the regulatory climate on the geographical
+distribution of ICOs clearly demonstrate how crucial these considerations are
+for startups in their decision-making processes.
+
+Lastly, financial factors may also play a role. Countries like the United
+States and the United Kingdom have large, well-developed financial sectors.
+This not only makes it easier for startups to access capital, but it can also
+increase the visibility and perceived legitimacy of an ICO. This, combined
+with a broader and deeper pool of potential investors, can make these countries
+particularly attractive locations for launching an ICO.
+
+In a comprehensive study examining 915 ICOs spanning 187 countries
+between January 2017 and March 2018, a set of compelling insights emerged
+(Huang et al. 2020). It was observed that ICOs are more prevalent in nations
+with well-structured financial systems and equity markets, significant invest-
+ments in Information and Communication Technology (ICT) infrastructure
+and human capital skills, and comprehensive regulations regarding [COs.
+Interestingly, the presence of ICOs in a country showed a positive correlation
+with the advancement of its crowdfunding markets. This finding emphasizes
+the increasing preference of innovative ventures for digital fundraising tech-
+nologies, which also cater well to the investment needs of small investors.
+The study suggests that the more direct and disintermediated the fundraising
+mechanism 1s, the more prevalent ICOs are likely to be in a given country.
+
+In contrast to the relationship between ICOs and crowdfunding, there were
+no observed associations between [COs and traditional alternative finance
+methods, such as debt financing, venture capital (VC), and private equity
+funds. This suggests a divergence in the factors influencing the prevalence of
+ICOs and more conventional financing routes. Lastly, preliminary findings
+from the study indicate that tax considerations do not play a significant role in
+the decision-making process of where to launch an ICO. This may reflect the
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+114 Understanding initial coin offerings
+
+global nature of ICOs and the relative ease of operating across borders in the
+digital domain.
+
+Industry Classification
+
+When ICOs first emerged as a means of raising capital, they were utilized
+by startups primarily in the blockchain and cryptocurrency sector. This is
+perhaps unsurprising given the inherent synergies between these industry
+sectors and the ICO fundraising mechanism, which itself is based on block-
+chain technology. Early projects in 2013-2014 were the pioneers, setting the
+stage for other cryptocurrency projects to follow suit. The success of these
+initial ventures illustrated the potential of ICOs to facilitate capital raising for
+projects that were otherwise underserved by traditional financing mechanisms,
+particularly in the context of the blockchain industry where ideas were often
+unconventional, and the technology was not fully understood or appreciated by
+mainstream investors and financial institutions.
+
+As ICOs gained popularity and acceptance, their appeal began to expand
+beyond the blockchain and cryptocurrency sector. By 2017-2018, startups
+from a wide array of industries had started exploring and adopting ICOs as
+a method of fundraising. Industries such as software development, finance,
+real estate, entertainment, and even healthcare, saw a surge in ICO activity.
+Several factors made these sectors particularly amenable to the ICO model.
+For one, many of these sectors are characterized by rapid innovation and a high
+degree of technological involvement, much like the blockchain sector itself.
+Startups in these sectors often require significant upfront capital to fund their
+innovative projects, and the traditional funding sources may not be willing to
+take the perceived risk.
+
+Furthermore, the tokenization potential offered by ICOs has a unique appeal
+in certain sectors. For instance, in the entertainment industry, tokens could
+potentially be used to give investors a stake in a film’s profits or enable access
+to exclusive content. In the software industry, tokens could be used to access
+certain services or features within a platform. Distributed ledger technology,
+with its inherent attributes of anonymity and immutability, has demonstrated
+considerable potential for various business sectors. Sectors such as trade,
+healthcare, and sustainable agriculture, which heavily rely on transparent,
+secure, and efficient data management and transaction systems, are particu-
+larly well-poised to benefit.
+
+In the trade sector, the blockchain technology underlying distributed ledgers
+can streamline complex supply chains, enhance traceability, and improve
+overall efficiency by eliminating intermediaries. In healthcare, it can enable
+secure sharing of patient data among different providers while maintaining
+patient privacy, potentially leading to better coordination of care and improved
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 115
+
+health outcomes. Sustainable agriculture, too, can leverage this technology
+to verify the origin of produce and ensure adherence to sustainable farming
+practices, thereby building consumer trust.
+
+Furthermore, the immutability of distributed ledger technology, which
+prevents any post-transaction manipulation, serves as a guarantee of data
+integrity. This is invaluable in fields where tampering with information can
+have severe consequences, such as in legal contracts, financial services, or
+quality assurance systems. The anonymity that distributed ledger technology
+provides can also enhance privacy in data-sensitive sectors. In a world where
+data breaches are increasingly common, this feature is particularly attractive to
+both businesses and their customers.
+
+Analysing the statistics on the primary sectors that had startups conducting
+ICOs reveals some interesting trends. As per a report by Ermst & Young
+(2018), blockchain infrastructure; finance; social networks, content and ads;
+data storage; and gaming and VR were the top five business sectors for ICO
+activity in 2017. However, it is important to note that this report was based on
+a limited sample of only 87 ICOs, and so might not fully represent the overall
+market trend.
+
+Contrastingly, the data from Icomarks, which includes a much larger sample
+of 1898 ICOs from 2015-2022, presents a slightly different picture. The top
+industry sectors by total ICO activity in this sample were cryptocurrencies,
+banking, business services, blockchain platforms, and AI. Figures 5.2 and
+5.3 provide the relevant statistics by number of ICOs and total funds raised,
+respectively.
+
+Cryptocurrencies were the leading sector in terms of ICO activity, reflect-
+ing the growing interest, and investment, in this domain. This trend suggests
+an increasing recognition of cryptocurrencies as a legitimate and lucrative
+investment vehicle. The prominence of banking and business services in ICO
+activity underscores the potential of blockchain technology to transform these
+traditional sectors. With its promise of enhancing efficiency, reducing costs,
+and providing transparency, blockchain technology has immense potential for
+these industries. Blockchain platforms, the backbone of all these applications,
+also showed significant ICO activity, unsurprisingly. These platforms provide
+the necessary infrastructure for developing blockchain applications, indicat-
+ing a growing demand for such services. Lastly, the AI sector also featured
+significantly in ICO activity. This perhaps reflects the synergistic potential of
+combining blockchain and AI technologies, two of the most transformative
+technologies of our time.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+116 Understanding initial coin offerings
+
+Cryptocurrency, 19% Platform, 10%
+
+Business, 16%
+
+Big Data,
+4%
+
+Banking, 11%
+
+Notes: Entmt. stands for entertainment segment; Comm. stands for communication segment.
+Sources: [COmarks.com, ICO portal, and author’s calculations.
+
+Figure 5.2 Top business segments with highest ICO activity by number
+of fundraising campaigns between 2015 and 2022
+
+Banking, 14%
+
+Comm., 3%
+
+Big Data,
+Cryptocurrency, 35% Business, 14% Al, 5% 3%
+
+Notes: Inv. stands for investment segment; Comm. stands for communication segment.
+Sources: [COmarks.com, ICO portal, and author’s calculations.
+
+Figure 5.3 Top business segments with highest ICO activity by total
+funds raised between 2015 and 2022
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 117
+
+ICO INVESTORS
+
+The investor base in ICOs has witnessed a dynamic evolution since their
+inception. It began primarily with cryptocurrency enthusiasts who were
+quick to grasp the potential of this novel fundraising method. As ICOs gained
+popularity, they began to attract a broader range of investors, from ordinary
+retail investors drawn by the hype to professional serial investors scouting for
+early-stage investment opportunities.
+
+This shift was further amplified by the emergence of crypto funds and
+venture capitalists specializing in cryptocurrency investments, who brought an
+increased level of sophistication and selectivity to the process. These entities
+brought traditional investment analysis techniques to the crypto world, criti-
+cally evaluating projects based on their business models, teams, and market
+potential. Their involvement also helped to lend legitimacy to the ICO market,
+drawing in even more investors.
+
+One distinctive feature of ICOs was their ability to attract a truly global
+investor base. Unlike traditional crowdfunding, which is often limited by
+regional restrictions, and considered by many to be mostly a national phenom-
+enon, ICOs could be participated in from anywhere in the world, thanks to
+the borderless nature of cryptocurrencies. This international appeal not only
+broadened the potential investor base but also contributed to the dynamism and
+volatility of the ICO market.
+
+Types of Investors
+
+In the early days of ICOs, the investment landscape was significantly different
+from what we see today. The pioneering phase of this fundraising mechanism
+was dominated by retail investors — individuals who invest personal capital
+rather than investing on behalf of institutions. The primary audience for
+ICOs at this stage were blockchain enthusiasts. [COs were a novel concept
+around 2013-2015, and awareness of them was limited primarily to those who
+were active within the blockchain and cryptocurrency communities. Even
+the Ethereum ICO in 2014 was run as a purely democratic campaign, where
+anybody could contribute Bitcoins in return for Ether. There is no information
+that this campaign had some pre-sale or private sale to a large investor, nor
+was there an announcement of a large commitment from some professional
+investor. The motivation of these early investors often extended beyond the
+mere expectation of financial returns; they were supporters and believers in the
+transformative potential of blockchain technology.
+
+As ICOs started to mature and the sums of capital being raised grew, the
+investor base began to evolve. ICOs started to gain attention beyond the core
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+118 Understanding initial coin offerings
+
+blockchain community, attracting a more diverse group of retail investors.
+With their potential for high returns, ICOs began to catch the eye of insti-
+tutional investors as well. This new wave of investors included VC firms,
+hedge funds, and family offices, all of whom brought substantial resources
+and experience to the table. They were able to conduct more thorough due
+diligence, mitigating some of the risk associated with investing in an emerging,
+unregulated space.
+
+The advent of these professional investors marked a shift in the ICO land-
+scape. As ICOs began to be more regulated and scrutinized, institutional inves-
+tors found themselves better equipped to navigate this changing landscape.
+Their entry into the space signalled a new stage in the evolution of ICOs, as
+their participation introduced a higher level of professionalism, scrutiny, and
+regulatory compliance. This shift was reflective of the overall maturation of
+the ICO market, transforming it from a niche fundraising mechanism into
+a mainstream investment strategy.
+
+In general, crowdfunding investors tend to be less sophisticated than ICO
+investors, especially when comparing them to institutional investors who
+participate in ICOs. Crowdfunding investors usually invest smaller amounts
+of money, and their primary motivation is often to support projects they are
+passionate about or to receive perks and rewards. ICO investors, on the other
+hand, may be more focused on the potential financial returns, especially as the
+ICO market matured and attracted more experienced investors.
+
+The role of serial investors (also known as experienced, informed, or sophis-
+ticated investors) in ICOs is an intriguing area for exploration. In the context
+of ICOs, these investors have been involved in previous token sales and can
+use their accumulated knowledge to make informed decisions. This 1s in stark
+contrast to uninformed or novice investors, who may lack such knowledge
+and experience. The theoretical models of sequential decision-making, or of
+sequential information acquisition, suggest that informed investors are often
+the first movers. They are equipped to act earlier because of their ability to
+identify valuable information or detect subtleties that uninformed investors
+might miss.
+
+In ICOs, this could translate into serial investors being more adept at iden-
+tifying successful token sales amidst the multitude of offerings. They could
+leverage their experience to predict the success potential of an ICO, based on
+various factors like the team’s expertise, the project’s viability, and the utility
+of the token. As a result, they might be better positioned to invest in successful
+ICOs and avoid less-promising ones or pure frauds.
+
+On the other hand, uninformed investors, without prior experience or
+comprehensive understanding, might find it challenging to navigate through
+the complex and unregulated ICO landscape. They may struggle to identify
+promising token sales, making them more susceptible to scams and unsuccess-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 119
+
+ful investments. The extreme information uncertainty and lack of regulations
+surrounding ICOs exacerbate this issue.
+
+Moreover, the role of serial investors could also influence the actions of
+other investors. Their involvement and backing could serve as a signal to other
+potential investors about the viability of a particular ICO. This could lead to
+a cascade effect, with later investors following the initial informed investment
+decisions, thus impacting the overall fundraising success of the ICO.
+
+Who Invests in ICOs and Why?
+
+The anonymity of blockchain transactions complicates the analysis of the
+investor base. Even though it is possible to identify some pattern in investor
+behaviour by analysing blockchain transactions (like was done in Boreiko and
+Risteski 2021), it is impossible to identify the origin and exact type of each
+investor who contributed to ICO campaigns. Here, ICO teams might come
+to help. Frequently, many ICOs have published the results of the token sales,
+and in case they were conducting the Know Your Customer (K YC) checks,
+they knew exactly the origins of the investors. For example, as announced by
+Airswap (USA), their token sale that raised more than $12 million in October
+2017 attracted more than 12 000 participants from 135 countries. Similarly,
+German startup Request Network has raised more than $32 million from more
+than 11 000 contributors from 135 countries. As claimed by Howell et al.
+(2019), the public sale of Filecoin (USA) raised $154 million from more than
+2100 investors in over 50 countries.
+
+Anecdotal evidence suggests that ICO investing has truly become an inter-
+national phenomenon. Sending money to another party in a distant land has
+never been so easy. Therefore, unlike crowdfunding, token sales have attracted
+a genuinely international base. This widespread interest can be attributed to
+several factors. Firstly, cryptocurrencies, by their nature, are decentralized
+digital assets that transcend borders. This characteristic has made it possible
+for people from any country to invest in ICOs with ease, bypassing the restric-
+tions that typically accompany traditional investments. Next, ICO investments
+often require minimal capital and documentation, enabling individuals from
+diverse economic backgrounds to participate. This ease of access has encour-
+aged participation from investors across the globe.
+
+Additionally, the lure of high returns on investment and the easy exit pos-
+sibilities have attracted considerable attention from potential contributors.
+Stories of successful ICOs that have yielded significant returns have drawn
+investors from various countries, all hoping to capitalize on the next big
+opportunity. Finally, the increasing penetration of the internet worldwide has
+allowed more people to learn about ICOs, cryptocurrencies, and blockchain
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+120 Understanding initial coin offerings
+
+technology, thereby creating a global community of investors keen to invest
+in new projects.
+
+While the international nature of ICO investors brings advantages, such
+as increased diversity and a broader range of ideas and opinions, it also
+carries potential downsides. For instance, regulatory frameworks can vary
+significantly between countries, leading to confusion and difficulties for both
+investors and projects. Moreover, the ease of investing in ICOs has attracted
+scammers who have taken advantage of inexperienced or uninformed inves-
+tors, leading to calls for increased regulation and oversight in the sector.
+
+Some studies have attempted to infer basic information on investors’ behav-
+iour at large, without the possibility to identify them. The study by Fahlenbrach
+and Frattaroli (2021) aimed to analyse the composition and trading behaviour
+of ICO investors. They examined whether investors primarily purchase utility
+tokens out of interest in the product or for speculative purposes. The research
+utilized primary sources including ICO White papers, social media pages, and
+Ethereum blockchain data, to construct a hand-collected sample of successful
+ICOs.
+
+The study found that the median investor in their sample invests only $1200
+in an ICO and each ICO has approximately 4700 investors, suggesting that
+ICOs have managed to attract a new type of investor to finance innovation.
+However, the typical investor often sells a significant fraction of tokens shortly
+after the ICO, indicating an interest in financial gain rather than the underlying
+product. Additionally, the investors in their sample did not hold a diversified
+portfolio of ICOs in the same wallet.
+
+Boreiko and Risteski (2021) also provide comprehensive evidence about
+investor behaviours in ICOs, focusing on their investment patterns and their
+influence on the success of campaigns. The data was gathered from 472
+public token sales during the period 2013-2017. The study identifies that
+some contributors, referred to as serial investors, often invest in more than
+one campaign and usually contribute earlier. However, these serial investors
+do not necessarily demonstrate better judgement in identifying high-quality
+ICOs. In contrast, it is only the larger serial investors who are more likely to
+invest in campaigns that successfully raise more funds, attract more contribu-
+tors, achieve their hard caps, and distribute tokens that eventually get listed on
+crypto exchanges. These findings highlight the potential need for regulatory
+or self-regulation measures within the industry to protect smaller retail ICO
+investors who tend to display naive reinforcement learning behaviour.
+
+The paper by Fisch et al. (2021) is probably the only study so far that has
+attempted to directly survey the ICO investors. The goal of this study was to
+explore and profile ICO investors based on their motives. Three key research
+questions were addressed: the motives of ICO investors, their relative 1mpor-
+tance, and profiling ICO investors based on these motives. To answer these
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 121
+
+questions, a survey of 517 ICO investors was conducted, and an exploratory
+factor analysis was carried out to identify the underlying investment motives.
+Using the self-determination theory as a foundation, it was found that ICO
+investors are driven by ideological, technological, and financial motives.
+Technological motives were found to be more important to ICO investors than
+financial or ideological motives.
+
+Through regression analysis, the study was able to profile investors accord-
+ing to their motives, which revealed significant differences among them.
+A risk-prone attitude was found to have a positive correlation with techno-
+logical motives. Conversely, a professional background in technology had
+a negative correlation with financial motives. Investors who made earlier ICO
+investments were found to have stronger ideological motives. Interestingly,
+a careful reading of a White paper was found to be positively correlated with
+both ideological and technological motives, but not with financial ones.
+
+Institutional Investors and Crypto funds
+
+Institutional investors, including VC firms, hedge funds, family offices, and
+asset management firms, have increasingly been attracted to ICOs. While the
+earliest ICOs were predominantly financed by retail investors and, to some
+extent, business angels, the landscape began to shift around 2016-2017. This
+shift coincided with a surge in media attention towards ICOs and the matura-
+tion of the market.
+
+Institutional investors brought substantial capital infusion to ICOs, often
+helping projects meet funding goals and expedite development. Unlike retail
+investors, they possessed more extensive resources and experience for assess-
+ing investment opportunities, leading to a more rigorous vetting process and
+more robust projects. The participation of these reputable investors also added
+credibility to ICOs. It signalled confidence in the project, attracting other
+investors and generating positive market sentiment. These investors often
+advocated for better governance, transparency, and financial management in
+the projects they invested in, which led to the overall improvement of the ICO
+market.
+
+As the ICO market matured, so did the regulations around it. Jurisdictions
+like the United States distinguished between accredited investors (typically
+high-net-worth individuals or institutions meeting specific financial criteria)
+and retail investors. This regulatory distinction paved the way for accredited
+investors to participate in more complex, higher-risk offerings like ICOs.
+
+When comparing institutional investors to retail investors, several differ-
+ences are apparent. Institutional investors typically invest larger sums, conduct
+thorough due diligence, and can exert more influence on the projects they
+invest in. They often participate in ICOs during the pre-sale or private sale
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+122 Understanding initial coin offerings
+
+stages, before the public token sale, drawn in by early-stage investment incen-
+tives. Finally, the involvement of prominent institutional investors in an ICO
+can serve a certification role. This participation signals to the market that the
+project is legitimate and has potential, thereby attracting additional investors
+and generating positive momentum for the ICO. This evolution and the rising
+institutional interest in ICOs underscore the increasing maturation and accept-
+ance of the ICO financing mechanism in the broader investment ecosystem.
+
+The first recorded participation of VC in an ICO happened in the GetGems
+ICO of January 2015 that pre-sold approximately 15 per cent of its tokens in
+an invite-only round and attracted funding from one of Israel’s leading VC
+firms, Magma Venture Partners (magmave.com 1999), for whom it was the
+first crypto investment ever. Prior to this ICO, some business angels and VCs
+did invest in blockchain projects (for example, Li Xiaolai, a Chinese billion-
+aire and Bitcoin investor, who supported the Bitshares AGS project in 2014),
+however, this was done through direct cash investment and acquisition of the
+projects’ stakes, not through tokens in an ICO.’
+
+As the ICO industry evolved and matured, venture capitalists indeed started
+seeing opportunities rather than threats. The traditionally high-risk appetite of
+VCs aligned well with the ICO landscape. While the legal ambiguity surround-
+ing tokens and the heightened risk of fraud presented significant challenges,
+VCs leveraged their competitive advantage — their experience and expertise
+in identifying and nurturing high-potential startups. This expertise extended
+to the realm of ICOs, enabling them to separate promising token sales from
+potential frauds or doomed projects.
+
+Furthermore, VCs recognized an unusual feature in ICO investments com-
+pared to traditional VC funding — a readily available exit option. In a standard
+VC investment, the exit options, such as an IPO or acquisition, often take years
+to materialize and can be uncertain. On the contrary, [COs offer a more imme-
+diate and liquid exit route as tokens can be traded on various cryptocurrency
+exchanges once the token sale is completed.
+
+A key indicator of this trend was the emergence of specialized crypto
+venture funds solely focusing on investing in token sales. These funds carved
+out a unique niche for themselves, leveraging their expert understanding of
+blockchain technology, crypto assets, and tokenomics. Some of the early and
+notable crypto-focused funds include Andreessen Horowitz’s ‘al6z crypto’,
+Pantera Capital, and Polychain Capital. Each of these funds has distinguished
+themselves through successful investments in the ICO and broader crypto
+space.
+
+In fact, currently, there are plenty of crypto funds involved in ICO invest-
+ment. For example, the Cryptofundresearch database lists more than 800 such
+funds and the Cryptofundresearch portal provides information about 430+
+funds. By actively participating in the ICO space, these VC firms and funds
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 123
+
+have validated the potential of ICOs as a mechanism for financing innovation.
+They have paved the way for more institutional investors to enter the sector,
+contributing to its ongoing evolution and maturity.
+
+Several academic papers have looked into the behaviour of VCs and profes-
+sional investors in ICOs. For example, Hackober and Bock (2021) employed
+the resource-based view and signalling theory to highlight the crucial role
+of professional investors, particularly reputable and specialized ones like
+Corporate Venture Capitals (CVCs), in providing essential complementary
+assets and resources to blockchain ventures in the later stage of ICO activity.
+Notably, the specialized technical and market knowledge that these investors
+bring to the table emerges as a crucial success factor. Additionally, a longer
+investment period positively correlates with the success of these firms, rein-
+forcing the importance of sustained resource provision.
+
+In terms of signalling theory, the involvement of VCs in an ICO 1s inter-
+preted as a positive signal of the venture’s quality, thereby attracting further
+investors. This signal also proves beneficial in drawing in other stakeholders
+such as skilled employees and potential customers. This certification via VC
+investment becomes particularly significant in the ICO context, which often
+lacks the conventional signals found in other funding scenarios, like audited
+accounts.
+
+Another study by Fisch and Momtaz (2020) also investigated the influence
+of institutional investors on the performance of ICOs. Analysing a sample of
+550+ ICO projects, the researchers aimed to understand how these professional
+investors affect the post-ICO performance of the issued tokens. The research-
+ers suggested that the expertise of institutional investors in identifying prom-
+ising ventures (selection effect) and their ability to guide the development of
+these ventures (treatment effect) could help mitigate the inherent information
+asymmetries in the ICO environment. The results indicated that ICOs backed
+by institutional investors generally performed better post-ICO. Therefore, the
+study underscores the significant role institutional investors play in the ICO
+space.
+
+Dombrowski et al.’s recent study (2023) examines the strategic behaviour
+of crypto venture funds that exploit available exit strategies, investing in
+ventures only to quickly sell tokens at peak valuations. The research found
+that ICO ventures backed by institutional investors often demonstrate weaker
+operating performance and are more prone to early failure than those funded
+solely through crowdsourcing. However, if these institutionally backed ven-
+tures survive, they financially outperform their counterparts. This divergence
+between operational and financial performance is consistent with the notion
+of certification arbitrage. This concept suggests that institutional investors
+use their reputation to inflate valuations, subsequently making a swift exit
+post-ICO.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+124 Understanding initial coin offerings
+
+ICO INTERMEDIARIES
+
+While the initial concept of cryptocurrencies and ICOs aimed to eliminate
+intermediaries, the reality is that several types of intermediaries have emerged
+in the space over time. This development is primarily due to the necessity for
+structure, security, and regulatory compliance in a burgeoning and complex
+market. It became clear that without various types of intermediaries, the ICO
+mechanism, which functioned fairly well during its early stages, became
+increasingly problematic with the rise in volume and number of participants.
+
+Issues of asymmetrical information and moral hazard reached unparalleled
+proportions in ICO financing. The market was inundated with fraudulent cam-
+paigns, perpetrated by scammers who saw an easy opportunity to make a quick
+buck off inexperienced investors hungry for double-digit returns. Moreover,
+many founders, having received funding in the form of rapidly appreciating
+cryptocurrencies during the bull crypto market of 2017, felt no obligation to
+use the collected resources for their intended purposes, leading to minimal
+progress on their project development.
+
+This situation highlighted the crucial need for intermediaries to establish
+a sense of order, fairness, and trust in the cryptocurrency market. As the
+ICO market expanded and matured, attracting increased scrutiny from reg-
+ulators, the need for compliance with various regulatory frameworks grew
+in importance. Intermediaries such as ICO portals, legal advisors, and com-
+pliance service providers emerged to help projects navigate these complex
+regulatory landscapes. Moreover, with a growing number of ICOs competing
+for investors’ attention, projects needed to differentiate themselves and effec-
+tively communicate their value proposition. This led to the rise of marketing
+agencies, public relations firms, and social media influencers specializing in
+promoting ICOs.
+
+As scams and failed projects tarnished the reputation of the ICO market,
+intermediaries emerged to help protect investors by conducting due diligence
+and vetting projects. These intermediaries include platforms that rate and
+review ICOs, as well as advisors who offer guidance on the quality of the pro-
+jects. At the same time, platforms like ICO portals and crypto exchanges have
+become crucial intermediaries, streamlining the process of participating in
+token sales, managing funds, and distributing tokens to investors. These plat-
+forms also offer additional services such as KYC and Anti-Money Laundering
+(AML) checks, further legitimizing the process, and signalling the best token
+sales to investors.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 125
+
+Advisers and Industry Experts
+
+Advisers and industry experts hold significant influence over the fate of an
+ICO due to their provision of crucial services, invaluable insights, and expan-
+sive connections. Their involvement in an ICO often serves to enhance its
+credibility, boost its visibility, and instil a greater sense of trustworthiness in
+potential investors. Not surprisingly, ICO teams attempt to attract top profes-
+sional advice and promptly display their support in all the media advertising
+token sales.
+
+One notable area where advisers offer their expertise is in the technical eval-
+uation of a project. They meticulously assess the feasibility of an ICO’s tech-
+nical aspects, pre-empt potential challenges, and recommend enhancements
+when necessary. Regulatory guidance is another essential area that advisers
+address. Given the complexity of laws governing ICOs and cryptocurrencies,
+their insights on legal and regulatory compliance greatly assist in navigating
+this intricate terrain.
+
+Furthermore, advisers often provide a significant contribution to an ICO’s
+marketing strategies. They possess the ability to connect [COs with influential
+figures in the industry and potential investors, which can immensely boost the
+project’s visibility. In the realm of business development, advisers provide
+guidance to refine the business model, identify target markets, and establish
+strategic partnerships. They also aid in the identification and mitigation of
+potential risks that could affect an ICO’s success.
+
+There are numerous renowned advisers in the world of ICOs. Among them
+are Ian Scarfe, a serial entrepreneur, investor, and consultant with business
+experience from around the world who has consulted for around 126 ICO
+projects. Another noteworthy figure is Tim Draper, a legendary venture capi-
+talist who has backed, and invested in, an array of blockchain projects such as
+Bancor, Tezos, and Factom. The likes of Simon Cocking, a co-founder of Irish
+Tech News and CryptoCoinNews, and Nikolay Shkilev, a serial entrepreneur
+and blockchain expert, have also advised numerous blockchain startups. Jason
+Hung and Michael Terpin have demonstrated a strong track record in advising
+successful ICOs, making them notable figures in the industry as well.
+
+However, it is essential to recognize that the involvement of experienced
+advisers and industry experts doesn’t guarantee the success of an ICO. Other
+factors such as market conditions, investor sentiment, and the overall quality
+of the project significantly influence its outcome. For instance, Unikrn, an
+eSports betting platform advised by renowned entrepreneur and investor Mark
+Cuban, managed to raise only $31 million out of its targeted $100 million and
+was later fined by the Securities and Exchange Commission (SEC) in 2020
+for an unregistered sale of securities. Similarly, Kik’s Kin ICO, despite being
+backed by Fred Wilson, a renowned venture capitalist known for his early
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+126 Understanding initial coin offerings
+
+investments in X (formerly known as Twitter), Etsy, and Kickstarter, fell short
+of its hard cap, raising $98 million out of a targeted $125 million and was later
+prosecuted by the SEC on similar grounds.* These instances underscore that
+the success of an ICO 1s contingent on a combination of factors, not just the
+calibre of advisers and experts involved.
+
+Legal Advisors and Compliance Service Providers
+
+In the early days of ICOs, a somewhat casual approach towards legal and
+regulatory considerations was evident. Simple disclaimers were often con-
+sidered adequate, with little attention given to detailed term sheets or legal
+documentation. The focus tended to be more on the technological and business
+aspects of the projects rather than legal compliance. However, as [COs gained
+prominence and began attracting significant capital, they also drew increased
+scrutiny from regulators worldwide. The once laissez-faire approach became
+untenable, and the role of legal advisors and compliance service providers
+became indispensable. They helped these projects navigate the complex and
+ever-evolving regulatory landscape, advising on legal aspects that the projects
+initially overlooked.
+
+Figure 5.4 presents the frequency of legal documents produced for token
+sales from 2013 to 2017. In the earlier years, 50-60 per cent of all ICOs
+were conducted without any legal documents, indicating a lack of assistance
+from legal advisors. By 2017, however, this percentage dropped to below
+30 per cent, primarily for smaller-scale ICOs. Terms of Sale and Purchase
+Agreements became integral components of many ICOs’ documentation,
+alongside the White paper. The frequency of these documents increased stead-
+ily throughout the years.
+
+One key development was the introduction of Simple Agreement for Future
+Tokens (SAFT) and security tokens. These were innovative legal structures
+designed to meet the requirements of securities regulations while still allowing
+for the innovation and flexibility inherent in blockchain-based fundraising.
+Legal advisors, such as Cooley LLP (cooley.com), a law firm known for its
+technology and financial expertise, played a significant role in developing
+these concepts. Perkins Coie (perkinscoie.com), another prominent law firm
+in the crypto space, was often sought after for its expertise in blockchain and
+crypto-related regulations. Many additional legal firms, such as Selachu,
+Gordon Law, and Davis Polk, have also advised ICO startups around the globe.
+This has resulted in the emergence of a quite profitable industry segment.
+
+Despite professional legal advice, many high-profile projects were still
+prosecuted for various regulatory violations. These incidents underscored the
+challenge that legal advisors faced in navigating uncharted legal territory. The
+complexity of the regulatory environment, the novelty of the ICO mechanism,
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 127
+
+100%
+90% 15% ; . .
+20% @ missing
+40% data
+50% M@ yes
+50% ; ;
+40% disclaimer
+30% only
+_ Mno
+0%
+
+2013 2014 2015 2016 2017
+
+Source: Author’s calculations.
+
+Figure 5.4 Frequency of legal documents in ICOs across years
+
+and the pace at which these projects evolved meant that even the best legal
+advisors could not guarantee complete insulation from regulatory actions.
+Thus, while their role was crucial in aiding [COs to comply with regulations,
+their effectiveness was also reflective of the broader uncertainty surrounding
+the legal status and treatment of ICOs during the period.
+
+ICO Promoters
+
+Promoters, community managers, social media influencers, and even celeb-
+rities have also played notable roles in the ICO ecosystem. Their primary
+function was to create awareness, build hype, and attract potential investors
+for ICO projects. Community managers, usually well-versed in blockchain
+technology and cryptocurrencies, managed online communities on platforms
+like Reddit, Telegram, and Bitcointalk. Their role was crucial in fostering
+community engagement, answering questions, and promoting the ICO’s vision
+and potential.
+
+Social media influencers and celebrities acted as endorsers for ICO projects,
+leveraging their follower base to generate buzz. High-profile endorsements
+came from celebrities such as, for example, boxer Floyd Mayweather and
+musician DJ Khaled, both of whom promoted the Centra Tech ICO. However,
+the practice of endorsing ICOs came under scrutiny when it was revealed that
+many influencers, promoters, and rating platforms were compensated for their
+promotions without adequately disclosing these arrangements to the public.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+128 Understanding initial coin offerings
+
+This lack of transparency raised ethical and legal questions, leading to the
+SEC acting. The SEC notably prosecuted both Mayweather and DJ Khaled for
+their failure to disclose payments received for promoting the Centra Tech ICO,
+which was later found to be fraudulent.*
+
+Some ICO influencers and advisers, such as Ian Balina, also came under
+scrutiny from the SEC. Known for his investment strategies and reviews,
+Balina frequently used his social media platforms to promote various ICOs to
+his large follower base. The SEC alleged that Balina failed to disclose the com-
+pensation he received from ICO projects for promotional services, which con-
+stitutes a violation of the anti-touting provisions of the federal securities laws.°
+This lack of disclosure meant that Balina’s followers and potential investors
+were not aware of the financial incentives influencing his promotions, which
+created a misleading representation of the projects he endorsed.
+
+As a result, Balina faced charges from the SEC. His case underscored the
+broader issue of the role of influencers in the ICO ecosystem and highlighted
+the importance of transparency in promotional activities, particularly when
+influencers and advisors have a substantial impact on investor decisions.
+
+ICO Portals, Aggregators, and Rating Services Providers
+
+During the ICO boom of 2017-2018, ICO portals and aggregators emerged as
+significant players in the ecosystem. These platforms provided a centralized
+location for investors to discover, compare, and scrutinize various ICOs.
+Portals such as ICOBench, ICODrops, ICOAlert, CoinSchedule, and ICO
+Rating facilitated discoverability of projects, providing much-needed visibility
+to them. These platforms offered ratings and reviews of ICOs based on a set
+of criteria, including team experience, technology, market potential, and legal
+compliance. Investors could leverage these reviews to make more informed
+decisions about their prospective investments. ICOs with high ratings often
+benefited from an added layer of credibility, attracting more potential investors.
+
+Another key function of these aggregators was allowing investors to
+compare multiple ICO projects side by side. This feature made it easier to iden-
+tify and analyse potential investment opportunities. Furthermore, the costs of
+listing an ICO on these platforms varied, with some offering free basic listings
+and others charging for premium listings and additional marketing services.
+
+According to Boreiko and Vidusso (2019), there’s a parallel to be drawn
+between the fixed-income credit rating agencies such as Fitch, Moody’s, and
+Standard & Poor, and the online platforms that started providing listing, anal-
+ysis, and rating services for ICOs. These platforms emerged as critical sources
+of information for potential investors, similar to how credit rating agencies
+assess a borrower’s quality or ability to repay.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 129
+
+By the end of 2017, there were 51 such listing platforms. However, the
+extent of information provided about each ICO varied widely among these
+platforms. Some platforms offered only rudimentary lists of current and
+upcoming ICOs with minimal information, while others provided comprehen-
+sive reports on specific ICOs. Certain platforms went a step further and rated
+ICOs, helping investors gauge the relative quality of the ICOs listed.
+
+Despite the intentions of these platforms to reduce information asymmetry
+about ICO projects, several challenges tainted their effectiveness. The quality
+of data provided was often subpar, and there was a general neglect of past
+ICOs in favour of the more trendy and hyped ones. Furthermore, the rules for
+assigning ratings were often unclear, creating potential bias and misinforma-
+tion. In addition, due to the business model where the ICO issuers paid to get
+listed (also known as the issuer-pays model), fraudulent ICOs frequently found
+their way onto these lists. As a result, there was a prevailing sentiment among
+investors that these lists and ratings didn’t necessarily mitigate the information
+asymmetry surrounding ICO projects.
+
+Boreiko and Vidusso (2019) conducted an analysis of token sales from
+2013 to September 2017 and how these sales were rated or included on major
+aggregator websites. Their research found a correlation between an ICO’s
+inclusion on multiple aggregators and its subsequent success in raising funds.
+ICOs listed on several aggregators were more likely to reach their minimum
+funding goal (min cap) or maximum requested amount (hard cap), irrespective
+of other factors. However, given the predominant issuer-pays model among
+ICO aggregators, the authors noted that this success could be attributed to
+larger marketing budgets and increased publicity rather than the quality or
+potential of the ICO.
+
+Upon examining ratings from four listing websites, significant discrepancies
+were discovered across sources, and the overall quality of the ratings was
+found to be mediocre. While these ratings had some capacity to account for
+the total funds raised, they didn’t provide reliable predictions on whether an
+ICO would reach its minimum or maximum funding goals. Given the frequent
+modifications in rating methodologies and the common practice of assigning
+or adjusting ratings post-ICO campaigns, the authors underscored the short-
+comings of these portals in delivering quality service to both investors and
+ICO teams.
+
+Moreover, while these platforms were beneficial, they also did not escape
+regulatory scrutiny. Notably, the SEC prosecuted CoinSchedule for failing to
+disclose compensation it received from ICOs for promotional services.° This
+brought to light a pervasive issue within the ICO ecosystem — the promotion
+of ICOs, often without due diligence or proper scrutiny, motivated by financial
+gains. This prosecution underscored the importance of transparency and the
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+130 Understanding initial coin offerings
+
+need for these platforms to comply with regulatory requirements, highlighting
+the complexities of navigating the ICO landscape.
+
+ICO platforms, Token Sale Facilitators, and Launchpads
+
+As the ICO industry matured, heightened competition for investor funds led to
+an increase in both complexity and cost associated with the ICO process. For
+a successful fundraise, startups found themselves enlisting a broad network
+of advisors. In response to this growing challenge, intermediaries such as
+platforms, token sale facilitators, and launchpads stepped into the spotlight,
+particularly between 2017 and 2018. Known for streamlining the token sale
+process, these entities deftly managed investor registration, executed KYC and
+AML checks, oversaw fund collection, and handled the distribution of tokens.
+By providing a secure and user-friendly interface, they ensured that investors
+enjoyed a seamless experience when participating in ICOs.
+
+One of the first ICO platforms was the Koinify project. Koinify was a plat-
+form that hosted token sales (or ICOs) for decentralized projects. The company
+was launched in 2014 and provided a way for users to participate in crowdsales
+for projects building on blockchain technology. Their goal at that time was to
+enable and simplify the process of purchasing tokens in these sales, ensuring
+that the process was secure and straightforward for users. Koinify was also
+notable for its diligence in selecting projects; they aimed to list only those
+projects that were considered viable and had a real use case for the blockchain.
+However, Koinify closed its operations 1n late 2015.
+
+CoinList then emerged as an essential player, particularly for high-profile
+ICOs. This platform provided a broad suite of services, from investor vetting
+to token distribution, making it a go-to solution for many blockchain projects.
+StartEngine, another notable platform, was particularly effective for crowd-
+funding, serving as a launching pad for numerous successful ICOs.
+
+ICO launchpads emerged as another form of platform aimed at facilitating
+and streamlining the process of conducting token sales. These platforms
+offered an array of services similar to ICO platforms, but they often integrated
+additional features designed to improve project success and investor confi-
+dence. At their core, ICO launchpads provided a platform for projects to launch
+their ICOs. This included support for investor registration, KYC/AML checks,
+fundraising, and token distribution. However, they also offered value-added
+services, such as project vetting, marketing support, and sometimes even advi-
+sory services to ensure the project was well-positioned for success.
+
+One notable aspect of ICO launchpads was their focus on due diligence and
+investor protection. Projects launching on these platforms were often subjected
+to rigorous scrutiny to verify their legitimacy and potential for success. This
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 131
+
+added layer of security helped to build investor confidence and set these plat-
+forms apart from the more traditional ICO platforms.
+
+Examples of prominent ICO launchpads include Coin Factory, Coral,
+Blockstarter, ICOBox, and many more. These platforms not only helped pro-
+jects raise funds, but also connected them with their respective vibrant commu-
+nities, leading to better visibility and user adoption. However, the importance
+and prominence of these ICO platforms have been significantly diminished
+due to two main developments.
+
+First, the rise of Initial Exchange Offerings (IEOs). These represented a shift
+in how token sales were conducted, with cryptocurrency exchanges such as
+Binance and Huobi taking over the role of ICO platforms. Exchanges had
+several advantages: they could provide immediate liquidity post-IEO, they
+had a ready base of KYC-approved users, and they commanded substantial
+marketing power, making them more competitive in this new business model.
+Second, the advent of decentralized exchanges (DEXs), such as Uniswap and
+SushiSwap, enabled blockchain projects to launch and list their tokens without
+the need for an intermediary, further diminishing the role of traditional ICO
+platforms. By allowing direct, peer-to-peer trading, DEXs have dramatically
+transformed the token issuance landscape.
+
+Despite these developments, these platforms maintained their significance
+in the token issuance landscape. They provided projects with a valuable
+avenue for fundraising and initial distribution, particularly during the later
+years of the ICO industry’s evolution.
+
+Crypto Exchanges and Liquidity Providers
+
+Crypto exchanges emerged as pivotal players in the ICO ecosystem, par-
+ticularly as the industry developed and evolved from the initial explosion in
+2017-2018. They furnished a platform for projects to list their tokens after
+the ICO, fostering liquidity and enabling price discovery. This platform
+further helped tokens to garner market visibility and credibility which, in turn,
+attracted a broader spectrum of investors.
+
+Early crypto exchanges, such as Bitstamp and Kraken, founded in 2011,
+along with Coinbase and Bittrex, launched in 2012 and 2013 respectively,
+primarily provided a platform for trading cryptocurrencies. For early ICOs,
+it was often necessary to negotiate directly with each exchange to determine
+if their newly issued token would be accepted for trading. Many small crypto
+exchanges with dubious origins and minimal token turnover emerged in
+2015-2016, lacking any reputable standing. Therefore, securing a listing on
+a respected exchange served as a clear signal to investors of the seriousness
+and quality of an ICO.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+132 Understanding initial coin offerings
+
+Later, exchanges began to offer token-listing services, granting ICO tokens
+a venue for price discovery and trading with other cryptocurrencies. This
+marked the initial step of exchanges widening their reach in the ICO industry.
+Furthermore, the emergence of IEOs allowed exchanges to manage the token
+sale process on behalf of projects, providing investors with a more streamlined
+and secure investment route. The evolution from ICOs to IEOs and the rise of
+DEXs demonstrated the dynamic nature of the crypto market and the crucial
+role crypto exchanges played in it. These platforms have navigated the shifting
+landscape and adapted to changing regulations and market demand, providing
+crucial services for projects and investors alike.
+
+The complexity of regulatory compliance also fell under the ambit of crypto
+exchanges. In response to tightening ICO regulations, exchanges undertook
+KYC/AML checks on ICO participants. This ensured regulatory compliance
+and significantly curtailed the risk of fraud. Additionally, exchanges broad-
+ened their offerings by providing custody and asset management services,
+ensuring secure storage for ICO funds and managing assets on behalf of
+projects or investors.
+
+The importance of crypto exchanges in the ICO landscape was under-
+scored by their ability to enhance a project’s trustworthiness and credibility.
+A token’s listing on a reputable exchange sent a positive signal to the market
+about the project’s legitimacy and potential, thereby attracting more investors.
+Simultaneously, exchanges, with their user-friendly platforms, made ICO par-
+ticipation and token trading more accessible and convenient, which broadened
+the investor base.
+
+In July of 2017, the Parity Wallet Hack occurred, resulting in a significant
+loss for many ICO projects that stored their funds there. The incident occurred
+due to a vulnerability in Parity’s multi-signature wallet, which resulted in
+a loss of approximately 150 000 Ether, equivalent to about $30 million at that
+time.’ Later, in November that year, the Parity Multisig Hack occurred, when
+an anonymous user accidentally triggered a function that caused the wallets’
+funds to be irretrievably locked.* This event affected more than 500 wallet
+addresses, freezing about 514 000 Ether (worth approximately $150 million
+at the time).
+
+Many ICO projects were among the victims of this incident, as they had
+collected and stored their funds in Parity multi-signature wallets. The funds
+locked by this incident remain inaccessible to this day, and recovering them
+would require a hard fork of the Ethereum blockchain, which is a conten-
+tious and complex process that has not been agreed upon by the Ethereum
+community.
+
+The Parity wallet incidents underscored the potential vulnerabilities associ-
+ated with decentralized storage options and smart contract usage. As a result,
+ICO teams started looking for more secure alternatives for fund storage.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 133
+
+Crypto exchanges emerged as a popular option, offering enhanced security
+features and professional asset management services.
+
+Crypto exchanges, with their robust security infrastructure, provided a safer
+haven for ICO funds. They have a vested interest in maintaining the highest
+security standards to keep their users’ funds safe, which generally include
+measures such as cold storage, multi-signature wallets, and two-factor authen-
+tication. Cold storage, in particular, is widely used by exchanges to securely
+store the majority of their assets offline, limiting their exposure to hacking
+attempts.
+
+Apart from security, exchanges also offered an array of additional services
+to ICO teams, including custody services and asset management. Custody ser-
+vices entail the safekeeping and management of digital assets, providing ICO
+teams with the peace of mind that their funds are in safe hands.
+
+However, it is important to note that crypto exchanges were not immune
+to failures and losses, some of which led to significant impacts on investors.
+The Mt. Gox incident in 2014, where a massive security breach led to the loss
+of 850 000 Bitcoins (worth around $450 million at the time), and subsequent
+bankruptcy, 1s one such infamous example from early years.’ This event not
+only sent shockwaves throughout the crypto industry but also resulted in
+a prolonged market downturn. Similarly, in 2016, the major altcoin exchange
+Cryptsy collapsed following a security breach and allegations of fraud, causing
+users to lose millions of dollars’ worth of cryptocurrencies.'°
+
+Recently, in November 2022, FTX, the third-largest cryptocurrency
+exchange by volume with over a million users worldwide, collapsed and trig-
+gered a massive shock in the crypto market, wiping out billions and plunging
+the market’s valuation below $1 trillion.!! FTX’s CEO, Sam Bankman-Fried,
+resigned, and the company declared bankruptcy. Shortly after, the exchange
+suffered a suspected hack with hundreds of millions worth of tokens being
+stolen. In December that year, Bankman-Fried was arrested in The Bahamas
+and subsequently extradited to the United States, where he pleaded innocent to
+all criminal charges in January of 2023.
+
+Just as Amazon and Meta (formerly Facebook) have dominated their respec-
+tive sectors, several cryptocurrency exchanges have experienced similar tra-
+jectories, transforming into giants in the burgeoning crypto industry. Leading
+platforms such as Kraken, Coinbase, and Binance have not only amassed
+significant trading volumes, akin to Amazon’s dominance in the e-commerce
+sphere, but have also gained millions of customers and expanded globally, like
+Meta’s wide-reaching influence in the social media landscape. However, much
+like the scrutiny faced by Amazon and Meta, these crypto behemoths have also
+attracted the attention of regulators due to their influential roles.
+
+First, in April 2023, the SEC charged Bittrex, a crypto asset trading plat-
+form, and its former CEO with operating an unregistered exchange, broker,
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+134 Understanding initial coin offerings
+
+and clearing agency.’? This case marked yet another development in the
+growing regulatory scrutiny of the cryptocurrency sector. Bittrex, which is
+based in Seattle, decided to cease operations in the United States on 30 April
+2023 following these charges. According to a bankruptcy petition filed in
+Wilmington, Delaware court, Bittrex’s assets and liabilities each fell between
+the range of $500 million and $1 billion. This episode echoes the broader chal-
+lenges faced by the crypto industry, as it navigates an increasingly complex
+regulatory landscape akin to those encountered by major tech corporations like
+Amazon and Meta.
+
+Next, the SEC turned its attention to Binance, the world’s largest crypto-
+currency exchange, which controlled more than half of the average monthly
+crypto volume at the start of 2023. In February, New York regulators halted
+the issuance of a Binance-branded stablecoin, BUSD. Shortly afterward, the
+US Commodity Futures Trading Commission (CFTC) filed a lawsuit against
+Binance, claiming that a significant portion of Binance’s reported trading
+volume and profitability stemmed from the ‘extensive solicitation of and
+access to’ US customers. The latest setback for Binance occurred in June
+2023, when the SEC sued the crypto exchange and its billionaire founder,
+Changpeng Zhao.'* The SEC alleged that they had drawn US customers to
+their unregulated international exchange and had commingled investor funds
+with their own, violating US securities law.
+
+Furthermore, DEXs have not been exempted from regulatory pressure.
+In a statement issued in April 2023, the SEC clarified its position on such
+entities involved in the trade of crypto assets considered as ‘securities’.'*
+The Commission underscored that any organization, association, or group of
+persons that fits the definition of an ‘exchange’ must register accordingly as a
+‘national securities exchange’ or an ‘alternative trading system’ (ATS).
+
+This mandate extends to the burgeoning sector of decentralized finance
+(DeF1), which the SEC argues already fits the existing definition of an
+‘exchange’ based on the nature of crypto assets being traded on these plat-
+forms. In essence, if the DeFi platforms facilitate the trade of tokens classified
+as securities, they fall within the regulatory purview and need to adhere to the
+requisite compliance procedures. This shift underscores the evolving regula-
+tory landscape that DeFi platforms, much like their centralized counterparts,
+are expected to navigate.
+
+REGULATORS AND JURISDICTION SHOPPING
+
+The previous sections and chapters clearly illustrate the significant influence
+regulators exert over the ICO ecosystem. In the early stages of its develop-
+ment, around 2015-2016, the ICO market largely flew under the regulatory
+radar. However, as the market began to grow and mature, regulatory bodies
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 135
+
+like the SEC started to take notice. By mid-2017, the SEC began actively pur-
+suing violations and prosecuting token sellers on a large scale. For more details
+on the regulation of ICOs, please refer to the forthcoming chapters.
+
+Regulators in general enforce guidelines and rules designed to protect inves-
+tors, maintain the integrity of markets, and uphold financial stability. As the
+ICO market has evolved, so too has the approach to regulation, with different
+jurisdictions adopting varied strategies. This varied landscape has given rise
+to a phenomenon known as jurisdiction shopping, where ICO projects select
+a country for their operations based on favourable regulatory climates, tax
+benefits, or other supportive elements.
+
+Jurisdiction shopping is driven by factors such as regulatory clarity, favour-
+able conditions, tax benefits, and supportive infrastructure. For instance, some
+countries offer explicit guidance on ICOs, simplifying the compliance process
+for projects. Others adopt a more lenient approach to ICO regulation, lowering
+potential barriers to entry. Tax incentives can also be a draw for blockchain
+and cryptocurrency businesses, including ICOs. Lastly, a strong blockchain
+ecosystem — with readily available technical expertise, industry partnerships,
+and resources — can sway projects to choose one jurisdiction over another.
+
+Switzerland, Estonia, Singapore, and Malta are examples of popular juris-
+dictions for ICOs. Switzerland, with its renowned ‘Crypto Valley’ in Zug,
+offers a welcoming regulatory environment alongside a robust blockchain
+ecosystem. Estonia’s innovative environment, bolstered by its e-residency
+program, draws many ICO projects. Singapore’s clear regulatory guide-
+lines and pro-innovation stance have made it a preferred destination for
+blockchain-based ventures, including ICOs. Malta, often referred to as the
+‘Blockchain Island’, offers comprehensive regulations for blockchain and
+cryptocurrency, providing a well-defined framework for ICOs and other
+projects.
+
+The SEC, on the contrary, has been somewhat hesitant to provide clear-cut
+guidelines for crypto actors, reflecting the complexities and ongoing debates
+around cryptocurrency regulation. Crypto exchange Coinbase even filed
+a lawsuit against it in April 2023, requesting the regulator to disclose its
+response to its one-year-old petition asking whether existing SEC regulatory
+frameworks would be applicable to the crypto industry. The petition urged
+the SEC to establish rules for the regulation of securities offered and traded
+through digital methods, such as cryptocurrencies.
+
+CONCLUSION
+
+Throughout this chapter, we have navigated the complex network of players
+that constitute the ICO ecosystem. Each of these participants — founders,
+investors, advisors, industry experts, ICO listing and rating portals, exchanges,
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+136 Understanding initial coin offerings
+
+wallet providers, auditors, legal advisors, regulatory authorities, and the com-
+munity — plays an indispensable role in the ICO process.
+
+In the ICO ecosystem’s infancy, a direct, decentralized model was used, with
+early projects like Mastercoin, NXT, Counterparty, NEM, and MaidsafeCoin
+demonstrating that a successful launch could be achieved without a multitude
+of intermediaries. However, as projects grew in scale and complexity, the need
+for additional expertise and support systems became evident. These new inter-
+mediaries introduced more sophisticated marketing strategies, more robust
+security measures, and better navigation of a rapidly evolving regulatory
+landscape.
+
+The ICO ecosystem’s maturation process 1s an evolution, with the changing
+landscape requiring ongoing adaptation to balance all stakeholders’ interests
+effectively. These evolutions have not only aided the projects and investors but
+also enriched the ecosystem as a whole, with each participant contributing to
+the success and long-term sustainability of the projects.
+
+However, conducting research within this complex and ever-changing
+ecosystem presents significant challenges. Understanding how the various
+pieces of the ICO puzzle fit together to ensure a project’s success 1s critical,
+but it requires employing novel investigative techniques to properly study this
+innovative space. As we transition to the next chapter, we will delve into the
+methods and techniques used to research ICOs effectively. We aim to provide
+an in-depth understanding of the methodologies used in ICO research, a crucial
+step in furthering our comprehension of this transformative fundraising
+method.
+
+NOTES
+1 bitcointalk.org/index.php?topic=5181153.
+2 github.com/bitshares/how.bitshares.works/blob/master/docs/technology/history
+
+_bitshares.rst.
+www.sec.gov/news/press-release/20 19-87.
+www.sec.gov/news/press-release/20 18-268.
+www.sec.gov/news/press-release/2022-167,.
+www.sec.gov/news/press-release/202 1-125.
+http://blog.openzeppelin.com/on-the-parity-wallet-multisig-hack-405a8c12e8f7.
+medium.com/@Pr0Ger/another-parity-wallet-hack-explained-847ca46a2elc.
+www.investopedia.com/terms/m/mt-gox.asp.
+
+0 www .coindesk .com/ markets/ 2016/ 08/ 11/ cryptsy -ceo -stole -millions -from
+-exchange-court-receiver-alleges.
+
+11. en.wikipedia.org/wiki/Bankruptcy_of FTX.
+
+12 wwwssec.gov/news/press-release/2023-78.
+
+13. =www.sec.gov/news/press-release/2023-101.
+
+14. www.sec.gov/news/statement/uyeda-statement-ats-04 1423.
+
+= 0 OI HA nm fb YW
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+Key players in initial coin offerings 137
+
+REFERENCES
+
+Agrawal, A., Catalini, C., and Goldfarb, A. (2014) ‘Some simple economics of crowd-
+funding’, Innovation Policy and the Economy, 14(1), pp. 63-97.
+
+Ahlers, G.K., Cumming, D., Giinther, C., and Schweizer, D. (2015) ‘Signaling in equity
+crowdfunding’, Entrepreneurship: Theory and Practice, 39(4), pp. 955-980.
+
+Boreiko, D. and Risteski, D. (2021) ‘Serial and large investors in Initial Coin Offerings
+(ICOs)’, Small Business Economics, 57, pp. 1053-1071.
+
+Boreiko, D. and Vidusso, G. (2019) ‘New blockchain intermediaries: Do ICO rating
+websites do their job well?’ Zhe Journal of Alternative Investments, 21(4), pp. 67-79.
+
+Campino, J., Brochado, A., and Rosa, A. (2021) ‘Initial Coin Offerings (ICOs): The
+importance of human capital’, Journal of Business Economics, 91(8), pp. 1225-1262.
+
+Dombrowski, N., Drobetz, W., Hornuf, L., and Momtaz, P.P. (2023) ‘The financial and
+non-financial performance of token-based crowdfunding: Certification arbitrage,
+investor choice, and the optimal timing of ICOs’, CESifo Working Paper No. 10393.
+
+Ernst & Young (2018) ‘EY research: Initial Coin Offerings (ICOs)’. Available at:
+https://assets.ey.com/content/dam/ey-sites/ey-com/en_gl/topics/banking-and-capital
+-markets/ey-research-initial-coin-offerings-icos.pdf (accessed: 1 July 2023).
+
+Fahlenbrach, R. and Frattaroli, M. (2021) ‘ICO investors’, Financial Markets and
+Portfolio Management, 35(1), pp. 1-59.
+
+Fisch, C. and Momtaz, P.P. (2020) ‘Institutional investors and post-ICO performance:
+An empirical analysis of investor returns in Initial Coin offerings (ICOs)’, Journal
+of Corporate Finance, 64(101679), pp. 1-24.
+
+Fisch, C., Masiak, C., Vismara, S., and Block, J. (2021) ‘Motives and profiles of ICO
+investors’, Journal of Business Research, 125, pp. 564-576.
+
+Giudici, G., Giuffra Moncayo, G., and Martinazzi, S. (2020) ‘The role of advisors’ cen-
+trality in the success of Initial Coin Offerings’, Journal of Economics and Business,
+112(105932), pp. 1-17.
+
+Hackober, C. and Bock, C. (2021) ‘Which investors’ characteristics are beneficial for
+Initial Coin Offerings? Evidence from blockchain technology-based firms’, Journal
+of Business Economics, 91, pp. 1085-1124.
+
+Howell, S.T., Niessner, M., and Yermack, D. (2019) ‘Initial Coin Offerings: Financial
+growth with cryptocurrency token sales’, Review of Financial Studies, 33, pp.
+3925-3974.
+
+Huang, W., Meoli, M., and Vismara, S. (2020) ‘The geography of Initial Coin Of-
+ferings’, Small Business Economics, 55(1), pp. 77-102.
+
+Huang, W., Vismara, S., and Wei, X. (2021) ‘Confidence and capital raising’, Journal
+of Corporate Finance, 77(101900), pp. 1-23.
+
+Kuppuswamy, V. and Bayus, B.L. (2018) ‘Crowdfunding creative ideas: The dynam-
+ics of project backers’. In D. Cumming and L. Hornuf (eds.), The Economics of
+Crowdfunding. Cham, Switzerland: Palgrave Macmillan, pp. 151-182.
+
+Mollick, E. (2014) ‘The dynamics of crowdfunding: An exploratory study’, Journal of
+Business Venturing, 29(1), pp. 1-16.
+
+Momtaz, P.P. (2021) ‘CEO emotions and firm valuation in Initial Coin Offerings: An
+artificial emotional intelligence approach’, Strategic Management Journal, 42(3),
+pp. 558-578.
+
+Perez, C., Sokolova, K., and Konate, M. (2020) ‘Digital social capital and perfor-
+mance of Initial Coin Offerings’, Technological Forecasting and Social Change,
+152(119888), pp. 1-14.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC
+138 Understanding initial coin offerings
+
+Roosenboom, P., van der Kolk, T., and de Jong, A. (2020) ‘What determines success in
+Initial Coin Offerings?’ Venture Capital, 22(2), pp. 161-183.
+
+Schueckes, M. and Gutmann, T. (2021) ‘Why do startups pursue Initial Coin Offerings
+(ICOs)? The role of economic drivers and social identity on funding choice’, Small
+Business Economics, 57(2), pp. 1027-1052.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:30:06AM
+via Universiteit Leiden / LUMC

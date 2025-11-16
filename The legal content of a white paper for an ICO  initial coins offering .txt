@@ -1,0 +1,1111 @@
+Routledge
+
+Taylor & Francis Group
+
+3907 1LN0U
+
+® Information & Communications Technology Law
+
+TECHNOLOGY LAW
+
+Se ee)
+
+ISSN: 1360-0834 (Print) 1469-8404 (Online) Journal homepage: www.tandfonline.com/journals/cict20
+
+The legal content of a white paper for an ICO
+(initial coins offering)
+
+Sergey Kasatkin
+
+To cite this article: Sergey Kasatkin (2022) The legal content of a white paper for an ICO
+(initial coins offering), Information & Communications Technology Law, 31:1, 81-98, DOI:
+10.1080/13600834.2021.1950382
+
+To link to this article: httos://doi.org/10.1080/13600834.2021.1950382
+
+N
+Bi View supplementary material @
+
+ieee Published online: 05 Jul 2021.
+
+J
+(g Submit your article to this journal
+
+all Article views: 662
+
+N
+Q) View related articles 4
+
+® View Crossmark data@
+
+CrossMark
+
+(7) Citing articles: 6 View citing articles @
+
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journallnformation?journalCode=cict20
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 3
+2022, VOL. 31, NO. 1, 81-98 5 Routledge
+
+https://doi.org/10.1080/13600834.2021.1950382 Taylor & Francis Group
+
+| ® Check for updates |
+
+The legal content of a white paper for an ICO (initial coins
+offering)
+
+Sergey Kasatkin
+
+Faculty of Law, Lobachevsky State University, Nizhny Novgorod, Russia
+
+ABSTRACT KEYWORDS
+
+Clear legal content of white papers provides certainty, stability and ICO; white paper; token;
+trust in the relations between all the participants in initial coins smart contract; blockchain
+offering (ICO) procedures and contributes to the successful
+
+introduction of blockchain technologies in business. A white
+
+paper defines the relationship and interaction between a
+
+regulated social reality and program code, which is by itself not
+
+susceptible to legal regulation. This article investigates the legal
+
+conditions of the white papers that describe the projects of ICO.
+
+The author provides a legal analysis of numerous white papers
+
+published during ICO implementation around the world. Based
+
+on extensive data on implemented ICO projects, the correlation
+
+between the legal content of a white paper and the amount of
+
+funds collected as a result of the ICO is considered. Having
+
+analysed the determinants of the white paper legal content, the
+
+author suggests the legal provisions that any ICO white paper
+
+should have.
+
+1. Introduction
+
+One of the significant trends in the development of digital assets markets around the world
+is the increase in the number of jurisdictions that have special legislation on cryptocurren-
+cies and tokens. Nowadays regulators in many countries consider the legal regulation of
+initial coin offerings (ICOs) and digital assets as one of the key issues in the development
+of blockchain technologies. Special legal provisions are already available in France, Malta,
+Switzerland, Gibraltar and some other countries.' In the light of these trends, it is extremely
+interesting to observe how the increase in the importance of legal regulation is reflected in
+ICO procedures and related documents called ‘white papers’.
+
+A white paper describes the content of a project and allows participants to assess the
+attitude of the issuer to the legal component of the ICO procedure. White papers come in
+various forms and levels of sophistication. This can range from a well-crafted concept that
+
+CONTACT Sergey Kasatkin © sergcastro@yandex.ru
+© Supplemental data for this article can be accessed at https://doi.org/10.1080/13600834.2021.1950382.
+
+'See, for example, Virtual Financial Assets Act 2018 (Malta) <https://legislation.mt/eli/cap/590/eng/pdf> accessed 10
+January 2021; Guidelines for enquiries regarding the regulatory framework for ICO (Switzerland) (16 February 2018)
+<https://www.finma.ch/en/news/2018/02/20180216-mm-ico-wegleitung> accessed 15 January 2021; Financial ser-
+vices distributed ledger technology providers regulations 2017 (Gibraltar) (12 October 2017) <https://www.fsc.gi/
+dit> accessed 15 January 2021.
+
+© 2021 Informa UK Limited, trading as Taylor & Francis Group
+82 &) S. KASATKIN
+
+supplies legitimate solutions to existing problems to something that lacks information,
+makes false claims and deceitful statements. In fact, the sophistication of some white-
+papers is akin to expertly crafted brochures and prospectuses meant for prospective
+investors of equity. A white paper generally has two purposes: to provide information
+to potential investors and to promote the token. However, while voluntary in nature,
+white papers are often regarded as necessary (almost mandatory) from the perspective
+of the ICO issuer.* Most ICO issuers voluntarily use a ‘white paper’ to provide information
+about their ventures (such as their business plan, blockchain platform design, founding
+team background, token distribution, anticipated use of funds, milestones, etc.).*
+
+Thus, at first glance it seems that a white paper fulfils an exclusively information func-
+tion, while the legal content of this document has an auxiliary meaning. In fact, most of
+the provisions of any white paper are intended to provide investors with the information
+about the project.
+
+The main purpose of this article is to find out which legal provisions should be included
+in white papers based on the functions of this document. To answer this question, numer-
+ous white papers concerning ICO-procedures implemented around the world were exam-
+ined, and the specific legislation of some countries on the content of white papers was
+analysed.
+
+2. Analysis of the legal content of certain white papers
+
+To determine the legal content typically included in a white paper, more than 50 of such
+documents related to ICO procedures of 2018, 2019 and 2020 were examined by the
+author.” The analysed White Papers refer to ICO projects implemented in such countries
+as Estonia, Germany, Gibraltar, the Netherlands, Spain, Singapore, Switzerland, the United
+Kingdom and the United States of America.
+
+The results of the study reported in this article show that the legal content of white
+papers is extremely diverse. First of all, it should be noted that although some provisions
+of the white papers are not genuinely legal, they still have some relevance from a legal
+regulation perspective. The main purpose of such conditions is to provide potential inves-
+tors with comprehensive and accurate information about the project. These so-called
+near-legal provisions include the following:
+
+* Official language of the white paper interpretation.® In the vast majority of cases, the
+official language is English due to the international nature of digital assets. From a legal
+point of view, this provision in a white paper may be relevant when considering a pro-
+cedure before a court.
+
+"Theodoros Stylianou, ‘An Investigation into the Utility and Potential Regulation of Initial Coin Offerings and Smart Con-
+tracts in Selected Industries and Jurisdictions’ (1 November 2018) <SSRN: https://ssrn.com/abstract=3276822>
+accessed 13 January 2021.
+
+’David Florysiak and Alexander Schandlbauer, ‘The Information Content of ICO White Papers’ (21 June 2019) <https://
+ssrn.com/abstract=3265007> accessed 10 January 2021.
+
+“Chen Feng and others, ‘Initial Coin Offerings, Blockchain Technology, and White Paper Disclosures’ (25 March 2019)
+<https://ssrn.com/abstract=3256289> accessed 21 January 2021.
+
+°A complete list of White Papers is contained in Appendix No. 1 to this article.
+
+°See, for example, ——, ‘LKSCOIN Knowledge Sharing Social Token’ (Whitepaper) (May 2020) <https://www.|kschain.io/
+downloads/WhitepaperLKSCOINV11_EN.pdf> accessed 17 January 2021.
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 83
+
+¢ Information about the project development team.’ This information can be significant
+for determining who is responsible for the ICO.
+
+e Information about partners and consultants as a warranty for the feasibility of the
+project. The more famous the partner, the more confidence will be evoked in potential
+investors.°
+
+e White paper versions.” If there are several versions, doubts may arise as to which of
+them is applicable and within which period of time.
+
+e Information about awards and funding support from the Government, patents,
+licences, publications of related research in international academic conferences on
+tokens.'°
+
+However, the main subject matter of this research is the truly legal terms of white
+papers. Their primary aims are to create legal consequences for participants and ICO
+issuers or to warn about the inapplicability of legal rules to the relations within the
+ICO. Regarding the legal contents of an ICO white paper a distinction can be made
+between legal provisions and legal disclaimers.
+
+The following legal provisions may be found in white papers:
+
+(A) Provisions complying with special legal requirements of certain jurisdictions,
+including:
+
+e Anti-money laundering provisions: providing an investor with a guarantee of a
+legal source of financing for the purchased tokens. "'
+
+e Security clause (including security of personal data of investors). The issuer
+ensures that security measures are taken to protect investors from unauthorized
+access, alteration, disclosure or destruction of any personal information, creden-
+tials, transaction information etc. '7
+
+(B) Provisions concerning applicable law and arbitration. These provisions should
+be recognized as extremely important because they provide some certainty
+regarding the digital assets’ legal status, and also enable protection of the
+rights of investors in court. These provisions may contain such information as
+obligatory pre-trial negotiations, the dispute resolving body and the procedure
+
+(e.g. the Electronic Transaction Arbitration Rules of Hong Kong International
+
+Arbitration Centre), the number of arbiters, language of the arbitral proceedings,
+
+etc.'*
+
+’See, for example, Alex van der Wal, ‘Global Funeral Care’ (Whitepaper) (6 June 2019) <https://www.globalfuneralcare.
+org/resources/globalfuneralcare-whitepaper.pdf> accessed 10 January 2021.
+
+®See, for example, Neetsec International Inc., ‘DECA Decentralized Carbon Credit Economy’ (Whitepaper) (26 January
+2019) <https://deca.eco/docs/Whitepaper1.2_EN.pdf> accessed 18 January 2021.
+
+See, for example, ——, ‘Ist. Cryptocurrency in Precious Metal Mines. InnovaMinex’ (Whitepaper) (January 2021)
+<https://innovaminex.com/docs/whitepaper-en.pdf> accessed 02 February 2021.
+
+‘See, for example, ——, ‘Authpaper Delivery. Blockchain Based System for Data Delivery and Certifications’ (Whitepaper)
+(2019) <https://authpaper.io/Authpaper_TokenSale_ 2019_v2.pdf> accessed 10 January 2021.
+
+"See, for example, ——, ‘Binfinity. Where Capital Markets Meet Digital Assets’ (Whitepaper) (2019) <https://binfinity.ch/
+files/BinfinityWhitepaper.pdf> accessed 21 January 2021.
+
+"See, for example, ——, ‘UHIVE’ (Whitepaper) (2020) <https://www.uhive.com/wp-content/uploads/UHIVE_
+Whitepaper.pdf> accessed 21 January 2021.
+
+See, for example, ——, ‘CargoCoin’ (Whitepaper) (28 June 2018) <https://thecargocoin.com/docs/CargoCoin-
+
+Whitepaper.pdf> accessed 21 January 2021.
+84 &) S. KASATKIN
+
+(C) The legal specifications of the token, including a description of the token type (utility,
+security or investment), rights provided by the token, and the technological basis of
+the token.'*
+
+(D) Responsibility conditions including:
+¢ The developer’s and issuer’s responsibility for loss or damage to the investor.'”
+e Compensation of damages and/or losses to the developer by the investor in case
+
+of violation of the procedure for purchasing tokens.'°
+
+e Force majeure circumstances such as special and urgent conditions (war or acts of
+international or domestic terrorism), occurrences of catastrophic events, natural
+disasters and circumstances that affect the business and/or operations of the
+developer, and other factors beyond the control of the developer.'”
+
+(E) Additional legal information, in particular:
+
+e Terms and conditions on the sale of tokens that may apply in conjunction with the
+white paper. As a general rule in the event of any inconsistencies between the
+terms and the white paper, the former shall prevail.'®
+
+e Legal expert conclusions about compliance of ICOs with legal norms (‘Legal
+opinion’).'? The practice of including such a section in a white paper must be
+seen as a positive trend, since it contributes to the development of independent
+qualified legal advisors (or consultants) in the field of blockchain technologies.
+Analysts may investigate ICOs information disclosure and make it more clear to
+unsophisticated investors, for whom conducting due-diligence on each ICO
+might be too expensive.”°
+
+(F) Additional requirements for ICO participants, including:
+
+e Limiting the participants of the project based on the country of their affiliation
+(‘Limitation of the purchasers’). In most cases, such restrictions apply to China, Sin-
+gapore, South Korea, Japan and the United States due to the strict legislative
+approach to ICOs in these countries.*' Participants can only be residents of a jur-
+isdiction which allows the sale of certain tokens through an ICO. An ICO must be
+done in compliance with the local, state, or national laws and regulations.
+
+e Restrictions on distribution and dissemination of the available information. The
+distribution or dissemination howsoever of all or any part of the information
+from a white paper may be prohibited or restricted by the laws, regulatory require-
+ments and rules of certain jurisdictions.77
+
+e Presumption of knowledge of the white paper terms by the investor.”°
+
+See, for example, ——, ‘IOU’ (Whitepaper) (2018) <https://iou.io/assets/pdf/whitepaper.pdf> accessed 12 January
+2021.
+
+'Binfinity. Where Capital Markets Meet Digital Assets’ (Whitepaper) (n 11).
+
+‘1 KSCOIN Knowledge Sharing Social Token’ (Whitepaper) (n 6).
+
+See, for example, ——, ‘lagon’ (Whitepaper) (2018) <https://www.iagon.com/pdf> accessed 10 January 2021.
+
+'8see, for example, ——, ‘BotXcoin’ (Whitepaper) (2020) <https://www.botxcoin.com/en/wp-content/uploads/2018/11/
+Whitepaper-botXcoin-4.pdf> accessed 13 January 2021.
+
+See, for example, ——, ‘Azbit’ (Whitepaper) (2020) <https://cdn.azbit.com/docs/en/whitepaper.pdf> accessed 14
+
+January 2021.
+
+?°Moran Ofir and Ido Sadeh, ‘ICO vs IPO: Empirical Findings, Information Asymmetry and the Appropriate Regulatory Fra-
+mework’ (5 August 2019) <https://ssrn.com/abstract=3338067> accessed 10 January 2021.
+
+*"Authpaper Delivery. Blockchain Based System for Data Delivery and Certifications’ (Whitepaper) (n 10).
+
+*?See, for example, ——, ‘Horyou Token’ (Whitepaper) (2019) <https://whitepaper.horyoutoken.io> accessed 14 January
+2021.
+
+*2-Binfinity. Where Capital Markets Meet Digital Assets’ (Whitepaper) (n 11).
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 85
+
+e Presumption of the investor’s knowledge of and experience with cryptocurrencies
+and blockchain systems. Some white papers contain a recommendation for inves-
+tors to carry out a legal and tax analysis concerning the purchase and ownership
+of tokens according to their nationality and place of residence.”*
+
+¢ Representations and warranties of the investor.7°
+
+Analysis of the numerous legal disclaimers contained in the white papers allows us to
+distinguish two types of such conditions: disclaimers regarding the risks and disclaimers
+limiting liability.
+
+Examples of disclaimers regarding the risks concern: the non-binding nature of the
+white paper;*° the inapplicability of legal regulation; no contractual relationship under
+the white paper;*” and the risks concerning participation in the ICO.”®
+
+Disclaimers limiting liability include the following:
+
+e No offer to invest, which means that the white paper is not a prospectus or a call to
+invest in the project or a solicitation for investment.
+
+e For possible losses of participants.
+
+e Limiting the developer's liability (‘the developer is not responsible for any indirect,
+special, incidental, consequential or other losses of any kind, in tort, contract or other-
+wise (including but not limited to loss of revenue, income or profits, and loss of use or
+data), arising out of or in connection with any acceptance of or reliance on the white
+paper’).?”
+
+e End of operations in a jurisdiction (in case of changes in law or regulation make it illegal
+to operate in a particular jurisdiction, or commercially undesirable to obtain the necess-
+ary regulatory approvals to operate in such jurisdiction).°*°
+
+e¢ No white paper content verification (the developer does not provide with any warranty
+as to the accuracy and completeness of this information now or in the future).°'
+
+e Limitation of the developer's obligation to disclose information on changing project
+conditions. Sometimes the developers limit their obligations to keep participants
+informed of every changing detail regarding the project. White papers may contain
+the condition that ‘... insufficient information disclosure is inevitable and reasonable’,
+which shifts the burden of tracking changes to investors.**
+
+e Aninvestor’s agreement to have no recourse, claim, action, judgments or remedy against
+the developer (including the promise not to participate in a class action lawsuit).*°
+
+2“BotXcoin’ (Whitepaper) (n 18).
+**‘Authpaper Delivery. Blockchain Based System for Data Delivery and Certifications’ (Whitepaper) (n 10).
+
+*°See, for example, ——, ‘Mycro’ (Whitepaper) (2018). <https://www.mycrojobs.io/download/Mycro-Whitepaper-EN.
+pdf> accessed 15 January 2021.
+
+*’See, for example, ——, ‘DexAge’ (Whitepaper) (2018) <https://dexage.io/ico/files/white-paper.pdf> accessed 10
+January 2021.
+
+*8See, for example, ——, ‘Plaza Systems — The Freedom Lifestyle Solution’ (Whitepaper) (26 April 2018) <https://docsend.
+
+com/view/xwq594p> accessed 10 January 2021.
+*°van der Wal (n 7).
+3°See, for example, ——, ‘Meter’ (Whitepaper) (2019) <https://docsend.com/view/6gebiph> accessed 10 January 2021.
+3™LKSCOIN. Knowledge Sharing Social Token’ (Whitepaper) (n 6).
+32‘CargoCoin’ (Whitepaper) (n 13).
+See, for example, ——, ‘Bitsong’ (Whitepaper) (2018) <https://bitsong.io/docs/whitepaper_en.pdf> accessed 10
+January 2021.
+86 S. KASATKIN
+
+e Tax warning. The investor accepts that the developer does not act as a tax agent of the
+investor. The investor bears the sole responsibility to determine his own tax liability.**
+
+In most cases, the presence of legal regulations related to ICOs specifically is con-
+sidered by developers as a project advantage. On the other hand, there are opposite situ-
+ations in which the absence of regulation is regarded as a positive circumstance.”
+Obviously, such a position could be regarded as legal nihilism, common in the blockchain
+environment. ‘The crypto-space has always been dominated by libertarian ideals and ICOs
+were for a period seen by the industry as a way to raise money outside of the constraints
+of the legal system’.*° It has even been suggested that a public blockchain platform is a
+way to organize cooperation in such a way that the law cannot get a grip on it because
+there are no subjects identifiable as such.°” A common argument against regulation seen
+within the cryptocurrency community is that too much regulation could stifle investment
+and shut down a market that would otherwise have flourished.*®
+
+Meanwhile, a notable fact regarding the legal content of a white paper was discovered
+by analysing the relation between the legal provisions and disclaimers of this document
+and the success of the project.*” One would think that investors would be attracted by
+projects with white papers containing reliable legal provisions and guarantees. But the
+research shows that there is no direct relationship between the legal content of a
+white paper and the amount of funds collected. More than 30% of all successful analysed
+ICO projects do not contain any legal provisions at all. On the other hand, many ICO pro-
+jects were found that did not collect the necessary amount of funds, but at the same time
+had very detailed legal content of white papers.*°
+
+However, some patterns related to the legal content of white papers can be noted. For
+example, most of the successful ICOs contain legal specifications of the tokens. Probably,
+such a specification has some importance for investor decisions about purchasing digital
+assets. At the same time, almost 70% of white papers related to successful ICO projects
+contain disclaimers limiting liability and disclaimers on the risks. This means that the
+limited liability of developers does not necessarily stop investors from making the decision
+to buy tokens.
+
+The above proves that the legal culture of the digital asset market is in its infancy, since
+even a complete lack of legal information in white papers does not stop digital assets
+from being bought. Obviously, investors rely much more on the reputation of individual
+developers and the technical component of projects than on legal content of white paper
+and presence of regulation.
+
+3“lagon’ (Whitepaper) (n 17).
+
+*°See, for example, ——, ‘Oracol xor Platform’ (Whitepaper) (2019) <https://oracolxor.io/whitepaper/> accessed 10
+January 2021.
+
+*°Thijs Maas, ‘Initial Coin Offerings: When Are Tokens Securities in the EU and US?’ (13 February 2019) <https://ssrn.com/
+abstract=3337514> accessed 10 January 2021.
+
+37Randolph Robinson Il, ‘The New Digital Wild West: Regulating the Explosion of Initial Coin Offerings’ (1 September 2017)
+<https://ssrn.com/abstract=3087541> accessed 10 January 2021.
+
+38Sam Waxenbaum, ‘The SEC and ICOs: Connections Between Digital Assets and Citrus Groves’ (8 May 2019). <https://
+ssrn.com/abstract=3385064> accessed 10 January 2021.
+
+"The success of the projects was determined by reliable information resources Investing (https://www.investing.com/).
+As successful ICOs are considered procedures that managed to collect more than 1 million dollars. The mentioned
+amount of money is in many respects conditional, but the achievement of this value certainly indicates a significant
+interest of investors in the project. Detailed information on the legal content of certain White papers and the
+success of appropriate projects is contained in Appendix No. 1 to this article.
+
+“°-Binfinity. Where Capital Markets Meet Digital Assets’ (Whitepaper) (n 11).
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 87
+
+The amount of technical detail provided in a white paper significantly impacts the
+amount of funds raised in ICOs.*' Most of the successful ICOs have a lot of technical infor-
+mation in their white paper. ‘Specifying the jurisdiction that regulates the token sale has a
+much smaller influence on ICOs success compared to source code disclosure’.*
+
+It should also be noted that many representatives of the blockchain society are still
+
+fiercely resisting legal regulation.
+
+The main challenge that will be faced within this space is resistance. Many in the crypto-com-
+munity label themselves as the unregulated, untaxable and unknown to the banks and gov-
+ernments. Many in this space don’t want regulation to be enacted or governments to meddle
+with the dream of building a future where cryptocurrencies are the norm.”
+
+Thus, the attitude to legal regulation in the blockchain environment is still extremely
+ambiguous. This is very clearly manifested in the content of most white papers accompa-
+nying the latest ICO procedures around the world. The view of ICO developers to the
+importance of legal regulation is fundamentally different from project to project.
+
+Additionally, in the process of implementing ICOs, there are many problems associated
+with white papers.
+
+We were shocked by the quality of some of the white papers, we see clear coding errors and
+we see conflicts of interest between the companies issuing tokens and the community of
+token holders (...) The study also found several instances in which the underlying software
+code of a project contained hidden investment terms that had not been disclosed, or contra-
+dicted previous disclosures.**
+
+As the ICO market is yet mostly unregulated, the information disclosed in a white paper is
+unaudited, and hence limited and often misleading.*”
+
+3. Special legal regulation of white papers for ICOs
+3.1. European Union legislation regarding the legal content of white papers
+
+European Union governing bodies seek to solve the problem regarding the uncertainty of
+white paper legal content through the establishment of specific legislation. In particular,
+the European Commission adopted on 24 September 2020 a so-called Digital Finance
+Package, including a digital finance strategy and legislative proposals on crypto-assets
+and digital resilience. The package
+
+... will boost Europe’s competitiveness and innovation in the financial sector, paving the way
+for Europe to become a global standard-setter. It will give consumers more choice and oppor-
+tunities in financial services and modern payments, while at the same time ensuring consu-
+mer protection and financial stability.*°
+
+“"Feng and others (n 4).
+
+“Ofir and Sadeh (n 20).
+
+“8Stylianou (n 2).
+
+“Anna Irrera, ‘More Than 10 Percent of $3.7 Billion Raised in ICOs has Been Stolen: Ernst & Young’ (22 January 2018)
+<https://www.reuters.com/article/us-ico-ernst-young/more-than- 10-percent-of-3-7-billion-raised-in-icos-has-been-
+stolen-ernst-young-idUSKBN1FB1MZ> accessed 10 January 2021.
+
+“°Ofir and Sadeh (n 20).
+
+“Commission (EC) ‘Digital Finance Package: Commission Sets out New, Ambitious Approach to Encourage Responsible
+Innovation to Benefit Consumers and Businesses’ (24 September 2020) <https://ec.europa.eu/commission/ presscor-
+ner/detail/en/IP_20_1684> accessed 10 January 2021.
+88 &) S. KASATKIN
+
+Article 5 of the Proposal for a Regulation of the European Parliament and of the Council
+on Markets in Crypto-assets, and amending Directive (EU) 2019/1937 defines the content
+and form of crypto-asset white papers.*” Along with the numerous general requirements
+for white papers (including a detailed description of the issuer, project, risks and charac-
+teristics of the offer to the public, information on the underlying technology, etc.), Article
+5 requires the inclusion of some special legal provisions. In accordance with clause 1 of
+Article 5 a crypto-asset white paper shall contain a detailed description of the rights
+and obligations attached to the crypto-assets and the procedures and conditions for exer-
+cising those rights. According to clause 3 of this article the crypto-asset white paper shall
+contain the following statement: ‘The issuer of the crypto-assets is solely responsible for
+the content of this crypto-asset white paper. This crypto-asset white paper has not been
+reviewed or approved by any competent authority in any Member State of the European
+Union’. Clause 5 specifies that the crypto-asset white paper shall contain a clear and
+unambiguous statement that: (a) the crypto-assets may lose their value in part or in
+full; (b) the crypto-assets may not always be transferable; (c) the crypto-assets may not
+be liquid; (d) where the offer to the public concerns utility tokens, that such utility
+tokens may not be exchangeable against the good or service promised in the crypto-
+asset white paper, especially in case of failure or discontinuation of the project.*®
+
+It should also be noted that some Directives of the European Union contain provisions
+on mandatory disclosure of information, which can be applied to white papers for ICOs.
+Take for instance, Directive 2000/31/EC of the European Parliament and of the Council of 8
+June 2000 on certain legal aspects of information society services, in particular electronic
+commerce, in the Internal Market.*? This Directive on e-commerce refers to Article 1(2) of
+Directive 98/34/EC (amended by Directive 98/48/EC) which defines ‘information society
+services’ as ‘any service normally provided for remuneration, at a distance, by means of
+electronic equipment for the processing (including digital compression) and storage of
+data, and at the individual request of a recipient of a service’.°° The definition has four
+elements: 1. any service normally provided for remuneration; 2. at a distance; 3. by elec-
+tronic means; 4. at the individual request of a recipient of services.” '
+
+Many ICOs comply with the mentioned features of information society services due to
+the following characteristics. Remuneration in ICOs is the fee that the participant pays for
+the purchased token. Digital assets are provided without the parties being simultaneously
+present and using electronic equipment. It is also obvious that the purchase of tokens is
+on demand. A visit to a website of a token issuer is always a service on demand, since the
+recipient ‘requests’ the website by typing the URL or by following a link.°?
+
+Besides, ‘it is impossible to ensure the proper functioning of the internal market in such
+an open, global environment as the Internet. The recitals refer to the inherent global
+
+“”7Commission (EC) ‘Proposal for a Regulation of the European Parliament and of the Council on Markets in Crypto-assets,
+ag Amending Directive’ COM (2020) 593 final, 24 September 2020.
+ibid.
+“°Directive of the European Parliament and of the Council (EC) 2000/31/EC on certain legal aspects of information society
+services, in particular electronic commerce, in the Internal Market (‘Directive on electronic commerce’) [2000] OJ L178.
+Directive of the European Parliament and of the Council (EC) 98/34/EC laying down a procedure for the provision of
+information in the field of technical standards and regulations [1998]. OJ L204/37
+"Arno R Lodder, ‘European Union E-Commerce Directive - Article by Article Comments’ (2017) <https://ssrn.com/
+_pavstract=1009945 > accessed 10 January 2021.
+ibid.
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 89
+
+nature of information society services’.°* This statement can be also applied for cryptocur-
+rencies and tokens, since they are often defined as ‘assets without borders’.
+
+According to clause 1 of article 10 of the Directive on e-commerce, Member States
+shall ensure, except when otherwise agreed by parties who are not consumers, that at
+least the following information is given by the service provider clearly, comprehensibly
+and unambiguously and prior to the order being placed by the recipient of the service:
+(a) the different technical steps to follow to conclude the contract; (b) whether or not
+the concluded contract will be filed by the service provider and whether it will be
+accessible; (c) the technical means for identifying and correcting input errors prior to
+the placing of the order; (d) the languages offered for the conclusion of the contract.°*
+Following clause 2 of Article 10 of the Directive, Member States shall ensure that,
+except when otherwise agreed by parties who are not consumers, the service provider
+indicates any relevant codes of conduct to which he subscribes and information on
+how those codes can be consulted electronically.” The above mentioned information
+requirements for the conclusion of a contract in electronic form are directly applicable
+to white papers. Application of these rules to ICOs will significantly increase investor
+awareness about the legal and other conditions for implementing the procedure for
+placing digital assets.
+
+3.2. Examples of national regulation regarding white paper legal content
+
+Some European Union member states have already created specific legislation on digital
+assets. The provisions concerning the legal content of white papers are an important
+element of such legislation.
+
+According to the Maltese Virtual Financial Assets Act (VFA ACT), ‘white paper’ means a
+document in such form and containing such information as specified in article 4 and the
+First Schedule. Under article 4, every white paper shall be dated; state the matters
+specified in the First Schedule; and include a statement by the board of administration
+(i.e. the governing body of an issuer) confirming that the white paper complies with
+the requirements of article 3 and of this article.°°
+
+In accordance with the first Schedule to VFA ACT, among the numerous data that
+should be contained in white paper, the following legal information can be distin-
+guished: detailed description of the issuer, VFA agent, development team, advisors
+and any other service providers that may be deployed for the realization of the
+project; any applicable taxes; detailed description of the risks associated with the
+virtual financial assets and the investment therein; the procedure for the exercise of
+any right of pre-emption; description of the issuer’s adopted white-listing and anti-
+money laundering and counter financing of terrorism procedures in terms of the Pre-
+vention of Money Laundering Act and any regulations made and rules issued there-
+under; intellectual property rights associated with the offering and _ protection
+thereof.°”
+
+**ibid.
+
+“The above mentioned requirements were practically literally implemented in the legislation of the member states of the
+European Union. In particular, Article 6: 227b of the Dutch Civil Code contains similar provisions.
+
+Directive on electronic commerce (n 49).
+
+“Virtual Financial Assets Act 2018 (Malta) <https://legislation.mt/eli/cap/590/eng/pdf> accessed 10 January 2021.
+ibid.
+90 &) S. KASATKIN
+
+French Law No. 2019-486 of 22 May 2019 (the PACTE law) introduced a specific regime
+for ICOs, providing for the option of approval given by the AMF (‘Autorité des Marchés
+Financiers’, ‘Financial Markets Regulator’). This new regime is intended to promote the
+development of ICOs and does not apply to security token offerings (STOs), but only to
+the issue of utility tokens.°®
+
+Token issuers who wish to carry out an ICO may apply for an approval by the AMF.
+Before giving approval, the AMF verifies that an information document (i.e. a white
+paper) is drawn up in accordance with Article 712-2 of the AMF General Regulation
+and with AMF Instruction DOC-2019-06.
+
+Article 712-2 of the AMF General Regulation defines the contents of the information
+document and sets out the list of the information that shall be provided in the various
+sections. Under paragraph 1.3. of AMF Instruction DOC-2019-06 the information docu-
+ment shall contain all information useful to the public regarding the offering and the
+token issuer. The information that it contains shall be fair, clear and not misleading,
+and shall enable potential investors to understand the risks relating to the offering.°”
+
+Annex II to Instruction AMF DOC-2019-06 sets out the content of the white paper sec-
+tions which shall be presented in a pre-defined order. At the same time, among all the
+information (mainly commercial and technical), which should be provided by the issuer
+in the white paper, there are extensive sections with information of legal significance:
+Information regarding the token issuer (including company description, and in particular:
+legal entity, share ownership structure, background and activity, and where applicable
+historical financial data; description of any interest, including conflicting ones that are
+material to the offer, providing detail of the persons involved and the nature of their inter-
+est; governance principles of the legal entity); Rights and obligations attached to the
+tokens offered to the public (detailed description of the functions, rights and obligations
+attached to the token; Rules and conditions for the use and functioning of the tokens);
+Risk factors (a description of the main risk factors specific to the project, the tokens
+and the initial coin offering presented in the information document); Custody and refund-
+ing of the funds and digital assets collected via the ICO (Monitoring and safeguarding of
+the funds and digital assets collected; Detailed description of the subscriber reimburse-
+ment process); Systems to establish the identity of subscribers, anti-money laundering
+and security systems; Applicable law and competent courts (Description of the legal
+system applicable to the issuer; Indication of the competent courts in case of a dispute;
+Description of the tax regime applicable to holding tokens in France for French subscri-
+bers); Declaration of the persons responsible.°°
+
+Swiss law also contains some requirements for the content of a white paper. The Swiss
+Financial Market Supervisory Authority (FINMA) has the authority to regulate financial
+affairs within Switzerland. FINMA published Guidelines for enquiries regarding the regu-
+latory framework for ICO in 16 February 2018.°' This document includes a section called
+‘Minimum information requirements for ICO enquiries’ and provides for the issuer’s
+
+°8Law No. 2019-486 on the Growth and Transformation of Companies (France) (22 May 2019) <https://www.legifrance.
+gouv.fr/jorf/id/JORFTEXT000038496102> accessed 10 January 2021.
+
+“Instruction AMF DOC-2019-06 (France) (6 June 2019) <https://www.amf-france.org/en/regulation/policy/doc-2019-06>
+accessed 12 January 2021.
+
+ibid.
+
+®'Guidelines for enquiries regarding the regulatory framework for ICO (Switzerland) (16 February 2018) <https://www.
+finma.ch/en/news/2018/02/20180216-mm-ico-wegleitung> accessed 15 January 2021.
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 91
+
+obligation to answer the following legal questions in the white paper: Details of all
+persons involved (incl. addresses and/or domicile of the company), in particular
+founder, token issuer, token seller, other secondary trading participants (platform, ICO
+organisers, etc.). Have the above-named persons been granted licences under financial
+market law in other countries? Which rights does the investor acquire? How are they
+documented? Will a financial intermediary be commissioned to meet the due diligence
+requirements?
+
+In addition, on September 11, 2019, FINMA published a Supplement to the guide-
+lines for enquiries regarding the regulatory framework for initial coin offerings
+(ICOs), according to which issuers should answer the following additional questions
+about the so-called ‘stable coins’:°? Does the token holder acquire an explicit claim
+on the underlying assets? If yes, what is the legal nature of the token holder’s claim
+(please include contractual terms and documents)? If yes, how does the redemption
+or return mechanism for the token operate? Are the assets only held in custody or
+are they also invested? By whom are the underlying assets managed or held? Who
+has which legal rights over and access to the underlying assets and in what way?
+Who bears the risks, profits or losses and expenses resulting from the management
+of the underlying assets?
+
+Hence, due to various approaches to the legal regulation of ICOs in different countries,
+there are no uniform requirements for the legal content of white papers at the level of
+national legislation. However, in all countries attention is focused on the disclosure of
+information about the issuer and project developers. This should be recognized as a
+reasonable requirement, since this enables protection of the interests of investors to a
+large extent. At the same time, a number of the most important legal provisions of
+white paper stem from the peculiarities of blockchain technology.
+
+4. Determinants of the white paper legal content
+4.1. Transborder nature of blockchain
+
+The interaction between all participants in an ICO is about only one object — ultimately in
+the form of a database (the blockchain) that can be freely obtained (downloaded) by any
+interested participant of ICO. One of the key characteristics is that the data distributed on
+a distributed ledger is maintained by its participants, and not by a central database
+administrator or party. There is no centralized data storage. Every network participant
+can have an identical copy of the relevant distributed ledger.©° No amount of capital or
+other technology can do what blockchain does: enabling distrusting parties to work
+together efficiently in a decentralized environment.°°
+
+ibid.
+
+©Stable coins are tokens that peg their value to some external reference, such as currency (e.g. U.S. dollar) or to a com-
+modity’s price (e.g. gold).
+
+°*Supplement to the guidelines for enquiries regarding the regulatory framework for initial coin offerings (ICOs) (Switzer-
+land) (11 September 2019) <https://www.finma.ch/en/news/2019/09/20190911-mm-stable-coins/> accessed 15
+January 2021.
+
+©°Stéphane Blemus and Dominique Guegan, ‘Initial Crypto-Asset Offerings (ICOs), Tokenization and Corporate Govern-
+ance’ (11 January 2019) <https://ssrn.com/abstract=3350771> accessed 10 January 2021.
+
+°*David Kuo Chuen Lee, ‘Fintech Tsunami: Blockchain as the Driver of the Fourth Industrial Revolution’ (6 July 2017)
+<https://ssrn.com/abstract=2998093> accessed 10 January 2021.
+92 &) S. KASATKIN
+
+However, the business opportunities offered by the use of blockchain in the form of fun-
+draising through an ICO come at a price: the significant complexity of the ICO legal regu-
+lation. The consensus mechanism implements the decentralized will of individual legal
+subjects possibly belonging to different jurisdictions. Therefore, from a legal perspective
+cryptoassets are truly remarkable things. One of their defining properties is their transbor-
+der nature: they cannot be tied to any particular territory. Thus, it can be said that they
+undermine one of the fundamental assumptions underlying the international legal order,
+namely the principle of the sovereignty of States over their territory. Cryptoassets do not
+exist in a territorial dimension, they exist on a peer-to-peer system that does not have a
+meaningful relation to a territory. ‘Cryptoassets can be banned, favoured or regulated,
+but their vital space is the DLT and the peer-to-peer system. This spontaneous transnation-
+ality collides with the different conceptions applied to the legal framing of cryptoassets’.°”
+That is why a white paper must include information about the applicable law and the pro-
+cedure for resolving possible disputes between investors and developers.
+
+4.2. Intangibility and value of digital assets
+
+Digital assets are fundamentally different from traditional intangible objects of civil rights.
+Typical intangible assets include, for example, patents, trade secrets, copyrights and tra-
+demarks. Obviously, despite their immaterial nature, these assets are able to indepen-
+dently satisfy certain needs of individuals and companies. This feature provides their
+value. For example, an exclusive right given by a patent entails the capacity to exclude
+others from commercial exploitation of the object of the exclusive right.
+
+Meanwhile, a crypto token per se is merely an entry in a blockchain (transaction
+ledger).°® Therefore, the value of crypto tokens is determined by the features of the block-
+chain itself. Firstly, the value of digital assets depends on what the asset stands for within
+blockchain. It is about benefits and opportunities that are technically provided by a digital
+asset to their owner. Secondly, in the system of blockchain, the problem of ‘double spend-
+ing’ information units has been solved. Unlike crypto tokens any other information
+objects that exist outside the blockchain technology can be copied and transferred
+from one owner to another an unlimited number of times, while remaining with both
+the transmitting and the receiving party. In other words, the value of digital assets is
+determined by the consensus reached within the blockchain.
+
+Consensus in a blockchain network refers to the process where the distributed nodes agree
+on the history and the final state of the data on the ledger, usually referred to as distributed
+consensus. Since all participants in the network hold the data, they can also be a part of the
+decision-making.”
+
+Blockchain essentially consists only of transaction history which includes not only the sig-
+nature and the amount transferred, but also links to all previous transactions in which the
+payer received the assets concerned.
+
+°’Filippo Zatti, ‘Entangled in Cryptoassets’ Legal Nature and Governance: Searching for Clear Boundaries or Working for
+their Removal?’ (12 February 2019) <https://ssrn.com/abstract=3335793> accessed 10 January 2021.
+
+°8Vladislav Burilov, ‘Regulation of Crypto Tokens and Initial Coin Offerings in the EU’ (30 May 2019) <https://ssrn.com/
+abstract=3400705> accessed 10 January 2021.
+
+°°Lawrence J Trautman and Mason Molesky, ‘A Primer for Blockchain’ (28 January 2019) <https://ssrn.com/abstract=
+3324660> accessed 10 January 2021.
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 93
+
+Thus, since the usefulness and value of a digital asset is not obvious and is determined
+by the rules underlying the blockchain system in question, the white paper should
+contain a detailed description of the rights provided by tokens. These rights are essen-
+tially ways of program influencing or controlling the information system by the owner
+of a digital asset. However, regardless of their content, the rights must be presented in
+the form of legal claims vis-a-vis the token issuer or project developers.
+
+4.3. Applicability of contract law to smart contracts underlying ICO
+
+All ICOs are based on smart contracts, defined as a computerized transaction protocol that
+executes the terms of a contract, or in other words, a program enforcing the contract built
+into the code.’° Smart contracts guarantee, in particular, automatic transfer of tokens to
+investors after the transfer of cryptocurrency to the designated wallets. Smart contracts
+thus enable the exchange of cryptocurrencies for the new tokens.’' The program code
+determines everything: from how parties will transact with the cryptocurrency, how trans-
+actions will be recorded, to how new coins may be created and released.”
+
+The use of blockchain technology makes it possible to flawlessly structure a multi-level
+chain of rules, conditions and consequences implemented in smart contracts. All trans-
+actions happening on the blockchain may be programmed in and executed by smart con-
+tracts. In this regard it is very important that there is a fundamental similarity between the
+linguistic structure of code, and content of the contract: computer code is based on state-
+ments like if ‘x’ then ‘y’. In some sense such an approach correlates with contractual terms
+and conditions.”
+
+Meanwhile, the question arises regarding the applicability of the general provisions of
+contract law to smart contracts. Smart contracts are typically used to govern the econ-
+omic relations between the contracting parties (in case of ICO: issuers and investors),
+which is what civil law does. The will of the parties to be bound by the terms of the con-
+tract is the essential requirement for a valid contract — that is not different just because
+the execution of the contract is automated, as is the case in smart contracts. And of
+course, legally binding contracts can be concluded using electronic means. Many
+researchers consider a smart contract as a classic legal contract. ‘First of all, it is used to
+govern relations associated with circulation of certain digital assets, thus intending to
+govern economic relations between the parties, what is a realm of civil law’.”*
+
+Indeed, there is no reason to exclude smart contracts from the scope of classical civil
+law regulation. The legislation of most countries recognizes that contracts can be con-
+cluded in an electronic form.”° International agreements and European Union regulation
+do not exclude such form of contracts either.”° Therefore, a smart contract can be seen as
+
+Thibault Schrepel, ‘Collusion by Blockchain and Smart Contracts’ (14 January 2019) <https://ssrn.com/abstract=
+3315182> accessed 10 January 2021.
+
+Philipp Maume and Mathias Fromberger, ‘Regulation of Initial Coin Offerings: Reconciling US and EU Securities Laws’
+(15 June 2018) <https://ssrn.com/abstract=3200037> accessed 10 January 2021.
+
+’2Waxenbaum (n 38).
+
+Alexander Savelyev, ‘Contract Law 2.0: “Smart” Contracts As the Beginning of the End of Classic Contract Law’ (14
+
+jgbecember 2016) <https://ssrn.com/abstract=2885241> accessed 10 January 2021.
+ibid.
+
+For example, Article 6:227a of Dutch Civil Code.
+
+’°See, for example, International Chamber of Commerce ‘International rules for the interpretation of trade terms ‘Inco-
+terms 2020’, <https://iccwbo.org/resources-for-business/incoterms-rules/incoterms-2020/> accessed 29 January 2021;
+Directive on electronic commerce (n 49).
+94 &) S. KASATKIN
+
+a special electronic form of contract conclusion and execution. For that reason, smart con-
+tracts must comply with all the provisions of contract law.
+
+Special attention should be paid to the moment of concluding a smart contract and
+the applicability of the rules on contractual standard terms and conditions to an ICO. A
+great number of civil legislation provisions in many jurisdictions are devoted to these
+issues.
+
+Traditionally, there are two stages in the conclusion of a contract: first an offer, that is, a
+proposal to enter into a contractual relationship, and second, an acceptance of this offer.
+The contract comes to existence by an offer and its acceptance. In practice, during the ICO
+process, the offer to conclude a contract is expressed in a white paper containing a
+detailed description of the project and placed digital asset. The offer is also accepted in
+an electronic form, by sending an electronic message signed with a private digital key
+to the smart contract embodying the offer. Thus, in the case of an ICO, the contract is con-
+cluded at the moment the transaction is included in a valid block that is added to the
+blockchain, thereby transferring the token to the ICO participant.
+
+However, depending on the model of fundraising within a particular ICO, the investor
+may receive a digital asset at a later moment in time: at the time of summing up the
+auction results (in the case of ICO implementation using the Dutch auction model)”” or
+at the time of reaching the so-called ‘soft cap’ (minimum funding aim of ICO) during
+the token sale process. For these reasons, the white paper should clearly and unambigu-
+ously determine the time of conclusion of a smart contract that provides automated pro-
+vision of purchased digital assets to the investor.
+
+There are also grounds for applying the rules on contractual standard terms and con-
+ditions to smart contracts. The legislation of most countries contains special rules appli-
+cable in cases where one of the parties to the agreement (typically a consumer) can
+only accede to the entire agreement without having the ability to negotiate its terms.
+For example, according to Article 6: 231 of the Dutch Civil Code, ‘standard terms and con-
+ditions’ mean one or more contractual provisions or stipulations, drafted to be included in
+a number of contracts, with the exception of provisions and stipulations that indicate the
+essence of the performance under the obligation, as far as these last meant provisions and
+stipulations have been formulated clearly and unambiguously.
+
+Following to the article 6:233, a stipulation from the applicable standard terms and
+conditions is voidable: a. if it is unreasonably burdensome for the counterparty, having
+regard to the nature and content of the contract, the way in which these standard
+terms and conditions have been formed, the interests of each party, as evident to the
+other, and the other circumstances of the case; b. if the user has not given his counter-
+party a reasonable opportunity to take knowledge of the content of the applicable stan-
+dard terms and conditions.
+
+Besides, the Dutch Civil Code includes so called ‘Black list’ of stipulations which are
+always unreasonably burdensome for consumers (Article 6:236) and ‘Grey list’ of stipula-
+tions which are presumed to be unreasonably burdensome for consumers (Article 6:237).
+
+To sum up, a white paper should indicate that it contains standard terms and con-
+ditions, and that appropriate rules of the particular jurisdiction are complied with. In
+
+’7It means an auction in which the auctioneer begins with a high asking price in the case of selling, and lowers it until
+some participant accepts the price, or it reaches a predetermined reserve price.
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 95
+
+general, a white paper allows the application of classical contract law to smart contracts
+by converting computer code into understandable legal terms that someone can (or
+cannot) agree to.
+
+4.4, Diversity of ICO participants
+
+In a blockchain environment, sometimes it is very difficult to identify a particular partici-
+pant (investor) of the ICO. In a blockchain, all you need is a key-pair consisting of a public
+key used as an address and a private key used as an authorization code to facilitate any
+transfer of value or digital assets using cryptography. From a technical perspective, there
+is no need for personal identity information - a major headache for financial institutions
+that need to comply with Know Your Customer regulations.”®
+
+Crypto-currencies move from one digital wallet to another at a fast pace without real
+names or IDs, using cryptographic (public) keys as identification and the associated
+private keys as authentication. While blockchain technology registers every single trans-
+action on the distributed ledger, making and proving the connection between a certain
+misconduct and the person behind it can turn into very complicated issue.””
+
+Moreover, the subjects of blockchain relations are not only people, but may also be
+artificial intelligence. It’s about neural networks that independently, without human inter-
+vention, make decisions on the purchase or sale of digital assets, as well as on other sig-
+nificant actions. At the same time, legislation cannot keep up with the pace of
+technological development here. It is debatable whether this development is desirable
+or even acceptable - and this needs to be (and to some extent is) discussed and con-
+sidered by governments and international organizations.
+
+Thus, the membership of potential ICO participants is extremely diverse. Participants
+can be entities represented by artificial intelligence, professional investors, or even con-
+sumers. One of the main advantages of ICOs is that it provides unprecedented availability
+of investment opportunity for all those subjects including consumers. For that reason,
+unprofessional investors should not be deprived of the opportunity to securely purchase
+digital assets. However, the possible participation of consumers in an ICO requires a
+detailed and accessible disclosure of information about the project.
+
+Meanwhile, the use of smart contracts in consumer transactions can give rise to prac-
+tical issues due to the self-executing and immutable nature of the technology, shifting the
+burden of issuing proceedings from a party looking to enforce a set of conditions to a
+party looking to be freed from them.®? In a smart contracts there is no one on the
+issuer side to exercise the kind of discretion consumers sometimes seek.°'
+
+Consumers generally focus on only a few salient characteristics of a product, such as
+price. Besides, consumers are subject to what is known as the availability heuristic. This
+leads them to place disproportionate weight on easily available information when
+making decisions and to underemphasize less available - but perhaps more relevant-
+
+’®Lee (n 66).
+
+Roy Keidar and Stéphane Blemus, ‘Cryptocurrencies and Market Abuse Risks: It’s Time for Self-Regulation’ (13 February
+2018) <https://ssrn.com/abstract=3123881> accessed 10 January 2021.
+
+891 aurence Ingle, ‘Smart Contracts in Consumer Law: Does New Zealand Need to Wise Up?’ (9 October 2019) <https://
+ssrn.com/abstract=3466523> accessed 10 January 2021.
+
+®'Danielle Frances D’Onfro, ‘Smart Contracts and the Illusion of Automated Enforcement’ (7 November 2019) <https://
+ssrn.com/abstract=3470975> accessed 10 January 2021.
+96 &) S. KASATKIN
+
+information.® For this reason, it is important to provide the consumer with information
+about the most important and significant ICO conditions. Such mandatory disclosure
+should be included in every white paper. For these purposes, white papers should
+contain a special section ‘Disclosure information’, in which all the fundamental features
+of the ICO and the digital assets will be concentrated in an accessible and understandable
+form.
+
+It should be noted that this is the approach that was in fact adopted by the European
+Union governing bodies. In accordance with clause 7 of Article 5 of the Proposal for a
+Regulation of the European Parliament and of the Council on Markets in Crypto-assets,
+and amending Directive (EU) 2019/1937, the crypto-asset white paper shall contain a
+summary which shall in brief and non-technical language provide key information
+about the offer to the public of the crypto-assets or about the intended admission of
+crypto-assets to trading on a trading platform for crypto-assets, and in particular about
+the essential elements of the crypto-assets concerned.®*
+
+4.5. Self-executing and controllability of smart contracts
+
+The irreversibility of transactions and automatic execution of smart contracts are charac-
+teristic for blockchain based business models. These features are important for the place-
+ment of digital assets in the ICO process.
+
+Transactions involving tokens that have been verified, and thus recorded as part of a
+block on the blockchain, generally cannot be cancelled. Even if a transaction turns out to
+be erroneous, or fraudulent due to theft of tokens, the transaction is not reversible. The
+only way to correct a state-of-affairs resulting from an erroneous or fraudulent transaction
+is to send in a new transaction undoing it. However, except when this possibility is taken
+into account in the design phase, such an action cannot be automatically executed or
+mandated. Of course, a judge could order a party to send in such a new transaction —
+but there is no way to do this without the cooperation of the party concerned (i.e. the
+person holding the private key).
+
+Further, currently, there is no governmental or regulatory mechanism through which
+investors could enforce their rights. Law is based on assumptions that are just not true
+in blockchain environments. For example, the consequence of transaction invalidity is res-
+titution, meaning the complete restoration of the property status of the parties to their
+initial status. Obviously, this rule does not apply to blockchain.
+
+Additionally, once the predefined terms are met, the blockchain will transparently
+execute the code, and no external entity can interfere.** ‘Smart contracts are designed
+to eliminate the need for legal enforcement. The central feature of a smart contract -
+what supposedly makes them smart — is that legal enforcement will not be necessary,
+or even possible’.®° Crypto-legal structures will self-execute, and enforcement will occur
+
+®2Amos Tversky and Daniel Kahneman, ‘Judgment Under Uncertainty: Heuristics And Biases’ (27 September 1974) <
+https://www2.psych.ubc.ca/~schaller/Psyc590Readings/TverskyKahneman1974.pdf > accessed 10 January 2021.
+
+®3Commission (EC) ‘Proposal for a Regulation of the European Parliament and of the Council on Markets in Crypto-assets,
+and amending Directive’ COM (2020) 593 final, 24 September 2020.
+
+*4Lennart Ante, ‘Smart Contracts on the Blockchain — A Bibliometric Analysis and Review’ (15 April 2020) <https://ssrn.
+com/abstract=3576393> accessed 10 January 2021.
+
+®Kevin Werbach and Nicolas Cornell, ‘Contracts Ex Machina’ (18 March 2017) <https://ssrn.com/abstract=2936294>
+accessed 10 January 2021.
+INFORMATION & COMMUNICATIONS TECHNOLOGY LAW 97
+
+in real time.°° Thus, when companies use smart contracts, agreement and execution occur
+at the same time, which replaces the trust parties would otherwise need to enter into an
+agreement.°”
+
+Nevertheless, in the ICO process, situations in which intervention of an impartial
+intermediary in an ongoing smart contract may be required cannot be excluded. In
+particular, errors, force majeure, incapacity of the participants or a change in the will
+of the parties to the smart contract due to a change in circumstances may happen.
+In this regard, a smart contract should include the possibility of its subsequent adjust-
+ment. A smart contract can be self-executing but not fully self-enforcing, thus avoiding
+the limitations of automated code-based enforcement.®® In particular, it is not fully self-
+enforcing because theoretically and technically a third party can enforce or interfere
+with the agreement.
+
+There are three ways to change execution of a smart contract: (1) Terminate the current
+smart contract and enter into a new one with the changed terms; (2) Make changes to the
+program code of the smart contract without its termination (only possible if this was expli-
+citly programmed into the smart contract in advance); (3) Appeal to so-called ‘oracles’,
+also pre-programmed into the smart contract.
+
+Parties can also employ technical mechanisms to lessen the rigidity of smart contracts. For
+example, giving authority to human oracles who decide whether the factual basis for per-
+formance has been met, or employing arbitrators who resolve disputes through a multisig
+arrangements, may avoid some of the draconian implications of fully self-enforcing
+agreements.*”
+
+However, obviously this requires trust in the oracle, who may not be impartial. Besides,
+the need to trust a human third party can be seen to defeat the motive to use a blockchain
+based model in the first place.
+
+Thus, | would argue, a white paper should contain a description of certain ways to
+correct and terminate the smart contract that ensures the implementation of the ICO.
+Also certain circumstances should be formulated in the white paper, under which inter-
+vention in the smart contract is possible. The issuer should provide the optimal combi-
+nation of self-executing and controllability of smart contracts. In each case, investors
+have to assess the acceptability of the mentioned combination for them.
+
+5. Conclusion
+
+The issue concerning the required content of a white paper clearly reflects all the key pro-
+blems of ICO legal regulation. Legal nihilism is still a widespread phenomenon in the
+blockchain environment. The obligations and responsibilities of developers are, appar-
+ently, not a determining factor in the decision-making process of investors about purchas-
+ing digital assets. This is confirmed by the lack of a direct relationship between the legal
+content of white papers and the success of the corresponding ICO projects. For a lawyer
+
+*°Carla Reyes, ‘Conceptualizing Cryptolaw’ (9 February 2017) <https://ssrn.com/abstract=2914103> accessed 10 January
+2021.
+
+®7Schrepel (n 70).
+
+®8kKevin Werbach, Trust, But Verify: Why the Blockchain Needs the Law’ (1 August 2017) <https://ssrn.com/abstract=
+2844409> accessed 10 January 2021.
+
+®°werbach and Cornell (n 85).
+98 &) S. KASATKIN
+
+this is an astonishing observation. To a greater extent, participants rely on the reputation
+of the development team and the technological component of the project.
+
+However, the observed increase in the number of jurisdictions that have special legis-
+lation about ICOs and digital assets will help to attract attention to the legal aspects of
+ICOs. The optimal combination of legal and technical regulation should contribute to
+the security and success of ICO procedures.
+
+A white paper defines the relationship and interaction between a regulated social
+reality and program code, which is in itself not susceptible to legal regulation. Govern-
+mental interference or regulation in the form of law can only apply to the behaviour of
+legal subjects: human beings or organizations of human beings. So, using a business
+model based on program code can be regulated. From a legal perspective, the main
+purpose of a white paper is to bridge the gap between the code and traditional legal insti-
+tutions. A white paper allows participants to assess the processes that occur during the
+ICO, in an understandable form of legal relations, preferably using clear concepts and cat-
+egories. Such an interpretation is very important not only for the interaction between
+developers, investors and regulatory authorities, but also for determining the legal
+status of an ICO and legal assets in the modern system of law.
+
+In conclusion, it should be noted that the legal requirements regarding the content of a
+white paper are general, due to the particular features of blockchain technologies and do
+not depend on transient circumstances such as type of token or sphere of the ICO project
+concerned. Since a white paper performs the most important theoretical and practical
+functions, this document should be given close attention in legislation and legal scholar-
+ship. Clear legal content of white papers provides certainty, stability and trust in the
+relations between all the participants in ICO procedures and contributes to the successful
+introduction of blockchain technologies in business.
+
+Analysis of the implementation features of the ICO procedure and smart contracts
+yielded the insights that a white paper should include the following legal provisions:
+information about the applicable law and the procedure for resolving possible disputes
+between investors and developers; a detailed description of the rights provided by
+tokens and how those rights may be enforced; determination of the moment of a
+smart contract conclusion; special section for consumers ‘Disclosure information’; descrip-
+tion of certain ways to correct and terminate a smart contract that ensures the implemen-
+tation of the ICO. The inclusion of these provisions in the white paper will significantly
+increase the effectiveness of ICO legal regulation and create the necessary legal guaran-
+tees for investors.
+
+Disclosure statement
+
+No potential conflict of interest was reported by the author(s).

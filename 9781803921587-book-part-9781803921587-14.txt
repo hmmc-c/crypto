@@ -1,0 +1,1404 @@
+8. Initial Coin Offerings pitfalls: Scams,
+flops, and security breaches
+
+INTRODUCTION
+
+It is acommon yet inaccurate presumption that the term ‘Initial Coin Offering’
+(ICO) is synonymous with scam or fraud. Indeed, a cursory Google search
+of ‘Initial Coin Offering’ yields roughly three million hits; when paired with
+‘scam’ or ‘fraud’, the results equate to two-thirds of all ICO-related pages,
+which are at least partially devoted to fraudulent activities surrounding token
+sales. Contrastingly, a similar search for “credit card fraud’ or ‘financial indus-
+try fraud’ reveals only a third and a fifth of the pages are focused on fraud,
+respectively.
+
+It is vital to clarify that not all ICOs are scams. ICOs are innovative fund-
+raising mechanisms utilized by startups, especially those in the blockchain
+and cryptocurrency sectors, aiming to raise capital through issuing their
+native tokens or coins. Although instances of fraudulent ICOs and scams have
+occurred, a plethora of legitimate ICO projects have successfully secured
+funds and delivered on their promises.
+
+Nevertheless, the early days of ICOs were characterized by low entry bar-
+riers and limited regulatory oversight. These factors proved a potent lure for
+unethical individuals who exploited the fervour surrounding cryptocurrencies
+to defraud investors. Scammers exploited ICOs as a platform for making
+false promises, inflating the potential of their projects, or simply absconding
+with the raised funds. This led global regulators to intensify their focus on
+ICOs, implementing stringent rules and guidelines to safeguard investors and
+validate the legitimacy of the projects. The cryptocurrency community has
+also become more prudent when investing in ICOs, highlighting the need for
+rigorous research and due diligence.
+
+In this chapter, we will scrutinize the contentious claim that a// ICOs are
+scams. Initially, we will delve into the nsks confronting ICO investors and
+juxtapose the levels of fraudulent activity with conventional finance — a sector
+where fraud levels are surprisingly high despite strict regulation, public scru-
+tiny, and its established status. Subsequently, we will examine the issue of ICO
+scams, provide a classification, and discuss some of the most infamous cases.
+
+176
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 177
+
+This chapter will also address ICO flops and failures that, while not fraudulent
+per se, resulted in substantial investor losses. Lastly, we will touch upon secu-
+rity breaches and hacks leading to significant losses of ICO funds, affecting
+both investors and founding teams. Through this comprehensive exploration,
+we aim to offer a balanced perspective on the controversial subject of ICOs and
+their association with fraudulent activities.
+
+INVESTMENT RISKS IN THE ICO LANDSCAPE
+
+Investing in ICOs can be highly rewarding but also entails several risks. The
+ICO setting is characterized by numerous factors that elevate investment risks.
+First, the lack of consistent regulation and oversight leads to a higher potential
+for fraudulent or poorly managed ICOs. Second, future legal challenges or
+regulatory restrictions can introduce unforeseen complications for project
+functionality and investment viability. Even if the ICO project is successful,
+investors may face substantial losses if the token’s value declines due to
+market fluctuations. Moreover, tokens issued in an ICO may not be immedi-
+ately tradable on cryptocurrency exchanges, compelling investors to wait for
+an extended period before they can liquidate their investments. Furthermore,
+the trading volume for some tokens may be low, making it challenging for
+investors to sell their holdings at a fair market price.
+
+Journal articles and social media platforms are replete with warnings and
+dramatic stories of investors losing their funds due to security breaches, fail-
+ures of ICO startups, or outright frauds and scams. Indeed, one of the most
+significant risks in the ICO landscape 1s the potential for fraudulent schemes.
+Scammers may craft convincing White papers and websites to lure investors
+into contributing funds, only to disappear with the collected money without
+delivering on their promises.
+
+Even if an ICO is not a scam, the project may still fail to achieve its goals
+or deliver the promised product or service. Startups, especially those in the
+highly competitive blockchain and cryptocurrency space, often face significant
+challenges, and many projects do not survive. Moreover, as most ICOs are
+related to blockchain and cryptocurrency projects, they inherently carry tech-
+nological risks. These risks can include software bugs, security vulnerabilities,
+and potential issues with the underlying technology, all of which can adversely
+impact the project’s success and the value of its tokens.
+
+The inherent risks associated with ICO investments were evident to many
+from the onset. Typically, in such situations, regulators are quick to intervene
+to protect investors. Historical examples abound in the financial industry to
+illustrate this point. A notable instance is the introduction of the Securities
+Act and the establishment of the Securities and Exchange Commission (SEC)
+in the 1930s, in response to frauds and investor abuses in the American stock
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+178 Understanding initial coin offerings
+
+market. Another example is the introduction of the Sarbanes-Oxley Act in
+2002 following the spectacular collapse of Enron. However, regulating [COs
+proved unusually challenging due to the need for coordinated efforts across
+multiple countries. This was primarily due to the global nature of crypto assets
+and the fact that token sales were conducted almost entirely outside the tradi-
+tional financial system.
+
+Consequently, investors in the burgeoning ICO market from 2017-2018
+were largely left to fend for themselves in identifying legitimate campaigns
+and managing the accompanying investment risks. This was met with mere
+recommendations or warnings from regulators in developed countries, or
+outright bans on ICO activity in some nations, such as China. Sensing an
+opportunity, fraudsters flooded the ICO market with various types of scams,
+exploiting naive crypto investors. Accordingly, the subsequent sections of this
+chapter will delve deeper into the possible classification of illicit ICO activi-
+ties, including frauds, failures, and security breaches.
+
+ICO SCAMS AND FRAUDS
+
+As previously mentioned, one of the most significant risks within the ICO
+landscape is the potential for fraudulent schemes. Media outlets often high-
+light the various methods that fraudsters employ to deceive naive investors
+under the guise of ICOs. They create convincing White papers and websites
+to attract contributions, only to disappear with the funds without fulfilling
+their promises. Whether through Ponzi schemes, where initial investors are
+paid high returns from later investors’ contributions, outright scams where
+criminals fabricate a legitimate project, or traditional scam schemes using the
+ICO disguise to entice the greedy, the result is usually the same: disillusioned
+investors and claims that all blockchain, cryptocurrency, and ICO initiatives
+are nothing but scams.
+
+Numerous media articles echo these concerns. For instance, Grobys et al.
+(2022) report that 56.8 per cent of ICOs were involved in scams, accounting
+for 65.8 per cent of the relevant market capitalization, or an estimated $15.38
+billion. Similarly, Sapkota et al. (2020) suggested that half of all ICOs were
+pure scams. However, more rigorous studies, while acknowledging that
+some ICOs are indeed scams, refrain from making such sweeping assertions.
+Hornuf et al. (2022) conducted an extensive investigation of fraudulent ICOs
+and found that they represented only a fraction — less than 20 per cent — of all
+ICOs under study. Our hand-collected data on ICOs from 2014 to the end of
+2017 aligns with these findings, showing that scam ICOs do not constitute the
+majority of token sales. Even though the number of scams is significant, most
+were easily identifiable as frauds — exhibiting numerous red flags — and failed
+to raise significant funds before vanishing.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 179
+
+ICOs vs. Common Financial Industry Frauds
+
+Even though professional and sound studies of ICO frauds never confirmed the
+claims that ICOs showed an extreme level of scams, mainstream media was
+filled with scary stories about crypto investing, even labelling Bitcoin an elab-
+orate scam, comparing it to the tulip bubble in Holland in the past. Strangely,
+while decrying each ICO scheme that deceived investors, even when such
+fraud had very little to do with the crypto universe and token sales, the media
+turned a blind eye to the continuous crime and loss of investors’ funds in
+various sectors of the financial industry.
+
+Take, for example, credit card fraud, a form of identity theft that involves
+unauthorized use of another person’s card information to make purchases or
+access funds. This has been, and still is, a significant and wide-ranging issue
+with severe implications for individuals, businesses, and the broader economy.
+Credit card fraud can occur in various ways, including card theft, phishing,
+skimming, and data breaches. The statistics are quite sad. In a well-established,
+heavily regulated industry, with elaborate investor protection and maximum
+cybersecurity, 65 per cent of US credit card holders in 2022 have been fraud
+victims at some point in their lives.'
+
+The level of fraud remains resilient and consistently high, despite all regu-
+latory efforts and investments in customer protection. According to the Nilson
+Report, which specializes in the international payment card sector, global
+losses due to payment card fraud exceeded $32 billion in 2021.” This is a strik-
+ing figure that illustrates the scope of the problem, emphasizing that fraud 1s
+not a unique issue to the ICO landscape, but a systemic risk present in all facets
+of the financial industry. The US bore a significant portion of this loss, nearly
+$12 billion, representing a surge of 14 per cent in global fraud losses compared
+to the previous year. More alarmingly, the industry anticipates sustained sub-
+stantial losses due to fraud in the coming decade. The projected cumulative
+loss worldwide is estimated to reach a staggering $397 billion, with the US
+expected to account for a sizable $165 billion of that total.
+
+Frauds are equally widespread in the conventional investment industry,
+with some notable cases truly staggering in their scope. The scale of these
+spectacular failures and the number of investors involved is mind-boggling.
+These massive frauds run for years undetected, stripping investors of vast sums
+of money, rendering ICO frauds pale and insignificant in comparison. Table
+8.1 lists the most infamous investment scams and provides a brief description
+of each.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+180
+
+Table 8.1
+
+Understanding initial coin offerings
+
+Ten notorious investments frauds in the last 25 years
+
+No.
+
+Fraudster
+
+Year
+
+Type
+
+Est.
+
+losses
+
+Description
+
+Waste
+
+Management
+
+Bre-X Minerals
+
+Stratton
+Oakmont
+
+Enron
+
+Qwest
+Communications
+
+International
+
+WorldCom
+
+Bayou Hedge
+Fund Group
+
+Bernie Madoff
+
+1997
+
+1997
+
+1998
+
+2001
+
+2002
+
+2002
+
+2005
+
+2008
+
+Falsified results
+
+Falsified results
+
+Pump-and-dump
+
+Falsified results
+
+Falsified results
+
+/ insider trading
+
+Falsified results
+
+Ponzi scheme
+
+Ponzi scheme
+
+$6b
+
+$3b
+
+$0.2b
+
+$74b
+
+$3b
+
+$11b
+
+$0.4b
+
+$65b
+
+A massive financial fraud with
+systematically falsified and misreported
+financial statements to meet predetermined
+
+earnings targets.
+
+Falsification of sample cores made
+
+a worthless mine in Indonesia appear to
+have extensive gold deposits, leading to
+a market capitalization of CAD$6 billion
+for Bre-X, before the fraud was exposed
+
+and the company’s stock became worthless.
+
+notorious ‘pump-and-dump’ scheme in
+the 1990s, artificially inflating the prices
+of owned stocks through misleading
+statements, then selling them off at these
+
+artificially high prices for immense profits.
+
+Use of accounting loopholes and special
+purpose entities to hide debt and inflate
+profits, giving a false impression of
+financial health, which eventually led to its
+bankruptcy.
+
+A massive accounting scandal between
+1999 and 2002, where it fraudulently
+reported over $3 billion in revenue, leading
+
+to inflated stock prices.
+
+One of the largest accounting frauds in
+history in which the company’s assets
+were falsely inflated by approximately $11
+billion, leading to its bankruptcy in 2002
+
+and significant losses for investors.
+
+AUS Ponzi scheme that defrauded
+investors by fabricating the fund’s
+performance to attract new investments,
+which were then used to pay earlier
+
+investors.
+
+Largest Ponzi scheme in history,
+defrauding investors of billions of dollars
+by promising consistently high returns and
+using new investors’ money to pay old
+investors, creating the illusion of genuine
+
+profits.
+
+Dmitri Boreiko - 9781803921587
+
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 181
+
+No. — Fraudster Year Type Est. Description
+
+losses
+
+9 Wirecard 2022 ~=Falsifiedresults $32b The German fintech company admitted
+that €1.9 billion (about $2.1 billion) listed
+in their accounts likely did not exist,
+following which it filed for insolvency.
+
+10 FTX 2022 Misuseoffunds $8b A Bahamas-based cryptocurrency exchange
+that misused investor funds from FTX for
+Alameda Research and personal expenses,
+
+including beach house purchases.
+
+Note: This data is derived from open sources and describes the most notorious cases of
+fraudulent activities in the investment industry.
+
+In recent years, one of the most infamous Ponzi schemes in the investment
+world was orchestrated by Bernie Madoff. Convicted in 2009, Madoff ran
+the largest Ponzi scheme in history. His investment firm, Bernard L. Madoff
+Investment Securities LLC, defrauded thousands of investors out of billions
+of dollars. He accomplished this by using the funds of new investors to
+pay returns to existing clients, creating the illusion of a profitable business.
+Madoff’s Ponzi scheme spanned decades, and its ultimate collapse profoundly
+impacted the financial industry and the lives of those who lost their invest-
+ments. Interestingly, while this debacle caused significant concern, regulators
+did not consider banning investment firms outright. In contrast, such drastic
+measures were seriously considered for ICOs in many countries.
+
+Types of ICO Scams
+
+While it is difficult to provide exact numbers or relative frequencies of ICO
+scams due to the rapidly evolving landscape and limited data, we can classify
+common types of ICO scams into several large groups. These are exit frauds
+that include fake (or clone) ICOs, pump-and-dump schemes, Ponzi schemes,
+and to some extent, market manipulation activities can also be included.
+
+Exit scams are a significant risk associated with ICOs. In an exit scam,
+the organizers set up an ICO for a new cryptocurrency, complete with an
+attractive website, a detailed White paper, and often ambitious promises of the
+revolutionary technology their project will offer. As a less intricate alternative,
+the scammers may clone the information from the legitimate ICO or fake it
+completely from the start. The idea is to entice as many investors as possible
+with the promise of high returns. Once the funding round begins, investors buy
+the new cryptocurrency, usually with well-established cryptocurrencies like
+Bitcoin or Ethereum. The organizers might generate considerable hype around
+the ICO to attract a significant number of investors.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+182 Understanding initial coin offerings
+
+However, once the fraudsters have gathered enough money, they abruptly
+abandon the project: the website is taken down, social media accounts are
+deleted, and any attempts at communication are ignored. The tokens promised
+to the investors may never come into existence, or, if they do, they typically
+hold no real value and are not listed on any exchange. As a result, the investors
+are left at a significant loss. It must be said that it 1s the anonymous nature of
+cryptocurrency transactions and the subsequent difficulties in tracing funds in
+the crypto universe, not the nature of ICOs as a fundraising mechanism, that
+attracted fraudsters to [COs in a seemingly disproportionate size.
+
+Despite some instances of exit scams being prosecuted, the process of
+legal redress can be challenging due to several factors. First, cryptocurrency
+fraudsters often use a variety of techniques to conceal their identities and
+stolen funds. They might use privacy-focused cryptocurrencies like Monero or
+Zcash, which are designed to obscure the identities of transaction participants,
+making tracking funds extremely difficult. Second, they may also use services
+known as mixers or tumblers, which intermingle potentially identifiable or
+tainted cryptocurrency funds with others, further obscuring the origins of
+the funds. Third, another method used to hide stolen funds involves moving
+the funds through numerous addresses. This technique, often referred to as
+chain-hopping or crypto laundering, can make the transaction trail incredibly
+complex and hard to follow. Additionally, fraudsters may use over-the-counter
+(OTC) brokers, which can provide further anonymity as these brokers do not
+tend to implement strict Know Your Customer (K YC) procedures.
+
+Finally, fraudsters might also use cryptocurrency to fiat money exchanges,
+especially those with lax regulations, to convert their stolen assets into tradi-
+tional currency, which can then be withdrawn and used more freely. Despite
+these techniques, the advent of advanced blockchain analysis tools has made
+tracking such activities increasingly possible, and regulatory entities world-
+wide are tightening their procedures to prevent such fraudulent practices.
+
+Ponzi schemes, in turn, involve the promise of high returns on investment,
+where early investors are paid using the funds of new investors. The scheme
+eventually collapses when there are not enough new investors to pay the
+existing ones. As it was shown in the previous section, Ponzi schemes are
+not exclusive to ICOs, however, in the context of ICOs, here is how a Ponzi
+scheme would usually work:
+
+1. Anew cryptocurrency is created, and its ICO is launched with significant
+marketing hype, promising high returns.
+
+2. Early investors in the ICO receive returns, not from any actual profit
+earned by the organization, but from the contributions made by new
+participants. This can lead to positive testimonials and create a sense of
+legitimacy around the ICO.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 183
+
+3. As long as new investors continue to invest in the ICO, the scheme can
+keep running. The high returns that are promised to, and initially paid
+out to, the early investors are usually funded by the money from new
+investors.
+
+4. However, when the inflow of new investors slows down (or stops), the
+scheme collapses. The organizers cannot pay the promised returns to older
+investors as they are out of money, and they often disappear with whatever
+is left of the investment capital.
+
+The ICO environment has been a fertile ground for Ponzi schemes due to
+a combination of factors, including the global nature of the audience, lack of
+regulation, investor enthusiasm for blockchain technology, and the potential
+for high returns. Later on, we will discuss some spectacular cases of Ponzi
+schemes that robbed ICO investors of millions of dollars. Nonetheless, these
+pale in comparison to the Ponzi schemes 1n the conventional investment indus-
+try, as shown in the previous section.
+
+Pump-and-dump schemes in ICOs involve artificially inflating the price of
+a token through coordinated buying and spreading false or misleading informa-
+tion about the project by the founders. Once the price reaches a high point, the
+scammers sell their tokens, causing the price to plummet and leaving investors
+with substantial losses. While not unique to cryptocurrencies, pump-and-dump
+schemes have found a fertile ground in this arena due to its relatively unreg-
+ulated nature and the ease with which information (and misinformation) can
+spread among investors.
+
+Such a scheme works as follows: in an ICO, a company or individual intro-
+duces a new cryptocurrency to the market. Investors buy these tokens during
+the ICO phase in the hope that the coin will gain popularity and increase in
+value after the official launch, as has often happened with many ICO tokens.
+A pump-and-dump scheme can occur in an ICO when the creators or insiders
+artificially inflate the value or promise of the project to entice investors. They
+pump the ICO by spreading hype and excitement about the project, often using
+misleading or exaggerated claims about the project’s potential.
+
+Once the ICO has concluded and the creators have sold a significant amount
+of tokens to the public, they may dump their own tokens on the market, leading
+to a drastic drop in price. This is often facilitated by the lack of regulation
+and transparency in the crypto space. After the dump, the creators walk away
+with the money raised during the ICO, leaving investors with worthless (or
+near-worthless) tokens. This kind of activity is illegal in many jurisdictions
+due to its fraudulent nature, but the global and somewhat anonymous nature
+of cryptocurrency transactions can make it difficult to track and prosecute
+the perpetrators. Moreover, with crypto tokens it is very hard to identify the
+correct value of the token, so it might be difficult to prove that the founders
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+184 Understanding initial coin offerings
+
+indeed engaged in pump-and-dump activities rather than merely miscalculat-
+ing the tokens’ worth.
+
+Apart from these categories of scam ICOs, other schemes exist, for example
+bounty scams and crypto market manipulation. In bounty scams, ICO projects
+offer bounties or rewards for promotional activities such as sharing posts on
+social media, translating materials, or writing blog articles. However, after the
+contributors have completed the tasks, the scammers refuse to pay the prom-
+ised rewards. Given the absence of any contractual relationship between the
+parties, enforcing the bounty agreement is often a futile task.
+
+Crypto market manipulation, in turn, envisages activities on the part of the
+founders or connected entities conducted on the open market to inflate token
+price. Although there 1s no direct evidence of such activities, it is believed that
+these methods were used in some ICOs that were conducted over an extended
+period of time, where good market performance is vital to continue attracting
+new ICO investors.
+
+For example, the paper by Griffin (2021) raises concerns about possible
+manipulation during the EOS one-year-long ICO, conducted by Block.one
+between 2017 and 2018. The paper alleges that EOS tokens were wash-traded
+on the Binance and Bitfinex cryptocurrency exchanges, a process where
+the same entity acts as the buyer and seller for the same asset to artificially
+boost volume or manipulate prices. This could have given an illusion of high
+demand, pushing up the token’s price, and potentially attracting more inves-
+tors to the ICO. Although Block.one itself is not accused of wrongdoing, the
+research identifies 21 accounts that may have recycled EOS tokens during the
+ICO. Funds linked to these accounts equate to 1.2 million Ether, or approxi-
+mately $815 million at the time.
+
+Red Flags and Warning Signs
+
+With so many ICO offerings turning out to be scams that ran away with
+investors’ money, and increased media coverage tarnishing the overall image
+of ICOs as fraudulent, it became apparent that there was a pressing need to
+identify these frauds to avoid investing in them. Regulators were not much
+help as they merely issued general warnings about the high risks of investing
+in ICOs. ICO portals were not eager to search for and list fraudulent ICOs, as
+nobody was willing to pay for such services. This left the investor community
+to its own devices.
+
+Blockchain enthusiasts, bloggers, and industry experts soon began to notice
+that there were common features present in the majority of fraudulent token
+sales. These warning signs were termed red flags, and the community actively
+started to study ICOs to hunt for signs of wrongdoing. Among the most obvious
+indicators of a potentially risky or fraudulent ICO were the following factors.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 185
+
+Inadequate or vague White paper
+
+The White paper is an essential document outlining the project’s details,
+objectives, and technical aspects. A poorly written, unclear, or overly generic
+White paper can be a sign that the project is not well thought out, or that it lacks
+substance. If the White paper does not convey a clear and detailed roadmap,
+outlining the various development stages and timelines, and if it provides
+a very blurred vision of its future plans, it definitely is a clear warning sign.
+Moreover, with the advent of new technologies, it has become easier to spot
+plagiarism when fraudsters simply copy parts of legitimate ICO White papers.
+As aresult, a thoughtful analysis of a project’s White paper has become a must
+for any careful ICO investor.
+
+Recently, a paper by Meoli and Vismara (2022) employed machine learning
+(ML) techniques to analyse ICOs. The researchers applied this novel method-
+ology to a sample of 383 ICOs launched between August 2014 and December
+2019. The results showed a significant improvement in forecast accuracy
+of ICO success, with an increase from 54 per cent using conventional Logit
+models, to 73 per cent when using ML techniques. The study introduced an
+innovative algorithm-based approach, which enables individual investors to
+analyse the content of ICO White papers. A notable finding of the research 1s
+that the structure of ICO White papers, which has often been overlooked in
+past studies, plays a crucial role in determining the success of ICOs. It is highly
+likely that employing such algorithms to identify fraudulent ICOs will also be
+quite effective.
+
+Unrealistic promises and guarantees
+
+Promises of guaranteed high returns are one of the most prominent red flags
+indicating potential investment fraud. This 1s particularly true in the case of
+ICOs, due to their volatile nature and the considerable risks associated with
+investing in them. When a project or investment opportunity guarantees high
+returns, it often means that the promoters are trying to lure unsuspecting
+investors with the promise of quick and easy profits. In reality, investments
+carry inherent risks and returns are never guaranteed. The higher the promised
+returns, the higher the risk generally 1s.
+
+Legitimate projects and investment opportunities understand this fact and
+are typically transparent about the risks involved. They avoid making overly
+optimistic promises or guarantees, and instead provide realistic expectations
+based on sound business models, technology, market research, and analysis.
+Ponzi schemes or exit frauds, on the other hand, rely on these unrealistic
+promises and guarantees as a means to entice and trap unsuspecting investors.
+These types of fraud heavily depend on a constant influx of new investments
+to deliver returns to earlier investors, creating a cycle of deceit. This pattern
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+186 Understanding initial coin offerings
+
+starkly contrasts with legitimate projects, which generate returns through
+actual business activities and growth.
+
+Anonymous, inexperienced, or fake team
+
+The team behind an ICO project is indeed a crucial aspect to consider when
+determining its credibility. Legitimate projects often have a transparent and
+experienced team steering the venture. If the team members remain anony-
+mous, lack relevant experience, or do not have verifiable qualifications, it
+could indeed be a potential warning sign. While it is true that in the early
+days of ICOs, the teams were often anonymous or known only by their online
+pseudonyms, and many of these projects were indeed legitimate and even
+successful, the ICO market matured and investors became more discerning.
+Human capital, the people and talent behind the project, emerged as a critical
+factor that signalled the project’s potential for success.
+
+As investors started to look beyond just the White paper and technical
+aspects of the project, the team’s experience, credibility, and reputation
+became a significant consideration. A strong team with a proven track record
+in relevant fields lent credibility to the project and instilled confidence in
+potential investors. Recognizing this shift, fraudsters quickly adapted. The
+anonymity, which initially was commonplace and acceptable, started becom-
+ing associated with fraudulent activities. To bypass this suspicion and continue
+attracting investments, fraudsters began to falsify team identities. They created
+fake biographies and professional profiles, fabricated social media accounts
+with minimal activity, and even used stolen or stock photos from the internet
+to represent team members.
+
+Lack of a working product or prototype
+
+ICO projects with a working product or prototype are generally more trustwor-
+thy than those without one. Be cautious of projects that rely solely on concepts
+and ideas without any tangible evidence of progress. A legitimate ICO project
+should have an open-source code repository, such as GitHub, where investors
+and developers can review the project’s progress. A lack of a visible code
+repository may indicate that the project is not actively being developed, or that
+it has something to hide. Of course, not every open-source project necessarily
+has to be a fraudulent one, as attracting professional investors might require
+proprietary codes or algorithms to be able to commercialize it. Nevertheless,
+coupled with other red flags, the absence of a working product or open-source
+code certifying the project’s validity and progress, is a clear sign of potential
+fraud.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 187
+
+Limited or no community engagement
+
+A strong and active community 1s a positive sign for ICO projects. Community
+engagement is a crucial factor in the success and credibility of an ICO project.
+In the decentralized world of blockchain and cryptocurrency, a robust and
+active community often serves as the backbone of a project. It not only pro-
+vides valuable support, but also fosters an environment of trust, transparency,
+and collaborative effort.
+
+A strong community typically manifests itself in various forms: active
+social media channels, lively discussions on online forums such as Reddit or
+Bitcointalk, regular updates from the project team, ongoing developer activity,
+and a responsive customer or investor support. These all contribute to building
+a vibrant ecosystem around the project. Active community engagement signi-
+fies that there is an interest and belief in the project. It indicates that people
+are not only willing to invest their money but also their time and energy. This
+is particularly important in the blockchain world, where projects are often
+open-source and depend on their community for development, testing, trouble-
+shooting, and promoting the project.
+
+If an ICO project has limited or no presence on social media, lacks a ded-
+icated forum for discussions, or shows no signs of a vibrant and engaged
+community, it might be a red flag for potential fraud. Fraudulent projects
+might not invest time and effort into building a community or engaging with
+users because their primary goal is to raise funds quickly and then disappear.
+However, this is not necessarily the case, as a lack of community engagement
+could also suggest that the project has failed to garner interest or trust and is
+simply unsuccessful.
+
+Unverified claims and partnerships
+
+Claims of partnerships, endorsements, or affiliations with well-known entities
+are often used by ICO projects to increase their credibility and attract investors.
+While these connections can indeed be a positive sign if they are genuine,
+they can also be exploited by unscrupulous actors as a means to lend an unde-
+served air of legitimacy to their projects. Fraudulent ICO projects often make
+grandiose and unverified claims to create an illusion of being well-connected
+within the industry. They might falsely claim to be partnering with well-known
+companies, to be endorsed by prominent industry figures, or to be affiliated
+with reputable institutions. These deceptive tactics can make the project seem
+more reputable and successful than it really is, thereby luring unsuspecting
+investors.
+
+Unfortunately, due to the decentralized nature of the cryptocurrency market
+and the lack of stringent regulatory oversight, it can be relatively easy for
+fraudsters to make such false claims with impunity. Hence, potential investors
+should be extremely wary of any ICO project that makes bold claims about
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+188 Understanding initial coin offerings
+
+partnerships, endorsements, or affiliations. It is important to independently
+verify any such claims before investing. This can include reaching out directly
+to the claimed partners, checking for official announcements from the partners
+themselves, or seeking confirmation from third-party sources. Any suspicious
+fact here is definitely a warning sign of potential fraud.
+
+Identification of ICO Scams
+
+The issue of scam ICOs very much concerned the blockchain industry from
+the start. In the absence of regulation or clearly defined rules, various solutions
+were tried from the supply side to instil trust into [COs and limit the quantity
+and damage done by fraudsters. For example, Vitalik Buterin, Ethereum’s
+co-founder, advocated the wider use of smart contracts in token sales. In
+essence, his idea was that instead of individuals placing unwavering trust in
+a particular project, they would secure their tokens within a smart contract.
+These funds would then be directed into a Decentralized Finance (DeF1) solu-
+tion that generates a specified interest rate, which in turn, funds the project’s
+future activities.
+
+This concept is particularly intriguing as it minimizes the risk for investors.
+With their funds securely locked in a smart contract, it eliminates the possi-
+bility of the project’s team vanishing unexpectedly, as Buterin metaphorically
+suggests, ‘to Indonesia or something’.* This mechanism ensures a level of
+safety and security for investors’ funds that was not available in the earlier
+stages of ICOs. Indeed, some ICOs in 2017-2019 extensively used smart
+contracts to run token sales, where the contributed funds were made available
+to the founders only after the investors had received their tokens, or some
+milestones were reached. Still, this did not become standard practice and the
+issue of identifying false campaigns remained.
+
+As mentioned above, it was left to ICO investors to identify fraudulent ICOs
+themselves. Many bloggers and industry experts published various articles that
+attempted to educate investors on how to be vigilant. They listed the various
+red flags discussed above and how to spot them.* Some blockchain or ICO
+portals set up databases to be filled by the community that listed dead, aban-
+doned, or fraudulent projects.*° Even dedicated websites such as scam-alert.
+10 were created that listed various types of crypto-scams, among them, ICO
+frauds.
+
+Individuals and blockchain enthusiasts also participated in fraud identifi-
+cation. For example, Bitcointalk.org portal set up a special board dedicated
+to scam accusations, where users could discuss, alert, and get information
+about potential frauds. Some users there attempted to collect all fraud alerts
+and maintain curated lists of identified scams that were quite extensive. For
+example, a thread “SCAMS of our BitcomTalk’ meticulously listed all iden-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 189
+
+tified scams advertised on the portal with clear proof and red flags spotted.°
+Many more threads did a similar service for the blockchain community.
+
+The SEC and other regulators have indeed taken several measures to educate
+investors about the potential risks associated with ICOs. They have employed
+a multifaceted approach, which includes providing traditional educational
+resources, issuing public warnings, creating a mock ICO to illustrate the
+potential for fraud, and even prosecuting some ICO founders for fraud or
+non-compliance with existing securities regulations.
+
+One of the key ways the SEC has educated investors about ICO risks is
+through its Office of Investor Education and Advocacy (OIEA — investor.gov).
+The OJEA regularly publishes investor alerts and bulletins designed to provide
+the public with information about the risks associated with investing in certain
+asset classes, including ICOs. In these publications, the SEC highlights the
+many potential risks associated with ICOs. They warn investors about the lack
+of regulatory oversight, the potential for fraud, the high degree of volatility in
+the cryptocurrency market, and the possibility of losing all invested capital.
+
+Another significant step that the SEC took was the launch of a mock ICO,
+called HoweyCoins, designed to educate investors and show how easily ICO
+scams can appear legitimate.’ The HoweyCoins website was intentionally
+designed to have many of the hallmarks of fraudulent ICOs, including prom-
+ises of guaranteed returns and a countdown clock to create a sense of urgency.
+However, when users attempted to purchase the fictitious ‘HoweyCoins’, they
+were redirected to an SEC webpage educating them about ICO scams.
+
+Notwithstanding all the efforts of regulators, industry experts, and block-
+chain communities, ICO scams proliferated and managed to steal quite a sub-
+stantial amount of money from millions of investors worldwide. In the next
+section we turn to the analysis of the most notorious ICO scams of all time.
+
+Case Studies: Notorious ICO Scams
+
+Even though the media is brimming with harrowing stories of billions of
+dollars stolen from ICO investors, leading some to claim that all cryptocurren-
+cies, including Bitcoin, are outright scams,* creating a definitive list of ICO
+scams presents challenges. The data is inconsistent, estimates of investors’
+losses are imprecise, and various sources often conflate all crypto-related
+frauds, failing to distinguish investment scams from ICO-related ones.
+
+Take, for example, the 2017 ICO of COSS that utilized investors’ funds
+to establish a comprehensive Singapore-based platform offering exchange
+services, a marketplace, e-wallet services, and a variety of other crypto-related
+services. The platform operated for three years before abruptly locking all
+users’ funds without warning, under the pretence of migrating to a new
+platform, and subsequently disappeared from the radar. This is undeniably
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+190 Understanding initial coin offerings
+
+a crypto-scam that initially financed itself through an ICO. However, it does
+not fit the typical mould of a fraud that leverages the ICO mechanism to steal
+investors’ money.
+
+Consider another example: the Petro cryptocurrency, launched by the
+Venezuelan government in 2017. It reportedly raised $735 million on the first
+day of the ICO alone, with President Nicolas Maduro claiming the total had
+exceeded $5 billion by March 2018. However, Venezuelan Congress declared
+the Petro illegal, arguing that borrowing against the country’s oil reserves was
+unconstitutional. Furthermore, the US government banned its citizens from
+trading in Petro due to concerns about potentially aiding a repressive regime.
+Some sources have labelled it a pure scam, but we cannot include it in our list.
+It significantly deviates from typical cases and could be considered an outlier,
+if not an entirely different category to a conventional ICO.
+
+As aresult, we have spent considerable time identifying the top ten-biggest
+pure ICO-related frauds of all time that (see Table 8.2). Compared with the
+investments frauds, these are, except for the top three, relatively small by
+industry standards and rather short-lived schemes that involve either a Ponzi
+pyramid scheme or an exit scam. The scams are not limited to one country
+and very often represent international elaborated schemes that operated across
+continents and defrauded thousands of investors.
+
+Table 8.2 Top ten ICO frauds
+No.  Fraudster Year Country Type of Est. losses Description
+fraud
+1 OneCoin 2017 Bulgaria Ponzi $4b Massive global cryptocurrency
+scheme Ponzi scheme that defrauded
+investors of billions of dollars
+by falsely promising high
+returns and perpetuating
+the illusion of a legitimate
+cryptocurrency platform.
+2 Bitconnect 2021 USA Ponzi $2.4—4b Lending and exchange crypto
+scheme platform that would yield up to
+AO per cent returns per month.
+3 Pincoin and 2018 Vietnam Ponzi $660-870m Promised investors up to 40
+Tfan scheme per cent in monthly profits and
+issued cash withdrawals in the
+form of their own token, iFan.
+4 ACChain 2017 China Exit scam  $80m Platform that would tokenize
+
+real-world assets.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 191
+
+No.  Fraudster Year Country Type of Est. losses Description
+
+fraud
+
+5 Bitcoin 2018 USA Ponzi $75m Project promised substantial
+
+scheme returns to investors, promoted
+by the actor Steven Seagal.
+
+6 Centra Tech 2017 USA Exitscam $32m Debit card project promoted by
+boxer Floyd Mayweather and
+music producer DJ Khaled.
+
+7 Plexcoin 2017 Canada Ponzi $15m The founders of the project
+
+scheme promised investors over 1300
+per cent return on investment
+per month.
+
+8 Opair and 2016 Unknown Exitscam $2.9m Debit card project based on
+
+Ebitz XPO coin. The developer, only
+known as Wasserman, was
+anonymous.
+
+9 Pure-Bit 2018 South Exitscam  $2.8m Cryptocurrency exchange
+
+Korea project.
+10 ~—— Benebit 2017 Unknown Exitscam $2.7m System for keeping track of
+
+customer rewards points,
+discounts, promotions, and
+
+other loyalty program rewards.
+
+Notes: Definitions of the types of fraud are discussed in the previous sections of the chapter.
+Data in this table comes from public internet sources deemed reliable, however, accuracy cannot
+be fully guaranteed.
+
+Let us look at the famous OneCoin fraud that is claimed to have pulled up
+to $4 billion from 2014 to 2016, relying on false promises and a multi-level
+marketing (MLM) scheme, where earlier users were paid to recruit new ones.
+However, OneCoin’s claims were entirely false; the cryptocurrency did not
+have areal blockchain, its price was artificially controlled, and the profits paid
+out were merely the money invested by newer members. As authorities began
+to investigate in 2017, Ignatova, one of the founders, disappeared and remains
+at large. In the aftermath, several key figures involved with OneCoin have
+been arrested and charged, and the hunt for Ignatova, dubbed Cryptoqueen,
+continues.
+
+The OneCoin scam indeed serves as a stark warning about the potential
+dangers of investing in the cryptocurrency space. However, upon closer
+inspection, this case does not represent a conventional ICO from that period.
+OneCoin was not a true blockchain, but merely a fagade and a catchy name
+designed to parasitize on the crypto hype of the time. Investors mostly contrib-
+uted fiat money, and overall, the operations were highly inscrutable and suspi-
+
+Dmitri Boreiko - 9781803921587
+
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+
+via Universiteit Leiden / LUMC
+192 Understanding initial coin offerings
+
+cious. Yet, it did tarnish the image of token sales in many countries and likely
+marked a turning point when public opinion began to label all ICOs as frauds.
+
+A couple of similar schemes were run in other countries. BitConnect in
+the USA and Pincoin in Vietnam rank as the second- and third-largest ICO
+frauds, respectively. These top three ICOs share striking similarities in their
+operational dynamics. Each of them enticed investors with the promise of unu-
+sually high, guaranteed returns. For instance, BitConnect pledged returns of
+up to 40 per cent per month, while OneCoin and Pincoin promised substantial
+value growth and profits. Moreover, all three schemes used a Ponzi or pyramid
+structure, where older investors were paid with funds from new investors,
+creating a cycle of dependency. In terms of the authenticity of their so-called
+cryptocurrencies, both OneCoin and Pincoin did not operate on a genuine
+blockchain. Similarly, BitConnect’s volatility software was never explained
+transparently nor verifiably.
+
+Apart from these three fraud cases, the remaining entries in the top scam
+league are significantly smaller in size. ACChain, a Chinese exit scam, raised
+and absconded with on/y $80 million in 2017, before Chinese authorities
+banned all national ICOs altogether. A similar scheme in the US, Centra Tech,
+raised $32 million before it was shut down by regulators. Another US-based
+ICO Ponzi scheme, Bitcoiin, got away with $75 million. The three smallest
+ICOs from the top ten are all exit scams, each having stolen under $3 million.
+Indeed, as many researchers have acknowledged, the distribution of scam ICO
+sizes 1s heavily skewed to the nght — the vast majority of frauds fortunately
+involve small sums of money. Moreover, their numbers are relatively small
+compared to the widespread belief cultivated by the media.
+
+SECURITY BREACHES IN ICOs
+
+As we have seen in the previous section, ICO investors faced substantial risks
+of losing their contribution due to the high number of scam schemes that pro-
+liferated during the peak times of ICO activity. Moreover, even when investors
+participated in a legitimate token sale, the risks were still high. The popularity
+of ICOs made them a prime target for cybercriminals, leading to numerous
+security breaches. This section examines common security vulnerabilities,
+the consequences of these breaches, and notable case studies of major ICO
+security incidents.
+
+Common Security Vulnerabilities
+
+Phishing attacks have consistently posed a significant risk in the realm of
+ICOs, presenting substantial dangers to potential investors. In a typical
+scenario, scammers imitate legitimate ICO projects by disseminating meticu-
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 193
+
+lously crafted emails or messages to potential investors. The content of these
+messages is usually designed to induce recipients into transferring funds to the
+scammer’s cryptocurrency address rather than to the project’s official wallet.
+This fraudulent tactic preys upon both the intricacies of the blockchain system
+and the frequently less-than-robust cybersecurity measures employed by many
+ICO projects.
+
+Indeed, cryptocurrency addresses, including Bitcoin and Ethereum, are
+essentially alphanumeric sequences. They do not inherently possess identify-
+ing information linking them to a particular individual or entity. As a result,
+a user might inadvertently transfer funds to a hacker’s address, effectively
+resulting in a loss. In the context of ICOs, this type of phishing has occurred
+quite frequently, largely due to a combination of factors. One factor is the
+often-inadequate understanding and implementation of cybersecurity meas-
+ures by ICO project founders. In the nascent, fast-paced world of blockchain
+technology and ICOs, there can be a misguided rush to launch a project
+without adequately considering or comprehending the array of cyber risks.
+The absence of proper cybersecurity frameworks and measures leaves these
+projects, and subsequently their investors, vulnerable to attacks.
+
+Additionally, many people psychologically do not treat cryptocurrencies as
+real money. This mindset may stem from the digital, somewhat abstract nature
+of cryptocurrencies, making individuals more likely to act carelessly when
+transacting with these assets. The sense of urgency created during an ICO can
+exacerbate this tendency, causing potential investors to transfer funds without
+thoroughly verifying the legitimacy of the destination address.
+
+As a more general alternative, hacking of ICO websites and social media
+channels also represents a significant vulnerability. These attacks, instead of
+directly targeting individual investors, are more pervasive, aimed at affecting
+a larger group of people by manipulating the source of communication and
+information about the ICO. Hackers often exploit weaknesses in the website
+security to gain unauthorized access. Once inside, they might replace the
+authentic wallet address for contributions with their own, effectively redirect-
+ing all incoming funds. This method is particularly sinister as it targets not
+a single investor but all those who visit the website and decide to contribute to
+the project. As the wallet address shown on the website is considered the offi-
+cial one, potential investors usually have no reason to doubt its authenticity.
+
+The same can be said for social media channels. ICOs often use platforms
+such as X (formerly known as Twitter), Facebook, or Telegram to communi-
+cate with their potential and current investors. Hackers might gain control of
+these accounts and send out misleading messages, either providing a fraudu-
+lent wallet address or posting false information to manipulate the token price.
+
+Smart contract vulnerabilities have also been a common issue, particu-
+larly in the early stages of broader smart contract usage in ICO campaigns.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+194 Understanding initial coin offerings
+
+Smart contracts are essentially self-executing contracts with the terms of the
+agreement directly written into lines of code. However, they are not devoid
+of risk. Flaws in the code can lead to unintended consequences such as funds
+being locked, stolen, or exploited by hackers. The coding language Solidity,
+designed for Ethereum smart contracts, while relatively straightforward and
+similar to other programming languages, still necessitates professional exper-
+tise. Notwithstanding its relative simplicity, the creation of secure and efficient
+smart contracts in Solidity requires an understanding of both the specifics of
+the language itself and the underlying blockchain infrastructure.
+
+Unfortunately, many project founders overlooked this crucial aspect. Opting
+for cheaper alternatives in smart contract development, they were not entirely
+aware of how devastating a coding mistake could be once identified by mali-
+cious hackers. This cost-cutting decision often led to security breaches and
+consequent loss of funds. It is important to note that once the funds are stolen
+due to a smart contract breach, there is often no straightforward way to recover
+them.
+
+Following several high-profile cases of funds being lost due to smart con-
+tract exploits and hacks, ICO founders began to recognize the importance of
+creating secure smart contracts for raising funds. They also realized the value
+of engaging respected audit firms to review these contracts for vulnerabilities
+and mistakes. A number of firms have emerged as leaders in this field. One
+notable example is OpenZeppelin (openzeppelin.com), a technology company
+that provides security audits for smart contracts. OpenZeppelin’s audits are
+well-regarded in the industry and are used by many [COs to ensure their smart
+contracts are secure.
+
+In addition to OpenZeppelin, there are several other notable firms providing
+similar services such as Quantstamp, ConsenSys Diligence, and Hashlock.
+These firms, among others, play a critical role in enhancing the security land-
+scape of ICOs. By conducting thorough audits and assessments, they help to
+identify and fix vulnerabilities in smart contracts, reducing the risk of costly
+exploits and hacks.
+
+Alongside phishing and website hacking, another category of security
+breaches commonly associated with ICOs involves Distributed Denial of
+Service (DDoS) attacks, wallet vulnerabilities, and various other malicious
+exploits. DDoS attacks, specifically, pose a significant threat to ICOs. In these
+types of attacks, hackers overwhelm a network by flooding it with traffic,
+rendering the service unavailable. This can be particularly harmful during
+a token sale event, where any downtime can lead to lost potential funds and
+erode investor trust. Concurrently with phishing attacks, DDoS can create
+a chaotic environment, in which investors are more prone to fall victim to
+misinformation or fraud.
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 195
+
+Wallet vulnerabilities constitute another area of concern. The private keys
+of a cryptocurrency wallet, which allow the owner to access and manage
+their funds, must be kept secure. Any lapse in this area, such as storing them
+improperly, transmitting them insecurely, or failing to use secure wallets, can
+lead to these keys falling into the wrong hands, resulting in theft of the funds.
+Additionally, various other forms of attacks such as exploits and malware have
+been used to compromise ICOs. For example, hackers may take advantage of
+vulnerabilities in a project’s code or system to gain unauthorized access or
+control. They may also use malware to infiltrate an investor’s computer to steal
+sensitive information, such as wallet keys or login credentials.
+
+The repercussions of security breaches in ICOs can be both immediate and
+far-reaching, impacting various stakeholders. Financially, these breaches can
+lead to substantial losses for both the project and its investors. Funds raised
+during the token sale can be siphoned off by hackers, effectively evaporating
+the capital meant to bring the proposed product or service to life. Investors,
+attracted by the potential return on their investments, could find their con-
+tributions vanished in the blink of an eye. This abrupt loss of funds can be
+devastating, especially for those who may have invested a significant portion
+of their savings.
+
+Moreover, beyond the immediate financial losses, the reputational damage
+caused by such breaches can have long-lasting effects on the ICO’s success
+and the broader crypto space. A security breach can greatly undermine investor
+confidence, making it harder for the project to raise further funds and casting
+a cloud of suspicion over its future prospects. The loss of trust can also ripple
+out to the larger ICO market, discouraging potential investors and stymieing
+the growth of the crypto ecosystem. Furthermore, these incidents could attract
+legal consequences, with potential lawsuits and regulatory actions against the
+ICO team. They could even prompt regulatory bodies to impose stricter rules
+on ICQs, which could stifle innovation in the cryptocurrency sector. Having
+discussed these ramifications, we will now review some case studies of major
+ICO security breaches.
+
+Major ICO Security Breaches
+
+The Decentralized Autonomous Organization (DAO) remains one of the most
+notorious cases of a security breach in an ICO, not only for its magnitude
+but also for the profound implications it had on the regulatory and technical
+landscape of the cryptocurrency space. The DAO was launched in 2016 with
+the ambitious aim of revolutionizing how organizations are managed and
+governed. Using smart contracts on the Ethereum blockchain, the DAO sought
+to create a completely automated organization with no central authority.
+However, in June 2016, a significant flaw was exploited in the DAO’s smart
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+196 Understanding initial coin offerings
+
+contract code, leading to the theft of around 3.6 million Ether — equivalent to
+approximately $50 million at the time. The attacker was able to siphon off this
+vast sum due to a recursive calling vulnerability in the DAO’s smart contract.
+Instead of the intended functioning, whereby DAO token holders would get
+their share of the remaining funds when splitting the DAO, the hacker was able
+to repeat the process multiple times before the transaction could be registered.
+
+This incident triggered a heated debate within the Ethereum community
+about the most appropriate response. Ultimately, the decision was made to
+conduct a hard fork of the Ethereum blockchain to restore the stolen funds to
+their original owners. This decision was not without controversy, with some
+arguing that it contradicted the immutability principle of the blockchain. It led
+to a split in the Ethereum community, resulting in the creation of Ethereum
+Classic, which maintains the orginal blockchain without the implemented
+hard fork.
+
+The DAO incident served as a stark reminder of the potential vulnerabili-
+ties in smart contract code and the need for robust security measures. It also
+brought regulatory attention to ICOs, with the SEC later determining that the
+DAO tokens were, in fact, securities that should have been registered as such.
+Thus, the DAO hack had far-reaching consequences, both in terms of shaping
+the Ethereum community and influencing the regulatory stance on ICOs.
+
+The CoinDash ICO hack in 2017 offers another clear example of a security
+breach, this time involving a website compromise. CoinDash, a platform
+aimed at making managing cryptocurrency portfolios easier, was in the process
+of conducting its ICO when disaster struck. At the time of the ICO, potential
+investors visited the CoiDash website to participate. However, a malicious
+actor managed to gain unauthorized access to the website. Once inside, they
+replaced the official Ethereum address for contributions with their own. As
+a result, investors who thought they were participating in the CoinDash ICO
+were, in fact, sending their Ethereum directly to the hacker.
+
+In this unfortunate event, CoinDash’s lack of website security resulted in
+approximately $7 million worth of Ether being diverted away from the project
+and into the hands of the attacker. The hack occurred within minutes of the
+ICO’s launch, and although CoinDash immediately warned users about the
+breach, the damage had already been done. Despite the setback, CoinDash
+decided to proceed with the project, pledging to provide tokens to investors
+who were victims of the hack as if their Ethereum had gone to the correct
+wallet.
+
+The Enigma ICO hack in 2017 is another illustrative case of cybersecu-
+rity shortcomings in the crypto space. Enigma, a platform specializing in
+data-driven cryptocurrency investment, suffered an embarrassing breach
+during its ICO, particularly ironic given the company’s focus on security
+and data safety. The incident started when hackers managed to gain access
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 197
+
+to the Enigma CEO’s account. It has been reported that the CEO had been
+a user of the Ashley Madison website, a service that had previously suffered
+a high-profile data breach.? The Enigma CEO had reportedly neglected to
+change his passwords following the Ashley Madison breach, and the same
+credentials were used to gain access to Enigma’s vital systems.
+
+Once inside, the attackers seized control of the company’s website, Slack
+account, and mailing list. This enabled them to launch a large-scale phishing
+attack. Emails, cleverly designed to resemble official Enigma communica-
+tions, were sent to over 9000 potential investors, directing them to a bogus
+ICO address. Investors who fell for the scam sent their funds to this address,
+diverting approximately $500 000 worth of Ether to the hacker’s wallet. The
+Enigma team quickly caught on and attempted to warn investors, but for some,
+the warning came too late.
+
+The list of these incidents is long and concerning. Other significant exam-
+ples include the KickICO and Bancor hacks. In each of these instances, the
+common denominator was a lackadaisical attitude towards security, under-
+scoring the urgent need for a comprehensive security culture in the blockchain
+sector. KickICO, a blockchain platform for fundraising in cryptocurrencies,
+experienced a major breach in 2018 when hackers managed to take over the
+project’s smart contract. They destroyed and created tokens at their discretion,
+stealing approximately $7.7 million before the attack was detected and halted.
+Bancor, a decentralized cryptocurrency exchange, likewise fell prey to a secu-
+rity breach in 2018. In this instance, hackers stole approximately $23.5 million
+by exploiting a vulnerability in a wallet used to update smart contracts.
+
+Other notable cases involve the Veritaseum and Etherparty ICOs, both tar-
+geted by hackers. Veritaseum, an open-source blockchain platform, lost $8.4
+million to hackers during its ICO. Etherparty, a user-friendly smart contract
+creator, saw its ICO website hacked within a mere 45 minutes of the ICO
+launch, with the hacker replacing the official address with their own. These
+incidents all reveal acommon theme: a failure to sufficiently consider potential
+risks and the importance of robust security measures. The complex, technical
+nature of ICOs and blockchain technology, coupled with high-stakes financial
+implications, make them attractive targets for cybercriminals.
+
+The Parity Wallet hack in 2017 underscores that even if an ICO project
+adopts all necessary security measures, threats can still emerge from external
+sources. Parity, a popular Ethereum wallet, fell victim to a major security
+breach when a vulnerability in its multi-signature contract was exploited. This
+flaw allowed the perpetrator to steal over 150 000 Ether, equivalent to approx-
+imately $30 million at the time. It was not only individual Parity Wallet users
+who were victims of this attack, but also several ICO projects that had chosen
+to store their freshly raised funds in the wallet. Their trust in Parity’s reliability
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+198 Understanding initial coin offerings
+
+and security led to severe consequences as they incurred substantial financial
+losses due to the breach.
+
+ICO FLOPS AND FAILURES
+
+In the world of ICOs, investor losses are not limited to fraudulent schemes or
+malicious hacking attacks. There are also numerous cases of significant ICO
+flops and failures, which have led to substantial financial setbacks for inves-
+tors. These terms refer to token sales that, while not fraudulent or scams, did
+not proceed as planned or failed to deliver on their promises or achieve their
+intended goals. This can occur due to a variety of reasons, such as missteps,
+poor management, lack of a viable product, an overinflated market valuation,
+or regulatory changes in the sector. It is crucial to remember that behind the
+allure of quick returns and revolutionary technology, there lies a volatile and
+largely unregulated market that can lead to significant losses, even when
+investing in non-fraudulent ICOs.
+
+Many factors can contribute to the failure of ICOs. One of the main issues 1s
+alow level of crypto literacy amongst project teams who start their ICO journey
+with more enthusiasm than technical or financial knowledge. Technological
+inadequacies, such as poorly constructed smart contracts or insecure block-
+chain frameworks, can further complicate matters. Another common pitfall
+is a poorly defined value proposition, where the project fails to articulate the
+unique benefits and functionalities of the proposed token, or to demonstrate
+a clear market need for the project. Lack of due diligence, often stemming from
+the lack of regulatory oversight in the ICO market, is another key factor. This
+can lead to investors placing their trust and capital into projects without fully
+understanding the risks or assessing the project’s legitimacy. Lastly, misman-
+agement of funds is a frequent contributor to ICO failures — without proper
+financial governance, funds raised during the ICO can be used ineffectively,
+depleting resources and leading to the project’s premature demise.
+
+The mid-2010s saw a surge of interest in ICOs, leading many entrepreneurs
+to jump on the trend. However, numerous examples have shown the challenges
+faced by teams lacking the requisite knowledge and skills in blockchain tech-
+nology, crypto economics, and financial management. The Tezos project in
+2017 raised $232 million through their ICO, making it one of the largest fund-
+raisers in the sector at the time. However, despite this successful capital raising,
+the project was plagued by disagreements among the founders, internal legal
+disputes, and significant technical delays. This resulted in a significant drop
+in the value of the Tezos tokens and a struggle to restore investor confidence.
+
+The Bancor project provides another stark example of the complexities
+and potential pitfalls associated with conducting an ICO. As a decentralized
+liquidity network, Bancor attracted considerable attention and raised over
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+Initial coin offerings pitfalls 199
+
+$153 million in its ICO in June 2017. However, the project faced controversy
+and criticism due to its complex token sale structure, which led to confusion
+and apprehension amongst potential investors. To add fuel to the fire, Bancor’s
+token price experienced a significant drop shortly after the ICO due to market
+pressures and concerns about the platform’s centralization.
+
+Sirin Labs is another illustrative example. The company conducted an ICO
+in 2017, raising approximately $157 million with the aim of developing and
+marketing the first blockchain-based smartphone, /‘inney. Despite the substan-
+tial funds raised, Sirin Labs encountered several obstacles, leading to a drastic
+plunge in the value of the Sirin token.
+
+However, even with the best practices and careful planning in place, human
+errors and unforeseen mishaps can still occur. Prodeum, a blockchain startup
+aiming to disrupt the agricultural industry, provides a striking example. During
+their ICO 1n 2018, a typographical error in the Ethereum smart contract address
+listed on their website led to a significant loss of investor funds.
+
+The story of Polkadot, however, provides a compelling example of resil-
+ience in the face of adversity. Despite losing $98 million of the $145 million
+they raised in their first ICO due to an unfortunate error, the team managed
+to carry on with the remaining funds. They successfully ran another ICO 18
+months later. Today, in 2023, Polkadot continues to grow and develop. Its
+token holds a commendable position, ranking 13th by market capitalization.
+With the official release of Polkadot 1.0, the project has reached a significant
+milestone in the evolution of blockchain technology, demonstrating the impor-
+tance of perseverance and adaptability in this dynamic landscape.
+
+CONCLUSION
+
+The narratives of ICO flops, scams, and security breaches often portray a more
+dramatic image than the actual situation. Indeed, the unregulated landscape of
+the ICO market has opened the door for a higher incidence of scams and some
+notable cases of fraud. However, it is essential to remember that this is not
+a phenomenon exclusive to the crypto world. As we have previously discussed,
+traditional investment markets have experienced their fair share of schemes
+that are far larger and more elaborate.
+
+One crucial factor that determines an investor’s susceptibility to such
+schemes 1s their level of financial literacy. Understanding that the rapid wealth
+promised by Ponzi-like structures is an illusion akin to a perpetual motion
+machine is key. Such schemes may be tempting, but they can only operate
+sustainably for a limited period. As the industry has matured, both investors
+and founders have grown more knowledgeable and cautious, making them less
+likely to fall victim to fraudsters. The role of fraudsters in this ecosystem can
+be likened to that of vultures in the wild: while they pose a threat, they also
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC
+200 Understanding initial coin offerings
+
+contribute to the health of the ecosystem by forcing all participants to stay
+vigilant and robust.
+
+Security 1s undoubtedly a matter of utmost importance in this field. Over
+time, recognition of this fact has increased, and protective measures have been
+enhanced. However, it is worth noting that the evolution of the industry’s
+landscape has also been significantly influenced by regulatory reactions to
+these security breaches. In many cases, the initial lack of regulatory oversight,
+followed by arguably overzealous regulatory reactions, has had considerable
+consequences. The role of regulatory response in shaping the evolution of this
+industry 1s crucial, and we will discuss this in greater depth in the next chapter.
+
+NOTES
+
+—
+
+www.security.org/digital-safety/credit-card-fraud-report.
+
+2 www.globenewswire.com/en/news-release/2022/12/22/2578877/0/en/Payment
+-Card-Fraud-Losses-Reach-32-34-Billion.html.
+
+3 cryptopotato.com/vitalik -buterin -in-ethereal -this -is-how -i-eliminate-scams-in
+
+-iCOs.
+
+www.investopedia.com/tech/how-identify-cryptocurrency-and-ico-scams.
+
+www.coinopsy.com/dead-coins or 99bitcoins.com/deadcoins.
+
+bitcointalk.org/index.php?topic=4701035.0.
+
+www.investor.gov/ico-howeycoins.
+
+fortune .com/2023/01/19/jpmorgan -ceo -jamie-dimon -bitcoin -hyped -up -fraud
+
+-cryptocurrencies-waste-of-time-but-blockchain-deployable-technology.
+
+9 en.wikipedia.org/wiki/Ashley Madison data_breach.
+
+OI Nn fb
+
+REFERENCES
+
+Griffin, JM. (2021) ‘Were ETH and EOS repeatedly recycled during the EOS Initial
+Coin Offering?’, White Paper. Available at: https://www.scribd.com/document/522
+992453/Eos# (accessed: 1 July 2023).
+
+Grobys, K., King, T., and Sapkota, N. (2022) ‘A fractal view on losses attributable
+to scams in the market for initial coin offerings’, Journal of Risk and Financial
+Management, 15(12), pp. 1-18.
+
+Hornuf, L., Ktick, T., and Schwienbacher, A. (2022) ‘Initial Coin Offerings, informa-
+tion disclosure, and fraud’, Small Business Economics, 58, pp. 1741-1759.
+
+Meoli, M. and Vismara, S. (2022) ‘Machine-learning forecasting of successful ICOs’,
+Journal of Economics and Business, 121(106071), pp. 1-15.
+
+Sapkota, N., Grobys, K., and Dufitinema, J. (2020) ‘How much are we willing to lose in
+cyberspace? On the tail risk of scam in the market for Initial Coin Offerings’, SSRN.
+Available at: https://ssrn.com/abstract=3732747 (accessed: 1 July 2023).
+
+Dmitri Boreiko - 9781803921587
+Downloaded from https://Awww.elgaronline.com/ at 11/14/2025 09:29:46AM
+via Universiteit Leiden / LUMC

@@ -1,0 +1,413 @@
+O Pinsent Masons
+
+OUT-LAW ANALYSIS @ 9 min. read
+
+Cryptocurrency disputes increasingly
+referred to arbitration, with unique
+issues arising
+
+27 Sep 2022, 10:04 am
+
+Cryptocurrency (crypto) related disputes are on the rise around the world. They are
+well suited for and are increasingly being referred to arbitration.
+
+Andrea Utasy Clark 6 y
+
+Legal Director
+This is not surprising given that the decentralised nature of crypto
+
+aligns with the neutrality of arbitration and both foster participation
+across multiple jurisdictions; the value placed on pseudonymity in
+crypto is closely related to confidentiality, a core feature of
+arbitration; and the contractual nature of crypto’s investor-platform
+relationships, often formed by way of a platform’s terms of use, mean
+that arbitration can readily be agreed to in the same way.
+
+The types of crypto-related disputes currently being pursued in relation to arbitration include, for
+example:
+
+e breach of contract claims by investors against platforms arising from lack of access to the trading
+platform, and by platforms against investors arising from failure to make payment;
+
+e misrepresentation claims by investors against platforms concerning the represented risks of
+investment; and
+
+e claims relating to the enforcement of resulting arbitral awards in national courts.
+
+In addition to the usual expectations and issues arising in relation to the resolution of disputes through
+international arbitration, there are particular considerations that arise more critically in crypto-related
+arbitration. Given the nature of crypto and the players involved, the risk of dissipation of assets is even
+more acute, and it is often more complicated to establish and quantify loss. Further, some jurisdictions
+have taken the view that enforcing an award made in a crypto-related arbitration may run contrary to the
+public policy of that jurisdiction and preclude enforcement.
+
+As we continue to observe increasing participation in the crypto market as well the
+arbitration of disputes arising in this context, investors and platforms alike should bear
+in mind the above key considerations and associated risks which, for some, are defi-ing
+expectations.
+
+Identifying the respondent
+
+An aggrieved investor will likely need to search through the terms of use to identify the entity or entities
+covered by any arbitration agreement and that could therefore be named as a respondent in an
+arbitration. These entities might not all be readily identifiable from the terms and might differ from the
+entity providing services to the investor or which the investor makes payment to or receives payment
+from.
+
+To address this concern the investor can be deliberate about reviewing the terms of service for these
+details and asking for any necessary clarifications, ideally before investing through a particular platform.
+
+On the part of the platform, it may not have all the details needed to adequately identity an investor for
+purposes of bringing a claim against them, considering the level of pseudonymity permitted in the
+decentralised finance space.
+
+The platform could expand the nature of details required from each investor before they invest, although
+this will of course need to be balanced with the level of pseudonymity that potential investors wish to
+retain, as the platform is operating in a highly competitive market. There may not be much that can be
+done after investment to obtain these further details.
+
+Dissipation of assets
+
+Why is there a heightened risk with crypto?
+For investors, pseudonymity and the ease of transacting with crypto assets in particular mean that assets
+can be more easily, quickly and discretely shifted in form and jurisdiction. For example, cash in jurisdiction
+A could be shifted to crypto on platform A and cashed out in jurisdiction B.
+
+For platforms, complex holding structures may facilitate the shifting of assets between entities and
+jurisdictions.
+
+In order to manage this risk in the early stages of arbitration, both types of claimants might consider
+seeking a freezing injunction from the tribunal or, if permitted and supported by the local arbitration
+legislation in the relevant jurisdiction, the local courts which have the additional practical power of
+
+enforcement.
+
+Jennifer Craven 6 y
+
+Partner
+Claimants must act quickly if they wish to freeze crypto assets.
+
+Although it might be argued that it is easy to trace transactions
+through a publicly available blockchain, complex ways of concealing
+digital assets suchas using “peeling” or “going cross chain” can make it
+harder to detect their whereabouts and ultimately recover assets that
+have been dissipated.
+
+For the risk of dissipation by platforms, local regulatory agencies may already have
+measures in place to mitigate this risk as well.
+
+Significant cases
+
+AA v Persons Unknown
+
+The English High Court in AA v Persons Unknown granted a proprietary injunction over Bitcoin used as
+ransom payment in cyber extortion. Although the injunction was granted, approximately 13.25
+BitcoinBitcoin that were not in the account in question were not traced and could not be frozen. This
+decision highlights that, without such injunctions, there is a very real possibility of crypto assets being
+dissipated beyond reach.
+
+An English insurer brought an application in response to one of its customers being the victim of cyber
+extortion. The application identified four defendants including two unknown parties who demanded the
+ransom in Bitcoin and controlled the Bitcoin respectively, and two operators of the bittrex.com crypto
+exchange where the ransom was ultimately traced to and held. By the time the ransom was traced,
+ae sarap aes,
+tae car
+chet
+anna
+os preps
+pee cn Seo
+Se al ry
+anne “a La
+-~ on ‘4
+vet Oy MS
+wry ‘at re
+ond en or £
+fy bees reas)
+“eam! rm a
+grr Nodad
+vee Beare
+“su on “ew
+raga nad a ne eat won
+f - oe
+ted a OUR heat seve
+ahrwd ‘e yam, OF Stew
+; fo 4 ror Sama as
+J uf nid nom 5%
+waned a en ‘ ae)
+Sad vat ee
+Ly chad C5
+“eae en
+ra we ry
+Cx] eed
+wey
+a Pe
+ded sh
+“eS oo
+oo 4 ey
+ewe ere wt
+mt See my
+eS ane ahead
+a gem ‘4
+if fi " 4 4 ‘oe?
+Hy cad! cod ore.
+5 ene cma ¢
+Bene i = Sons
+ro vabee ved vere
+er: [T5 varart
+cr + phe ocmmny
+eoteee, caps Seer ene
+wheat Hes oe Sdtewe Sewre
+oa Aad ST : oon
+SS ger Selene,
+Shee cae, s 5, /'
+aapes my Oo Ou
+we we eo
+am “a aed “ay Sear
+un, 5
+ae bees i Sea
+uy * 5 14
+* 7 -", go
+a] ar sat 3
+vat os, Spaces
+ay oy ay ee
+epost el 7
+oar an sas
+¢ ceed whens
+theses cow] wheel
+crane v4 vier
+waa! 4 co
+certs are) ae
+‘et 4
+Von ve
+a ree) Ai
+Spey, :™ i
+a * Sohet
+oy apes ot
+“ : od wast
+te pees ‘nme my ir
+on ees fokewa Cc "y 4 / i
+Cy Co roe} os) eneer
+earns ore, vara) ¥ ,
+oe wha! ves Coad at Co
+howe. ip ay + eaten tt ne
+Oey on what oi hee | (4S or
+oe Se «cee “st
+cond rapes, wa) Pang, : 44
+a 775 a wv neg) cs
+ote rea, ony CES ot 55 Se
+Ame, a a tees § Nd 4
+a ¢ as "a ty hy
+om few oheaal "ie Wf ‘oct ‘oh,
+ae eee i wo pian fearar, =p
+Ss res ay ora,
+ir Cie os ia
+Wy yon cama ran ¥5 ad of
+Mead area % tale er
+ie ; ‘ees 5 pr waned : tty
+on (ty 22 See c rd ih os
+4 ad s ny Meee CTS 4, 4
+tins heater. chy Whe v5 bow
+"Ney, om rs il iy head ay
+vee Smad ‘ Seacat of ” ¢
+chow eee vues! . i
+ny ‘ rs is om, ss ‘stan
+" ; u * Ts whew!)
+wt wheat that shed Cestee Ls ene
+fase a a re ve) 5, ;
+ry tee cade cow] wae oy, reed
+Sent a vad ain ewe .
+ae ms where ey on ee
+an vont ra end i 1 one
+fan ovnes 14% she wtone
+rs vaca! a a .. -
+oy rae c ayy oLe 7% shed
+rare. ‘ err eed qane Cai,
+C ed Sar or tatnes ay repre
+ay oe fe. vent oN ‘vet
+a vs wt mr a on co
+were pa a) ome fy ;, lene
+weeed cd ree . Cb Sed tne
+heded oy i an) po 3
+ected on due Pewe
+ven , : i! cnn
+a ey, ped
+4 ‘a beat
+head rai when? cere
+os res on
+onpen — wy cabinet
+et ahead or ert
+roe pan hone an
+aay ame afeatt vatearn
+eee aoe 0%
+Saas ed ray Bead
+“AY wy, Not Pewee
+oat rd pod ry
+ale, 4, J rs Scarab
+oy ial Sembee
+Sees roe wn, Sere
+he 4 SS
+; we: ‘a
+hed C4 is
+renee Cy “oe a"
+ide head
+err % if
+wtine bree Lo
+% tis aa
+whet fd "
+nop Leos
+‘on a on
+oT rant eat
+Pod See? 4 awere
+a on
+er C4 . . eed as
+Pee ‘cat fy 7 Cu ttlews
+oe, os cwwe ‘htes veges Sewa head
+gree sheet are nn oe
+‘ 4 § i
+_ : Ses vit CLE anpas
+caeeed ad an Gs tle CF
+rae wre oad eed ed nee.
+1S £ ti conse we, £
+be: a oa i en,
+ce a “i a 0 a a
+hes vee! ah vy rte atl reat
+tens a onemny on G Lt £ +. te rs,
+es on hee boos Te” taug, oe
+me oe heres aan ait
+
+granting the injunction as there was a real risk of dissipation of the stolen crypto assets that would
+prevent recovery even if judgement was obtained in CLM's favour.
+
+Establishing and quantifying loss
+
+Market fluctuations and the decentralised nature of crypto mean it is generally more complicated to
+establish and quantify loss in crypto-related disputes. This is especially true where a claimant is seeking
+damages for loss of chance to invest on a platform and make a profit, as well as damages calculated by
+
+rafaranca tn tha niirchaca nrica and tha marlat nrico at a narticular annint in tima
+NINN INN. FW LIIN rM eS Fr! INN. UPI GEIN Pits INN Fr! INN UL UU rs LINULUI rw Pu TEE GIP TiN
+
+Andrea Utasy Clark 6 y
+
+Legal Director
+Cryptocurrency disputes are on the rise in Asia Pacific, often involving
+
+cryptocurrency exchange platforms based in Hong Kong / Singapore.
+It is important for lawyers to work with experts to trace or value the
+funds to help evidentially with the arbitration at an early stage.
+
+Potential claimants or defendants should consider the nature of the claim to be
+pursued and the types of available remedies associated with that, including the
+methodology for establishing any financial loss claimed. Expert evidence will likely be
+critical to establishing and quantifying, or rebutting, any financial loss claimed.
+
+Recognition and enforcement of awards
+
+One of the most significant advantages of international arbitration is the ability to have a resulting award
+recognised and enforced in a multitude of jurisdictions as if it were a judgment of the local courts, as a
+result of the New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards. The
+public policy exception in the New York Convention, however, may preclude enforcement in certain
+
+iricdictianc tf itvarauld rin cantrans ta ite nuhlic nnlins
+JMPOMIe Vio Tre WVU Pur Currey by rho PpuUbUe puny,
+
+Andrea Utasy Clark 6 y
+
+Legal Director
+A claimant will need to identify jurisdictions both where the
+
+respondent has assets, and which are likely to permit the enforcement
+of the intended arbitral award. This assessment is increasingly
+
+complicated when crypto is involved and has potentially severe
+consequences for a successful claimant, especially where the
+respondent holds most or all of its assets in a jurisdiction whose public
+policy does not favour the enforcement of crypto-related arbitral
+awards.
+
+Some jurisdictions have taken the view that enforcing an award relating to crypto
+which orders the payment of damages in either fiat currency, as in China, or in crypto,
+as in Greece, would run contrary to the public policy of that jurisdiction and thus
+justifies a refusal of enforcement.
+
+A significant issue in the enforcement of monetary awards intended to represent the value of crypto
+assets arises when the intended jurisdiction for enforcement has laws and regulations against crypto or
+the conversion of crypto into fiat currencies.
+
+Significant cases
+
+Gv LinChina
+
+The Shenzhen Intermediate People’s Court set aside an arbitral award issued by an arbitral institution in
+Shenzhen in Gao Zheyu v Shenzhen Yunsilu Innovation Development Fund Enterprise (LP) and Li Bin on
+the ground that enforcement would be contrary to public policy. China has banned crypto and does not
+recognise digital currencies as having any legal status. Therefore, any enforcement of an award of
+damages in fiat currency to effectively replace or compensate a loss in crypto would constitute a
+violation of the laws prohibiting dealing with crypto as fiat currency, and therefore a violation of public
+policy. The Supreme People’s Court of China has since approved the Shenzhen Intermediate People’s
+Court’s decision to set aside that arbitral award.
+
+G contracted with L to manage L’s personal assets which included crypto. A separate contract was
+entered into with a company, G and L, under which there was an agreement to sell to G 5% of shares in
+another company. L and G agreed to pay the company in exchange for the shares while G would also
+return the crypto to L in instalments. L alleged that G did not perform the contract and commenced an
+arbitration together with the company against G.
+
+The arbitral tribunal found that G had breached the contract with L and was liable to compensate L for
+the crypto that was not returned. The tribunal found in the claimants’ favour on other claims as well. G
+applied to the Shenzhen Intermediate People’s Court to set aside the arbitral award and the application
+was allowed.
+The Shenzhen Intermediate People’s Court relied on the Notice on Precautions Against the Risks of
+Bitcoins issued by five PRC authorities including the People’s Bank of China stating that crypto does not
+have the same legal status as fiat currency and therefore would not be circulated and used in the Chinese
+financial markets as such. The court also cited the Announcement on Preventing the Financial Risks of
+Initial Coin Offerings issued by seven PRC authorities including the People’s Bank of China prohibiting the
+provision of exchange services between crypto and fiat currency, buying or selling crypto or acting as
+facilitators for the trade of crypto and other pricing or information intermediary services.
+
+The court found that the circulation of crypto would disrupt the integrity and security of the Chinese
+financial system and it set aside the arbitral award on the grounds that the award was, and its
+enforcement would be, contrary to China’s public policy.
+
+A similar case in Greece
+
+The Court of Appeal of Western Central Greece in decision No 88/2021 ruled that the recognition of a
+
+US-seated arbitral award granting damages in Bitcoin would run contrary to Greek public policy.
+
+The applicant, a resident of Germany, was a member of a US company-owned website which enabled
+members to conclude credit contracts using crypto. The applicant agreed with a Greek resident to finance
+a venture using crypto (in the value of 113662301 Bitcoin) but the Greek resident did not fulfil its
+repayment obligations. The applicant referred the matter to arbitration and thereafter sought to enforce
+the resulting award in Greece.
+
+The court of first instance in Greece refused to recognize the award on public policy grounds and the
+matter was appealed in the Court of Appeal of Western Central Greece.
+
+The Court of Appeal of Western Central Greece reasoned that, since crypto was considered a digital asset
+under Greek law and not money by the European Central Bank (ECB), the ECB did not guarantee any
+rights to use crypto Bitcoinas payment. Against this background, the court found that the use of crypto
+endangered transactions and was harmful to Greece’s interests due to the lack of regulation and tax-free
+nature of crypto. The Court of Appeal of Western Central Greece held that the recognition of an award
+that utilised Bitcoin as a decentralised currency unit and ordered the payment of a debt in Bitcoin
+contravened Greek public policy and therefore refused to enforce the award on this basis as well as in
+light of the potential disturbance to prevailing standards in Greece regarding the use of crypto in payment
+agreements.
+
+Co-written by Jennifer Craven of Pinsent Masons.
+
+WRITTEN BY
+
+Andrea Utasy Clark
+
+Legal Director
+
++65 8138 4605
+andrea.clark@pinsentmasons.com
+
+O Pinsent Masons
+
+2025 Copyright Pinsent Masons LLP
+
+&) &) ©
+

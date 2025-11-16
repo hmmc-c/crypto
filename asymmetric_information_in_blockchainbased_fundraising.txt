@@ -1,0 +1,1149 @@
+Asymmetric Information in Blockchain-
+Based Fundraising
+
+From [COs to INQs
+
+ido Sadeh and Moran Ofir
+
+i INTRODUCTION
+
+Blockchain has emerged as a transformative force that has redefined nurnerous
+industries. Among its myriad applications, one of the most promising and disrup-
+tive is blockchain-based fundraising, Blockchain-based fundraising can be detined
+broadly as the use of smart contracts and distributed ledger technology (DLT) to
+raise external capital by issuing cryptoassets. Rernarkably, this method is gradually
+gaining popularity and becorning central in our financial system. While the first
+blockchain-based fundraising mechanism was conducted in 2013,' by 2018, over $21
+billion was raised by over 3,000 firrns and this member keeps growing at a rapid
+pace.” Similarly, while the first blockchain-based fundraising took the form of an
+initial Coin Offering (CO), over tirne, new methods of fundraising emerged, rang-
+ing from Security Poken Offerings (STOs) to Initial Exchange Offerings (EE.Os) to
+fundraising evenis involving non-tungible tokens (NF'Us), often referred to as Initial
+NEP Offerings (ENQs).
+
+Despite offering significant benefits in terms of broader access to finance, reduced
+transaction costs, and innovative ways to engage with investors, blockchain-based
+finance has, unfortunately, been extensively explorted by fraudulent issuers engag-
+ing in scars? The chapter argues that one of the rnajor enablers of blockchain-
+based fundraising scams is the substantial asymmetric information present in this
+roarket. Issuers tend to publish poor and misleading disclosure docurnents before
+their offerings and the quality and integrity of these documents often have little to
+
+See Laura Shin, Here’s the Man Who Oreated 1COs and This fs the New Token He’s Backing, F "ORE BES
+(September | at, eats :
+
+hygeine Ay OP
+
+° Seo generally M Movan Ot & ido Sade h, IC O vs, IPO: Empirical F indings, Information Asyminetry, and
+the Appropriate Regulatory Framework, 53 VAND. L. Rev. 525, 527 {2021}.
+* Solidus Labs, The 2022 Rug Pull Report: Everything You 1 Need to Know about Crypto and DeFi Scans
+
+(December 2022), MAA SOUL hasighs cora/repori/n
+
+Downloaded from
+
+my costs WW Carri
+
+s cbray a African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+102 Ido Sadeh © Moran Ofir
+
+no effect on the success of the fundraising event.? Potential reasons for this severe
+asymmetric information are the absence of standardized disclosure requirements,
+the lack of traditional information intermediaries (e.g., underwriters), the relatively
+low technical competence of investors, and the early stage of development at which
+many blockchain-based ventures are launched
+
+Against this background, this chapter explores the effectiveness of two mech-
+anisms that can potentially be used to address asymmetric information: signaling
+and analysts. in well-functioning Bnancial markets, this asymmetric informa-
+tion problem can be overcome, to some extent, through signaling. By disclosing
+information that signals the quality of their projects, issuers can attract invest-
+ment from investors whe expect the highest net present value. However, this
+roechanism faces signthicant limitations in the blockchain finance roarket.° First,
+investors are often unable to verify signals before investing. Second, signals can
+be casily produced and replicated at low cost based on the issuer’s ideas and
+visions, rather than on a functioning product or service. Third, signals can be
+widely disseminated through social media at little cost. Finally, there are cur-
+rently insuthetent legal institutions to penalize biased signals in the blockchain
+finance market. Combined, these limitations of signaling in the context of
+blockchain-based finance hinder investors’ ability to distinguish between low-
+and high-quality projects.
+
+Another potential mechanism that can be used is analysts. Given the severe asym-
+metric information associated with blockchain fmance and the limited effectiveness
+of signaling by issuers, analysts play a particularly wnportant information asymunet-
+ric reduction role. They can gather and analvze new imformation that may not be
+available to or may be too costly for retail investors to obtain about blockchain-based
+projects. Additionally, they can verify and interpret issuer disclosures, making the
+information more accessible to retail investors who may lack the time or expertise
+required to conduct due diligence on each project. And indeed, consistent with
+this view, ample evidence from the [OO literature suggests that ratings provided by
+analysis for blockchain-based projects are signibcantly and positively associated with
+various determinants of fundraising success, including the amount raised, quick
+fundraising, liquidity, and subsequent listing.” However, despite their vital role,
+analysts in the blockchain finance market currently exhibit substantial problems in
+terms of conflicts of interest, lack of transparency, and competence and expertise.
+‘These problems can potentially result in analysts contributing to, rather than reduc-
+ing, information asymmetry in the market.
+
+* See generally Or & Sadeh, ICO vs. PPO.
+
+See below, Section HLA.
+
+See below, subsection HEEB; Paul . Mormtaz, Entrepreneurial Finance and Moral Hazard: Evidence
+from Token Offerings, 36). Bus. VENTURING 1, 5(2022).
+
+7 Ofy & Sadeh, [CO vs. IPO, 605-609.
+
+See below, sabsection ULC.
+
+Downloaded from ?:
+
+Pa ee
+We ess
+
+©. Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+rea
+From [COs to INQs 16
+
+NEN]
+
+Against this background — of the severe asyrmmetric information in the market
+and the limited effectiveness of signaling, and analysts in reducing this asymmetry —
+the chapter discusses some high-level policy considerations. These include man-
+dating disclosure requirements, enhancing educational initiatives, and adopting a
+robust enforcement approach against fraudulent issuers and anaivsts, Uhese policy
+considerations play a crucial role in fostering the sate growth of this emerging mar-
+ket and harnessing tts potential benctits to investors, issuers, and the market.
+
+The remainder of this chapter is organized as follows. Section U provides a brief
+overview of the blockchain-based finance market. Section HI discusses asymmetric
+information in this market and signaling and analysts as asymmetric information
+reduction mechanisms. Section [V discusses policy implications. Phe chapter ends
+with a conclusion,
+
+Ti BLOCKCUHAIN-BASED FUNDRAISING
+
+Blockchain-based fundraising involves ventures taising public capital through a
+crowdfunding event where investors can contribute fiat money or cryptoassets in
+exchange for newly issued digital tokens. These tokens can represent various rights,
+such as voting, probt, and consurnptive rights (and any combination thereof), and
+the token sale tvpically nins for a predefined period set by the issuer. After the ini-
+tial offerings, the tokens are typically listed on crypto exchanges, such as Binance
+and Coimbase, where they can be traded on the secondary market for hat curren-
+cies or different types of cryptoassets.° This section outlines different methods of
+blockchain-based fundraising, the general process of issuing cryptoassets, and the
+
+promises associated with this method.
+
+A Methods
+
+Blockchain-based findraising mechanisms can generally be subdivided based on
+the token type and the degree of involvernent of different intermediaries. Pokens
+issued via blockchain-based fundraising can be either fungible or non-fungible.
+Fungible tokens are equivalent and indistinguishable. [ustrative examples are
+Bitcoin and Ether. NF'Us, by contrast, are unique and their value is determined by
+their individual characteristics. NFTs can represent ownership over assets, such as
+art, songs, and in-garne ttems.’°
+
+Fundraising events invelving NF Ts, often referred to as INOs, can take the form
+of game developers offering tokens that will grant access to specific features in the
+
+9 See generally Ohy & Sadeh, [CO vs. [PO, 547-553.
+*° See Qin Wang et al, Non-Fungible Token (NPT): Overview, Evaluation, Opportunities and
+
+Challenges, arXiv 2 (October 25, 2021}, https:/fs
+
+and NFTs).
+
+> (explaining fungible tokens
+
+whee aay Ayetoems
+SERS MAE
+
+Downloaded from f:
+
+breed
+Mes
+
+©. Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+ea Veet
+yes dss
+
+Downloaded from
+
+ntipsy
+
+164. Ido Sadeh © Moran Oftr
+
+game or to conversations with developers to provide ongoing inputs on the develop-
+ment of the game." ENOs can also be used for non-investment purposes to generate
+donations for nonprofits and political carnpaigns.’* For exarnpie, an artist may create
+and sell a collection of NP'Ps and designate the proceeds received to a nonprofit
+organization. The use of NFTs in fundraising is, in a way, distinguishable trora tra-
+ditional fundraising methods in that it offers innovative ways to incentivize engage-
+ment among investors and users.
+
+Fundraising events involving fungible tokens more typically resemble traditional
+tundraisings but can vary based on the sights associated with the issued tokens.
+For exarnple, offerings of tokens that represent security-like rights or whose value
+is pegged to traditional securities (e.g., equity} are typically referred to as STOs.
+Substantively, these offertmes are suvular to Initial Public Offerings GPOs) and are
+typically subject to US federal securities regulations.” However, tokens can also
+represent a right to perform work on the platform and be compensated in exchange
+for this work (work tokens} or grant access to a service/platform that the issuer will
+provide (usage tokens). These tokens are offen referred to as utility tokens and their
+offerings as 10Os. Tokens can also corne in hybrid forms, representing a combi-
+nation of securtty- and consumptive-tike rights.+ Additionally, fungible tokens can
+represent a fractional ownership of eee assets, such as art. Tokens ltke
+these are typically referred to as fractionalized-NP'Ps.%
+
+Blockchain-based fundraising methods can he fo ther classthted according to the
+
+COs and STOs are typi-
+cally conducted by a group of founders without the participation of intermediaries,
+
+involvement of intermediaries in the token sale event.
+
+‘The founders create a srnart contract that generates the new token and establishes
+the fundraising rules, and they manage the token offering themselves. A different
+method from this is called EO. TE'Os are similar to [COs tn that the creation and
+distribution of the tokens are codified and governed by smart contracts. However,
+they differ from {COs in that the sale of the tokens is managed and governed by a
+third-party exchange (normally for a fee). [Os may provide benefits in terms of
+
+4 On NOs, see generally Onn Initial NFI _ Oiering, COIN MaRKETCAP er
+
+Oo Rete OORn,
+
+by Impact 4 Feo B ounders Key: What A Are the Founders Key evs? -IMPAC v Te HEORY (2024), ©
+nK Q Y sfwhatarethonts kevs ("The Founders: Keys
+enhance holder exper riences with + many aspects of our ecosystem. Depending on your key tier, that
+
+/
+
+eeeLate TskEY
+
+could be access to ad-free content, free or discounted access to our online school Impact Theory
+
+University, iand| free or discounted digital collectables”).
+
+See Chapter 7 of this Handbook.
+
+5 here are still major differences, however, between these twa methods. See Or & Sadeh, ICO
+
+ys. IPO.
+
+‘4 Ofir & Sadeh, ICO vs, 1PO, 539-542 (discussing class fic cations of tokens).
+
+% While NFTs are not likely to be ‘det med as securities, fractionalized-NP'Ts are hingible and can there-
+
+are be considered securities, depending on the facts ad circurnstances. See generally Brian Elzweig
+awrence }. Trautman, When Does a Nonfungible Token (NFT) Become a Security?, 39 Ga. St. U.
+
+he ey, 2g5 (2023). (discussing whether and when FNFTs can be considered securities).
+
+oe
+
+5, Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+From ICOs to INOs 165
+
+quicker Hsting and lower operational costs and can potentially reduce asymunetric
+information, as exchanges would normally conduct due diligence betore allowing
+founders to launch a token using their platform.
+
+Combined, these differences in the token type and involvement of intermediaries
+in the offerings ate important as they determine the applicable regulatory frame-
+work and the degree of asymmetric information.
+
+B Process
+
+Blockchain-based fundraising mechanisms vary in structure and architecture but
+generally share a similar process. This section provides a brief overview of the pro-
+cess, covering the steps taken by issuers before, during, and after the hindyatsing
+
+Pre-fundraising. The process begins with the founders or project tearn concept.
+alizing their idea or business plan. They then create a detailed white paper that out-
+lines the project's goals, objectives, technical specifications, and the problem it aims
+to solve. This white paper serves as the primary document for potential investors to
+understand the project’s potential and the terms of the fundraising campaign, anal-
+ogous to a prospectus,
+
+The next step involves smart contract development. The project team develops
+a smart contract to govern the issuance and distribution of the tokens. Phe smart
+contract defines the rules for token sales, the token price, the total supply, and other
+relevant parameters. For example, issuers can design smart contracts such that if
+an investor sends X amount of money (usually in the form of Ether) to the issuer
+then the investor will automatically receive Y newly issued tokens from the issuer in
+exchange, where X/Y is the exchange rate that has been fixed ex ante in the smart
+contract.”
+
+In parallel, the project tearn normally engages in marketing and promotional
+activities to generate interest in their blockchain-based fundraising project. Unlike
+traditional securities offerings, in blockchain-based fundraising projects, the issu-
+ers usually approach potential investors directly, without the involvement of
+underwriters, by announcing their upcoming offerings on social media plattorms.
+Additionally, it is common for these projects to pay for listings on websites such as
+fCOBench and Coinschedule — which provide details about upcoming blockchain-
+based fundraising events — to mecrease awareness for their projects,
+
+The fundraising event. The fundraising event is when issuers collect contribu-
+tions from investors. The issuers typically predetine the contiibution period: a hard
+
+© See Paul P. Momtaz, Kathrin Rennertseder, & Henning Schroder, Token hens: A, Revolution in
+Corporate Pinance?, 4g Capco insr. J. Fin. ‘TRANSFORMATION 32, 33 (20
+the smart contract is deployed on a blockchain system, which tracks and 1
+
+19}. Once programmed,
+ecore " “ownership of the
+issued tokens, that usually represent ownership in the project or offer specific utilities within the proj-
+
+ect’s ecosystem.
+
+Downloaded from
+
+ntipsy
+
+5, Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+106 Ido Sadeh © Moran Ofir
+
+cap, which ts the maximum arnount of capital the project aims to collect, and a soft
+cap, which is the minimum amount of funds required for the project to process as
+planned. The conitibution by investors is normally made through the project web-
+site. Investors are required to transter money (cither crypto or fiat currencies) to a
+smart contract address, which in return transfers a predetined amount of tokens to
+the sender.
+
+Post-fundraising. After the fundraising is complete, the project team may list
+the tokens on crypto exchanges where investors can buy and sell them freely.
+In the case of IEO, where the token sale is conducted on a crypto exchange,
+the tokens typically become tradeable on the secondary market autornatically
+after the conchusion of the fundraising period. Having raised the funds, the proj-
+ect tearn proceeds with the development and implementation of their project,
+aligning with the promises made in the white paper. This may include refining
+the underlying blockchain technology, developing smart contracts to enable new
+utilities and applications, improving the project’s infrastructure and security,
+and the communication and management of and with stakeholders and token
+holders.
+
+C Promises
+
+Unlizing blockchain and smart contracts for findraising may appeal to firms for a
+number of reasons. First, there ts a reduction in transaction costs. Creating a new
+token is a simple and inexpensive process using standard, customizable smart con-
+tracts hke the ERCa2o. Issuers can use customizable srnart contracts to facilitate
+fundraising, setting only a few simple parameters such as the exchange rate and
+accepted currencies. Second, blockchain networks have a global reach, enabling
+issuers to access a worldwide audience. Third, there is potential for achieving a
+large user base at an early stage. Tokens can incorporate a combination of profit and
+
+consumptive rights, which allows token holders to become consumers, helping the
+issuer attain a Jarge user base during the tinancing stage.”
+
+Blockchain-based mechanisms offer some benefits to investors, too. First,
+investors may enjoy liquidity in the early stages of the company. Most blockchain-
+based projects are in the idea stage.> These projects’ tokens usually become trade-
+able within jess than three months after the conclusion of the fundraising.’? This
+roeans that investors can easily sell their holdings in the early stages of the frm.
+second, investing in blockchain-based projects is easy and cheap. In order to invest
+
+Ofr & Sadeh, ICO vs, IPO, 544-545 (discussing classifications of tokens).
+Ernst & You ng, BY Research Initial Coin Offerings IC Os) 3 26 (December 2017}, available at wow
+
+{
+
+r Ae eee
+Puna LAsset tsi Oye re scare heinitinkesi
+
+oteris RRS: OOS PX
+
+ Ofir & Sade h, ic 0 ys. IPO, 977-579.
+
+2. Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+Downloaded from f:
+
+AEDS:
+
+From [COs to INQs 107
+
+é
+
+in a foreign cornpany through an PO, a potential investor will probably need to use
+the services of a broker. In contrast, potential investors in blockchain-based projects
+only need access to the Internet, rnaking the investrnent process raore accessible
+and cost-effective.”
+
+Combined, these perceived benefits, coupled with the astronornical returns
+for early investors, with ROIs exceeding s0,000 percent,” have let this mar-
+ket grow at a rapid pace. While it is hard to estimate the accurate size of the
+market due to the lack of reliable data sources, various estimates suggest that
+blockchain-based finance has already been used by thousands of firms to raise
+
+billions of funds.”
+
+Hii ASYMMETRIC INFORMATION IN BLOCKCHAIN-BASED
+FUNDRAISING
+
+Having understood the concept of blockchain-based fundraising and its potential
+benetits, this section tums to discuss the problem of asymmetric information in this
+market. Asymmetric information is a condition associated with fimancial markets
+wherein potential investors lack the information required to assess the true quality
+of the financial product.” This condition can potentially create a market for lemons
+where high-quality companies will be deterred from entering the market.“ The sec-
+tion begins by ernphasizing the significance of asymmetric information within the
+context of blockchain finance and explores the causes of this asymmetry. It then
+examines whether and to what extent signaling and analysts can be used to mitigate
+asymmetric information and emphasizes the lirnttations of these devices in the block-
+chain finance context.
+
+°° TCOs vs. SPs vs. IPOs in ery
+
+cointe]
+
+5 ean 23 eel For a more general
+discussion of F the promises and perils brought | by ‘intech, imchuding b ‘blot kehain, see Moran Ofy &
+Ido Sadeh, The Rise of FinTech: Promises, Perils, and Challenges, in LeaDInG LecaL DisRupTion:
+ARTIFICIAL INTELLIGENCE AND A TOOLKIT FOR LAWYERS AND THE LAw 267 (Giuseppina
+D’Agostin et al., eds., 2021); Moran Ottr & fdo Sadeh, More of the Same or Real Transformation: Does
+Fintech Warrant New Regulation’, 21 Hous. Bos. & Tax Lf. 101 (
+Top to iC Os with the Biggest RC M, COInry LEGRAPEE {2023}, Co
+piggeshiy guegan Coin and Crypto, Barly Invest:
+on i20s HACKER Noon ‘Decembe er 5, 2017), hackernoon com/investorsareatiay
+
+2021}.
+
+OFPICOS2
+
+* See Of & Sade! h, ICO vs. LPO, 553-554.
+
+See George A. Akerlot, The Market for “Lemons”: Quality Uncertainty and the Market Mechanism, 84
+
+(. J. Econ. 488 (1979).
+
+4 Asyrametric information is often used as a framework for analyzing fundraising mechanisms in vari-
+ous contexts ranging from [Initial Public Offerings to Crowdfunding. See, for example, Boyd D. Cohen
+& Phomas }. Dean, Information Asymmetry and Investor Valuation of IPOs: Tob Management Team
+Legitimacy As a Capital Market Signal, 26 Srrarecic Momr. }. 683 (2005); Gerrit K.C. Ablers,
+Douglas Cumming, Christina Gunther, & Denis Schweizer, Signaling in Equity Crowdfunding, 39
+ENTREPRENEURSHIP THEORY & PRAC. ggg (2015).
+
+aeafan Terese
+OFQE es es
+
+>. Library African studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+108 Ido Sadeh © Moran Ofir
+
+A Sources of Uncertainty
+
+The problera of asyrmmetric inforroation in blockchain-based fundraising is moore
+acute than in traditional financial markets (e.g., the [PO market) for three main rea-
+sons.” First, the absence of standard and tailored disclosure requirements. While
+securities issuers are subject to disclosure requirements (¢.g., prospectus), issuers
+of non-security cryptoassets are normally not subject to standard disclosure require-
+roents and tend to publish white papers that appear to be overwhelmingly poor and
+misleading.® Even when cryptoassets issuers are subject to disclosure requirements
+pursuant to securities regulation (1e., when the issued cryptoassets are securities),
+the asymmetric information still remains relatively high due to limited relevance
+of existing disclosure requiternents to the nature of blockchain-based fundraising,
+Cryptoasset projects rely on different types of business models than security issuers,
+are launched at different degrees of maturity, introduce new risks and concerns not
+necessarily involved in security offerings, and the valuation of crvptoassets relies
+on factors not necessarily captured by existing disclosure regulations (e.g., network
+
+Second, investors often lack the technological competence required to assess the
+quality of blockchain-based projects. ‘To assess the quality and feasibility of blockchain-
+based projects, investors need to be able to evaluate the quality and integrity of the
+underlying source cades of these projects. However, evidence suggests they are normally
+unable to do so. For example, one empirical shudy found that mismatches between the
+promises made in [COs white papers and the actual software code with regard to the
+implernentation of lockzip mechanisms and the ability of the founders to create new
+cryptoassets in the future did not significantly affect [CO success, implying that investors
+were unable to identify such roismatches.” Another piece of evidence that supports this
+assertion is the 2022 Rug Pull Report, by Solidus Labs, which finds that hard rug pull
+(where the issuer programs the issued cryptoassets to enable them to steal from investors,
+for example, by allowing them to mint unlimited cryptoassets or hide the change in the
+
+See Christian Fisch, Initial Com Offerings (1COs) to Finance New Ventures, 34 J. Bus. VENTURING
+1, & (2019) (discussing sources of asymmetric information in 1CQs).
+
+© Ofir & Sadeh, (CO vs. IPO, at 562-564 (reviewing empirical studies that document poor and rmis-
+
+leading disclosure by {CO issuers and that such inefficiencies often do not correlate with ICO) suc-
+cess}. While in most jurisdictions issuers of non-security cryptoassets are not regulated, it is worth
+noting that the EU Regulation on Markets in Crypto-Asseis, and amending Directive (2) 2019/1937
+CVUCA) contains a tailored disclosure regime that applies to such issuers,
+
+Yuliya Guseva, When the Means Undermine the End: The Leviathan of Securities Law and Enforcement
+in Disital-Asset Markets, 5 Stan. J. BLOCKCHAIN L. & POoL’y 1, 51 (2022). For a more general analy-
+sis of regulatory arbitrage, see Ronit Levine-Schnur & Moran Ofx, Who Shares the Sharing Economy?
+32S. CAL. Inrerpisc. L.}. 593 (2023}.
+
+Shaanan Cohnev, David Hoffman, Jeremy Skiaroff, & David Wishnick, Coin-Operated Capitalism,
+
+ip
+
+ng Corum. L. Ruy. 539i (2019).
+
+Downloaded from f:
+
+>. Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+a a a cre
+SOPOT FF
+
+Downloaded from f:
+
+AEDS:
+
+From [COs to [NOs 169
+
+transaction tees) is highly prevalent in the crypto finance industry and in most cases goes
+undetected.*? Instead of assessing the quality of the code, it seems that investors fend to
+rely on low impact, easy-to-extract signals, such as the mere disclosure of the source cade
+of the project prior to the fundraising.
+
+Uhird, crvptoassets projects are usualy launched at very early stages when there
+is esserrtially nothing but an idea, a white paper, and a group of founders.» This
+means that, in contrast to companies launching securities through IPOs, issuers of
+cryptoassets normally do not have frmancial records and operational tracks that can
+be analyzed by investors. Consequently, the information asymmetric and uncer-
+tainty in blockchain-based fundraising tend to be higher relative to traditional fund-
+raising methods, such as [POs.
+
+Fourth, is the absence of tradihional intermediaries, such as underwriters,
+which are used to reduce asvmmetric information in traditional finance mar-
+kets. In an 1PO, underwriters reduce asyrametric information by reducing the
+cost of verifying information produced by issuers and by renting their reputa-
+tion to issuers. Unlike issuers, underwriters are repeated plavers in the market,
+which rneans they have a vested interest in maintaining their reputation and
+credibility with investors and thus have a stronger incentive than issuers to
+
+ensure that the information provided by issuers they support is accurate and
+unbiased.*
+
+While the level of asvrametric information in blockchain-based fundraising
+is generally higher than in traditional fundraising methods, it can vary between
+different types of blockchain-based fundraising mechanisms, For exarnple, secu-
+rity token issuances are subject to heavy disclosure requirernents by securities
+regulators and hence would likely involve a lower degree of asymmetric informa-
+tion relative to issuances of non-security tokens, Similarly, tokens issued through
+EEO, with the involvement of crvpto exchanges that conduct due diligence prior
+to the offering, are also Hikely to involve a relatively low degree of asymmetric
+information.
+
+5 Solidus Labs, The 2022 Rug Pull Report: Everything 3 fou 1 Need to Know about Crypto and DeFi Scains
+(December 20 “ SAANAY SS ss cornfre ports srg:
+
+3 Obs & Sadeh, [CO vs. PO, 502- 64 (reviewing empirical studies that find that the disclosure of the
+source code prior to the fu ndraising is associated with success); Shaanan Cohney, David Hoffman, jeremy
+Sklaraff & David Wishnick, Coin-Operated Capitalism, 11g Coe, L, Rev. 5g2 (2019) (comparing the
+promises tnade in the disclosure documents with the actual functionality of the digital tokens for the top
+
+eave -*. eve
+Coy ports! y Pag nee Speart,
+
+filty ECOs that raised the most capiial in 2017 and finding that many have failed to meet their promises).
+For example, a 2017 stady found that most [COs are in the idea stage, and their platiorms/services ave
+expected ta be launche sd in a year or more after the ICO. See ERNST & Younc, RY RESEARCH:
+
+ENITIAL Coin Orrerincs1G (December 2017), }
+
+Sadeh, 1. ‘OQ ys. 1PO, " sab-say
+
+* Monstaz, Entrepreneurial Finance, 4.
+
+aeafan Terese
+OFQE es es
+
+>. Library African studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+170 Ido Sadeh @ Moran Ofir
+
+B Mitigating Asymmetric Information through Signaling
+
+Signaling theory was orginally developed in the context of Jabor markets to exam-
+ine how high-guality job candidates can distinguish themselves frorn low-quality
+candidates.>? In the context of fnancial markets, signaling theory examines how
+high-quality ventures can distinguish themselves from low-quality firrns by sending
+signals about the venture’s true quality.
+
+For signaling to be effective in reducing asymmetric information, bwo conditions
+must be met: the signal needs te be observable and costly to realize and imitate,
+Under the assumption that equivalent signals incur different casts for ventures of
+different quality, high-quality signalers (firms} would be able to produce signals that
+woukl be too costly for low-quality signalers to convey, enabling high-quality signal-
+ers to distinguish themselves from low-quality signalers.>
+
+Given the high asymmetric information in bleckchain-based fundraising and the
+great variation in the quality of the project, signaling appears to be a prornising device
+to mitigate asymometric information in blockchar-based finance. And indeed, there
+are some anecdotal pieces of evidence that suggest that signaling can be useful, at least
+to some extent, m this context. For example, evidence from the ICO Hterature sug-
+gests that the quality and informativeness of white papers are generally associated with
+determinants of success, such as the amoumt raised in the fundraising and liquidity of
+the issued tokens.>° Similarly, empirical papers from the ICO Hterature find that the
+fraction of tokens retained by issuers is positively associated with fundraising success,
+suggesting that signaling through risk-bearing can be effective in this context.>”
+
+Despite this anecdotal evidence, which suggests that signaling through informa-
+tive disclosure and risk bearing is associated with success in the fundraising event,
+
+ignaling in the context of blockchain finance faces some substantial limitations and
+it is unclear to what extent it actually helps investors distinguish between low- and
+high-quality projects.
+
+ae
+Ant
+
+See Michael Spence, fob Market Signaling, 87 O.J. ECan. 355, 355-361 4973) (outlining the signal
+
+ing theory as it applies to labor markets}.
+
+4+ See, for example, Vrevis Certo, Catherine M. Daily & Dan R. Dalton, Signaling Firm Value through
+Board Structure: An Investigation of Initial Public Offerings, 26 FnrrerreNneurspie: Taeory &
+PRAC, 33, 36 (2001) (explaining the application of signaling theory to the incentives a firm’s board of
+directors has at the IPO stage). tn the context of crowdtunding, see Ahlers et al., Signaling in Equity
+Crowdfunding, 956-964 (deseribi ing how signaling theory works in crowdiunding ventures). In the
+context of ICQs, see Fisch, Initial Coin Offerings, 5-6 (discussing how signaling theory can apply
+to the ICO market).
+
+% See generally Brian L. Connelly et al, Signaling Theory: A Review and Assessment, 37 }. MGMT. 37,
+43-45 (2011). In the context of }OOs, see Fisch, Initial Coin Offerings, 5.
+
+8 Ofir & Sadeh, ICO vs, 1PO, 557-358.
+
+37 Or & Badeh, ICO vs. 1PO, 559-560. In the context of (PO, see also Richard Brealey, Hayne . Leland,
+
+& David H. Pyle, informational Asvmmetries, Financial Structure, and Fimancial intermediation, 32
+
+}. FIN. 37: Gigy7}. in the context of ICO, see Jini Chod & Evgeny Lvandres, A Theory of ICOs:
+
+Diversification, Agency, and Information Failure, 67 Mom. Sci. 3989 (2021).
+
+Downloaded from f:
+
+>. Library African studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+ease peepee
+OV Qe ay pape ees
+
+From [COs to [NOs 171
+
+he first limitation is that investors appear to be unable to verify signals ex
+ante >> For example, evidence from the ICO Hterature suggests that the diselo-
+sure of information that should, in theory, signal quality ~ for exarople, the dis-
+closure of the applicable laws, the jurisdiction where the founders operate, the
+project's tisk, and the use of proceeds — tend to have little to no effect on [CO
+success? Other relevant evidence here comes from a paper by Cohney et al.*°
+Based on a sample of the largest go HCO in 2017, they show that issuers make false
+promises in their white papers — prornising to implement lock-~rp mechanisms
+and a restriction on the ability te create new tokens tn the future but fail to code
+it~ and that these mismatches have little to ne effect on ICO success. Relatedly,
+a more recent study analyzes ICO white papers using text-mining algorithms and
+finds that issuers tend to exaggerate the information disclosed in white papers and
+that exaggerated projects raise more funds in signihcantly less time.” Combined,
+this evidence suggests that the ability of investors in blockchain-based fundrais-
+ing to verify signals ex arte is highly limited.
+
+Thete are many potential explanations for this observation. One could be that, as
+noted above, retail imvestors rnay not possess the technological competence required
+to evaluate crvptoasset offerings. Furthermore, due to the high number of offer-
+ings that aecurred each day, with roore than three offerings taking place at times,
+retail investors may not have suthcient time to acquire enough knowledge about
+
+each offerting.*? Another potential reason is that the astronomical returns for early
+investors, with ROIs exceeding so,cco percent, have created a Pear Of Missing
+Out CFOMO”) and led tavestors to irrationally ignore red Hags.
+
+The second limitation is that it is relatively inexpensive to produce (and thus
+imitate} and disseminate signals in the blockchain finance context.*° As noted,
+blockchain-based ventures are normally launched at a very early stage when they
+have nothing but an idea and a team. Producing signals about the quality of an
+idea is easier and cheaper relative to producing signals about the quality of a
+product or service. On top of that, signals in the blockchain finance context are
+disseminated exclusively through social roedia, making the distribution of signals
+inexpensive.”
+
+> See Momtaz, Entrepreneurial Finance, 5
+
+ Ofir & Sadeh, 1CO vs, IPO, 585,
+
+Shaanan Cohney et al., Com-Operated Capitalism, ug CoLuM. L. Rev. 5q1 (2019).
+
+® Ybid,
+
+See Momtaz, Entrepreneurial Finance (itis worth noting, however, that this study also finds that the
+biased signals backfire once investors learn about the bias when the tokens become tradeable on the
+secondary market).
+
+8 Ebid., 20
+
+4 See Top 10 1COs with the Biggest ROT,
+
+Morntaz, Entrepreneurial Finance, 20,
+
+© Fbid,
+
+47 Ehid.
+
+Downloaded from
+
+ntipsy
+
+5, Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+172 Ido Sadeh @ Moran Ofir
+
+The third limitation is that biased signals often go unpunished.® The regulation
+of blockchain-based fundraising is vet unsettled. Some tokens may be considered
+securities and subject to securities regulations, while others may combine utility and
+share-like rights, or solely have ality rights, resulting in their public offerings being
+largely unregulated. Furthermore, even when legal action is possible, the anonym-
+ity provided by blockchain and jurisdictional challenges stemming trom the global
+nature of the blockchain-based finance market can make it difficult to hold issuers
+accountable for sending biased signals. Finally, while the market can punish issuers
+for sending biased signals — and indeed, anecdotal evidence suggests that, in some
+Cases, biased signals backhre once investors leara about the bias when the tokens
+become tradeable on the secondary market — issuers who are not repeated players
+and are solely motivated by fraudulent fundraising and subsequent disappearance
+are unlikely to be dissuaded by these consequences.
+
+Combined — the linited ability of investors to verify signals ex ante, the relative
+ease of imitating signals (as most signals are based on the issuers’ idea and visions,
+yather than a functioning product or services), the rather low casts of disseminating
+signals (e.g., through social media), and the current limited ability of legal institu.
+tions to penalize biased signals — create a moral hazard problem. Issuers are incen-
+tivized to engage in opportunistic behavior and use biased signals to their advantage.
+‘Phis then | is supported by evidence that suggests that cryptoasset issuers tend to
+exaggerate the inforroation disclosed in their white papers and that exaggerated proj}-
+ects attract substantially more hinding in signihcantly less time.4%
+
+C Mitigating Asvmmetric Information through Analysts
+
+Another mechanism that can potentially help to mitigate the asymmetric infor-
+mation in the blockchain ecosystem is intermediaries, such as tating websites
+and aggregators. These websites usually list upcorning blockchain-based fund-
+raising events on their websites and frequently also assign a rating and/or an
+analysis of these projects.°° They do so in exchange for fees paid by the issu-
+ers. Considering the high asymmetric information in the market, the limited
+effectiveness of signaling, and the absence of traditional asymmetric informa-
+tion reduction intermediaries (e.g., underwriters}, these websites can play a vital
+intermediary vole in the market. They can reduce asymmetric information by
+screening the information disclosure of blockchain projects and signaling and
+making it more accessible to unsophisticated investors, for whom conducting
+
+® did.
+
+49 Momtaz, Entreprencurial Finance (however, the study also finds that exaggerating information ulti-
+mately results in negative long-term outcomes such as price reduction and increased volatility during
+the first month of trading}.
+
+Dinitri Boreiko & Gioia Vidusso, New Blockchain Intermediaries: Do ICO Rating Websites Do Their
+Job Well?, 2 J. ALTERNATIVE ry. 69 (2019).
+
+Downloaded from
+
+my costs WW Carri
+
+s cbray a African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+Downloaded from f:
+
+AEDS:
+
+From [COs to INQs 17
+
+due diligence on each project might be too costly. And indeed, ample evidence
+from the ECO literature suggests that analysts’ rating is significantly and positively
+associated with fundraising success.”
+
+That being said, there are currently several problems with these websites that
+hinder their ability to efficiently rechice asymmmetric information. First are biased rat-
+ings and the popularity of the pay-to-play business model. Commentators suggest that
+if is uncommon for analysts to accept pavment for better ratings without conducting
+serious ch ue diligence, and that analysts likely produce biased ratings for self-serving
+
+reasons (e.g., to subsequently get hired as advisors in such projects). Consistent with
+this view, 0 one ernpirical study found that analysts’ rating is only associated with fund.
+raising success but not with fubure performance (e.g., liquidity) 3 Second is the (low)
+quality of the due diligence. To start, evidence suggests that analysts tend to over-rely
+on easy-to-extract variables (e.g., team size and number of social media channels}
+and overlook the actual content and quality of the white paper.* Relatedly, evidence
+suggests that analysts systematically disregard the technological aspects of the projects
+‘e.g., the quality of the source code or the underlying blockchain}.>> These pieces of
+evidence can be explained, at least in part, by the lack of formal expert accreditation
+in this space, which means that the ratings and analyses the rating websites provide
+can be done by analysts with little to no competence and expertise. Finally, rating
+websites are often not transparent about their evaluation process. Por example, an
+eropirical study that analyzed twenty-eight rating websites found that only six pro-
+vided information about their evaluation process.’”
+
+Despite these Baws, investors appear te value the ratings and information pro-
+vided by these websites and evidence suggests that these ratings tend to be signift-
+cantly and positively associated with fundraising success.® This means that, despite
+
+* Bor an overview of the evidence, see Ofir & Sadeh, ICO vs. IPO, 587-588.
+
+See, for example, Markus Hartmann, This fs How Easy It Is to Buv CO Ratings ~ An Investigation,
+MEepEUR vif Vanes i4, 2018), 8 is-hoyw-essy- ‘3 ny ioe
+rxqa, David Florysiak & Alexander Schandlbauer, Fxperts o or Charlatans? (CO Anatysts and
+
+Wh vite Paper Informa tiveness, "39 }, Bank. FEN. 2 (2022} (claiming that analysts are likely to produce
+pe itive biased reviews to increase their chances of gethng bived as advisors in successful projects).
+
+“4 See David F Plorysiak & Alexander Schandibauer, The Information Content of {00 W ‘hate fe Papers Chane
+21, 2019} Canpublished manuscript), EPS ROYS SST
+
+me
+
+hoastia
+2SPTk ISOMay YS. cin ract $ in
+
+For example, a study that analyzed twenty sight we ebsites that offered ICO eval hati ons found that
+none of them provided “technical information regarding the underlying blockchain infrastructure
+fat a startup project builds upon.” See Fetix Hartmann, Xiacteng Wang, & Maria flaria Lunesu,
+Evaluation of initial Crypioasset Offerings: The State of the Practice, 1 2018 Inv’. WORKSHOP ON
+BLOCKCHAIN ORIENTED SOFTWARE ENGINEERING 33, 36 (2015).
+
+© David Florysiak & Alexander Schandlbauer, Experts or C harlatans? ICO Anaiysts and White Paper
+
+Informativeness, 139}. BANK. FIN. 1, 2 (2022).
+
+Felix Hartmann, Niaofeng Wang, & Maria Nara Lunesu, Evaluation of initial Cryptoasset Offerings:
+
+The State of the Practice, 1 20.8 Inv’ WorRKSHOP ON BLOCKCHAIN ORIENTED SOFTWARE
+
+ELINGINEERING 33, 36 (2018).
+
+> Flor an overview of the evidence, see Ofir & Sadek, [CO vs. [PO, 587-58
+
+aeafan Terese
+OFQE es es
+
+>. Library African studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+174 Ido Sadeh @ Moran Ofir
+
+their potential, the rating websites can actually hinder information asyrametric
+reduction by distracting from non-biased, informative signals, such as white paper
+intorraativeness, >?
+
+To summarize, this section argues that rating websites play a vital intermediary
+role in the bleckchain finance roarket, but their effectiveness in mitigating asymmict-
+ric information is limited. These websites reduce informational asymmetry to sorne
+extent, by processing casy-to-extract information about blockchain-based projects and
+roaking it more accessible to investors. However, they appear to overlock complex,
+technical information, and in some cases be biased, incompetent, and not transparent.
+
+WV POLICY
+
+Overall, our analysis suggests that asymmetric information, and related moral haz-
+ard problems, are acute roarket fictions in the blockchain-based fundraising market
+and that the effectiveness of singling and analysts in mitigating these problems is limn-
+ited. This section discusses the high-level policy implications of these observations.
+
+A Mandating Tailored Disclosure Requirements
+
+As a starting point, a promising way fo increase the effectiveness of both signal
+ing and anatysts in reducing asymmetric information in the blockchain finance
+market is to mandate and tailor disclosure requirements for issuers of cryptoassets.
+Mandating tailored disclosure tequirements may increase the effectiveness of sig-
+naling, by “naking it more expensive for issuers to produce and disseminate signals,
+and for analysts, by reducing | the costs of obtaining, comparing, and analyzing infor-
+mation produced by issuers.°° Ht could also help to reduce asymmetric information
+by signaling to both issuers ‘and analysts as to what are the important factors that
+should be disclosed to investors.
+
+To illustrate the necessity of this proposal and how it can be implemented, it is
+useful to use the US market and the regulation of disclosure of cryptoassets offerings
+by the OS Securities and Exchange Commission (SE-C)} as an example. The US
+regime faces two main problems.
+
+First, most cryptoasset issuers are either not subject te disclosure requirements
+or manage to avoid disclosure requirements by opting for private placements.
+Offerings and sales of non-security cryptoassets are not subject to disclosure
+requirements under federal securities laws. Offerings and sales of security ervp-
+toassets are subject to disclosure requirements under federal securities laws, but
+
+9 David Florysiak & Alexander Sch sandibaue 1, experts or Charlatans? ICO Analysts and White Paper
+Informativeness, 139}, BANK. FIN, 3 (2022).
+
+Ge
+
+See generally John C. Cottee Jr., Market Failure and the Economie Case for a Mandatory Disclosure
+System, 7o VA. L. Rey. p17 (ig64).
+
+Downloaded from
+
+ntipsy
+
+5, Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+Downloaded from
+
+ntipsy
+
+From [COs to INQs 175
+
+roost issuers opt for private placements under which they are subject only to rain-
+imal disclosure requirements. An empirical analysis of crypto issuers fling with
+the SEC between 2017 and 2021 found that crypto issuers are hesitant to pursue
+public offerings (Form 5-2 and Porm F-1 flings} or “mini-public” offerings under
+Regulation A (Form 1-4 things), with only three Ferm 7A filings and one Form
+fa being declared effective by the SEC out of a total of 262." Instead, the major-
+ity of crypto issuers prefer to pursue private placements, most commonly Reg D.”
+A potential reason for this reluctance is that existing registration regimes may not
+be well suited tor crypto. The financial and opportunity costs associated with reg-
+istration are often too high for small crypto issuers and the benefits may not justify
+the investment. Furthermore, in some cases, sach as when launching an open-
+source, decentralized blockchain-based project, ongoing disclosure requirements
+might make httle sense because the issuers would not have superior access to mate-
+rial non-public information following the Jaunch.°: The consequence of crypto
+issuers avoiding registration and opting for private placements is that investors and
+analysts are provided with less information.©
+
+Second, even when crypto issuers are subject to mandatory disclosure require-
+ments, these disclosure requirements often fail to capture the novelty of blockchain-
+based projects. Cryptoassets rely on novel business models, are launched at different
+degrees of maturity than traditional offerings, introduce new risks and concerns not
+
+necessarily involved in security offerings (e.g.,
+
+code integrity), and their valuation
+may rely on factors that might already be publicly available and outside the issuers’
+control, such as nebwork effect, user adoption, and developers activity (in the case of
+
+, 66
+
+open source projects}.°" Accordingly, the effectiveness and ftness of existing disclo-
+sure requirements to cryptoasset sales and offerings are limited.
+
+Mandating tailored disclosure requirements can potentially address these prob-
+lems and reduce the asymmetric information problem in the market by ensur-
+ing both that more issuers are providing disclosure and that issuers are providing
+more relevant disclosure. The disclosure regime of cryptoasset offerings should be
+designed in a way that complying with it is rnore cost-effective for issuers than regis-
+tering or avoiding registering with the SEC. An example of a regime that goes im this
+direction ig Commissioner Peirce’s 2021 Token Safe Harbor Proposal (“Proposal”).°7
+
+See Guseva, When the Means Undermine the End.
+&  Ebid.
+
+2 Tbid., 2-28; Ofir & Sadeh, ICO ys. IPO, 590-592.
++ See Guseva, When the Means Undermine the End, 34-36.
+° See generally Hestan M. Peirce, REMARKS AT THE SmouRITIES REGULATION INSTHP UTE, 47TH
+ANNUAL, SAN Dingo fy hi
+
+Cacivorn iA Sana 30, 2020), available at www.
+
+% Guseva, When the Means Undermine the En nd, 31.
+°7 Which formed the basis for the Clarity for Digital Tokens Act of 2021. Hester M. Peirce, Com
+SEC, Token Sate Harbor Proposal 2.0 (Apr. 13, 2021), www sec.gous tf
+
+‘ :
+ery tte beeen. A seatin ec
+TPQOEI ETON ERAS atent ey door TDS OPS OBR,
+
+a
+Nore
+Ry
+
+POR ssiate
+
+5, Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+176 Ido Sadeh @ Moran Ofir
+
+The Proposal seis out a safe harbor exemption from the Securities Act of 1933 for
+“any offer, sale, or transaction involving a cryptoassets” Gnceluding offerings and sales
+of non-security tokens).°° The safe harbor would last for three vears after the conclu-
+sion of the crowdfunding event, during which time issuers “can facthtate participation
+in, and the continued development of, a functional or decentralized network, exenipt
+from the registration provisions of the federal securities laws so long as certain con-
+ditions are met.”©) By the end of this period, if the issuer developed a functional or
+decentralized nebvark, exempted frorn the registration provisions of the federal secu-
+tities laws, the issuer can exit the temporary safe harbor by filing an exit report accom-
+panied by an opinion by outside counsel concerning network maturity.”? Otherwise,
+if the issuer failed to do so, it would be required to fully comply with the disclosure
+requirements applying to securities offerings under federal securities laws.”
+
+The Proposal can potentially solve the tssue of crypto issuers evading registration
+and opting for private placernents that provide rainimal disclosure because com-
+plying with the sate harbor requirements is expected to be more cost-effective than
+registering with the SEC.” Ht may also beneht issuers of non-security tokens by
+reducing regulatory uncertainty, Due to the lack of clear regulation and an agreed-
+upon classification of cryptoassets, issuers are currently facing uncertainty as to
+whether their assets would be considered securities by the SEC. By complying with
+the sate harbor, issuers can reduce this uncertainty, making it an attractive option
+for them. Phis outcome would also be beneficial for investors as it would requite
+such issuers — who are otherwise not required to provide any disclosure — to produce
+disclosures tor a period of three vears. Finally, the Proposal also regulates the con-
+tent of the disclosure and mandates the disclosure of iterns such as the source cade
+of the project, transaction history, token economics, token supply, and the ability to
+create new tokens,” thereby ensuring that both analysts and investors are provided
+with more relevant information.
+
+To summarize, this section argues that mandating tailored disclosure on crypto
+issuers might help to reduce asymmetric information in the market by making sig-
+naling more effective and reducing costs for analysts. It uses the US regime as an
+example to illustrate the necesstty of mandatory tailored disclosure, as well as how
+such a disclosure regime can be implernented. To clarify, the chapter does not aim
+to provide a throughout analysis of the Proposal or advocate its adoption. Rather, tt
+seeks to Hlustrate how a mandatory tailored disclosure regime can be implemented
+in the blockchain finance context, taking into account the frictions identified in this
+chapter.
+
+& Ybid., section (a).
+°9 thid.
+
+° dpid., section Ch).
+
+* tbid., section (gic).
+
+™ See Guseva, When the Means Undermine the End, so-51.
+7B
+
+See Proposal, section (b).
+
+Downloaded from f:
+
+breed
+Mes
+
+©. Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+Aan
+
+eae iets rear
+
+From [COs to INQs V
+
+~~
+|
+
+B Strengthening Enforcement Efforts
+
+Our analysis reiterates the need for clear regulation and a robust enforcement
+approach against fraudulent crypto issuers and analysts. In the current state of the
+roarket, issuers are incentivized to send biased signals as doing so is associated with
+attracting more funds in significantly less time. Furthermore, the pay-to-rate struc-
+ture of crypto analysts creates substantial contlicts of interest problems and it appears
+that there are currently insufficient market institutions (due to the low competence
+of retail investors and the limited involvement of institutional actors) to punish ana-
+lysts who produce biased reviews and analyses. Robust enforcement actions are thus
+important to punish issuers and analysts who produce biased signals and prevent the
+market froro becoming a market of lemons where high-quality companies will be
+deterred from entering the market.”
+
+O Enhancing Educational Efforts
+
+Our analysis highlights the need to enhance educational efforts, especially regarding
+the roles of analysts. Policy-makers may reduce asymmetric information by publishing
+insights into best practices and investor warnings about blockchain-based fundraising
+and analysts. While pohey-makers have been actively engaged in the former, only a
+lithe attention has been given to crypto analysis. Given the essential asymmetric intor-
+mation reduction role of analysts im the market, regulators should allocate resources
+to research the market for analysts and provide investors and market practitioners with
+warnings regarding bad practices and red Hags (e.g., lack of transparency, lack of com-
+petence and protessionalism, and conflicts of mterest that arise when analysts run their
+own projects}. Furthermore, they could potentially publish guidance or best practices
+for analysts operating in this space. The analysis presented in this chapter can serve as a
+useful starting potnt for such educational initiatives.
+
+VY CONCLUSION
+
+The blockchain finance rnarket is too signiftcant te ignore and its potential benehts
+are too cormpelling to disregard. Although the ICO market has slowed down, new
+methods of blockchain-based fundraising continue to evolve, with [NOs being a
+notable example. These new methods are transforming the way capital is raised,
+invested, and utilized, prornising to reduce transaction costs, broaden access to
+hnance, and reshape the way in which issuers and investors interact.
+
+Despite this disruptive potential, however, the blockchain finance market is cur-
+rently plagued by significant asyrnmetric information and is rife with fraudulent and
+
+™@ George A. Akerlof, The Market for “Lemons”: Quality Uncertainty and the Market Mechanism, 84 Q.
+}. Econ. 488 (1970).
+
+Downloaded from f:
+
+breed
+Mes
+
+©. Library African Studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+Aan
+
+eae iets rear
+
+ize Ido Sadeh @ Moran Ofir
+
+low-quality issuers who take advantage of this situation. Drawing upon the existing
+hterature on 1COs, this chapter explored the acute nature of asymmetric informa-
+tion in blockchain finance and the effectiveness of signaling and analysts as asym-
+metric information reduction mechanisms in this context. While these mechanisms
+can effectively reduce asymmetric mformation in well-functioning financial roar-
+kets, their effectiveness is limited in the blockchain finance context. With these
+observations ip rmimd, this chapter discussed how mandating tailored disclosure
+requirements, strengthening enforcement actions against fraudulent issuers and
+analysts, and enhancing educational initiatives can both reduce asymmetric infor-
+mation and raake signaling and analysts more effective in addressing this friction.
+While this chapter and these policy tmplications primarily focus on blockchain-
+based fundraising involving fungibie ickens, which has dominated the landscape
+for the past decade, they can provide valuable guidance for regulators as new forms
+of blockchain finance continue to evolve, such as INOs. Uhe issuarice and sale
+of NE'Ps pose a similarly significant asymmetric information problem and appro-
+priately and addressing tt proportionally is crucial to preventing this market from
+suffering a fate similar to that of the 1COs. As with the issuance and sale of fungi-
+ble tokens, regulators and courts should pay attention to the substantial differences
+between different types of offerings and sales in terms of the issuance process, asset
+type, degree of asymmetric information, and the potential effectiveness of signaling
+and a nals s.° Simply applying existing securities regulat tions ~ as previously done
+by the SE c with respect to offerings of fungible tokens,” and more recently in its
+inaugural enforcement action against Impact Theory’s NF'T offering’’ — may net be
+the most suitable approach.
+
+*S At least same courts appear ta recognize some of these differences between traditional offerings and
+sales of securities and bleckchain-based ones, adopting a more deferential approach tn the latter cases.
+Au example is the decision of the Southern District of New Your Court to dismiss the proposed class
+action lawsuit against decentralized crvpto exchange Uniswap. The court declined “to stretch the
+eet securities I ws to cover the conduct alleged, and concl: ude[d} that Plaintiff’ concerns are bet-
+
+er addressed to Congress than to this Court.” See Risley v. Universal Navigation Ine. , 1:22-cv-02780,
+
+‘S ILNLY. Aug 2g, 5, 2023) HCE No. go.
+7 For an overview of the SEC's pasition on fundraising involving the sale of fungible tokens, see
+
+Lewis (Cohen etal, The Ineluctable Modality of Securities Law: Why Fungible Crypto Assets Are not
+
+ape
+
+~i
+
+. See also the dissent thy SEC ) carmniissioners He ster M. Pei Ice
+
+and Mark 7, Uyeda, wh Lich A quest ons the square application of securities regulations to NET sales:
+Hester M. Peirce & Mark T. Uyeda, NEI Ps & the SEC: Statement on bnpact Theory, LLC (August 28,
+
+ste Fa
+“eprint tery
+CETERA wrk
+
+(“
+
+"Tihe NEPs were not shares of a company and did not generate any type of dividend for the
+purchasers. on We do not routinely bring enforcement actions against people that sell watches,
+paintings, of collectibles along with vague promises to build the brand and thus increase the
+
+resale value of those tangible tems. Even if the NFT sales here fit squarely within Howey, is
+this set of facts one that warrants an enforcement action?”).
+
+Downloaded from f:
+
+>. Library African studies Centre, on 15 Nov 2025 at 14:14:51, subject to the Cambridge Core terms of use, available at
+
+aeafan Terese
+OFQE es es
+

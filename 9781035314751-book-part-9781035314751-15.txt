@@ -1,0 +1,2280 @@
+5
+
+CRYPTOASSETS AND INITIAL COIN
+OFFERINGS
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons and
+
+Hagen Rooke
+A. INTRODUCTION 5.001 1. Overview 5.101
+B. WHAT ARE CRYPTOASSETS AND INITIAL 2. New York: the BitLicense Regime 5.102
+COIN OFFERINGS? 5.006 3. Other State Cryptocurrency Statutes 5.111
+Cc. UK 5.017 4. Commodity Futures Trading
+1. Categorisation of Cryptoassets 5.022 Commission 5.112
+2. E-Money and Cryptoassets 5.024 5. Financial Crimes Enforcement Network
+3. Payment Services and Cryptoassets 5.030 5.118
+4. Collective investment schemes and 6. Securities and Exchange Commission
+cryptoassets 5.036 5.119
+5. Alternative investment funds and 7. Other Federal Agencies 5.124
+cryptoassets 5.048 8. Current Legislation in Congress 5.127
+6. Carrying on of a Regulated Activity 5.054 FF. ASIA 5.128
+7. Registry, Settlement and Clearing 5.063 1. Overview 5.128
+8. Recent UK Regulatory Developments5.066 2. China 5.129
+D. EUROPE 5.086 3. Thailand 5.133
+1. Overview 5.086 4. Japan 5.137
+2. Markets in Crypto-Assets Regulation 5. Singapore 5.144
+(MiCA) 5.090 G. CONCLUSION 5.151
+E. UNITED STATES 5.101
+
+A. INTRODUCTION
+
+Distinct regulatory frameworks for cryptoassets are taking shape in key 5.001
+markets. Given that many of the non-crypto analogues to cryptoassets are
+subject to financial regulation, it is unsurprising that several jurisdictions have
+considered them in the context of financial instruments. That said, some have
+taken a different route and constructed a discrete legal regime for cryptoassets.
+
+127
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.002 Motivations for this approach vary: Some have found that the financial reg-
+ulatory regime falls short of addressing these products. Others have sought
+to present a brand new regime to reflect the novelty of cryptoassets and thus
+associate their regulatory framework with the new technology and promote
+their jurisdiction as a contemporary and welcoming environment for new
+technologies and their proponents.
+
+5.003 In contrast, some jurisdictions have set their face against cryptoassets by
+seeking to ban activities relating to them. This approach reveals a longstanding
+regulatory dilemma: What should the regulator regulate (or ban)? In essence,
+there are three choices: (i) the product (although with a dematerialised, decen-
+tralised cryptoasset, the banning of the product is challenging); (ii) activities
+in or related to it (such as trading, marketing, broking); or (iii) categories of
+participants (e.g., retail, market makers, exchanges or advisers).
+
+5.004 The approaches taken in those countries which have taken the route of prohi-
+bition show a variety of targets within these categories and are illustrative of the
+mosaic of approaches taken by those with a more liberal tendency. However,
+potentially incompatible regulatory and legal approaches to cryptoassets across
+key markets may have enormous implications for the development of the cryp-
+toasset market in the longer term.
+
+5.005 This chapter provides a high-level overview of the nature and use of cryp-
+toassets and initial coin offerings (ICOs) by analysing their regulatory treat-
+ment in several key markets. The chapter is structured as follows: Part B sets
+the scene by defining different types of cryptoassets and ICOs. Parts C—-F
+
+analyse key legal and regulatory developments in relation to cryptoassets in
+
+each of the UK, the EU, the US and Asia. Part G concludes.
+
+B. WHAT ARE CRYPTOASSETS AND INITIAL COIN OFFERINGS?
+
+5.006 Broadly speaking, cryptoassets are digital assets recorded on a distributed
+ledger. They are a secure digital representation of value or contractual rights
+that uses some type of distributed ledger technology (DLT) and can be trans-
+
+ferred, stored or traded electronically.’
+
+1 HM Treasury, FCA and Bank of England Cryptoassets Taskforce, Final Report (October 2018), available at:
+
+www.gov.uk/government/publications/cryptoassets-taskforce, at 11.
+
+128
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+The cryptoasset market has also led to the development of ‘tokenisation’, 5.007
+which is a process whereby rights to an asset are recorded as digital tokens.
+
+Most countries and regulatory authorities treat cryptoassets as assets or 5.008
+commodities, rather than a traditional currency. Generally, the precise cate-
+gorisation of a cryptoasset ultimately depends on whether it is backed by an
+underlying asset, whether it operates as a means of payment and the rights and
+entitlements that attach to its ownership.
+
+Whilst the taxonomy of cryptoassets is still coalescing, and the terminology is 5.009
+subject to evolution and some strongly held and vociferously expressed views,
+broadly speaking, regulatory authorities have grouped cryptoassets into the
+following three core categories:
+
+(1) Cryptocurrencies are generally those cryptoassets which are designed
+or intended to perform the roles of currency, principally to act as
+a medium of exchange, a store of value and a unit of account. Bitcoin
+is probably the most widely known example of cryptocurrency. Critics
+of the use of the term ‘cryptocurrencies’ challenge the ability of these
+cryptoassets to achieve these roles and their designation as ‘currency’ or
+even quasi-currency, pointing to their limited acceptance as a medium of
+exchange, volatility and near non-existent accounting role.” Whilst the
+use of the term cryptocurrencies is quite widespread, some (including
+certain regulators) use the term “virtual currencies. An alternative term
+for cryptocurrencies that is also sometimes used is “exchange tokens’, but
+this term is not without its issues. Tokens are typically representative of
+an entitlement to some asset or right. In the main, cryptocurrencies are
+not emblematic; they function as a medium of exchange, allowing their
+holder to use them by transfer to acquire goods and services, but they
+do not usually carry with them intrinsic rights and entitlements. Unlike
+security or utility token holders, exchange token holders do not have any
+rights or access to goods or services. Rather, these tokens are typically
+used as a way to reward market makers who create liquidity on a crypto-
+currency exchange.
+
+(2) Utility tokens confer on their holders the right or ability to access
+a product, asset or service. This is usually an item or service that exists
+outside the ecosystem in which the utility token operates. An example
+might be a utility token that entitles its holder to exchange it for
+
+2 See, e.g., House of Commons Treasury Committee, Crypto-assets, Twenty-Second Report of Session
+2017-19 (12 September 2018), at 4.
+
+129
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+a number of playing hours of a music streaming service. Some examples
+of utility tokens include Golem, Sonm, Siacom, OmiseGo and Augur.
+Confusingly, some tokenised cryptoassets allow the holder to use them
+to acquire capacity within the token’s own ecosystem, for example pro-
+cessing capacity. For instance, Ether is marketed, sold, and serves as ‘fuel’
+for the Ethereum blockchain. Ether is needed to pay for transactions
+and computational processes, and is also provided to miners as a reward
+for securing and validating transactions. In addition, like Bitcoin, Ether
+can also be used as a payment instrument, and thus, arguably has a dual
+purpose — in that it operates both as a cryptocurrency and a utility token.
+
+(3) Security tokens are generally issued by entities for purposes of: (i) capital
+raising (e.g., through an ICQ); (ii) the tokenisation of ownership rights;
+or (iii) profit sharing. Once issued, this form of tokens can be traded on
+a secondary market, which can be either an organised platform or a more
+informal market. It is also the case that cryptocurrencies and utility
+tokens can be traded, based on their value, but this is more of a conse-
+quence of their characteristics, rather than their primary purpose as is the
+case with security tokens. Given that security tokens are a form of capital
+raising, there is a risk that these tokens will fall within the scope of the
+existing financial services regulatory perimeter as ‘transferable securities’
+— namely, shares, contracts for differences or units in a fund, depending
+on how they are structured.
+
+5.010 AnICO refers to ‘a process in which companies, entrepreneurs, developers or
+other promoters raise capital for their projects in exchange for digital tokens
+that may represent payment for a good or service, or a security, commodity
+or derivative thereof, depending on the nature of the I[CO’s structure and the
+participants’ activities’. An ICO is a very light-touch form of an initial public
+offering (IPO), the difference being that, in an ICO, investors are offered the
+Opportunity to purchase tokens. However, like the more traditional IPOs,
+ICOs may be deemed securities offerings if they meet certain regulatory
+criteria.
+
+5.011 To launch an ICO, an issuer will typically produce a ‘white paper’, which
+describes the project itself, the DLT underlying the system, protocols and
+rules in general. The issuer will then typically announce the project to the
+public through social media, ICO aggregator websites and the project website
+itself, without the need for intermediaries. The issued tokens can be traded
+
+3 Financial Stability Board, Crypto-asset markets, Potential channels for future financial stability implications
+(10 October 2018), at 3.
+
+130
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+on particular exchange platforms (similarly to the securities offered in IPOs).
+Transactions in the tokens can be traced on websites such as Kraken, Poloniex
+or Livecoin. Given the dematerialised, digital nature of the tokens, investors
+who want to buy them need a ‘digital wallet’ into which the tokens that they
+subscribe for can be credited.
+
+The earlier ICOs were used primarily to launch new cryptocurrencies. 5.012
+However, more recently, they have been used by start-ups to fund their
+projects and the services that they propose to offer. Currently, there are few
+regulatory burdens in launching an ICO, which has been seen by many as one
+
+of the key attractions of this type of fundraising.
+
+Some ICOs have been highly successful, with USD 7.8 billion being raised 5.013
+via ICOs in 2018.* That said, a large percentage of ICOs fail. For example, an
+estimated 55 per cent of ICOs failed to complete their fundraising targets in
+the second quarter of 2018,° and their popularity has somewhat declined since
+
+the 2017 ‘crypto bubble’.
+
+ICQOs have also begun to garner attention from regulatory authorities in the 5.014
+US, the EU and Asia, with some countries denouncing [COs as a form of
+
+illegal fundraising (e.g., South Korea and China), whilst others have focused
+
+on the potential risk of losses for investors, the heightened risk of financial
+
+crime, money laundering and market manipulation.
+
+It is possible that future tailored regulation of this sector would be to its benefit 5.015
+by allowing it to have the stamp of legitimacy, and making it a viable and
+
+solid alternative to traditional securities. This has to be weighed against the
+increased burden of conducting an ICO, which is subject to regulation and the
+
+loss of simplicity which attracts interest from those disposed to this form of
+fundraising.
+
+At a national level, the differing philosophies of regulation, societal and 5.016
+economic drivers, the political climate and the sophistication of the financial
+markets have produced a patchwork of regulatory regimes. The sections that
+follow provide an overview of the rules and regulations applicable to cryp-
+
+4 CB Insights, The Blockchain Report 2020, available at: www.cbinsights.com/research/ report/blockchain
+-report-2020/, at 47.
+
+5 ICORating, ICO Market Research Q22018, available at: https://icorating.com/report/ico-market-research
+-q2-2018/, at 7.
+
+131
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+toassets in the UK, the EU, the US and Asia, and describes the legal landscape
+
+impacting the issuance of, and dealings in, cryptoassets in these jurisdictions.°
+
+C. UK
+
+5.017 Inthe UK the regulation of cryptoassets is still fairly light touch as cryptoassets
+themselves are not generally regulated, apart from specific types as explained
+further below. However, certain firms dealing with cryptoassets do fall within
+
+the scope of the UK’s Financial Conduct Authority’s (FCA) regulations.
+
+5.018 Firms categorised as ‘cryptoasset exchange providers’ or ‘custodian wallet
+providers’ are subject to regulation under the UK’s anti-money laundering
+(AML) regime. This requires firms to conduct ‘know your customer’ (KYC)
+due diligence checks on traders and users to determine their source of wealth
+and the source of their income. They must also undertake additional checks if
+the trader or user is located in a ‘high risk’ jurisdiction. In essence, this requires
+cryptoasset traders/users of exchange platforms to disclose their identities and
+exchange platforms and e-wallet provides are required to report any suspicious
+
+activity to the National Crime Agency (NCA).
+
+5.019 The definition of a cryptoasset exchange provider is given in regulation 14A of
+the UK MLRs’ and refers to ‘arranging or making arrangements’ with the view
+to exchanging cryptoassets, whether for money or for other cryptoassets. This
+is extremely broad and includes cryptoasset ATMs, peer-to-peer providers,
+ICOs and initial exchange offerings. All cryptoasset businesses falling within
+the scope of the MLRs must register with the FCA who will make a fit and
+proper assessment. Firms that are already registered or authorised with the
+FCA for other activities are required to make a separate application for such
+cryptoasset activities. In addition to this, it is currently prohibited to sell any
+products relating to derivatives of cryptoassets to retail clients. Aside from the
+money laundering requirements listed above, activities relating to cryptoassets
+themselves are not currently regulated in the UK, unless the feature or func-
+tionality of the cryptoasset or the manner in which it is structured, results in
+it being categorised as a “ specified investment’ (e.g., a share, a debt instru-
+ment, a unit in a collective investment scheme, a warrant or a wide variety of
+derivative instruments) or as a ‘payment instrument’ (e.g., e-money). If this
+
+6 The referenced laws and regulations are as of July 2023.
+7 The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations
+2017.
+
+132
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+is the case, the activity in relation to cryptoassets will fall within the current
+regulatory perimeter.
+
+This means that, under the existing UK supervisory framework, subtle differ- 5.020
+ences in the legal structure and commercial function of a cryptoasset can have
+significant regulatory consequences.
+
+Due to the growing popularity of exchange tokens and the volatility in the 5.021
+price of some cryptocurrencies (notably Bitcoin) during 2017 and 2018, the
+
+FCA issued warnings to the market regarding the risks associated with invest-
+
+ing in such products,® whilst the Prudential Regulation Authority (PRA) has
+
+issued a letter to top executives of banks, insurance companies and designated
+investment firms, warning them that cryptoassets raise concerns related
+
+to misconduct and market integrity, and stipulating a set of risk strategies
+
+and risk management systems that the PRA considers most appropriate to
+cryptoassets.’
+
+1. Categorisation of Cryptoassets
+
+At present, cryptoassets may fall into one of the following categories: 5.022
+
+(a) commodities or other forms of physical property, which means that they
+are largely unregulated from a UK financial services law perspective (save
+to the extent that any resulting contracts are classed as ‘derivatives’).
+These would include cryptoassets such as Bitcoin and Ethereum, which
+utilise blockchain and can be used as a means of exchange but do not
+embody the types of rights or access provided by a security token or
+a utility token;
+
+(b) specified investments (e.g., a share, a debt instrument, or a unit in a fund
+(including a collective investment scheme, or an alternative investment
+fund, as described in more detail in Sections 5 and 6 below)). This could
+be the case with security tokens; and
+
+(c) e-money or the provision of a payment service, as described in Sections
+3 and 4 below, depending on whether the relevant cryptoasset is seen as
+a medium of exchange or as having more narrow functions (e.g., such as
+solely enabling the payment for services provided within the particular
+
+8 See FCA, FCA reminds consumer risks investing cryptoassets (11 May 2022), available at: www.fca.org.uk/
+news/statements/fca-reminds-consumers-risks-investing-cryptoassets.
+
+9 Letter from Sam Woods, Existing or planned exposure to crypto-assets 24 March 2022) available
+at: www.bankofengland .co .uk/ prudential -regulation/letter/2022/ march/ existing -or-planned -exposure -to
+-cryptoassests.
+
+133
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+cryptoasset’s closed ecosystem). These would likely include certain types
+of utility tokens.
+
+5.023 The reason that the regulatory categorisation of a cryptoasset is important is
+that it will determine the extent to which (if at all) any authorisation, prospec-
+tus, marketing restrictions, procedural, conduct of business or AML/CTF
+requirements apply.
+
+2. E-Money and Cryptoassets
+
+5.024 It is possible that certain cryptoassets could be categorised as a form of
+e-money for UK regulatory purposes.
+
+5.025 E-money is defined under the UK Electronic Money Regulations 2011 (which
+transpose in part the EU Directive 2009/110/EC) as electronically, including
+magnetically, stored monetary value represented by a claim on the electronic
+money issuer which: (i) is issued on receipt of funds for the purposes of making
+payment transactions; (ii) is accepted by a person other than the electronic
+money issuer; and (iii) is not otherwise excluded by the Regulations."
+
+5.026 There is an explicit exclusion for monetary value stored in instruments that can
+be used to acquire goods or services only: (i) in or on the electronic money issu-
+er’s premises; or (ii) under a commercial agreement with the electronic money
+issuer, either within a limited network of service providers or for a limited
+range of goods and services"! (the so-called ‘limited network exclusion’), which
+could be relevant for arrangements involving cryptoassets. The UK Payment
+Services Regulations 2017 (PSR) introduced a notification obligation on
+companies relying on this exclusion where the total value of the payment trans-
+actions executed by the company under the limited network exclusion exceeds
+EUR 1 million over a 12-month period.”
+
+5.027 In many instances, the cryptoasset will not be treated as e-money because:
+
+(a) there is no claim against the issuer of the cryptoasset for the value of the
+cryptoasset acquired; in fact, frequently, there will not even be an issuer;
+
+(b) it does not have ‘monetary value’ (as it is not a traditional currency and
+therefore is not universally accepted as a means of payment); and
+
+10 UK Electronic Money Regulations 2011, Part 1, s 2; see also Directive 2009/110/EC, Art 2(2).
+11. Ibid. s3.
+12. UK Payment Services Regulations 2017, Part 5, s38.
+
+134
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+(c) the cryptoasset is not issued on receipt of funds (assuming the term
+‘funds’ refers to fiat currency).
+
+However, there is a risk that the success of the cryptoasset over time could alter 5.028
+how it is categorised from a regulatory perspective. For instance, cryptoassets
+
+such as utility tokens that are centrally issued and widely accepted as a medium
+
+of exchange by third parties may be viewed as e-money.
+
+If a cryptoasset is deemed to be e-money, this may require the issuer of the 5.029
+cryptoasset to be registered with the FCA, although there is a lighter touch
+regime for small e-money institutions.'’ E-money issuers are subject to
+certain capital requirements, systems and controls, reporting and operational
+requirements.
+
+3. Payment Services and Cryptoassets
+
+Consideration should also be given to whether certain activities related to 5.030
+cryptoassets could be classified as payment services for UK regulatory purposes.
+
+As described in more detail in Chapter 2, the PSR, which transposes in part 5.031
+PSD2, regulates a broad range of services including those that enable: (i) cash
+
+to be placed on a payment account; (ii) cash withdrawals to be made from
+
+a payment account; (iii) the transfer of e-money; (iv) the execution of payment
+transactions where the funds are covered by a line of credit (e.g., direct debits,
+
+credit transfers); (v) customers to purchase goods and services through their
+
+online banking facilities or by e-money; and (vi) money remittance that does
+
+not involve the creation of payment accounts.
+
+When a cryptoasset is used to facilitate a regulated payment service, the busi- 5.032
+ness carrying out this service may fall within the remit of the PSR, unless an
+exclusion applies.
+
+In many cases, the issuance, as well as the purchase and sale, of the cryptoasset 5.033
+will not amount to the provision of a payment service under the PSR, on the
+basis that the arrangements do not:
+
+(a) enable cash to be placed on a payment account or cash withdrawals to be
+made;
+(b) enable direct debits or credit transfers (e.g., standing orders) to be made;
+
+13. See FCA, Small electronic money institution (small EMI), available at: www.fca.org .uk/small-electronic
+-money-institution-small-emi.
+
+135
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+(c) facilitate payment transactions where the funds are covered by a credit
+line, since the cryptoasset holders have to pay for the cryptoasset upfront;
+and
+
+(d) there is no money remittance service, as funds are not received from
+a payer for the sole purpose of transferring a corresponding amount to
+a payee or to another payment service provider acting on behalf of the
+payee, nor are the funds received on behalf of, and made available to, the
+payee."*
+
+5.034 There is an exclusion for services based on specific payment instruments that
+can be used only in a limited way, which may be relevant in the context of
+cryptoassets, provided that they meet one of the following conditions:
+
+(a) they allow the holder to acquire goods or services only in the issuer’s
+premises;
+
+(b) they are issued by a professional issuer and allow the holder to acquire
+goods or services only within a limited network of service providers which
+have direct commercial agreements with the issuer;
+
+(c) they may be used only to acquire a very limited range of goods or services;
+or
+
+(d) they are valid only in the UK, are provided at the request of an undertak-
+ing or a public sector entity, and are regulated by a national or regional
+public authority for specific social or tax purposes to acquire specific
+goods or services from suppliers which have a commercial agreement
+
+with the issuer.
+
+5.035 Those who provide payment services in the UK may be required to be author-
+ised by the FCA and must comply with certain systems, controls and conduct
+requirements.
+
+4. Collective investment schemes and cryptoassets
+
+5.036 The UK’s regime for collective investment schemes (CIS) is established prin-
+cipally under the Financial Services and Markets Act (FSMA). Arrangements
+will be considered a CIS if they fall within the basic definition of section 235
+of the FSMA and are not excluded by the FSMA (Collective Investment
+Schemes) Order 2001, as amended (the CIS Order).
+
+14 See Payment Services Regulations 2017, Part 1, s1.
+15 Ibid., Sch 2, para (k).
+
+136
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+Although the definition of a CIS is primarily intended to catch mutual invest- 5.037
+ment funds, the definition is broad, technically complex and open to a number
+
+of differing interpretations. Unhelpfully, there is very little guidance on this
+
+topic. This therefore gives the courts latitude to interpret section 235 of the
+FSMA flexibly and purposively, and the affected parties may not even realise
+
+that the arrangement falls within the CIS definition.
+
+The definition of a CIS is deliberately broad and quite vague, and conse- 5.038
+quently capable of capturing a wide range of arrangements even if the parties
+
+to the arrangements do not intend to create or establish a fund or a collective
+investment.
+
+Specifically, a CIS is defined as: 5.039
+
+any arrangements with respect to property of any description ... the purposes or effect of
+which is to enable persons taking part in the arrangements ... to participate in or receive
+profits or income arising from the acquisition, holding, management or disposal of the
+property or sums paid out of such profits or income.'®
+
+The arrangements must be such that the participants do not have day-to-day 5.040
+control over the management of the property, whether or not they have the
+right to be consulted or give direction.'’? Whilst this appears to assume that
+someone must have control over the ‘management’ of the property, manage-
+ment is not necessarily required for an arrangement to be classified as a CIS.
+There is no definition or guidance in the FSMA or given by the FCA on the
+
+meaning of ‘management’.
+
+Different types of management can arise depending on the nature of the prop- 5.041
+erty. In practice, two main types can be distinguished:
+
+(a) management involving discretion (for instance, having the function of
+monitoring the property and deciding when to buy and sell); and
+
+(b) management of a more administrative nature, not involving the exercise
+of discretion (for instance, ensuring that there is insurance of the prop-
+erty, security, cleaning, storage, etc.).
+
+Whilst it is clear that ‘management’, at its most explicit, means management 5.042
+involving the exercise of discretion, management of a more administrative
+nature may be sufficient, if it is more than the mere passive holding of property.
+
+16 FSMA, s235(1).
+17 ~~ Ibid., 5 235(2).
+
+137
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.043 In addition, in order to be classified as a CIS, the arrangement must have
+either of the following characteristics:
+
+(a) pooling of contributions and profits or income of the participants in the
+scheme (which would include cryptoassets); or
+(b) the property is managed as a whole on behalf of the operator of the
+
+scheme.”
+
+5.044 Typically, a CIS takes in money from investors and invests it in some other
+type of property. It is that other property, plus any uninvested contributions
+and undisbursed profits and income, which would normally be regarded as the
+
+underlying property of the CIS.
+
+5.045 In the context of cryptoassets, arrangements are capable of being treated as
+a CIS in circumstances where participants pay cash to an issuer of tokens in
+exchange for a token which gives the participants/investors an entitlement to
+certain underlying property (e.g., gold coins, silver, wine, art, etc.), if the under-
+lying property is managed as a whole by a third-party (including the issuer).
+In this context, the term ‘managed’ could entail administrative functions such
+as arranging for the property to be stored and/or insured. This means that
+arrangements relating to cryptoassets need to be carefully scrutinised to deter-
+mine whether they fall under the UK CIS regime, even if the intention of the
+issuer is not to create a fund or a collective investment.
+
+5.046 Even if the arrangements fall within the basic definition of a CIS, they could
+possibly be exempt under the CIS Order, and these exemptions would have to
+be applied to each arrangement on a case-by-case basis.
+
+5.047 The regulatory consequences of an arrangement relating to a cryptoasset being
+categorised as a CIS are twofold:
+
+(1) it may trigger the requirement by certain parties to be authorised by
+a regulatory body (e.g., the FCA), which in turn will trigger the require-
+ment to comply with certain rules; and regulations (e.g., the rules in the
+FCA Handbook, which are applicable to regulated financial services
+firms); and
+
+(2) it may restrict the ability to market the cryptoasset to certain professional
+investors, high net worth individuals or certified sophisticated investors.””
+
+18 Ibid., s235(3).
+19 Ibid., s238(1).
+
+138
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+5. Alternative investment funds and cryptoassets
+
+In the UK, there is a quite separate regime for alternative investment funds 5.048
+(AIF). Whilst there is some overlap in the definition of an AIF and a CIS,
+
+from a regulatory perspective, they fall under different rules and regulations.
+
+An AIF is defined in the Alternative Investment Fund Managers Directive 5.049
+(AIFMD)” as any ‘collective undertaking including investment compartments
+thereof, which raises capital from a number of investors with a view to invest-
+
+ing it in accordance with a defined investment policy and which is not required
+
+to be authorised under Article 5 of Directive 2009/65/EU’.?! All elements of
+
+the AIF definition must be present in order for the cryptoasset to be treated
+
+as an AIF.
+
+An AIF is a particular type of fund/collective investment vehicle, which over- 5.050
+laps in certain respects with the definition of a CIS, but the two are not exactly
+
+the same. For example, an arrangement structured as a close-ended body cor-
+
+porate is capable of being categorised as an AIF, whereas such an entity would
+
+not be categorised as a CIS.
+
+A cryptoasset arrangement which meets the basic definition of an AIF under 5.051
+the AIFMD will not, however, constitute an AIF if it falls within an exemp-
+
+tion under Article 2 of the AIFMD. These exemptions apply to holding
+companies, certain joint ventures and securitisation special purpose vehicles,
+
+and would have to be assessed on a case-by-case basis.
+
+Arrangements which relate to body corporates, partnerships, unincorporated 5.052
+associations and funds set up as trusts, which pool together capital raised from
+participants/investors for the purposes of investment (e.g., the pooled capital is
+
+used to purchase gold, silver or art) with a view to generating a pooled return
+
+for those investors from investments” (e.g., the arrangements are capable of
+generating a return for the participants), may amount to an AIF.
+
+As is the case with CISs, the regulatory consequences of an arrangement relat- 5.053
+ing to a cryptoasset being categorised as an AIF may trigger a requirement for
+the manager to be authorised, the appointment of a depositary, as well as com-
+pliance with various procedures, controls, capital and conduct requirements.
+
+20 As amended by the Alternative Investment Fund Managers (Amendment) (EU Exit) Regulations 2019 the
+UK AIFMD.
+
+21.  AIFMD (which transposes in part Directive 2011/61/EU), Art 4(1)(a).
+
+22. FCA Perimeter Guidance (PERG) Chapter 16.2, Question 2.3.
+
+139
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+There are also restrictions in relation to the marketing of AIFs, including the
+type of investors who can be marketed to, prior notifications to EU regulators
+and reliance on private placement rules.
+
+6. Carrying on of a Regulated Activity
+
+5.054 Arrangements relating to cryptoassets may entail the carrying on of a regulated
+activity for UK regulatory purposes.
+
+5.055 Section 19 of the FSMA states that a person may not carry on a regulated
+activity in the UK, or purport to do so, unless he is an authorised person,
+exempt person or an exclusion applies. This is referred to as the ‘general prohi-
+bition’, and carrying on a regulated activity in breach of the general prohibition
+is a criminal offence and may result in certain agreements being unenforceable.
+
+5.056 A regulated activity is described in the FSMA as a specified activity that relates
+to a specified investment or property of any kind and is carried on by way of
+business.”* Specified activities, in turn, include dealing as principal or agent in
+
+t,* making arrangements ‘with a view’ to persons buying
+
+a specified investmen
+and selling certain specified investments,” as well as safeguarding and admin-
+
+istering assets.”°
+
+5.057 Further, specified investments include shares, debt instruments, ClISs,
+e-money and derivatives, as defined in the FSMA (Regulated Activities)
+Order 2001 (the RAO). Whilst cryptoassets are not currently identified as
+a specified investment, the characteristics of cryptoassets would have to be
+assessed against the criteria of each specified investment to determine whether
+it is within scope.
+
+5.058 In addition, any platform on which the cryptoassets are traded or exchanged
+may be considered to be a regulated market, a multilateral trading facility or
+an organised trading facility, if the cryptoasset falls within the definition of
+a financial instrument under Part 1 of Schedule 2 to the RAO (the catego-
+ries of financial instrument are derived from the EU’s Markets in Financial
+Instruments Directive (Directive 2014/65/EU) and overlap with but are nar-
+rower than the UK-only regime that applies to specified investments).
+
+23 FSMA, Part 2.
+
+24 FSMA (Regulated Activities) Order 2001, Arts 14 and 22.
+25 Ibid., Art25(2).
+
+26 Ibid., Art 40.
+
+140
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+Even if a regulated activity is being performed, authorisation under the FSMA_ 5.059
+may not be required if an exclusion is available. There are various exclusions in
+the RAO that may be relevant in the context of cryptoassets, including in rela-
+tion to activities carried out by an ‘overseas person’, or in connection with the
+sale of goods or the supply of services, or there is the ‘absence of holding out’.
+
+Cryptoassets such as security tokens are capable of being treated as specified 5.060
+investments for the purposes of the RAO where they have the characteristics
+of securities such as shares, bonds or units in CIS.
+
+If the issuer of a cryptoasset is deemed to perform a regulated activity and there 5.061
+is no available exclusion, there are three consequences of the cryptoasset being
+
+categorised as a specified investment under the FSMA and the RAO:
+
+(i) the marketing of the cryptoasset may be restricted under the FSMA”’ or
+subject to compliance with certain conduct rules;
+
+(ii) accessing the platform or exchange and its use by participants may be
+restricted; and
+
+(iii) the operator of the platform, the custodian of the cryptoassets, the issuer
+of the cryptoasset and those who make arrangements for others to acquire
+the cryptoassets may have to be authorised. This in turn would trigger
+the requirement to comply with certain capital, systems, controls and
+conduct requirements.
+
+Even if the cryptoasset is not categorised as a specified investment under the 5.062
+FSMA and the RAO, the platform or exchange on which the cryptoasset
+is bought or sold may be considered a commodity trading platform. A pure
+commodity platform would not currently be required to be regulated in the
+
+UK under the FSMA.
+7. Registry, Settlement and Clearing
+
+Many cryptoasset systems will use DLT to register the transfer of cryptoassets 5.063
+between parties. The use of DLT itself does not mean that a cryptoasset will
+
+be subject to UK regulation. However, as previously mentioned, systems which
+involve the transfer of digital assets against value (i.e., cryptoasset exchange
+providers) in the UK, are required to register with the FCA and comply with
+
+AML procedures.
+
+27 See FSMA, ss 21 and 238.
+
+141
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.064 Cryptoasset arrangements may also require a settlement system in order to
+transfer the cryptoasset from one account or e-wallet to another and record
+the transaction pursuant to which the cryptoasset is transferred, as well as the
+transfer of the corresponding ‘consideration’. Indeed, if over time the cryp-
+toasset becomes accepted as a medium of exchange for goods and services, it
+may be necessary either to expand its registry system into a payment system
+or a settlement system, or to develop interoperability between the cryptoasset
+settlement system and other cryptocurrency and/or fiat currency payment
+systems, which may result in it developing into a clearing system.
+
+5.065 An entity which interposes itself between ‘counterparties’ to certain types of
+contracts, thereby becoming the buyer to every seller and the seller to every
+buyer, may be required to be authorised or registered as a central clearing
+party (CCP). In the UK, CCPs are supervised by the Bank of England and
+are subject to various capital, systems and controls, margin and procedural
+requirements.
+
+8. Recent UK Regulatory Developments
+
+5.066 As noted above, the volatility in the price of certain cryptoassets such as
+Bitcoin has led to both the FCA and the PRA issuing warnings to the market
+regarding the risks associated with investing in such products and reminding
+investors that the purchase and sale of cryptoassets are not subject to safeguards
+and protections, as they are unregulated in the UK.
+
+5.067 In March 2018, Her Majesty’s Treasury (HMT), the FCA and the Bank of
+England established a taskforce (the Taskforce) to assess the current regulation
+of cryptoassets in the UK and to determine whether all cryptoassets should be
+subject to specific regulatory oversight. In October 2018, the Taskforce issued
+a report which indicated that cryptoassets would be subject to greater regula-
+tory oversight and supervision in the coming years (the Report).”*
+
+5.068 In the Report, HMT announced that they intended to consult the Market
+on whether the existing regulatory perimeter needs to be extended to capture
+other types of cryptoassets with comparable features to other financial instru-
+ments such as shares or units in collective investment schemes.
+
+28 HM Treasury, FCA and Bank of England Cryptoassets Taskforce, supra note 1.
+
+142
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+To this end, HMT published a consultation paper in February 2023,” where 5.069
+they set out their vision for the future regulation of cryptoassets and the policy
+objectives designed to effectively regulate cryptoassets without negatively
+affecting the potential benefits of the technology behind them.
+
+The overarching policy objectives and principles are to: 5.070
+
+a) encourage growth, innovation and competition in the UK;
+
+b) enable consumers to make well-informed decisions, with a clear under-
+standing of the risks involved;
+
+c) protect UK financial stability; and
+
+d) protect UK market integrity.
+
+There are three core design principles for the future financial services regula- 5.071
+tory regime which are:
+
+a) ‘same risk, same regulatory outcome’ — the regime will take an activities
+based approach to the regulation of cryptoassets rather than regulating
+individual types of cryptoassets. There are some exceptions for specific
+systemic risks;
+
+b) ‘proportionate and focused’ — the focus will be particularly where end
+users are not aware of the risks; and
+
+c) ‘agile and flexible’ — the framework will be designed to evolve with the
+changing technology and to enable participation in any international
+standard settings.
+
+HMT envisage a phased approach to the regulation, starting with priority areas 5.072
+which are those with the greatest risk. This process has already started with
+the passing into law of the Financial Services and Markets Act 2023 (FSMA
+2023) that will introduce a regime to regulate fiat-backed stablecoins used in
+payment. This regime will cover issuance, custody and payment of stablecoins.
+
+Further, FSMA 2023 introduces a new term ‘Digital Settlement Assets’ 5.073
+(DSAs). These are digital representations of value or rights, whether or not
+cryptographically secure, that:
+
+i) can be used for the settlement of payment obligations;
+ii) can be transferred, stored or traded electronically; and
+iii) uses technology supporting the recording or storage of data (which may
+
+include DLT).
+
+29 HM Treasury, Future financial services regulatory regime for cryptoassets: Consultation and call for evidence.
+February 2023.
+
+143
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.074 This is a wide definition that is likely to be fine-tuned under future government
+regulation but will definitely cover stablecoins which are the focus of Phase 1
+of the planned approach to regulation. The Bank of England and the Payment
+Services Regulator will have a regulatory remit over DSAs and will therefore be
+responsible for the rules and regulatory guidance governing these assets.
+
+5.075 The FSMA 2023 also introduces a definition for cryptoasset which is widely
+drawn and captures ‘any cryptographically secured digital representation of
+value or contractual rights that — (a) can be transferred, stored or traded elec-
+tronically, and (b) that uses technology supporting the recording or storage of
+data (which may include distributed ledger technology)’. Whilst this is broadly
+similar to the definition used in the MLRs, it references a wider range of
+underlying technology. The intention is that HMT and the government want
+to regulate the activities conducted in relation to the cryptoassets, rather than
+the underlying assets themselves. ‘The aim of this is to try and keep consistency
+with the traditional regulation of financial services, and to avoid having to
+impose regulations on underlying non-financial services for which cryptoassets
+may be used.
+
+5.076 The government is proposing to bring the following activities involving
+cryptoassets into the regulatory perimeter, with the examples provided being
+indicative and not exhaustive:
+
+1) issuance activities — issuance and redemption of fiat-backed stablecoin,
+admitting a cryptoasset to a cryptoassets trading venue, making a public
+offer of a cryptoasset;
+
+2) payment activities — execution of payment transactions or remittances
+involving fiat-backed stablecoins;
+
+3) exchange activities — operating a cryptoasset exchange provider, post
+trade activities in cryptoassets;
+
+4) investment and risk management services — dealing in cryptoassets as
+principal or agent, arranging (bring about deals) in cryptoassets, making
+arrangements with a view to transactions in cryptoassets, advising on
+cryptoassets;
+
+5) lending, borrowing and leverage activities — operating a cryptoasset
+lending platform;
+
+6) safeguarding and/or administration activities — operating a custodial
+wallet for fiat-backed stablecoin or other cryptoasset; and
+
+7) validation and governance activities — mining or validating transactions,
+or operating a node on a blockchain, using cryptoassets to run a validator
+node infrastructure on a proof of stake network.
+
+144
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+The list of proposed cryptoasset activities set out above seeks to incorporate the 5.077
+full scope of activities that currently require registration under the MLRs into
+
+the regulatory perimeter of the FSMA using a specific authorisation process
+
+for firms carrying out cryptoasset activities.
+
+The activities will be phased in with the focus for phase 1 being any activities 5.078
+involved with stablecoin such as payment activities and safeguarding. Activities
+involving cryptoassets such as exchange activities and dealing in cryptoassets as
+principal are earmarked for phase 2 of the regulations.
+
+There is also an intent to include cryptoassets within the list of ‘specified 5.079
+investments’ in Part HI of the RAO, ensuring that certain activities involving
+cryptoassets ‘by way of business’ would fall within the scope of section 19 of
+the FSMA and therefore any persons undertaking such activities would require
+UK authorisation. However, the decision has been made not to expand the
+definition of ‘financial instrument’ (as per Part 1 to Schedule 2 of the RAO)
+to include cryptoassets specifically on the basis that, as explained above, the
+definition of financial instrument is derived from the Markets in Financial
+Instruments Directive (MiFID) and including cryptoassets within this frame-
+work would not be appropriate, given the particular risks and characteristics
+associated with such instruments. By adopting the approach of including
+cryptoassets within the list of specified investments but not the list of financial
+instruments, the FCA will be provided with rule-making powers to devise tai-
+lored rules for the regulation of cryptoassets, as opposed to the MiFID derived
+requirements automatically applying to them. Lastly, for those firms carrying
+on activities that fall outside the scope of the FSMA (i.e., they are carried on
+by unregulated firms), the new Designated Activities Regime (DAR) in the
+FSMA will enable HMT to either prohibit such activities or write rules that
+apply to firms carrying on such activities.*°
+
+HMT is expanding the geographical scope to cover providers based both in 5.080
+the UK and overseas who are conducting activities with customers based in
+the UK. It is probable that any firms operating cryptoasset trading venues
+are likely to require subsidiarisation in the UK in order to engage with UK
+based customers. As an alternative, HMT may seek an agreement with third
+countries to recognise their equivalent standards with regards to cryptoasset
+regulation and therefore providers from those countries would not need further
+
+UK authorisation. In July 2020, HMT launched a consultation to bring the
+
+30 HM Treasury. Future financial services regulatory regime for cryptoasset. Consultation and call for evidence.
+February 2023.
+
+145
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+promotion of certain cryptoassets within the scope of the UK’s financial
+promotion regime to mitigate the risk of misleading advertising and improve
+the quality of information provided to consumers. The consultation sought to
+ensure that cryptoasset promotions are held to the same standard of fairness,
+clarity and accuracy that apply to promotions for other financial services. The
+government published their response in January 2022.°*!
+
+5.081 After considering the feedback provided by the industry, the government
+has decided to introduce a bespoke exemption from the financial promotion
+restriction in section 21 of the FSMA. This exemption will allow cryptoasset
+businesses registered with the FCA under the MLRs who are not otherwise
+authorised persons, to communicate their own financial promotions in relation
+
+to qualifying cryptoassets.
+
+5.082 The concern from the industry was that it was very unlikely that cryptoasset
+businesses would fall within the definition of an authorised person in order to
+be exempt from section 21 of the FSMA and they also would not fall within
+any exemptions provided by the Financial Promotions Order (“FPO”). This
+would therefore severely limit the ability of cryptoasset businesses to issue
+financial promotions.
+
+5.083 The new exemption allows registered cryptoasset exchange providers or
+custodian wallet providers to communicate their own promotions in relation
+to qualifying cryptoassets. They will not be allowed to approve financial pro-
+motions of others, nor will they be able to communicate their own financial
+promotions in relation to other controlled investments.
+
+5.084 The FCA will be granted powers to respond to breaches of the financial pro-
+motion rules by registered cryptoasset providers who rely on the exemption.
+However, there will still be no consumer protection for most cryptoassets and
+Non-Fungible Tokens (NFTs) and neither are protected under the Financial
+
+Services Compensation Scheme.
+
+5.085 The intention is for the exemption to be temporary. The government intends
+for stablecoin to be brought within the scope of the financial promotion rules
+and will be undertaking a further consultation regarding unbacked cryptoassets.
+
+31 HM Treasury. Cryptoasset promotions: Consultation response (January 2022).
+32 Financial Services and Markets Act 2000 (Financial Promotions Order) 2005.
+
+146
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+D. EUROPE
+1. Overview
+
+It is important to note that there is currently no EU-wide regime for the reg- 5.086
+ulation of cryptoassets, which means that each EU Member State is generally
+free to establish its own authorisation and regulatory requirements for activ-
+ities related to cryptoassets. Therefore, the analysis of whether the activities
+related to cryptoassets need to be regulated, and if so, how, differs between
+EU member states. This country-by-country approach is challenging for the
+growth of cryptoassets which, by their nature, are international in their appeal,
+and cross-border in their application and infrastructure. It also presents a risk
+of regulatory arbitrage, with creators and promoters of cryptoassets being
+drawn to those jurisdictions with the more benign regimes, which may also
+provide the least amount of scrutiny and oversight.
+
+It should also be noted that regulatory attitudes are not necessarily consistent 5.087
+within the same regulatory community. For example, central bankers, con-
+cerned with the supervision of their respective currencies and systemic risks,
+
+have a different attitude to cryptoassets than their regulatory counterparts who
+
+are charged with consumer protection or discouraging criminal endeavours.
+
+The existing financial services regulatory framework in the EU was not 5.088
+designed with the use of cryptoassets in mind.
+
+This will, however, all change with the introduction of the Regulation on 5.089
+Markets in Crypto-Assets (MiCA). After years of discussion, a final version
+was agreed in September 2022 and is expected to enter into force from
+mid-2024. The MiCA will establish a regulatory framework for cryptoasset
+
+services across the EU.
+2. Markets in Crypto-Assets Regulation (MiCA)
+
+The MiCA regulation applies to three categories of addressees: 5.090
+
+1) Issuers of cryptoassets: any legal person who offers any type of cryp-
+toassets to the public or seeks the admission of such cryptoassets to
+a trading platform for cryptoassets.
+
+2)  Cryptoasset service providers (CASPs): any person whose occupation
+or business is the provision of one or more cryptoasset services to third
+parties on a professional basis.
+
+147
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+3) Any person, in respect of acts that concern trading in cryptoassets that
+are admitted to trading on a trading platform for cryptoassets operated
+by an authorised cryptoasset service provider, or for which a request for
+admission to trading on such a trading platform has been made.
+
+5.091 Supranational and national organisations, such as the European Central Bank,
+and companies that provide crypto services only for their respective parent
+companies or subsidiaries are exempt from this requirement. Crypto tokens
+that are not fungible with other crypto tokens are also exempt.*? NFTs are
+thus excluded from the scope of the MiCA regulation. This has been a subject
+of controversy, as NFT's offered in large quantities are certainly fungible. If
+necessary, a review clause for specific regulatory regimes may be introduced at
+a later date to rectify this.
+
+5.092 The scope of the regulation is extremely broad. The MiCA covers both issu-
+ance and offering of cryptoassets in the EU. This encompasses in effect all
+cryptoassets worldwide, except those that cannot be subscribed from the EU.
+The comprehensive application results in a de facto global claim to the MiCA’s
+validity, since cryptoassets and services are not limited to national markets, but
+usually take place at least in part within the EU. If crypto-related services are
+to be offered to European customers: (1) they must be subject to the MiCA
+regime, (2) a physical presence must be established in the EU and (3) a permit
+must be obtained. The so-called reverse solicitation (i.e., if the provision of
+the service is carried out at the exclusive instigation of the clients) is exempt
+from this. The internationalisation of the crypto market adds to the regulatory
+difficulty. The complexity and scope of regulating potentially MiCA-relevant
+
+matters will be a challenge for the relevant national supervisory authorities.
+
+5.093 Under the MiCA regime, all cryptoassets listed are subject to regulations
+regarding the public offering, admission to a trading platform, content, form
+and publication of the white paper, the information and reporting obligations
+to the supervisory authority and the feedback obligations of the issuer. White
+papers, in particular, play a crucial role. They serve as a prospectus for cryp-
+toassets, presenting potential holders with the issued cryptoasset’s character-
+istics. The regime sets out the general standard for white papers, in order to
+create EU-wide standardisation and legal certainty. Such white papers must
+contain information not only about the issuer, the cryptoasset itself, the risks
+and rights associated with the cryptoasset, but also about the negative environ-
+mental and climate impact of the consensus mechanism used to issue the asset.
+
+33. MiCA, Art. 2(2a).
+
+148
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+The MiCA regulation defines cryptoassets relatively broadly. Crypto value is 5.094
+defined as a ‘digital representation of a value or a right which may be trans-
+
+ferred and stored electronically, using distributed ledger technology or similar
+technology’..** Further subcategories of crypto value are also defined. This
+includes asset-referenced tokens (ART), defined as a ‘type of cryptoasset that
+
+is not an electronic money token and that purports to maintain a stable value
+
+by referencing to any other value or right or a combination thereof, including
+
+one or more official currencies’. Electronic money tokens (EMT) are defined
+
+as ‘cryptoassets which purport to maintain a stable value by referencing to an
+
+official currency’.
+
+Both ARTs and EMTs are subject to additional requirements. This concerns 5.095
+issuer capitalisation, reserve assets, governance requirements for the issuer and
+enhanced information requirements for regulators. In order to offer ARTs to
+
+the public in the EU or be admitted to trading on a crypto platform, an issuer
+of ARTs must be established and licensed in the EU. ARTs are required to:
+
+1. putin place robust governance arrangements to identify, manage, monitor
+and report the risks to which it is exposed;
+
+2. maintain a recovery plan that provides for actions the issuer must take
+to restore compliance with the requirements applicable to the reserve of
+assets; and
+
+3. treat customers fairly.
+
+The issuance of EMTs is only permitted for EU credit institutions and for 5.096
+
+electronic money institutions authorised under the E-money Directive.
+
+In addition to cryptoassets, the MiCA regulation also regulates the provision 5.097
+of crypto services. This refers to the custody and management of cryptoassets
+
+for third parties, the operation of a trading platform for cryptoassets, the
+exchange of cryptoassets with money, the exchange of cryptoassets with other
+cryptoassets or the execution of orders for cryptoassets. In addition, there are
+regulations on cryptoasset advisory services and the provision of portfolio
+management services.
+
+CAP will be subject to a licensing requirement.* However, this only applies 5.098
+to those entities that are not already authorised and wish to provide services
+exclusively in connection with cryptoassets. Existing regulated entities (e.g.,
+banks, fund managers and central securities depositories) are exempt from
+
+34. MiCA, Art 3.
+35. MiCA, Art. 53.
+
+149
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+the requirement to obtain authorisation, provided that they intend to provide
+crypto services, which are comparable to the regulated services they already
+offer. In such cases, only an obligation to inform the national authority exists;
+otherwise, applications for permission must be submitted to the competent
+supervisory authority in the respective home country.*® This must include
+a detailed business plan, information on equity capital, documentation of gov-
+ernance arrangements, information on the owners, evidence of the suitability
+of the managers, a description of the internal control mechanisms and a risk
+analysis.
+
+5.099 Receipt of such a request must be acknowledged in writing by the national
+authority bodies within five working days.*’ Thereupon, it is incumbent upon
+the authority to review the application for completeness within 25 days of
+receipt, and following confirmation thereof, to issue a reasoned decision within
+40 days. ‘The authority then has a further five days to notify the company of its
+decision on whether to grant or refuse the permit.
+
+5.100 The MiCA regulatory framework has created a first step towards a unified and
+consumer-friendly EU crypto market, which can gain international traction
+and serve as a model for other jurisdictions.
+
+E. UNITED STATES
+1. Overview
+
+5.101 In the US, market participants have to grapple with a patchwork regulatory
+framework spanning both federal and state regulators when operating in the
+cryptoassets space. This section provides a high-level overview of the New
+York state regulatory framework for cryptoassets — which is the most devel-
+oped regime among the 50 states — and the federal regulatory framework for
+cryptoassets.
+
+2. New York: the BitLicense Regime
+
+5.102 The state of New York has been at the forefront of cryptoasset regulation in
+the US since 2014. On June 3, 2015, New York became the first state to imple-
+
+36 = =MiCA, Art. 54(1).
+37. MiCA, Art. 55.
+
+150
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+ment a comprehensive cryptocurrency regulatory regime, popularly known as
+‘BitLicense’.**
+
+Under the BitLicense regime, companies engaged in cryptocurrency business 5.103
+activities are required to undergo a thorough application process, obtain
+
+a license, abide by numerous compliance requirements similar to banks and
+
+other financial institutions, and be subject to examinations by the New York
+Department of Financial Services (DFS).
+
+Under the BitLicense, a ‘virtual currency’ is defined as a digital unit that is 5.104
+a digital medium of exchange or form of stored value (with specific exceptions
+
+for prepaid cards, customer rewards programs, in-game currency and reward
+points).*? Companies that conduct ‘virtual currency business activities’, as
+defined in the BitLicense regulations, and that operate in New York, or engage
+
+in business with New York-based customers, are subject to the BitLicense
+regime.”
+
+Under the BitLicense, the following five activities constitute ‘virtual currency 5.105
+business activities’:
+
+(i) receiving virtual currency for transmission, or transmitting virtual cur-
+rency through a third-party;
+
+(ii) maintaining custody of virtual currency or holding virtual currency on
+behalf of others;
+
+(iii) buying or selling virtual currency as a customer business;
+
+(iv) performing virtual currency exchange or conversion services (whether
+converting virtual currency to fiat currency or vice versa; or converting
+one type of virtual currency for another type of virtual currency); and
+
+(v) controlling, administering, or issuing virtual currency.*!
+
+The BitLicense exempts several activities from the licensing regime. For 5.106
+example, parties who engage purely in software development and dissemina-
+tion do not fall under BitLicense.”
+
+There are many unanswered questions as to the particular circumstances in 5.107
+which various exceptions would apply. For example, the BitLicense exempts
+
+38 23 N.Y.C.R.R. Part 200 (Virtual Currencies), available at: www.dfs .ny.gov/legal/regulations/ adoptions/
+dfsp200t.pdf (hereinafter: BitLicense).
+
+39 BitLicense, § 200.2(p).
+
+40 Thid., § 200.3(a).
+
+41 Ibid., § 200.2(q).
+
+42 Ibid., § 200.2(q).
+
+151
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+from its licensing obligations the transmission of ‘nominal amounts’ of
+virtual currency for ‘non-financial purposes’.* Whilst neither ‘nominal’ nor
+‘non-financial’ have been defined, some have surmised that this is seemingly
+aimed at exempting blockchain companies that want to use cryptocurrency
+ledgers to record non-financial metadata (i.e., a document notary service or an
+identity validation tool).“
+
+5.108 However, whether this exception would apply to the use of a nominal amount
+of cryptocurrency to create a ‘digital contract’ is less clear. Likewise, there are
+several grey areas as to whether certain businesses are engaged in one of the five
+qos . * 458 5) .
+virtual currency business activities’, or in mere software development.
+
+5.109 Inresponse to criticism of its arduous application requirements, DFS proposed
+a framework for conditional BitLicenses in June 2020.” Conditional licensees
+may collaborate with an authorised BitLicense holder or limited purpose trust
+company to operate as a virtual currency business.”
+
+5.110 In addition to BitLicense holders, New York also allows businesses chartered
+as a limited purpose trust company, or otherwise chartered under New York
+banking law, to engage in virtual currency business activity after DFS approv-
+al.*” Similar to the BitLicense regime, companies seeking status as a limited
+purpose trust company must complete a thorough application process and will
+be subject to DFS examinations.
+
+3. Other State Cryptocurrency Statutes
+
+5.111 Whilst several other states have enacted statutes governing cryptocurrencies,
+these statutes do not create a comprehensive cryptocurrency regulatory regime
+in the style of the New York’s BitLicense. Typically, these statutes regulate
+virtual currency businesses under states’ money transmission laws, as applica-
+ble. The Uniform Law Commission has introduced two regulatory frameworks
+to regulate virtual currency-related activity at the state level.” The framework
+
+43 Ibid., § 200.2(q)(1).
+
+44 See, e.g., Peter Van Valkenburgh, BitLicense: It’s not just for New Yorkers, Coincenter (13 July 2015), avail-
+able at: https://coincenter.org/entry/bitlicense-it-s-not-just-for-new-yorkers.
+
+45 Request for Comments on a Proposed Framework for a Conditional BitLicense, N.Y. State Dep’t of Fin.
+Servs. (24 June 2020).
+
+46 Ibid.
+
+47 N.Y. Comp. Codes R. & Regs. tit. 23, § 200.3(c).
+
+48 Uniform Regulation of Virtual-Currencies Businesses Act, ULC (July 2017), available at: www.uniformlaws
+.org/ HigherLogic/ System/ DownloadDocumentFile .ashx 7DocumentFileKey = ef45a10b -ac62 -ad3d -2f42
+-588d7eac3e40&forceDialog=0.
+
+152
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+is similar to the New York BitLicense regime. No state has yet adopted the
+model law in its entirety, but California, Nevada and Illinois have introduced
+
+bills that would largely do so.”
+4. Commodity Futures Trading Commission
+
+With respect to cryptoassets, perhaps the most important question is whether 5.112
+— based on the facts around its development, issuance and characteristics — the
+cryptoasset is a security or commodity. The answer will determine whether
+the cryptoasset is subject to significant regulatory oversight by the Securities
+and Exchange Commission (SEC) or the Commodity Futures Trading
+Commission’s (CFTC) enforcement authority over trading in commodities
+(assuming that the cryptoasset does not underlie a derivatives product, in
+which case such product will be subject to the CFTC’s full regulatory over-
+sight regime). Additionally, cryptoasset exchanges that facilitate the buying
+and selling of cryptoassets will be subject to money transmission regulations
+overseen at the federal level by the Financial Crimes Enforcement Network
+
+(FinCEN).
+
+Since 2015, the CFTC has taken the position that cryptocurrencies (such as 5.113
+Bitcoin) are ‘commodities’.*° With respect to commodities, the CFTC has
+limited enforcement authority to protect against manipulation and fraud.
+However, if futures, options, swaps and other derivative contracts reference
+
+the price of Bitcoin or another virtual currency that is considered a commod-
+
+ity, such contracts would be subject to the CFTC’s full regulatory jurisdiction
+
+under the Commodity Exchange Act (CEA) and CFTC rules.
+
+One area that the CFTC has focused on through enforcement actions, is 5.114
+margin trading offerings on unregulated spot exchanges.*' On March 24, 2020,
+
+49 See Digital Financial Assets Businesses, A.B. 39 (Cal. 2023-2024); Uniform Money Transmission
+Modernization Act, H.B. 3479 (Ill. 2023); Digital Financial Asset Business Activity Law, $.B. 360 (NV
+2023).
+
+50 See In re Coinflip, Inc., CFTC No. 15-29, 2015 WL 5535736 (Sept. 17, 2015); see also CFTC v. McDonnell,
+No. 18-CV-361, 2018 WL 1175156, at *1 (E.D.N.Y. Mar. 6, 2018): ‘A “commodity” encompasses virtual
+currency both in economic function and in the language of the statute.’
+
+51 See CFTC v. Ipoal Ltd., 2019 U.S. Dist. LEXIS 68993 (D.D.C. Mar. 04, 2019), 1pool failed to register with
+the Commission as a FCM despite soliciting orders from U.S. non-ECPs for retail commodity transactions
+acting as a counterparty to these transactions, and accepting funds in the form of BTC to margin, guarantee,
+or secure the transactions; see also In re BXFNA Inc. d/b/a Bitfinex, CFTC No. 16-19 (2 June 2016), available at
+www.cftc.gov/ide/groups/public/@lrenforcementactions/documents/legalpleading/enfbfxnaorder060216.pdf
+(finding that Bitfinex engaged in illegal, off-exchange retail commodity transactions and failed to register as
+
+a FCM).
+
+153
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+the CFTC voted to unanimously approve its final interpretive guidance on
+the term ‘actual delivery’ for retail commodity transactions in virtual currency.”
+
+5.115 Under section 2(c)(2)(D) of the CEA, retail commodity transactions are
+defined as transactions in a commodity that are offered to or entered into with
+
+retail customers?
+
+> on a margined, leveraged or financed basis. If a transaction
+qualifies as a retail commodity transaction, it is treated ‘as if it is a futures con-
+tract and must be traded on a CFTC-registered designated contract market.
+One exception to section 2(c)(2)(D) is for transactions that result in ‘actual
+delivery’ of the purchased commodity to the buyer within 28 days of execution.
+In the final guidance, the CFTC notes that it continues to interpret the term
+‘virtual currency’ broadly. With respect to whether or not ‘actual delivery’ has
+occurred in a margined, leveraged or financed transaction in virtual currency,
+the CFTC set forth the following two-step approach: (A) The customer must
+secure (i) possession and control of the entire quantity of the virtual currency,
+irrespective of whether it was purchased with any financing arrangement, and
+(ii) the ability to use the entire quantity of the virtual currency freely in com-
+merce no later than 28 days from the date of the transaction and at all times
+thereafter; and (B) the seller must not retain any interest or control over the
+commodity purchased with any leverage or margin at the expiration of 28 days
+from the date of the transaction.”
+
+5.116 The CFTC has also seen a wave of entities applying to become registered
+contract markets that offer Bitcoin derivatives. In 2019, the CFTC approved
+the applications of ErisX and LedgerX to operate as designated contract
+markets offering physically settled Bitcoin futures. Both entities also operate
+CFTC-registered clearing houses that clear Bitcoin products. As demand for
+derivatives in cryptoassets grows, it is certain that more platforms will register
+
+with the CFTC to provide regulated offerings.
+
+5.117 Much like the FCA innovation hub, the CFTC’s LabCFTC fosters respon-
+sible innovation in the FinTech space and assists FinTech companies in
+understanding how the US commodities laws and regulations may affect
+
+their business. To that end, in October 2019, the Chairman of the CFTC
+
+52 See Retail Commodity Transactions Involving Certain Digital Assets, 85 Fed. Reg. 37,734 (24 June 2020).
+
+53 A ‘retail customer’ is any entity that does not qualify as an ECP or as an eligible commercial entity (ECE).
+See CEA § 2(c)(2)(D)(iv). If both counterparties to the transactions are ECPs, then they do not need to rely
+on the ‘actual delivery’ exception under § 2(c)(2)(D) of the CEA.
+
+54 See Retail Commodity Transactions Involving Certain Digital Assets, 85 Fed. Reg. 37,734, 37735-36 (24 June
+2020).
+
+55 See CFTC: LabCFTC, available at: www.cftc.gov/LabCFTC/index.htm.
+
+154
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+announced that LabCFTC was elevated to an independent operating office of
+the CFTC that reports directly to the Chairman.”*
+
+5. Financial Crimes Enforcement Network
+
+FinCEN is a division within the US Treasury Department. Entities that 5.118
+facilitate the transfer of funds (i.e., a ‘money transmitter’) must register with
+FinCEN as a ‘money services business’. In 2019, FinCEN published guidance
+on application of money transmitter rules to activities involving cryptoassets.*”
+In this guidance, FinCEN defined ‘virtual currency’ broadly as a ‘medium of
+exchange that can operate like currency, but does not have all the attributes of
+“real” currency’.°* Generally, entities that register as a money services business
+must implement policies and procedures to comply with the Bank Secrecy Act,
+as well as reporting, transaction monitoring and other regulatory requirements.
+
+6. Securities and Exchange Commission
+
+Ifa cryptoasset is considered a security, the issuance and any subsequent trading 5.119
+of such cryptoasset falls under the regulatory jurisdiction of the SEC. Over the
+years, the SEC has applied the test set forth in SEC v. Howey to determine
+if a cryptoasset is an ‘investment contract’ and therefore a security subject to
+its jurisdiction. In order to qualify as an investment contract, the tokens must
+satisfy each of the three prongs of the test: (1) there is an investment of money;
+(2) the investment is in a common enterprise; and (3) the buyer of the token
+expects profits from the efforts of others. If a cryptoasset fails any one prong
+of the test, it will not be considered an investment contract from a federal
+securities law standpoint.*’ In 2019, the SEC published a framework expand-
+ing on the factors of the Howey test for blockchain developers seeking to issue
+a corresponding cryptoasset to consider.* The framework lays out in detail the
+factors that the SEC weighs when determining if a cryptoasset is a security.°!
+
+56 See Chairman Tarbert Announces Elevation of LabCFTC, available at: www .cftc .gov/ PressRoom/
+PressReleases/8059-19.
+
+57 Application of FinCEN’s Regulations to Certain Business Models Involving Convertible Virtual Currencies,
+FIN-2019-G001 (9 May 2019).
+
+58 Ibid.
+
+59 See Securities and Exchange Commission v. W. J. Howey Co., 328 U.S. 293 (1946).
+
+60 SEC, Strategic Hub for Innovation and Financial Technology, Framework for ‘Investment Contract’
+Analysis of Digital Assets (3 April 2019), available at: www.sec.gow/corpfin/framework-investment-contract
+-analysis-digital-assets.
+
+61 Ibid.
+
+155
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.120 Ifa cryptoasset fails the Howey test, the SEC may require certain participants
+to be registered with the SEC and comply with its regulations, including reg-
+istering any issuance of the cryptoasset as a securities offering, and mandatory
+requirements to conduct the trading of such cryptoassets through a registered
+broker-dealer.
+
+5.121 In 2020, the SEC sued Telegram Inc., a popular encrypted messaging app
+that was developing its own blockchain and corresponding cryptoasset called
+Grams that would be distributed to investors in the project and be usable as
+a retail currency on the blockchain.® On March 24, 2020, the US District
+Court for the Southern District of New York issued a preliminary injunction
+granting the SEC’s request to prevent the distribution of Grams to investors.
+In doing so, the court ruled that the SEC had shown a likelihood of success
+in proving that Grams were a security sold in an unregistered offering to US
+persons. The order largely adopted the SEC’s application of the Howey test
+and many of the factors set out in the SEC’s 2019 framework.®
+
+5.122 In June 2023, the SEC charged Coinbase, Inc. (Coinbase) with operating its
+cryptoasset trading platform as an unregistered national securities exchange,
+broker and clearing agency. The SEC also charged Coinbase for failing to
+register the offer and sale of its cryptoasset staking-as-a-service program.”
+At around the same time, the SEC also charged Binance Holdings Ltd.
+(Binance), which operates the largest cryptoasset trading platform in the
+world, Binance.com; U.S.-based affiliate, BAM Trading Services Inc. (BAM
+Trading), which, together with Binance, operates the cryptoasset trading
+platform, Binance. US; and their founder, Changpeng Zhao, with a variety of
+securities law violations.® Both these actions suggest an increasing willingness
+on the part of the SEC to take action against cryptoasset firms in reliance on
+the Howey test.
+
+5.123 However, in July 2023, the Southern District of New York partially ruled
+against the SEC in a similar case brought by the SEC against Ripple Labs, Inc.
+(Ripple) and two of its senior officers, Bradley Garlinghouse and Christian
+Larsen.” The SEC had sued these defendants arguing that Ripple had offered
+
+62 SEC v. Telegram Group Inc. and TON Issuer Inc., 2020 BL 114528, 2020 US Dist. Lexis 53846, 2020 WL
+1430035 (S.D.N.Y. 24 March 2020).
+
+63 For example, the court found that the SEC had made a substantial showing that Gram holders had an
+expectation of profits derived from the efforts of others based on the promises, marketing and development
+efforts undertaken by the Telegram team. See ibid., at *13-24.
+
+64 See SEC Press Release (6 June 2023), available at: www.sec.gov/news/press-release/2023-102.
+
+65 See SEC Press Release (5 June 2023), available at: www.sec.gov/news/press-release/2023-101.
+
+66 See Order, SEC v. Ripple Labs, Inc., 1:20-cv-10832-AT-SN (S.D.N.Y. July 13, 2023).
+
+156
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+unregistered securities by selling its XRP token to various types of investors.
+The judge agreed with the SEC that XRP had sold to institutional investors
+because Ripple marketed directly to them, and they ‘would understand that
+Ripple would use the capital received from its Institutional Sales to improve
+the market for XRP and develop uses for the XRP Ledger, thereby increasing
+the value of XRP’.*’ However, the court found that sales of XRP to retail inves-
+tors on digital asset exchanges did not satisfy the third prong of the Howey test
+(i.e., a reasonable expectation of profits to be derived from the entrepreneurial
+or managerial efforts of others) because retail investors trading on exchanges
+had no knowledge of whether their money was actually going to Ripple.
+Indeed, the court found that nearly all of this trading was in the secondary
+market, so very little money did go to Ripple.™
+
+7. Other Federal Agencies
+
+Numerous other federal agencies have also issued guidance or consumer advi- 5.124
+sories on cryptoassets, including the Consumer Financial Protection Bureau,
+the Board of Directors of the Federal Reserve System, the Internal Revenue
+
+Service, the Federal Deposit Insurance Corporation, and the Office of the
+Comptroller of the Currency (OCC).
+
+Notably, in July 2020, the OCC published an interpretive letter clarifying 5.125
+that national banks and federal savings associations may provide cryptoasset
+custody services on behalf of customers, including providing custody of unique
+cryptographic keys associated with cryptoassets.”
+
+In conclusion, through a mix of enforcement actions and formal guidance, 5.126
+federal regulatory agencies continue their efforts to adapt legacy financial
+
+laws and regulations to the cryptoasset landscape. This will continue to be
+
+the CFTC’s, SEC’s and FinCEN’s strategy for the foreseeable future, until
+Congress passes legislation specifically applicable to cryptoassets. In addition,
+individual states like New York will continue efforts to build comprehensive
+regulatory regimes aimed squarely at regulating cryptocurrencies. The sus-
+
+tained growth and prevalence of cryptoassets will undoubtedly continue to
+
+solicit attention from regulators, including additional regulations and enforce-
+
+ment actions at both the federal and state level.
+
+67 = Ibid. at 19.
+
+68 = Ibid. at 23.
+
+69 See OCC Interpretive Letter #1170 (22 July 2020), available at: www.occ.gov/news-issuances/news-releases/
+2020/nr-occ-2020-98. html.
+
+157
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+8. Current Legislation in Congress
+
+5.127 There are currently a number of bills being discussed in Congress, which may
+affect the position in the US. A summary of these bills is provided below:
+
+e Lummis-Gillibrand Responsible Financial Innovation Act: In July 2023,
+Senators Cynthia Lummis (R-Wyo.) and Kirsten Gillibrand (D-N.Y.)
+reintroduced a well-publicised bill from the prior Congress. The current
+bill would (among other things) take steps to define the jurisdictional
+divide between the CFTC and the SEC, in part by stating that digital
+assets that do not give investors a financial interest in a business, would not
+be considered securities (although such issuers would be required to make
+certain disclosures to the SEC). Other digital assets would be regulated by
+the CFTC, and several types of market participants would be required to
+register with the CFTC. Additionally, both the CFTC and the SEC would
+delegate certain authority and oversight to a new self-regulatory organisa-
+tion that would be a front-line regulator for the crypto industry.
+
+e McHenry-Thompson Digital Asset Market Structure Discussion Draft:
+In June 2023, Representatives Patrick McHenry (R-N.C.) and Glenn
+Thompson (R-Pa) introduced a draft bill that would clarify the CFTC’s
+and SEC’s jurisdiction with respect to digital assets in a different way.
+Specifically, the draft bill would create an exemption from the definition
+of a security for digital assets that operate on a decentralised network and
+fulfil certain disclosure requirements. The draft bill would also create new
+types of SEC and CFTC registrants, require coordination between the
+SEC and CFTC in various ways, and provide a transition period for market
+participants to come into temporary compliance while the SEC and CFTC
+promulgate rules to implement the law.
+
+F. ASIA
+1. Overview
+
+5.128 Generally speaking, Asian countries have relatively stringent regulations gov-
+erning cryptoassets. For example, the Thai Security and Exchange Commission
+has prohibited the use of cryptocurrencies as a method of payment since April
+2022. Similarly, the Peoples Bank of China (PBOC) has blocked access to
+all domestic and foreign cryptocurrency exchanges, effectively banning crypto
+trading, since June 2019. However, due to the sheer size of Asia, there is no
+
+158
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+common regulatory theme across Asian countries, and regulatory treatment of
+cryptoassets in Asian countries differs from country to country.
+
+2. China
+
+China has effectively banned cryptocurrencies through various restrictions on 5.129
+cryptocurrency-related activities introduced over the past decade.” China has
+
+long viewed cryptocurrencies with suspicion. Indeed, the first restrictions on
+cryptoassets were introduced back in 2013, when the PBOC and other relevant
+financial authorities in China issued a joint notice (2013 Notice) prohibiting
+
+banks from processing transactions involving Bitcoin.”’ The 2013 Notice
+effectively prohibited financial institutions from trading in Bitcoin and marked
+
+the first steps towards a near blanket ban on cryptocurrencies.
+
+In response to the growth of I1COs in China and their potential for facilitating 5.130
+illegal capital flight out of the country, the PBOC issued another notice in
+September 2017 (2017 Notice) prohibiting the raising of finance by ICOs.”
+
+The 2017 Notice designated ICOs as a form of illegal public fundraising,
+banned the issuance of ICO tokens, provided for the return of monies raised by
+
+ICO to investors and reiterated the position that tokens offered through ICOs
+
+will not be recognised as a legal tender in China.
+
+Directives requiring domestic cryptocurrency exchanges to voluntarily cease all 5.131
+operations within the country by September 15, 2017 were also issued in that
+same year.”
+
+Subsequently, in 2019, the Chinese authorities turned their attention to Bitcoin 5.132
+mining and labelled it an ‘undesirable activity’, triggering an exodus of Bitcoin
+mining companies from China. This was followed by a formal ban on crypto
+mining issued by the State Council in 2021. China’s efforts to crack down on
+cryptocurrency-related activities reached a zenith in 2021 as the PBOC finally
+moved to expressly ban cryptocurrency trading (before that, only exchanging
+
+70 BBC, China declares all cryptocurrency transactions illegal, available at: www bbc .com/ news/technology
+-58678907.
+
+71  Coindesk, China Crypto Bans: A Complete History, available at: www.coindesk.com/learn/china-crypto
+-bans-a-complete-history/.
+
+72 People’s Bank of China, Cyberspace Administration of China, Ministry of Industry and Information
+Technology, State Administration for Industry and Commerce, China Banking Regulatory Commission,
+China Securities Regulatory Commission and China Insurance Regulatory Commission, Announcement on
+Preventing Financial Risks from Initial Coin Offerings (4 September 2017).
+
+73 Coindesk, China’s Bitcoin Exchanges Receive Shutdown Orders and Closure Timeline, available at:
+www.coindesk.com/markets/2017/09/15/chinas-bitcoin-exchanges -receive-shutdown -orders -and -closure
+-timeline/.
+
+159
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+of fiat for cryptocurrency was banned) and took enforcement action against
+Chinese nationals working in the crypto industry." While cryptocurrency
+trading continues to endure in the shadows in China,” the decades-long
+campaign against cryptocurrencies has halted the development of any form of
+cryptocurrency regulatory framework and made it near impossible (and even
+illegal) for persons and companies to conduct official cryptocurrency-related
+activities in China.
+
+3. Thailand
+
+5.133 Before 2018, there were no laws and regulations governing cryptocurrencies
+and digital tokens in Thailand. In response to the growing use of crypto-
+currencies and digital tokens as a medium of exchange and as fundraising
+instruments, the Thai government issued the Emergency Decree on Digital
+Asset Business B.E. 2561 (2018) (Decree) to regulate business operations and
+activities related to cryptocurrencies and digital tokens.
+
+5.134 The Decree distinguishes between two types of digital assets: cryptocurrencies
+and digital tokens.”° The key difference between the two definitions is that the
+former captures digital assets that function as a medium of exchange, while the
+latter captures utility tokens.”
+
+5.135 Cryptocurrencies appear to be treated less favourably than digital tokens. For
+instance, while the Decree establishes a framework to regulate new issuances
+of digital tokens, there is no corresponding framework for new issuances of
+cryptocurrencies. In addition, the Thai Securities and Exchange Commission
+(Thai SEC) has banned the use of cryptocurrencies as a means of payment”
+
+and also banned crypto companies from offering staking and lending services. ”
+
+While ¢rading of cryptocurrencies and digital assets has not been banned, only
+
+a select few cryptocurrencies have been approved by the Thai SEC for trading
+
+on licensed digital asset exchanges.
+
+74 Coindesk, China Tightens Crypto Mining Crackdown, Bans Trading, available at: www .coindesk .com/
+policy/2021/09/24/china-tightens-crypto-mining-crackdown-bans-trading/.
+
+75 Nikkei Asia, Chinese crypto activity slows but not dead despite ban, available at: https://asia.nikkei.com/
+Spotlight/Cryptocurrencies/Chinese-crypto-activity-slows-but-not-dead-despite-ban.
+
+76 Emergency Decree, section 3.
+
+77 Ibid.
+
+78  Coindesk, Thailand Bans Crypto as Means of Payment (23 May 2022), available at: www.coindesk.com/
+policy/2022/03/23/thailand-bans-crypto-as-means-of-payment/.
+
+79 Coindesk, Thailand’s SEC Bans Crypto Firms From Offering Staking and Lending Service (15 September
+2022), available at: www.coindesk.com/business/2022/09/15/thailands-sec-bans-crypto-firms-from-offering
+-staking-and-lending-service/.
+
+160
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+The Decree regulates two types of activities: (1) offering of digital tokens to 5.136
+the public (i.e., [COs) and (2) operation of digital-asset businesses (i.e., facili-
+
+tating secondary trading of digital assets). Only furistic persons’ (i.e., a limited
+
+company or public limited company) may offer newly issued digital tokens to
+
+the public in Thailand.*? Companies intending to offer newly issued digital
+
+tokens to the public must also obtain the Thai SEC’s approval and file a reg-
+
+istration statement as well as a draft prospectus with the Thai SEC." These
+
+requirements also apply to offerors who intend to offer existing digital tokens
+
+issued by them to the public.* ‘Digital asset businesses’ include digital asset
+
+exchanges, digital asset brokers, digital asset dealers and any other businesses
+
+related to digital assets as may be prescribed by the Thai Ministry of Finance
+
+(MOF).* Entities that intend to operate the aforementioned businesses must
+obtain a licence from the MOF upon the recommendation of the Thai SEC,™
+and comply with various regulatory requirements relating to, among others,
+
+safety of client assets, financial stability and KYC-AML.
+
+4.
+
+Japan
+
+Cryptoassets in Japan are governed based on their functions and uses. For 5.137
+
+example, stablecoins®
+
+5
+
+are governed by the Banking Act, the Payment Services
+
+Act (Japanese PSA) and the Trust Business Act, while security tokens*® are
+governed by the Financial Instruments and Exchange Act. Cryptoassets that
+
+are neither stablecoins nor security tokens®’ (e.g., utility tokens, Bitcoin etc.)
+
+are governed by the Japanese PSA.
+
+Cryptoassets have a relatively storied history in Japan. In the early days of 5.138
+
+cryptocurrencies, Japan emerged as a mining hub and was the home of the
+
+infamous Bitcoin exchange Mt. Gox. Initially, despite the collapse of Mt.,
+
+Gox, Japan’s position was that it would not move to regulate cryptocurrencies
+
+in the immediate future.*
+
+80
+81
+82
+83
+84
+85
+
+86
+87
+
+88
+
+Emergency Degree, section 17.
+Ibid.
+
+Ibid.
+
+Emergency Decree, section 3.
+Emergency Decree, section 26.
+
+‘Stablecoins’ refer to ‘digital-money type’ stablecoins (i.e., stablecoins that are pegged to fiat currency).
+
+Algorithmic stablecoins are not regarded as stablecoins insofar as Japanese law is concerned.
+
+‘Security tokens’ refer to electronically recorded transferable rights.
+
+It is worth noting that cryptoassets which have no ability to function as a means of payment whatsoever (e.g.,
+
+NFTs) are, in principle, not regulated under the current regulatory framework.
+
+Reuters, Japan’s ruling party says won't regulate Bitcoin for now (18 June 2014), available at: www.reuters
+
+.con/article/idUSKBNOEUOJA/.
+
+161
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.139 However, in 2016, Japanese lawmakers amended the Japanese PSA to define
+‘virtual currency’ and to impose regulations on cryptoasset exchange service
+providers (CAESPs). The Act on the Prevention of Transfer of Criminal
+Proceeds was also amended to require virtual currency exchange service
+providers to implement KYC and other procedures. CAESPs were defined
+under the Japanese PSA as entities which: (i) buy or sell virtual currencies or
+exchange one virtual currency for another; (ii) act as an intermediary, agent or
+as a delegated service provider for the purchase and sale or exchange of virtual
+currencies; or (iii) are involved in the management of a customers’ money or
+their virtual currency in connection with any of the aforementioned activities.
+This broad definition catches not only typical online crypto exchanges and
+platforms, but also those operating in over-the-counter markets, such as
+brokers and participants with a physical presence in Japan, as well as [CO
+marketing and trading platforms. Broadly, the Japanese PSA imposed obli-
+gations on CAESPs to, among others, protect customer assets by storing at
+least 95 per cent of those assets in an offline environment, segregate customers’
+funds from the CAESPs own funds, and place customers’ fiat deposits with
+a third-party Japanese institution. These regulatory requirements on CAESPs
+proved to be a pre-eminent move. When FTX collapsed in 2022, Japanese cus-
+tomers avoided the contagion as FT'X’s Japanese arm was obliged to segregate
+and set aside sufficient funds to meet customers’ withdrawal demands.
+
+5.140 In January 2018, Coincheck Inc. (Coincheck), one of the largest virtual
+currency exchanges in Japan, announced that it had lost approximately USD
+530 million worth of virtual currencies as a result of a hack on its system.”
+Coincheck subsequently reopened, after being acquired by the Japanese inter-
+net broker Monex Group Inc., and having received a business improvement
+order from the Japanese Financial Services Agency (FSA), which demanded
+‘drastic’ reforms to the exchange’s management system, enhanced AML CFT
+measures, and revised assessment criteria for the risks for each crypto offering.”°
+
+5.141 Following these developments, the FSA has taken a stricter approach towards
+the cryptocurrency industry. In deciding whether to grant licenses to prospec-
+
+89 Reuters, The Coincheck cryptocurrency hack: everything you need to know (29 January 2018), available at:
+http://fortune.com/2018/01/29/coincheck-japan-nem-hack/.
+
+90 See Marie Huillet, Japan: crypto exchange coincheck resumes NEM trading almost 10 months after
+major hack, Cointelegraph (13 November 2018), available at: https://cointelegraph.com/news/japan-crypto
+-exchange-coincheck-resumes-nem-trading-almost-10-months-after-major-hack; and Yuki Hagiwara and
+Yuji Nakamur, Japan expands cryptocurrency crackdown after coincheck hack, Bloomberg (8 March 2018),
+available at: www .bloomberg .com/ news/ articles/ 2018 -03 -08/ japan -expands -cryptocurrency -crackdown
+-after-coincheck-hack.
+
+162
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+tive virtual currency exchanges, the FSA is said to be scrutinising business
+plans, anti-hacking measures and the effectiveness of shields put up against
+other misconduct, with applicants having to answer a 400-item questionnaire.”!
+
+In 2022, the Japanese authorities shifted their attention to stablecoins in light 5.142
+of the expanded use of stablecoins across both the traditional finance and
+
+crypto industries. The Japanese PSA, as well as the Banking Act and Trust
+Business Act were amended to introduce a regulatory framework with banks,
+
+fund transfer service providers, and trust companies as issuers of stablecoins,
+
+and introduce a registration system for stablecoin intermediaries (e.g., payment
+services providers).
+
+On the whole, Japan has a relatively comprehensive cryptoasset regulatory 5.143
+framework that looks set to develop further as the ruling Liberal Democratic
+Party has signalled its intention to embrace Web3 and crypto.”
+
+5. Singapore
+
+In Singapore, the Monetary Authority of Singapore (MAS) has stated that 5.144
+its goal is to develop an innovative and responsible digital-asset ecosystem
+that leverages the transformative potential of DLT.’ The MAS has thus
+adopted a four-pronged approach to building the digital-asset ecosystem
+involving exploring the potential of DLT in promising use cases, supporting
+tokenisation of financial and real-economy assets, enabling digital-currency
+connectivity, and anchoring players with strong value propositions and risk
+management.” While the Singapore Government and the MAS strongly
+support experimentation with DLT and tokenisation, there is less enthusiasm
+for retail trading of cryptocurrencies due to their volatility. To that end, the
+MAS has issued guidelines discouraging digital payment token (DPT) service
+
+91 See Takero Minami and Keita Sekiguchi, Japan’s Coincheck to gain license after $500m hack, Nikkei
+Asian Review (19 December 2018), available at: https://asia.nikkei.com/Spotlight/Bitcoin-evolution/Japan-s
+-Coincheck-to-gain-license-after-500m-hack.
+
+92 See Japan’s Web 3.0 lawmaker urges further easing of country’s crypto regulation, available at:
+https:// finance .yahoo .com/ news/ japan -3 -0 -lawmaker -urges -075230683 .html ?guccounter = 1 &
+guce _referrer = a HROcHM6Ly9 3d3cuZ29vZ 2xlLmNvbS8 & guce _referrer _sig = AQAAABljkMuY
+-silgeQi3Eyk _J 6DdVWitOgM 71bGinG1ZN _amS4pbV eGIr9Z5Mlp eWea2dzUtN Itpj0tpOOMQ_
+97419eDXN kzIKxGenyX -4k G36gO3fXzp vkEzVWwv5s ujkFrLsxl1H ssLhIblIASF _dMe
+_s3fycowRoCQeREIIj3A1K7V9.
+
+93 See MAS, Yes to Digital Asset Innovation, No to Cryptocurrency Speculation — Opening Address by Mr
+Ravi Menon, MD MAS (29 August 2022), available at: www.mas.gov.sg/news/speeches/2022/yes-to-digital
+-asset-innovation-no-to-cryptocurrency-speculation.
+
+94 Ibid.
+
+163
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+providers (e.g., crypto exchanges) from promoting their services to the general
+public in Singapore.”
+
+5.145 A key legislative framework relating to digital assets is the Payment Services
+Act 2019 (PS Act), which took effect on January 28, 2020. The PS Act regu-
+lates, among others, persons who carry on certain activities relating to DPTs
+and ‘e-money’. DPTs include tokens such as Bitcoin and Ether, and broadly
+comprise tokens that are not denominated in or pegged to any currency, and
+which are, or are intended to be, a medium of exchange accepted by the public,
+or a section of the public, as payment for goods or services or for the discharge
+
+of a debt.
+
+5.146 The PS Act regulates persons who provide a service of dealing in (ie., buying
+or selling) DPTs — such as market-makers and broker-dealers — and those
+who facilitate the exchange of DPTs — that is, cryptocurrency exchanges
+which support DPTs. On January 4, 2021, the Singapore Parliament passed
+the Payment Services (Amendment) Bill, which, when it enters into force,
+will expand the range of licensable DPT services under the PS Act to include
+the transfer, custody and facilitation of transactions in DPTs. The purpose of
+these changes is to align the Singapore regime with the AML/CFT standards
+for virtual asset service providers issued by the Financial Action Task Force.
+The effective date of the changes has yet to be determined. The MAS has also
+issued a consultation paper proposing further regulatory measures to expand
+the regulatory framework for licensed DPT service providers under the PS
+Act.”° Broadly, the proposed regulatory measures address risks associated with
+DPT service provisions, introduce protections for retail investors, and impose
+business conduct measures on all licensed DPT service providers.
+
+5.147 In contrast to DPTs, ‘e-money’ under the PS Act constitutes electronically
+stored monetary value which, broadly, is denominated in or pegged to a cur-
+rency, has been paid for in advance to enable the making of payment transac-
+tions through the use of a payment account, is accepted by a person other than
+its issuer, and represents a claim on its issuer. Industry practice and opinion on
+whether ‘e-money should capture certain types of stablecoins, such as Tether
+and USD Coin, used to be divided. In December 2019, the MAS published
+
+a consultation seeking industry views on the conceptual features and appropri-
+
+95 MAS issues Guidelines to Discourage Cryptocurrency Trading by General Public, available at: www.mas.gov
+.sg/regulation/guidelines/ps-g02-guidelines-on-provision-of-digital-payment-token-services-to-the-public.
+
+96 Consultation Paper on proposed Regulatory Measures for Digital Payment Token Services, available at:
+www.mas.gov.sg/publications/consultations/2022/consultation-paper-on-proposed-regulatory-measures-for
+-digital-payment-token-services.
+
+164
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+CRYPTOASSETS AND INITIAL COIN OFFERINGS
+
+ate regulatory treatment of DPT and e-money respectively.” The MAS has
+since clarified that stablecoins are generally not the same as e-money in the
+sense that the latter is a digital representation of a fiat currency.» The MAS
+has also confirmed that algorithmic stablecoins and stablecoins whose values
+reference a basket of currencies or other assets do not meet the definition
+of e-money.” While single-currency stablecoins (SCS) are considered to be
+closest to e-money, as the exchange rate of the SCS to the currency it refer-
+ences may vary when used, traded, or offered by third-party service providers,
+and as SCS holders need not have a contractual relationship or account with
+the SCS issuer, SCS are not regarded as ‘pegged’ to a currency and therefore
+do not meet the definition of e-money.'° Stablecoins may, however, meet the
+definition of DPT." In particular, the MAS has highlighted that USD Coin
+and Tether are likely to be DPTs based on their present characteristics.
+
+The MAS has also issued a consultation paper proposing a new framework to 5.148
+regulate SCS issuers. Broadly, the proposals make SCS issuance a regulated
+activity and correspondingly impose requirements aimed at maintaining a high
+
+degree of value stability on issuers. Activities relating to non-SCS stablecoins
+
+will continue to be subject to the existing DPT regime under the PS Act
+insofar as those stablecoins amount to DPTs.
+
+The MAS has also provided clear guidance on its regulatory stance in relation 5.149
+to crypto-derivatives. Pursuant to legislative changes which took effect on May
+
+18, 2020, and as confirmed by the MAS in a consultation response, derivatives
+referencing ‘payment tokens’ (similar to DPT under the PS Act) are regulated
+
+where they are offered by an ‘approved exchange’ (there are currently three
+approved exchanges for derivatives in Singapore, namely Singapore Exchange
+Derivatives Trading Limited, Intercontinental Exchange and Asia-Pacific
+Exchange). The MAS has confirmed that payment token derivatives not
+offered by an approved exchange are not currently regulated, although it con-
+
+siders that such derivatives are not suitable for retail investors.’
+
+97 Consultation on the Payment Services Act 2019 - Scope of E-money and Digital Payment Tokens, avail-
+able at: www.mas.gov.sg/publications/consultations/2019/consultation-on-the-payment-services-act-2019
+---scope-of-e-money-and-digital-payment-tokens.
+
+98 FAQ- Payment Services Act 2022, available at: www.mas.gov.sg/-/media/MAS-Media-Library/regulation/
+faqs/PD/faqs-on-payment-services-act-2019/Payment-Services-Act-FAQ--7-March-2022.pdf.
+
+99 Ibid.
+
+100 Ibid. The MAS notes that SCSs displaying such characteristics do not meet the definition of e-money. It is
+unclear whether an SCS that does not display such characteristics.
+
+101 Ibid.
+
+102 Response to Feedback Received on the Proposed Regulatory Approach for Derivatives Contracts on Payment
+Tokens, available at: www.mas.gov.sg/publications/ consultations/2019/ consultation -paper -on -proposed
+-regulatory-approach-for-derivatives-contracts-on-payment-tokens.
+
+165
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC
+FINTECH
+
+5.150 Dealing activities conducted by way of business in relation to digital assets
+that qualify as capital markets products, such as securities or units in collec-
+tive investment schemes will ordinarily be regulated under the Securities and
+Futures Act (CAP 289), which takes a technology-neutral approach to the
+
+activities it regulates.
+
+G. CONCLUSION
+
+5.151 Whilst the global regulatory framework for cryptoassets continues to develop,
+its general contours can be seen developing in several jurisdictions. This
+chapter provides a high-level overview of the key legal and regulatory issues
+and the developments in the regulation of cryptoassets in the UK, the EU, the
+US and Asia.
+
+5.152 A particular challenge facing the regulatory community is that the regula-
+tors’ attitudes may not necessarily be in sync with their confreres in the tax
+and revenue raising authorities or the views and aspirations of their political
+masters. In a global economy where growth is slow or slowing, any hot spot
+of commercial activity is likely to attract attention. For politicians, there is the
+Opportunity to create an environment in which to stimulate economic growth
+and attract inward investment, with the added attraction of being at the fore-
+front of the ‘new economy’. For fiscal authorities in stagnant or stagnating
+economies, the prospect of taxable nascent but growing revenue streams is
+a welcoming proposition. The upshot can be a tension between the desire to
+protect investors and the financial markets, raising public finances and a polit-
+ical ambition to foster the ‘new’.
+
+5.153 To date, cryptoassets have not been of sufficient significance either to raise sys-
+temic concerns or to fall within the ambit of the global regulatory framework.
+Instead, their touch points with the existing financial regulatory regimes have
+been at a more localised, predominantly national level. At a global level, the
+international regulatory coordination is less pronounced and rendered harder
+to implement because of the differing national regulatory infrastructures.
+
+5.154 However, as cryptoassets continue to attract growing attention from consum-
+ers, investors, banks, markets, governments and regulators globally, we have
+started to see more interest in creating regulation that is less geographically
+fragmented and more internationally comprehensive and coordinated.
+
+166
+
+Claude Brown, Romin Dabir, Simon Grieser, Jon Ammons, and Hagen Rooke -
+9781035314751
+
+Downloaded from https://Avww.elgaronline.com/ at 11/14/2025 09:30:35AM
+via Universiteit Leiden / LUMC

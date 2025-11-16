@@ -1,0 +1,1517 @@
+® Check for updates
+
+Received: 9 November 2022 Revised: 8 September 2023 Accepted: 28 January 2024
+
+DOI: 10.1002/ijfe.2948
+
+WILEY
+
+RESEARCH ARTICLE
+
+Fundamental analysis of Initial Coin Offerings
+
+Yunxia Bai | Bofu Zhang ®
+
+School of Economics and Management,
+Tongji University, Shanghai, China Abstract
+This study endeavours to discern the pivotal factors contributing to the success
+Correspondence
+
+Bofu Zhang, School of Economics and
+Management, Tongji University,
+Shanghai, China.
+
+Email: zhangbofu2020@gmail.com
+
+of initial coin offerings (ICOs) on a global scale. Through a comprehensive
+analysis of ICO characteristics, we explore the intricate relationship between
+these attributes and the ultimate success of ICO projects. Our empirical find-
+ings show that projects that have secured presale funding, coupled with com-
+
+Funding information prehensive token sale information, exhibit a markedly increased likelihood of
+
+National Natural Science Foundation of
+China, Grant/Award Number: 72272108
+
+achieving ICO success. We also employ the automated machine learning
+method to offer valuable insights into the potential determinants of ICO suc-
+cess. Furthermore, we delve into the underlying rationale behind ICO success
+by employing SHAP values to discern the relative importance of various ICO
+characteristics and examine the correlations among these attributes. This
+research contributes to a deeper understanding of ICO dynamics and offers
+empirical evidence regarding the critical factors that shape the success of ICO
+projects. Such insights hold significant implications for both industry practi-
+tioners and policymakers seeking to navigate the evolving landscape of
+blockchain-based fundraising initiatives.
+
+KEYWORDS
+
+automated machine learning, blockchain, cryptocurrency, fundamental analysis, initial coin
+offering, SHAP value
+
+1 | INTRODUCTION
+
+facilitating smoother regulatory measures for policymakers
+in overseeing the ICO market.
+
+The landscape of initial coin offerings (ICOs) is in a state of
+constant evolution, posing a significant challenge in identi-
+fying their determinants. Within the ICO market discourse,
+people hold contrasting perspectives, with some highlight-
+ing the prevalence of scams whilst others draw comparisons
+to new forms of initial public offerings (IPOs). Despite
+ongoing discussions, there remains a notable gap regarding
+the factors influencing the nature and success of ICOs, pri-
+marily due to a scarcity of empirical evidence on their
+causal effects. This article aims to address this gap by con-
+ducting a fundamental analysis of ICOs using firm-level
+data spanning from 2017 to 2019 by utilising the cutting-
+edge automated machine learning (AutoML) methodology.
+Furthermore, we offer recommendations aimed at
+
+ICO represents a common method within the block-
+chain industry for raising funds for cryptocurrency pro-
+jects, wherein early contributors receive tokens generated
+during the token generating event. Given that these
+tokens possess market value, they can be traded for fiat
+currency, thereby aiding in financing the project's devel-
+opment costs. Whilst [COs gain increasing significance
+within the cryptocurrency market, the factors influencing
+their fundamental values remain unidentified. This arti-
+cle endeavours to explore the inquiry: which attributes
+influence the success of ICOs, and which ICO character-
+istics are most crucial for ICO success?
+
+In this article, we first investigate the determinants of
+ICO on the ICO success. We examine a sample of ICO
+
+Int J Fin Econ. 2025;30:879-892.
+
+wileyonlinelibrary.com/journal/ijfe
+
+© 2024 John Wiley & Sons Ltd. | 879
+0 | WILEY
+
+BAI and ZHANG
+
+firms over the 4 years from 2016 to 2019. Our empirical
+results show that ICO presale fundraising significantly
+increases the predictability of ICO success.
+
+Next, we try to interpret the findings behind the rela-
+tionship between ICO characteristics and ICO success.
+We utilise the state-of-the-art AutoML method to predict
+the determinants of ICO success. Our AutoML model
+applies 7 machine-learning methods: baseline, decision
+tree, linear regression, XGBoost, neural network, random
+forest and ensemble. The results show that our model
+can predict 86.73% of ICO success correctly. It is 5%
+higher compared with the baseline model, which does
+not have any fine-tuning features. The ensemble method
+is close to the Xgboost method's result. The conclusion is
+consistent with the conventional literature.
+
+Additionally, we extend our findings by ranking the
+features’ importance. We find that the amount of raised
+funds is indeed the most important feature for Xgboost.
+This is consistent with our previous hypothesis. Thus,
+our predicting results are still robust after using different
+methods. Also, we discuss the correlation among differ-
+ent ICO characteristics.
+
+To the best of our knowledge, no research conducts
+a fundamental analysis of ICOs by using the AutoML
+method. This article attempts to fill up the gap by
+investigating the impact of various ICO characteristics
+on ICO success and revealing its feature importance
+ranking. Lyandres et al. (2022) study the determinants
+of ICO success and the post-ICO operating perfor-
+mance. They find that post-ICO operating performance
+is positively related to token return and negatively
+related to token volatility. Cerchiello et al. (2019) con-
+duct the ICOs success driver study from a textual and
+Statistical perspective.
+
+Compared with the extant literature, our article con-
+tributes to the literature in three ways. First, this article
+enriches the related literature in the interdisciplinary
+field of blockchain and machine learning. In recent years,
+many scholars have paid close attention to cryptocur-
+rency and machine learning. This article not only
+enriches the related literature on the corporate finance
+aspect of ICOs but also echoes the research trend in the
+new field of AutoML.
+
+Second, this article expands the research perspective
+of ICO literature. The extant literature mainly examines
+the determinants of ICO from a technical perspective, yet
+only a small portion of the literature delves into investi-
+gating the significance of individual features for the suc-
+cess of ICOs. This article explores whether and to what
+extent various ICO characteristics contribute to ICOs’
+success. This article reveals the important role of each
+ICO characteristic and provides a deeper understanding
+of the complex ICO activities.
+
+Third, this article stresses the prevailing trend of cur-
+rent ICO regulation. This article empirically finds that
+the amount of funds raised by ICO is crucial for ICO suc-
+cess. Therefore, reasonable regulation is of great signifi-
+cance to limit fundraising activities. This finding also
+provides empirical support for a greater understanding of
+the rationality and potential determinants of ICO success
+in recent years.
+
+2 | RELATED LITERATURE AND
+HYPOTHESES DEVELOPMENT
+
+2.1 | Related literature
+
+2.1.1 | Literature of ICOs
+
+Since the first ICO in 2013, the literature has grown rap-
+idly. From the theoretical perspective, Chod and
+Lyandres (2021) develop a theory of financing via crypto
+tokens and compare token financing with traditional
+equity financing by applying agency theory and asymme-
+try information. Cong et al. (2021) develop a dynamic
+asset-pricing model of tokens that allows users to conduct
+peer-to-peer transactions on digital platforms. Gan et al.
+(2021) state that ICOs can lead to significant agency
+costs, underproduction and loss of firm value. These inef-
+ficiencies, however, fade as product margins and demand
+characteristics improve. To the best of our knowledge,
+our article is the first to consider the fundamental analy-
+sis of ICOs. We study how firms should utilize ICO to ful-
+fil their financing needs.
+
+Empirically, Lyandres et al. (2022) compile a compre-
+hensive data set of ICOs from 19 data sources including
+11 ICO aggregators, and show that post-ICO operating per-
+formance is positively associated with contemporaneous
+token returns. Domingo et al. (2020) suggest that whilst Bit-
+coin spot and Bitcoin futures returns exert a positive influ-
+ence on ICO returns, the existence of a presale period exerts
+a negative influence, and the ICO category seems to be
+non-significant. Huang et al. (2020) find that ICOs take
+place more frequently in countries with developed financial
+systems and [CO-friendly regulations. Fisch (2019) dis-
+covers that technological white papers and high-quality
+source code increase the amount raised.
+
+More specifically, this article is closely related to ICO
+scam detection literature. Diirr et al. (2020) create a pre-
+dictive model to detect ICO fraud and train it using fea-
+tures derived from established fraud theory. Karimov and
+Wojcik (2021) examine the characteristics and factors
+that influence the probability of a scam. In our article, we
+mainly focus on the explanation of ICO determinants
+and try to develop the fundamental analysis of ICOs.
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+WILEY__™
+
+2.2 | Hypotheses development
+
+Our first research question investigates the relationship
+between the various ICO characteristics and ICO success.
+Although the firms have the incentive to raise as much
+funding as possible, not every single ICO fundraising
+activity could be successful. There are only limited
+amounts of funding and investors available for raising in
+the crypto market. However, the amounts of ICO projects
+that could be created is infinite since the cost of creating
+an ICO project is close to zero. On the other hand,
+according to the signalling theory (Boulding &
+Kirmani, 1993), ICO with high fundraising could be a
+potential signal for high-value projects, which will even-
+tually affect ICO success.
+
+One of the key determinants of ICO success is secur-
+ing presale funding. Presale funding, often offered to a
+selected group of investors before the public ICO launch,
+plays a pivotal role in setting the stage for the project's
+success. Presale funding is a strategic fundraising mecha-
+nism in the ICO landscape. It typically involves offering a
+discounted rate of the project's tokens to a group of early
+investors, often accredited or institutional, who have a
+vested interest in the success of the project. These presale
+investors commit substantial capital in exchange for
+tokens, and their involvement often extends beyond
+financial support. They may provide valuable insights,
+network connections and guidance to the project team.
+
+Presale funding serves several critical purposes for
+ICO projects. First, ICO projects require initial capital to
+cover development, marketing and operational expenses.
+Presale funding acts as seed capital, allowing teams to
+kickstart their projects. Second, securing presale funding
+from reputable investors lends credibility to the project.
+It signals to the broader cryptocurrency community that
+experienced individuals or organisations see potential in
+the venture. Third, early investors often bring valuable
+connections and industry expertise, which can be lever-
+aged for the project's growth. Their involvement extends
+beyond financial support. Fourth, successful presale
+rounds generate buzz and excitement around the ICO
+project, which can attract more investors during the pub-
+lic ICO phase. Fifth, presale funding helps distribute
+tokens to a diverse group of initial supporters, which can
+contribute to decentralisation and token liquidity.
+
+Whilst it is tempting to associate presale funding with
+ICO success, it is essential to recognise that the relation-
+ship is not always straightforward. A project's success
+depends on a multitude of factors beyond its initial fund-
+ing source. Emphasis should be placed on the project's
+fundamentals, such as team competency, market condi-
+tions and the team’s ability to deliver on its vision. Pre-
+sale funding alone does not guarantee ICO success, and it
+
+should be considered just one piece of the larger puzzle
+in the evaluation of blockchain projects. Based on these
+arguments, we propose our hypothesis as follows:
+
+H1. ICO projects that secure presale funding
+are more likely to achieve ICO success.
+
+3 | RESEARCH DESIGN
+
+3.1 | Sample and data collection
+
+The sample of this study contains 2016-2019 exchange-
+listed and non-listed companies. The selection of 2016 as
+the starting point is attributed to the prevalence of ICOs
+commencing around that period. The sample concludes
+in 2019 due to the evolving definition of [COs thereafter,
+with terms, such as IEO, IFO, or IDO emerging as com-
+mon alternatives for initial coin offerings. Maintaining
+consistency with the ICO standard, we refrain from
+incorporating these latest development projects into our
+data, as their success remains uncertain.
+
+To ensure the validity of the data, we screen the sam-
+ple data based on the following criteria. First, we elimi-
+nate the sample with abnormal and missing data for key
+variables. Second, to control the extreme values with the
+risk of data overflow, we delete those data with extreme
+and abnormal values. We also take logarithmic values on
+some of the variables for data stationary reasons. Finally,
+we obtain 5430 observations over the 4 years from 2016
+to 2019. The ICO dataset for this article is from many
+sources including [CObench, CoinMarketCap, Foundico,
+Etherscan and ICOdata.
+
+3.2 | Variable definitions
+Table 1 provides a comprehensive list of variables essen-
+tial to understanding the context and analysis conducted
+in this academic article. Each variable is defined to
+ensure clarity and consistency in terminology throughout
+the research. These definitions serve as the foundation
+for the subsequent discussions and empirical investiga-
+tions presented in the study. The main variable of interest
+is ICO success, which a dummy variable is indicating
+whether the project is raising any amount of funding dur-
+ing ICO events.
+
+presale raised dummy is a dummy variable that
+denotes whether the project possesses information
+regarding the funds raised during a presale phase. It sig-
+nifies whether the project initiated a fundraising activity
+before the official initial coin offering (ICO). tokenforsale
+dummy is a dummy variable that indicates whether the
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+2 | WILEY
+
+TABLE 1 _ Definitions.
+
+Variables
+
+ICO success
+presale raised
+
+dummy
+
+tokenforsale
+dummy
+
+kyc dummy
+
+log raised by
+quarter
+
+Ethereum
+
+ind other software
+
+ind business
+services
+
+whitelist dummy
+
+ind entertainment
+
+ind blockchain
+
+percent forsale
+
+presale dummy
+
+Definition
+
+Whether the project is raising any amount
+of funding during ICO events
+
+Whether the project has information on
+the amount raised in a presale
+
+Whether the project has tokenforsale
+information
+
+Whether the project complies with the
+“know your customer” requirement
+
+Log value of the total number of ICOs
+fund raised during the quarter
+
+Whether the project is on the Ethereum
+blockchain
+
+Whether the project is in the software
+industry other than blockchain sector
+
+Whether the project is in the business
+services sector
+
+Whether the project offers a whitelist to
+early investors
+
+Whether the project is in the
+entertainment sector
+
+Whether the project is in the blockchain
+sector
+
+The ratio of the token supply to tokens for
+sale
+
+Whether the project attempted a presale
+before the ICO
+
+percent forsale The ratio of the token supply to tokens for
+ifpresent sale if present
+ind finance Whether the project is in the financial
+services sector
+percent forsale Whether the project has a percentage for
+dummy sale
+
+Note: This table presents the main variables used in this article.
+
+project provides information about tokens available for
+sale. It reflects the project's transparency regarding the
+availability of tokens to potential investors. kyc dummy is
+a dummy variable that assesses whether the project
+adheres to the “know your customer” (KYC) require-
+ment. This variable signifies whether the project complies
+with regulations aimed at verifying the identities of its
+customers. log raised by quarter is the logarithmic trans-
+formation of the total amount of funds raised during the
+quarter. This variable allows for a more meaningful rep-
+resentation of fundraising data. Ethereum is a dummy
+variable indicating whether the project is built on the
+Ethereum blockchain. It identifies the underlying block-
+chain technology utilised by the project. ind other soft-
+ware is a dummy indicator variable that determines
+
+whether the project operates in the software industry out-
+side of the blockchain sector. It categorises the project's
+industry affiliation. ind business services is a dummy vari-
+able that signifies whether the project operates within the
+business services sector. It classifies the project's industry
+focus. whitelist dummy is a dummy variable that signals
+whether the project offers a whitelist option to early
+investors. This variable denotes the inclusion of a selec-
+tive investment mechanism. ind entertainment is a
+dummy variable that categorises whether the project
+operates within the entertainment sector. It classifies the
+project's industry affiliation. ind blockchain is a dummy
+variable indicating whether the project is actively
+engaged in the blockchain sector. It identifies the pro-
+ject's primary industry focus. percent forsale is the ratio of
+the token supply available for purchase to the total num-
+ber of tokens. It quantifies the proportion of tokens that
+are offered for sale. presale dummy is a dummy variable
+that assesses whether the project attempted a presale fun-
+draising round before the main ICO event. It indicates
+the initiation of presale activities. percent forsale if present
+is the ratio of the token supply available for purchase to
+the total number of tokens, specifically considering the
+presence of tokens available for sale. It quantifies the pro-
+portion of tokens offered for sale under certain condi-
+tions. ind finance is a dummy variable that categorises
+whether the project operates within the financial services
+sector. It classifies the project's industry affiliation. per-
+cent forsale dummy is a dummy variable that determines
+whether the project provides information regarding the
+percentage of tokens available for sale. It denotes
+the presence of data related to token distribution.
+
+3.3. | Descriptive statistics
+
+The descriptive statistics of the main variables in this arti-
+cle are shown in Table 2. ICO success serves as the cen-
+tral focus of the analysis. This dummy variable indicates
+whether a project is considered successful based on the
+defined criterion of raising any amount of funding during
+ICO events. With a mean value of approximately 0.452
+and a standard deviation of around 0.498, it reveals that,
+on average, about 45.2% of projects in the sample meet
+the criteria for ICO success. The variable takes values of
+O and 1, where 0 represents non-success (not raised any
+amount of funding during the ICO event) and 1 repre-
+sents success (raised any amount of funding during the
+ICO event). presale raised dummy exhibits a mean value
+of approximately 0.038, with a standard deviation of
+approximately 0.192. The variable takes on values
+of 0 and 1, indicating whether projects have information
+on funds raised during a presale. On average, about 3.8%
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+WILEY_|_™
+
+TABLE 2 _ Descriptive statistics.
+
+Variable Obs Mean
+ICO success 5430 0.452
+presale raised dummy 5430 0.038
+tokenforsale dummy 5430 0.923
+kyc dummy 5430 0.503
+log raised by quarter 5430 21.76
+
+ethereum 5430 0.732
+ind other software 5430 0.071
+ind business services 5430 0.126
+whitelist dummy 5430 0.403
+ind entertainment 5430 0.113
+ind blockchain 5430 0.06
+
+percent forsale 3929 0.56
+
+presale dummy 5430 0.52
+
+percent forsale ifpresent 5430 0.405
+ind finance 5430 0.24
+
+percent forsale dummy 5430 0.723
+
+SD Min Max
+
+=
+
+0.498
+0.192
+
+ee)
+
+0.267
+0.5
+1.047
+
+i a > )
+
+=
+D
+Ww
+
+22.534
+0.443
+0.256
+0.332
+0.49
+0.317
+0.237
+0.24
+0.5
+0.323
+0.427
+
+co cocclUCcOWmlmrmCOUOUWUlUCOUUCOTOCOTSTCCOC NCP — OD asec
+ed ee ee
+
+0.447
+
+Note: This table presents the descriptive analysis of the main variables used in our study. The sample covers the period 2016-2019. Some variables contain
+
+missing values or are not important for this article, which drops from our dataset.
+
+of projects have presale fundraising data. This indicates
+that the pre-funding is limited. tokenforsale dummy has a
+mean value of approximately 0.923 and a standard devia-
+tion of approximately 0.267, this reflects 92.3% of projects
+providing information about tokens available for sale.
+The variable takes values of 0 and 1, indicating the avail-
+ability of token sale information. On average, around
+92.3% of projects offer details about tokens for sale. kyc
+dummy, with a mean of approximately 0.503 and a stan-
+dard deviation of approximately 0.5, measures compli-
+ance with the “know your customer” (KYC) requirement
+among projects. The variable assumes values of 0 and
+1, signifying non-compliance and compliance, respec-
+tively. On average, approximately 50.3% of projects
+adhere to KYC regulations. log raised by quarter is the
+log-transformed total amount raised during the quarter,
+exhibiting a mean of approximately 21.76 and a standard
+deviation of approximately 1.047. The variable ranges
+from a minimum of 16.3 to a maximum of 22.534. Ether-
+eum, taking values of 0 and 1, signifies whether projects
+are built on the Ethereum blockchain or other block-
+chains. With a mean of approximately 0.732 and a stan-
+dard deviation of approximately 0.443, it indicates that
+73.2% of projects utilize Ethereum as their underlying
+blockchain technology. ind other software has a mean of
+approximately 0.071 and a standard deviation of approxi-
+mately 0.256, this dummy variable classifies 7.1% of pro-
+jects within the software industry outside of the
+
+blockchain sector. This ratio is relatively low indicating
+low blockchain adoption among ICO projects. ind busi-
+ness services has a mean of approximately 0.126 and a
+standard deviation of approximately 0.332, representing
+12.6% of projects in the business services sector. whitelist
+dummy exhibits a mean value of approximately 0.403 and
+a standard deviation of approximately 0.49. 40.3% of pro-
+jects offer whitelist options to early investors. ind enter-
+tainment has a mean of approximately 0.113 and a
+standard deviation of approximately 0.317, this dummy
+variable classifies 11.3% of projects within the entertain-
+ment sector. Values of 0 and 1 indicate the industry affili-
+ation of projects. ind blockchain has a mean of
+approximately 0.06 and a standard deviation of approxi-
+mately 0.237, which categorises 6% of projects actively
+engaged in the blockchain sector. This ratio is surpris-
+ingly low. percent forsale reveals a mean value of approxi-
+mately 0.56. It represents 56% of tokens offered for sale.
+presale dummy has a mean of approximately 0.52 and a
+standard deviation of approximately 0.5, this dummy var-
+iable indicates that 52% of projects attempted a presale
+fundraising round before the main ICO event. percent for-
+sale ifpresent with a mean of approximately 0.405 and a
+standard deviation of approximately 0.323, representing
+40.5% of the token supply available for purchase to the
+total number of tokens, considering the presence of
+tokens available for sale under restriction. ind finance has
+a mean of approximately 0.24 and a standard deviation of
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+| WILEY
+
+BAI and ZHANG
+
+approximately 0.427, this dummy variable categorises
+24% of projects within the financial services sector. per-
+cent forsale dummy has a mean of approximately 0.723
+and a standard deviation of approximately 0.447, which
+signifies 72.3% of projects provide information regarding
+the percentage of tokens available for sale. In conclusion,
+most of these numbers are close to the related literature
+(Cerchiello et al., 2019; Lyandres et al., 2022).
+
+4 | METHODOLOGY
+
+We adopt an AutoML approach that automatically selects
+algorithms based on their performance and suitability for
+the given task. This approach is designed to streamline
+the model selection process and ensure that the most
+appropriate algorithms are chosen for the specific dataset
+and research objectives. One of the key advantages of
+AutoML is its ability to adapt to the data and problem at
+hand without the need for manual algorithm selection.
+The algorithms selected are based on their performance
+metrics, such as log-loss, accuracy, precision, recall and
+Fl score, among others. Therefore, the choice of algo-
+rithms is data-driven and determined by the effectiveness
+in achieving our research goals.
+
+4.1 | Steps of automated machine
+learning
+
+In this section, we delve into the intricacies of our meth-
+odology, specifically AutoML. Our approach involves a
+meticulously structured series of steps, each geared
+towards the pursuit of the optimal machine-learning
+model. The overarching objective is to navigate through
+the diverse landscape of algorithms, feature engineering,
+selection, fine-tuning and ensemble techniques to extract
+meaningful insights from our data.
+
+4.1.1 | Step 1: Algorithm selection
+
+The foundational step in our AutoML framework is algo-
+rithm selection. This pivotal decision sets the stage for
+subsequent analyses. In our study, we have curated a
+comprehensive ensemble of machine learning algo-
+rithms, carefully chosen for their diverse attributes and
+potential to yield valuable insights. These algorithms
+encompass renowned names, such as random forest,
+extra trees, Xgboost, lightGBM, CatBoost, neural network
+and nearest neighbours. To ensure methodological fair-
+ness, we maintain uniformity in hyperparameter values
+across all selected algorithms. This parity ensures that
+
+the observed variations in performance are primarily a
+result of inherent algorithmic capabilities rather than the
+influence of parameter disparities. Each algorithm is sub-
+jected to a dedicated model run during this phase, allow-
+ing us to comprehensively evaluate their efficacy
+individually. Our machine learning algorithms encom-
+pass a diverse array of options, each possessing unique
+strengths and attributes. Let us briefly elucidate the dis-
+tinctive characteristics of each algorithm:
+
+Random forest
+
+Known for its robustness and ability to handle large data-
+sets, the random forest algorithm operates by construct-
+ing a multitude of decision trees during training and then
+averaging their predictions to enhance accuracy.
+
+Extra trees
+
+Similar to random forest, extra trees builds multiple deci-
+sion trees but with a unique twist of injecting random-
+ness into feature selection, making it computationally
+efficient.
+
+Xgboost
+
+Xgboost is a gradient boosting algorithm celebrated for
+its speed and accuracy. It employs an ensemble of deci-
+sion trees, sequentially improving upon the errors of its
+predecessors.
+
+lightGBM
+
+Renowned for its efficiency, lightGBM is a gradient
+boosting framework that uses histogram-based learning
+and boasts faster training times compared with tradi-
+tional gradient boosting algorithms.
+
+CatBoost
+
+CatBoost, short for categorical boosting, is particularly
+adept at handling categorical features and boasts auto-
+matic handling of missing data.
+
+Neural network
+
+A stalwart in deep learning, neural networks are capable
+of modelling complex patterns within data, especially in
+tasks involving image recognition, natural language pro-
+cessing and more.
+
+Nearest neighbours
+The k-nearest neighbours algorithm is an instance-based
+learning technique that finds the k-nearest data points in
+the training dataset to make predictions for unseen data
+points.
+
+These algorithms collectively form our analytical tool-
+box, and their selection is not arbitrary but rather based on
+careful consideration of their applicability to our research
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+WILEY_|**
+
+objectives. Each algorithm is chosen for its unique strengths
+and potential to provide valuable insights into our dataset.
+
+4.1.2 | Step 2: Feature construction
+
+Following algorithm selection, we pivot our attention to fea-
+ture construction, a process colloquially known as feature
+engineering. This transformative phase involves the crea-
+tion of novel features derived from our original dataset. The
+essence of feature engineering lies in enhancing the predic-
+tive power of our models beyond the constraints of raw
+data. These newly crafted features are seamlessly integrated
+with the original dataset and trained specifically for algo-
+rithms, such as Xgboost, CatBoost and LightGBM. To select
+hyperparameter values for these models, we draw inspira-
+tion from the best-performing models identified in earlier
+phases of our research. This iterative approach ensures that
+we harness the most potent configurations to facilitate supe-
+rior predictive accuracy.
+
+4.1.3 | Step 3: Feature selection
+
+With our newly constructed features in place, we venture
+into the realm of feature selection. Feature selection
+unfolds in two distinct steps, carefully woven into the fit-
+ting process. The initial step involves selecting features.
+In essence, this step revolves around the pivotal decision
+of whether a feature warrants inclusion. The selection
+process is a deliberate one, guided by the identification of
+the best-performing model up to that point. The selected
+model's hyperparameters are preserved as a reference
+point. A crucial facet of feature selection is the introduc-
+tion of a unique feature characterised by a uniform distri-
+bution within the range of 0 to 1. This novel feature is
+seamlessly incorporated into the dataset. We then employ
+a permutation-based feature importance metric to gauge
+the significance of each existing feature relative to this
+new benchmark. For every feature, we count the number
+of instances where its importance ranks lower than that
+of the introduced feature. If a feature falls below the sig-
+nificance threshold in more than half of the models, it is
+judiciously omitted from consideration. In the absence of
+features meeting this criterion, this step is omitted. We
+rigorously repeat this process for each algorithm, consis-
+tently applying the hyperparameter configurations
+derived from the best-performing models.
+
+4.1.4 | Step 4: Fine tuning
+
+Fine-tuning constitutes a critical facet of our methodol-
+ogy. This stage is iterative and meticulous, intending to
+
+refine models to achieve optimal performance. Each iter-
+ation focuses on the top-performing models for each algo-
+rithm. In practice, we introduce random variations into a
+single hyperparameter from the existing settings to
+explore potential enhancements. The iterative nature of
+this process allows us to systematically optimise our
+models, ultimately culminating in higher predictive
+accuracy.
+
+4.1.5 | Step 5: Ensemble and stacking
+
+In the final step of our methodology, we embark on the
+process of ensemble modelling and stacking. This phase
+entails harmonising models from earlier steps. All models
+from previous steps are ensembled including those both
+stacked and unstacked models.
+
+4.2 | SHAP methodology
+
+SHAP explanations are a popular feature-attribution
+mechanism for explainable AI. They use game-theoretic
+notions to measure the influence of individual features
+on the prediction of a machine-learning model. Despite a
+lot of recent interest from both academia and industry, it
+is not known whether SHAP explanations of common
+machine learning models can be computed efficiently. In
+this article, we apply three SHAP explanatory metrics.
+First, we consider the SHAP feature importance and
+show that the SHAP explanation is around the same as
+our previous feature importance model. In addition to
+assessing feature importance, we demonstrate that the
+SHAP dependence plot could be used to explain the inter-
+action between two features. Specifically, the SHAP
+dependence plot demonstrates not just the alteration in
+significance as one variable's value changes but also the
+interactive relationship with another variable. Finally, we
+show the SHAP decision graph. The decision plot demon-
+strates what is the best and most important variable that
+affects our final decision.
+
+Given an entity x, a predictive function F, and a data
+distribution G, the SHAP is the contribution of X given
+the features 1<.X, averaged over all permutations x as
+shown in Equation (1):
+
+SHAPg(X) =5 > C(en <3). (1)
+
+SHAP (Shapley additive explanations) is a method for
+explaining individual predictions based on the game-
+theoretically optimal Shapley value using the classical
+Shapley value from game theory and its related
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+s6_ | WILEY
+
+BAI and ZHANG
+
+extensions to link optimal credit assignment to local
+explanations. From a game-theoretic perspective, treating
+each feature variable in a dataset as a player and using
+the dataset to train a model to obtain a prediction can be
+viewed as the benefit of many players cooperating on a
+project. SHAP value distributes the benefit of cooperation
+fairly by considering the contributions made by each
+player.
+
+The SHAP explanations are not workable for baseline,
+neural network and CatBoost methods, thus, we exclude
+these algorithms for SHAP value analyses. Since the
+Xgboost method's result is closest to the best result pro-
+vided by the ensemble method, we will conduct a
+detailed examination of the SHAP values associated with
+this approach.
+
+5 | EMPIRICAL RESULTS
+5.1 | Explanation of AutoML
+
+We next examine the performance of the AutoML model
+and compare ensemble results with other machine learn-
+ing models. All results are evaluated on the training and
+testing datasets. The detailed results are shown in
+Table 3.
+
+5.1.1 | Evaluation metrics
+
+The ROC curve (the area under the curve) is a graph
+showing the performance of a classification model at all
+classification thresholds. ROC is defined as the area
+under the receiver-operating characteristic. The AUC
+measures the probability.
+
+Table 4 lists the AutoML evaluating results by model
+types. In general, the ensemble method, which combines
+the best of all methods, performs the best with an accu-
+racy rate of 86.74%. The second-best method is the most
+
+TABLE 3 _ Automated machine learning training results.
+
+practical method in many data science competitions. The
+baseline method performs significantly less than the rest
+of the methods. Random forests, decision trees, linear
+regression and neural networks have similar results. The
+different number of iterations also generate different
+results as shown in Figure 1.
+
+What is the most important feature of the ICO pro-
+ject’s eventual success? From the result of the feature
+importance heatmap in Figure 2, we find the most impor-
+tant feature for each model. For the decision tree model,
+presale_dummy is the most influential feature; for linear
+mode, whether the ICO project conducts KYC is the most
+important feature; for XGBoost, the amount of funding
+raised in ICOs is the most important feature; for the neu-
+ral network, token_forsale_dummy is the most important
+feature. For random forests, kyc_dummy is the most
+important feature. In conclusion, four key features
+emerge as the most influential across the majority of our
+models: kyc_dummy, tokenforsale_dummy, log_raised_-
+by_quarter and presale_dummy. This suggests that
+financing and authentication play pivotal roles in deter-
+mining the eventual success of the project.
+
+Figure 2 also provides the potential reasoning for fea-
+ture selections. When we make the analysis and predic-
+tion, we would like to choose the most relevant features
+and ignore those that are irrelevant. Many features turn
+out to be useful. We might not include these features
+when we later predict or analyse cryptocurrency projects.
+Whitelist is not a relevant feature since most projects use
+whitelist for marketing purposes with no real checking
+functionality. Whether it is on Ethereum blockchain is
+not an important industry and might not be a good
+feature since blockchain is in its infancy with no
+industrial-wise distinction. Presale to our surprise is not
+that important since presale could come either from ven-
+ture capitalists or individual investors; Presales_raised is
+more important since a higher value of fund raising also
+signals more popularity and greater perspective condi-
+tional on no self-funding.
+
+Random
+Tree forest Boost
+
+Train_err 0.562 0.565 0.709
+Test_err 0.228 0.214 0.250
+N_train_all 4344 4344 4344
+N_train_used 1904. 1891 1867
+N_test_all 1086 1086 1086
+N_test_used 457 470 494
+N_ features 18 18 18
+
+Nearest Neural naive Support Vector
+neighbour net Bayes Machine
+
+0.685 0.691 0.732 0.724
+
+0.245 0.219 0.216 0.234
+
+4344 4344 4344 4344
+
+1858 1886 1878 1908
+
+1086 1086 1086 1086
+
+503 475 483 453
+
+18 18 18 18
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+WILEY”
+
+TABLE4 Automated machine
+
+Name model_type metric_type metric_value
+learning results by methods.
+1_ Baseline Baseline Accuracy 0.813359528
+2_DecisionTree Decision tree Accuracy 0.847740668
+3 Linear Linear Accuracy 0.84675835
+4 Default_Xgboost Xgboost Accuracy 0.864440079
+5 Default_NeuralNetwork Neural network Accuracy 0.852652259
+6_Default_RandomForest Random forest Accuracy 0.848722986
+Ensemble Ensemble Accuracy 0.867387033
+FIGURE 1 = The different number of wee AutoML Performance
+iterations. [Colour figure can be viewed *
+at wileyonlinelibrary.com|] *
+0.86
+*
+0.85 .
+*
+0.84
+0.83
+0.82 4
+*
+0 2 3 4 5 6
+
+Figure 3 draws the heatmap for the correlation of dif-
+ferent models. Our ultimate method ensemble method's
+closest friend is Xgboost, which is widely used in most
+machine-learning competitions. Other methods that are
+closely correlated to the ensemble method include linear
+regression, neural network as well as random forest. The
+decision tree and baseline model are less correlated with
+ensemble methods.
+
+5.2. | SHAP results
+Based on the SHAP summary plot depicted in Figure 4, it
+is evident that presale_raised_dummy is the most impor-
+tant variable. The tokenforsale_dummy is the second one.
+These two variables are close. The third one is kyc_-
+dummy, which is much less important, precisely only less
+than 1/3 of the importance compared with the first two.
+Log_raied as well as Ethereum blockchain follows. Every-
+thing else is not that important.
+
+The dependence plot A in Figure 5 is a scatter plot that
+shows the impact of individual features on the model
+
+#iteration
+
+predictions. In the example of importance #1, when presa-
+le_raised is equal to 1, the likelihood of a project listing
+being successful increases significantly. Each point is a sin-
+gle prediction from the dataset. The x-axis is the actual
+value of a feature, and the y-axis is the SHAP value for that
+feature, which indicates how much that feature value
+affects the model's prediction. The colour corresponds to a
+second feature that may interact with the primary feature
+we are plotting (the second feature is automatically
+selected). If there is an interaction between the second fea-
+ture and the primary feature we are plotting, it will be dis-
+played as a different vertical colouring pattern. In the
+example of Important #1 above, we can see that when pre-
+sale_raised is equal to 1, log_raised is always high and the
+Shapley value is high in these cases, which implies that the
+interactive effect between presale_raised and log_raised fea-
+tures greatly affects the ICO success.
+
+The dependence plot B in Figure 6 is a scatter plot
+showing the impact of individual features on the model.
+Each point is a single observation from the dataset. The x-
+axis is the actual variable value, and the y-axis is the SHAP
+value for that feature, which indicates how much that
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+ss | WILEY
+
+BAI and ZHANG
+
+Feature importance
+
+kyc_dummy +
+tokenforsale_dummy +
+log_raised_by quarter 7
+
+presale raised dummy Jo
+
+presale_ dummy +
+
+percent_forsale_dummy 7
+percent_forsale +
+
+presale raised dummy. +
+ind_blockchain +
+ethereum +
+
+ind_finance >
+ind_entertainment +
+whitelist dummy.1 +
+percent_forsale_ifpresent +
+whitelist dummy 7
+ind_other_software +
+
+ind_business Services +
+
+FIGURE2 Feature importance
+p28 heatmap. [Colour figure can be viewed
+at wileyonlinelibrary.com]
+0.14
+
+0.12
+
+0.10
+
+0.08
+
+F 0.06
+
+F 0.04
+
+F 0.02
+
+t 0.00
+
+3 Linear +
+
+2 DecisionTree +
+
+4 Default Xgboost 4
+
+5 Default NeuralNetwork 4
+
+feature value affects the model's prediction. The colour cor-
+responds to the second feature that may have an interaction
+with the feature we are plotting. The second feature is
+selected automatically. If there is an interaction between
+the first and the second feature we are plotting, it will be
+displayed as a different vertical colouring pattern.
+
+Similarly, in the example of Important #3 in Figure 6,
+we can see that the SHAP value is lower as the percent_-
+forsale is closer to 1, which means that the higher the per-
+cent_forsale has less impact on the success of the project.
+At the same time, for the same size of percent_forsale
+values, the red points are always above the blue point,
+which indicates that higher log_raised_by_quarter does
+have a positive impact on the importance of the feature
+percent_forsale. The features presale_raised and log _-
+raised features interact with each other.
+
+In the example for Important #9 in Figure 6, the SHAP
+value is higher when whitelist_dummy is closer to 1, which
+means that a higher whitelist_dummy has a greater impact
+on the outcome of the project. Meanwhile, for the same
+whitelist_dummy value, when whitelist_dummy is equal to
+0, the red points are always below the blue, which indicates
+that higher log_raised_by_quarter does have a negative
+impact on the importance of the feature whitelist_dummy,
+that is, when there is no whitelisting, higher log_raised_by_-
+quarter makes the whitelist_dummy feature less important.
+When whitelist_dummy is equal to 1, the red dot always
+
+6 Default_RandomForest +
+
+appears above the blue dot, which means that higher log_rai-
+sed_by_quarter makes the whitelist_dummy feature more
+important when whitelisting is not performed. SHAP value
+causes the non-linear relationship between the interaction of
+presale_raised_dummy and log_raised_by_quarter features.
+The optimal decision plot in Figure 7, there are
+10 objects. Each object starts from the baseline value.
+When we look up the feature values along the y-axis, the
+SHAP values of the observed objects start to change
+because of the different feature contributions and lead to
+the different final SHAP values. The plot ranks the
+importance and magnitude of the features from the top
+to the bottom. From the decision plot, the most impor-
+tant feature that affects the decision-making is whether
+the ICO has a presale round (presale_raised_dummy) fol-
+lowed by the amount of fundraising in the ICO (log_rai-
+sed_by_quarter). Also, we observe that percent_sale has a
+negative effect on the SHAP value, which causes the plot
+to show zigzags; presale_raied_dummy has an extremely
+important and positive effect on the SHAP values.
+
+6 | DISCUSSION
+
+In summary, this article provides a reference for ICO
+behaviour in the cryptocurrency market. By analysing
+the fundamentals of ICO, this article finds that the
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+FIGURE3_ Heatmap for the
+correlation of models. [Colour figure can
+be viewed at wileyonlinelibrary.com]
+
+FIGURE 4 _§ SHAP feature
+importance. [Colour figure can be
+viewed at wileyonlinelibrary.com|
+
+1 Baseline
+
+2 DecisionTree +
+
+3 Linear 7
+
+4 Default_Xgboost +
+
+5 Default_NeuralNetwork 4
+
+6 Default_RandomForest +
+
+Ensemble 5
+
+WILEY__™®
+
+Spearman Correlation of Models
+
+10
+
++ 0.6
+
++ 0.5
+
+presale raised_dummy
+tokenforsale_dummy
+kyc_dummy
+
+log _raised_by quarter
+
+ethereum
+
+ind_other_software +
+ind_business_Services +
+
+whitelist_ dummy 4
+
+feature
+
+ind_entertainment +
+ind_blockchain +
+percent_forsale +
+presale_ dummy >
+
+presale raised _dummy.1 4
+percent_forsale_ifpresent 7
+ind_finance >
+
+percent_forsale_dummy +
+
+1 Baseline +
+3 Linear
+Ensemble
+
+2 DecisionTree -
+
+4 Default_Xgboost
+
+6 Default RandomForest
+
+5 Default_NeuralNetwork
+
+SHAP feature importance
+
+whitelist dummy.1 +
+
+mm Leamerl
+
+0.00 001 0.02 0.03 0.04
+
+mean(|SHAP value|) average impact on model output magnitude
+
+impact of presale raised dummy, tokenforsale dummy, kyc ICO projects are more likely to be successful based on
+dummy and log raised by quarter on the ICO success are funding, identity and technology; whilst sales percentage,
+among the most important determinants. We find that whitelist and ICO hard cap are not significant
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+890 | WI LEY. BAI and ZHANG
+Rs a > >
+—§ Importance #1 t Lé Importance #2 ra Importance #3 &
+s& % S . 1.0 S » glOs
+eS . - 35 rg E > ey 5
+v3 oso : iat Vs 3 % E01 3
+3a! I 0.2 3
+2 e ~ 271 ’ S 2 |
+a « g mo = 7 . a
+=. 0.25 217) > 5 05 3 >3 05%
+ao o eo" é vl a 010043 , 5
+S
+T gq)! 20-4 2 r S
+me 000 18 : : : oe a c : — loo? ne ole : - #oo§
+wh 0.00 025 O50 075 1.00 ol Xe 0.00 025 O50 075 1.00 0.00 025 O50 075 1.00 x
+5 presale_raised_dummy 2 8 tokenforsale_dummy kyc_dummy “
+. 3 2 ~
+
+wt Importance #4 5 ‘ Importance #5 = . 2 Importance #6 E
+
+Sa ee 10 § 5 e pio § So  glos
+
+uv S05 3, we 00748 3 ug " bi
+
+3 4! . 3 35 as} S35 0004s . a!
+
+ga os § go oh 8h os 3
+
+ad 0.0 eee » o6 6m fo a 2 fo av %
+
+<3 oe! | B02 ao! «=H 0.02 a
+
+a 18 20 22 a 0.00 025 050 O75 1.00 a 2 0.00 025 050 075 1.00 FA
+
+8 log raised_by quarter S ethereum & ” ind_other_software 5
+
+5 OS 5 5
+
+a Importance #7 t w& Importance #8 t i Importance #9 t
+S22 005 © SE 005 8 § 2 005 G
+
+% S i= 3
+oo 2> gs 2S gq 2
+3§ a) | 3§ >
+Z| 0.00 28 $8 ooo; * fa, §3 ooo; « fa,
+
+= 3 Ba 3 o! as)
+a & 9 as 2 af o
+ae 24 Fs a4 F8 20-4
+Wy D —0.05 T T T T T o yy q! —0.05 T T T T T o Ww wv —0.05 T T T T T o
+
+a 0.00 025 050 075 1.00 _ a 0.00 025 O50 075 1.00 ol Q 0.00 025 050 075 1.00 ~
+
+percent_forsale & g presale_raised_dummy.1 & presale_dummy &
+FIGURE 5 __ Dependence plot A. [Colour figure can be viewed at wileyonlinelibrary.com]
+
+5 G
+wt Importance #1 ~ _ Importance #2 om ‘a Importance #3 2
+£8 ; RP SL 108 se S
+
+3 " Ss S m2 22 &
+v& 5. S @E 5 ge
+22° . i 3 a . 3 25 “4
+=) ns P t 0.5 . g £ © 0.5 I aa 3
+7 * i 3 a 9 2 ao £0 3
+$4 55 @ go £ = 8 20%
+HS —_—_, 00 § ae ' - Hoos rr a ; , g
+
+oy! 18 20 22 0.00 025 050 075 100 ES 0.00 O25 050 075 100 ol
+
+8 log_raised_by quarter kyc_dummy percent_forsale 2
+
+> 3 § 5 » .
+Le Importance #4 & . 2 Importance #5 t —&§ Importance #6 t
+&eE |e 105 gee . sé
+
+3 as) Q *,) 3 3 3
+
+wp 2 vs Ms. « 2 > a3 -22 5
+
+3 w 3S 1 0 4 - « | > +! |
+
+Ba! 35 os ibe Be > Be? 2
+
+ie 05 > 0 a ° a, > a 21!
+
+ag § &§ 3 & 8 %
+
+a)
+z= ° Viooe oa oe Rone ve
+
+T T T T T - T T T T T red e— T T T T T
+g 0.00 O25 O50 O75 1.00 w a 0.00 O25 O50 075 1.00 ol Hi 000 O25 050 075 100 oT
+& tokenforsale_dummy v ss percent_forsale_ifpresent & £ presale_raised_dummy &
+
+Qa
+
+. o
+‘a Importance #7 k . Importance #8 Ly Importance #9 &
+Sa % So c¢ 10 =) = os . %
+= & 3 "10 > “ : =
+vé 22> v2 S vo & 25
+25 0 >! 2% E a a
+83, 21 a $$ os 055 Boo ai <
+a 2 o as \ a v
+TH 3 20:2 = 100 ° Ss Io 29 2
+ae 1 ‘ i ap - Hoo as : g
+& 0.00 025 050 O75 1.00 ol — 000 O25 O50 O75 100 3 000 025 050 075 1.00 oT
+presale_dummy & ind_blockchain whitelist_dummy &
+
+FIGURE 6 __ Dependence plot B. [Colour figure can be viewed at wileyonlinelibrary.com]
+
+determinants, and these negative fundamentals are gen-
+erally linked to speculative marketing. Therefore, inves-
+tors should pay more attention when examining ICO
+projects from the perspective of technology, funding and
+identity integrity, and should not consider too many mar-
+keting factors, such as whitelisting.
+
+Furthermore, this article ranks the fundamentals and
+finds that the fundamentals associated with funding are
+the most important in our best AutoML models. This is
+in line with the signalling theory in management, which
+states that the larger the fundraising amount the stronger
+the signal of the ICO project's prospects. Therefore, when
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+BAI and ZHANG
+
+FIGURE 7
+figure can be viewed at
+wileyonlinelibrary.com]
+
+Decision plot. [Colour
+
+log_raised_by_quarter
+kyc_dummy
+ind_blockchain
+tokenforsale_dummy
+percent_forsale
+percent_forsale_ifpresent
+presale dummy
+ind_other_software
+ethereum
+whitelist_dummy
+ind_business_services
+ind_entertainment
+ind_finance
+percent_forsale_dummy
+whitelist_dummy.1
+
+presale_raised_dummy.1
+
+ICO investors are confused about which factor to focus
+on, they can refer to the order of fundamental impor-
+tance factors in this article and look at funding-related
+factors, such as presale fundraising. Finally, for the inter-
+action relationship between variables, this article also
+makes some discussion, and the results show that the
+relationship between ICO funding and whitelist identifi-
+cation characteristics is strong.
+
+7 | CONCLUSION
+
+In conclusion, this study has advanced our understand-
+ing of the factors that contribute to the success of ICO
+projects on a global scale. The determinants identified,
+including whether a project raises any amount of funding
+during ICO events, whether it has secured presale fund-
+ing, whether it provides comprehensive token sale infor-
+mation and whether it complies with KYC requirements,
+provide valuable insights for both academics and industry
+practitioners.
+
+The utilisation of AutoML and SHAP values under-
+scores the importance of embracing advanced data analysis
+methods in the study of blockchain and cryptocurrency
+
+presale raised dummy
+
+T T T T T
+
+Model output value
+
+phenomena. These tools allow researchers to uncover hid-
+den relationships and gain a deeper understanding of com-
+plex systems.
+
+Ultimately, the findings of this research hold signifi-
+cant implications for industry practitioners seeking to
+launch successful ICOs and for policymakers navigating
+the evolving landscape of blockchain-based fundraising
+initiatives. By recognising the pivotal role of these deter-
+minants, stakeholders can make more informed decisions
+in the dynamic and rapidly evolving world of ICOs. Fur-
+ther research in this area is encouraged to continue refin-
+ing our understanding of ICO success and _ its
+implications for the broader blockchain ecosystem.
+
+ACKNOWLEDGEMENTS
+
+All authors are grateful to the two anonymous reviewers
+and the editorial team for their valuable comments and
+suggestions, which have significantly improved the qual-
+ity of this manuscript. Both authors acknowledge the
+funding support of National Natural Science Foundation
+of China [grant no. 72272108].
+
+CONFLICT OF INTEREST STATEMENT
+The authors declare no conflicts of interest.
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
+= | WILEY
+
+BAI and ZHANG
+
+DATA AVAILABILITY STATEMENT
+
+The data that support the findings of this study are avail-
+able on request from the corresponding author. The data
+are not publicly available due to privacy or copyright
+restrictions.
+
+ORCID
+Bofu Zhang © https://orcid.org/0000-0001-6577-1277
+
+REFERENCES
+
+Boulding, W., & Kirmani, A. (1993). A consumer-side experimental
+examination of signaling theory: Do consumers perceive war-
+ranties as signals of quality? Journal of Consumer Research,
+20(1), 111-123.
+
+Cerchiello, P., Tasca, P., & Toma, A. M. (2019). ICO success drivers:
+A textual and statistical analysis. The Journal of Alternative
+Investments, 21(4), 13-25.
+
+Chod, J., & Lyandres, E. (2021). A theory of ICOs: Diversification,
+agency, and information asymmetry. Management Science, 67
+(10), 5969-5989.
+
+Cong, L. W., Li, Y., & Wang, N. (2021). Tokenomics: Dynamic
+adoption and valuation. The Review of Financial Studies, 34(3),
+1105-1155.
+
+Dir, A., Griebel, M., Welsch, G., & Thiesse, F. (2020). Predicting
+fraudulent initial coin offerings using information extracted
+
+from whitepapers. Proceedings of the 28th European Conference
+on Information Systems (ECIS), An Online AIS Conference,
+June 15-17. https://aisel.aisnet.org/ecis2020_rp/170
+
+Domingo, R. S., Pifieiro-Chousa, J., & L6opez-Cabarcos, M. A.
+(2020). What factors drive returns on initial coin offerings?.
+Technological Forecasting and Social Change, 153, 119915.
+
+Fisch, C. (2019). Initial coin offerings (ICOs) to finance new ven-
+tures. Journal of Business Venturing, 34(1), 1-22.
+
+Gan, J., Tsoukalas, G., & Netessine, S. (2021). Initial coin offerings,
+speculation, and asset tokenization. Management Science, 67(2),
+914-931.
+
+Huang, W., Meoli, M., & Vismara, S. (2020). The geography of ini-
+tial coin offerings. Small Business Economics, 55, 77-102.
+
+Karimov, B., & Wojcik, P. (2021). Identification of scams in initial
+coin offerings with machine learning. Frontiers in Artificial
+Intelligence, 4, 718450. https://doi.org/10.3389/frai.2021.718450
+
+Lyandres, E., Palazzo, B., & Rabetti, D. (2022). Initial coin offering
+(ICO) success and post-ICO performance. Management Science,
+68(12), 8658-8679.
+
+How to cite this article: Bai, Y., & Zhang, B.
+(2025). Fundamental analysis of Initial Coin
+Offerings. International Journal of Finance &
+Economics, 30(1), 879-892. https://doi.org/10.1002/
+
+ijfe.2948
+
+QSUOT'T SUOLUIOD aaTyearD afqeattdde ay) Aq pousaaod are sajatue WO ‘asn Jo sap Joy Aresqr] aurquG AaTLM Uo (suoTTpuod-pue-suntay/tuOs AaTIA Aresqrpautpuoyy:sdyy) suotIpuog pue suey ay) 99g “[SZOT/T LAPT] uo Arerqr’y ourpue AaTi Ay ‘sotmerqry Ayisiaatupn wapteT Aq g¢67'aslyz00 L'OL/op/wios Aaya Arerqraurpuos/:sdyy wo papeojumog ‘T ‘SZOZ ‘SST 16601
